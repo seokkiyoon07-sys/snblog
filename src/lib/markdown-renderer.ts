@@ -93,7 +93,7 @@ function transformOrderedListItem(item: string): string {
 }
 
 const RAW_HTML_BLOCK_PATTERN =
-  /<(details|pre|table)(?:\s[^>]*)?>[\s\S]*?<\/\1>/gi;
+  /<(details|pre|table|style|script)(?:\s[^>]*)?>[\s\S]*?<\/\1>/gi;
 
 function protectRawHtmlBlocks(content: string): {
   content: string;

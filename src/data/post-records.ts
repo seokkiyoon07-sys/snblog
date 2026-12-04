@@ -8,6 +8,36 @@ import { historySupplementPosts } from './history-supplements';
 
 export const allPosts: Post[] = [
   {
+    id: 'sn-goyoui-sup-brand-story',
+    title: 'SN고요의숲이란? AI 독학관리학원 브랜드 철학과 대치점·반포점 안내',
+    excerpt:
+      "왜 SN독학기숙학원은 시내에 'SN고요의숲'을 만들었을까요? SNarLink·SNarGPT·학사 포탈과 현장 원장의 역할 분업, 그리고 대치점과 반포점의 특징과 차이를 정리했습니다.",
+    category: 'columns',
+    tags: [
+      'SN고요의숲',
+      '고요의숲',
+      '대치동 관리형 독서실',
+      '반포 관리형 독서실',
+      'AI 독학관리학원',
+      'SNarLink',
+      'SNarGPT',
+      '러닝 베이스캠프',
+    ],
+    author: 'SN고요의숲',
+    date: '2026-12-04',
+    readTime: '9',
+    featured: false,
+    published: true,
+    thumbnail: '/images/notice/2027-goyo-winter/web/4fstudy_room.jpg',
+    url: '/columns/sn-goyoui-sup-brand-story',
+    type: 'standard',
+    related: [
+      '2027-goyo-winter-daechi',
+      '2027-goyo-winter-banpo',
+      'goyoui-sup-ai-paradigm-shift',
+    ],
+  },
+  {
     id: 'guunmong',
     title:
       '조선판 환생 판타지, 구운몽 | SN오리지날 클래식 고전소설 김만중 「구운몽」',
@@ -60,7 +90,7 @@ export const allPosts: Post[] = [
     date: '2026-11-27',
     readTime: '6',
     featured: false,
-    published: false,
+    published: true,
     url: '/nonsul/kookmin-2027-sn-mock-02',
     thumbnail: '/images/thumbnail/nonsul/kookmin-sn-mock-02.png',
     related: [
@@ -89,7 +119,7 @@ export const allPosts: Post[] = [
     date: '2026-11-27',
     readTime: '6',
     featured: false,
-    published: false,
+    published: true,
     url: '/nonsul/kookmin-2027-sn-mock-01',
     thumbnail: '/images/thumbnail/nonsul/kookmin-sn-mock-01.png',
     related: [
@@ -831,6 +861,29 @@ export const allPosts: Post[] = [
     ],
   },
   {
+    id: '2027-goyo-winter-banpo',
+    title: '2027 반포 윈터스쿨 모집 | SN고요의숲 반포점 (예비 고1~고3·N수)',
+    excerpt:
+      'SN고요의숲 반포점 2027 윈터스쿨 모집. 예비 고1~고3·N수, 4주 80만 원. 상주 관리 원장과 대치 수학 원장의 2인 체제, SNarLink·SNarGPT·학사 포탈, 2028 수능 통합사회·통합과학 데일리 문항까지 안내합니다.',
+    category: 'notice',
+    tags: [
+      '반포 윈터스쿨',
+      '윈터스쿨',
+      'SN고요의숲',
+      '반포 관리형 독서실',
+      '겨울방학',
+      '모집요강',
+      '2027',
+    ],
+    author: 'SN고요의숲',
+    date: '2026-10-21',
+    readTime: '8',
+    featured: false,
+    published: true,
+    url: '/notice/2027-goyo-winter-banpo',
+    type: 'standard',
+  },
+  {
     id: 'how-ai-makes-suneung-problems',
     title: 'AI는 수능형 문제를 어떻게 만들까? 초안부터 검토·수정까지',
     excerpt:
@@ -1253,7 +1306,7 @@ export const allPosts: Post[] = [
     featured: true,
     featuredOrder: 2,
     published: true,
-    thumbnail: '/thumbnails/snargpt-update-note.svg',
+    thumbnail: '/images/thumbnail/startup/260910_SNargpt_update_note.png',
     url: '/startup/snargpt-development-2026',
     related: [
       'snargpt-update-260114',
