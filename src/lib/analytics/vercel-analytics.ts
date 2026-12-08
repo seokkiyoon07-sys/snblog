@@ -25,6 +25,7 @@ interface VisitRow {
 }
 
 interface EventRow {
+  timestamp?: string;
   eventData?: string;
   eventName?: string;
   count?: number;
@@ -39,6 +40,7 @@ interface AggregateResponse<T> {
 export interface AnalyticsDashboardData {
   status: AnalyticsStatus;
   message?: string;
+  warnings?: string[];
   range: AnalyticsRange;
   since: string;
   until: string;
@@ -89,6 +91,8 @@ const TEAM_ID =
   process.env.VERCEL_TEAM_ID ??
   'team_azWZQdpq0IXyFJSOr0se7Wpx';
 
+const MAX_EXACT_KST_DAYS = 7;
+
 function getAnalyticsToken(): string | undefined {
   return process.env.VERCEL_ANALYTICS_TOKEN ?? process.env.VERCEL_TOKEN;
 }
@@ -105,6 +109,28 @@ function normalizePath(value: string): string {
   return withoutQuery.replace(/\/$/, '');
 }
 
+function utcDayBounds(since: string, until: string, now = new Date()) {
+  const sinceMs = Date.parse(`${since}T00:00:00.000Z`);
+  const untilMs = Math.min(Date.parse(`${until}T23:59:59.999Z`), now.getTime());
+  return {
+    since: new Date(Math.min(sinceMs, untilMs)).toISOString(),
+    until: new Date(untilMs).toISOString(),
+  };
+}
+
+function delay(ms: number): Promise<void> {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+function retryDelayMs(response: Response, attempt: number): number {
+  const retryAfter = response.headers?.get?.('retry-after');
+  const parsed = retryAfter ? Number(retryAfter) : NaN;
+  if (Number.isFinite(parsed) && parsed > 0) {
+    return Math.min(2000, Math.round(parsed * 1000));
+  }
+  return attempt === 0 ? 400 : 1000;
+}
+
 async function queryAggregate<T>({
   dataset,
   since,
@@ -112,6 +138,7 @@ async function queryAggregate<T>({
   by,
   filter,
   limit = 100,
+  useUtcDayBounds = false,
 }: {
   dataset: 'visits' | 'events';
   since: string;
@@ -119,6 +146,7 @@ async function queryAggregate<T>({
   by: string;
   filter?: string;
   limit?: number;
+  useUtcDayBounds?: boolean;
 }): Promise<T[]> {
   const token = getAnalyticsToken();
   if (!token) throw new Error('ANALYTICS_NOT_CONFIGURED');
@@ -131,21 +159,42 @@ async function queryAggregate<T>({
   url.searchParams.set('projectId', PROJECT_ID);
   const bounds = since.includes('T')
     ? { since, until }
-    : apiBounds(since, until);
+    : useUtcDayBounds
+      ? utcDayBounds(since, until)
+      : apiBounds(since, until);
   url.searchParams.set('since', bounds.since);
   url.searchParams.set('until', bounds.until);
   url.searchParams.set('by', by);
   url.searchParams.set('limit', String(limit));
   if (filter) url.searchParams.set('filter', filter);
 
-  const response = await fetch(url, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-      Accept: 'application/json',
-    },
-    cache: 'no-store',
-    signal: AbortSignal.timeout(15000),
-  });
+  let response: Response;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      response = await fetch(url, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+          Accept: 'application/json',
+        },
+        cache: 'no-store',
+        signal: AbortSignal.timeout(15000),
+      });
+    } catch (error) {
+      if (
+        error instanceof Error &&
+        (error.name === 'TimeoutError' || error.name === 'AbortError')
+      ) {
+        throw new Error('ANALYTICS_TIMEOUT');
+      }
+      throw error;
+    }
+
+    if (response.status === 429 && attempt < 2) {
+      await delay(retryDelayMs(response, attempt));
+      continue;
+    }
+    break;
+  }
 
   if (!response.ok) {
     if (response.status === 401 || response.status === 403) {
@@ -153,6 +202,9 @@ async function queryAggregate<T>({
     }
     if (response.status === 404) {
       throw new Error('ANALYTICS_NOT_ENABLED');
+    }
+    if (response.status === 429) {
+      throw new Error('ANALYTICS_RATE_LIMITED');
     }
     throw new Error(`ANALYTICS_API_${response.status}`);
   }
@@ -163,42 +215,124 @@ async function queryAggregate<T>({
   return payload.data;
 }
 
-// Query each Korean calendar day without UTC day buckets. Cache days separately.
-const getDay = unstable_cache(
-  async (date: string) => {
-    const [visits, clicks] = await Promise.all([
-      queryAggregate<VisitRow>({
-        dataset: 'visits',
-        since: date,
-        until: date,
-        by: 'environment',
-        filter: "environment eq 'production'",
-      }),
-      queryAggregate<EventRow>({
-        dataset: 'events',
-        since: date,
-        until: date,
-        by: 'eventName',
-        filter: "eventName eq 'Post Click' and environment eq 'production'",
-      }),
-    ]);
-    return {
-      date,
-      pageviews: visits.reduce((n, r) => n + toNumber(r.pageviews), 0),
-      visitors: visits.reduce((n, r) => n + toNumber(r.visitors), 0),
-      clicks: clicks.reduce((n, r) => n + toNumber(r.count), 0),
-    };
-  },
-  ['analytics-kst-day-v2'],
+async function fetchDay(date: string) {
+  const [visits, clicks] = await Promise.all([
+    queryAggregate<VisitRow>({
+      dataset: 'visits',
+      since: date,
+      until: date,
+      by: 'environment',
+      filter: "environment eq 'production'",
+    }),
+    queryAggregate<EventRow>({
+      dataset: 'events',
+      since: date,
+      until: date,
+      by: 'eventName',
+      filter: "eventName eq 'Post Click' and environment eq 'production'",
+    }),
+  ]);
+  return {
+    date,
+    pageviews: visits.reduce((n, r) => n + toNumber(r.pageviews), 0),
+    visitors: visits.reduce((n, r) => n + toNumber(r.visitors), 0),
+    clicks: clicks.reduce((n, r) => n + toNumber(r.count), 0),
+  };
+}
+
+// Completed past KST days do not change; cache them much longer than today.
+const getPastDay = unstable_cache(
+  async (date: string) => fetchDay(date),
+  ['analytics-kst-past-day-v3'],
+  { revalidate: 86400, tags: ['admin-analytics'] }
+);
+
+const getTodayDay = unstable_cache(
+  async (date: string) => fetchDay(date),
+  ['analytics-kst-today-day-v3'],
   { revalidate: 60, tags: ['admin-analytics'] }
 );
 
-async function loadDays(dates: string[]) {
+async function loadDays(dates: string[], today: string) {
   const rows: AnalyticsDashboardData['trend'] = [];
   for (let i = 0; i < dates.length; i += 4) {
-    rows.push(...(await Promise.all(dates.slice(i, i + 4).map(getDay))));
+    rows.push(
+      ...(await Promise.all(
+        dates
+          .slice(i, i + 4)
+          .map(date => (date < today ? getPastDay(date) : getTodayDay(date)))
+      ))
+    );
   }
   return rows;
+}
+
+// For ranges longer than 7 days, use two `by=day` aggregate calls instead of
+// 2 * N per-day calls to avoid Vercel REST API rate limits and timeouts.
+async function loadBulkTrend(
+  period: AnalyticsPeriod
+): Promise<AnalyticsDashboardData['trend']> {
+  const [visitRows, clickRows] = await Promise.all([
+    queryAggregate<VisitRow>({
+      dataset: 'visits',
+      since: period.since,
+      until: period.until,
+      by: 'day',
+      filter: "environment eq 'production'",
+      limit: 100,
+      useUtcDayBounds: true,
+    }),
+    queryAggregate<EventRow>({
+      dataset: 'events',
+      since: period.since,
+      until: period.until,
+      by: 'day',
+      filter: "eventName eq 'Post Click' and environment eq 'production'",
+      limit: 100,
+      useUtcDayBounds: true,
+    }).catch(error => {
+      const code = error instanceof Error ? error.message : '';
+      if (code === 'ANALYTICS_UNAUTHORIZED' || code === 'ANALYTICS_NOT_ENABLED')
+        throw error;
+      console.warn('Vercel Analytics daily click trend query failed:', code);
+      return [] as EventRow[];
+    }),
+  ]);
+
+  const visitsByDate = new Map(
+    visitRows.map(row => [
+      row.timestamp?.slice(0, 10) ?? '',
+      {
+        pageviews: toNumber(row.pageviews),
+        visitors: toNumber(row.visitors),
+      },
+    ])
+  );
+  const clicksByDate = new Map(
+    clickRows.map(row => [
+      row.timestamp?.slice(0, 10) ?? '',
+      toNumber(row.count),
+    ])
+  );
+
+  return period.dates.map(date => {
+    const visits = visitsByDate.get(date);
+    return {
+      date,
+      pageviews: visits?.pageviews ?? 0,
+      visitors: visits?.visitors ?? 0,
+      clicks: clicksByDate.get(date) ?? 0,
+    };
+  });
+}
+
+async function loadTrend(
+  period: AnalyticsPeriod
+): Promise<AnalyticsDashboardData['trend']> {
+  if (period.days <= MAX_EXACT_KST_DAYS) {
+    return loadDays(period.dates, period.today);
+  }
+  return loadBulkTrend(period);
 }
 
 function emptyDashboard(
@@ -239,36 +373,68 @@ function emptyDashboard(
   };
 }
 
+function isFatalAnalyticsError(error: unknown): boolean {
+  const code = error instanceof Error ? error.message : '';
+  return code === 'ANALYTICS_UNAUTHORIZED' || code === 'ANALYTICS_NOT_ENABLED';
+}
+
+function formatAnalyticsError(code: string): string {
+  if (code === 'ANALYTICS_UNAUTHORIZED') {
+    return 'Vercel Analytics 토큰 권한을 확인해 주세요.';
+  }
+  if (code === 'ANALYTICS_NOT_ENABLED') {
+    return 'Vercel 프로젝트에서 Web Analytics를 활성화한 뒤 다시 배포해 주세요.';
+  }
+  if (code === 'ANALYTICS_RATE_LIMITED') {
+    return 'Vercel Analytics API 요청 한도(429)에 도달했습니다. 잠시 후 다시 시도해 주세요.';
+  }
+  if (code === 'ANALYTICS_TIMEOUT') {
+    return 'Vercel Analytics 응답 시간이 초과되었습니다. 잠시 후 다시 시도해 주세요.';
+  }
+  return `Vercel Analytics 데이터를 불러오지 못했습니다 (${code}). 잠시 후 다시 시도해 주세요.`;
+}
+
+async function optionalQuery<T>(
+  label: string,
+  warnings: string[],
+  promise: Promise<T[]>
+): Promise<T[]> {
+  try {
+    return await promise;
+  } catch (error) {
+    if (isFatalAnalyticsError(error)) throw error;
+    const code = error instanceof Error ? error.message : 'UNKNOWN';
+    console.warn(`Vercel Analytics optional query failed (${label}):`, code);
+    warnings.push(`${label} (${code})`);
+    return [];
+  }
+}
+
 async function loadDashboard(
   period: AnalyticsPeriod
 ): Promise<AnalyticsDashboardData> {
-  if (!getAnalyticsToken()) {
-    return emptyDashboard(
-      period,
-      'unconfigured',
-      'VERCEL_ANALYTICS_TOKEN 환경변수가 아직 설정되지 않았습니다.'
-    );
-  }
-
   const { since, until, range } = period;
   const productionFilter = "environment eq 'production'";
+  const warnings: string[] = [];
 
-  try {
-    const [
-      trendRows,
-      pageRows,
-      referrerRows,
-      deviceRows,
-      browserRows,
-      countryRows,
-      clickRows,
-      placementRows,
-      actionRows,
-      impressionRows,
-      recommendationClicks,
-      hourlyRows,
-    ] = await Promise.all([
-      loadDays(period.dates),
+  const [
+    trendRows,
+    pageRows,
+    referrerRows,
+    deviceRows,
+    browserRows,
+    countryRows,
+    clickRows,
+    placementRows,
+    actionRows,
+    impressionRows,
+    recommendationClicks,
+    hourlyRows,
+  ] = await Promise.all([
+    loadTrend(period),
+    optionalQuery(
+      '페이지별 조회',
+      warnings,
       queryAggregate<VisitRow>({
         dataset: 'visits',
         since,
@@ -276,7 +442,11 @@ async function loadDashboard(
         by: 'requestPath',
         filter: productionFilter,
         limit: 100,
-      }),
+      })
+    ),
+    optionalQuery(
+      '유입 사이트',
+      warnings,
       queryAggregate<VisitRow>({
         dataset: 'visits',
         since,
@@ -284,7 +454,11 @@ async function loadDashboard(
         by: 'referrerHostname',
         filter: productionFilter,
         limit: 10,
-      }),
+      })
+    ),
+    optionalQuery(
+      '기기',
+      warnings,
       queryAggregate<VisitRow>({
         dataset: 'visits',
         since,
@@ -292,7 +466,11 @@ async function loadDashboard(
         by: 'deviceType',
         filter: productionFilter,
         limit: 10,
-      }),
+      })
+    ),
+    optionalQuery(
+      '브라우저',
+      warnings,
       queryAggregate<VisitRow>({
         dataset: 'visits',
         since,
@@ -300,7 +478,11 @@ async function loadDashboard(
         by: 'browserName',
         filter: productionFilter,
         limit: 10,
-      }),
+      })
+    ),
+    optionalQuery(
+      '국가',
+      warnings,
       queryAggregate<VisitRow>({
         dataset: 'visits',
         since,
@@ -308,7 +490,11 @@ async function loadDashboard(
         by: 'country',
         filter: productionFilter,
         limit: 10,
-      }),
+      })
+    ),
+    optionalQuery(
+      '게시물 클릭',
+      warnings,
       queryAggregate<EventRow>({
         dataset: 'events',
         since,
@@ -316,7 +502,11 @@ async function loadDashboard(
         by: 'eventData/postId',
         filter: "eventName eq 'Post Click' and environment eq 'production'",
         limit: 100,
-      }),
+      })
+    ),
+    optionalQuery(
+      '클릭 위치',
+      warnings,
       queryAggregate<EventRow>({
         dataset: 'events',
         since,
@@ -324,14 +514,22 @@ async function loadDashboard(
         by: 'eventData/placement',
         filter: "eventName eq 'Post Click' and environment eq 'production'",
         limit: 20,
-      }),
+      })
+    ),
+    optionalQuery(
+      '학습·다운로드 행동',
+      warnings,
       queryAggregate<EventRow>({
         dataset: 'events',
         since,
         until,
         by: 'eventData/action',
         filter: "eventName eq 'Content Action' and environment eq 'production'",
-      }),
+      })
+    ),
+    optionalQuery(
+      '추천 노출',
+      warnings,
       queryAggregate<EventRow>({
         dataset: 'events',
         since,
@@ -339,7 +537,11 @@ async function loadDashboard(
         by: 'eventData/placement',
         filter:
           "eventName eq 'Recommendation Impression' and environment eq 'production'",
-      }),
+      })
+    ),
+    optionalQuery(
+      '추천 클릭',
+      warnings,
       queryAggregate<EventRow>({
         dataset: 'events',
         since,
@@ -347,9 +549,13 @@ async function loadDashboard(
         by: 'eventData/placement',
         filter:
           "eventName eq 'Recommendation Click' and environment eq 'production'",
-      }),
-      period.days === 1
-        ? queryAggregate<VisitRow>({
+      })
+    ),
+    period.days === 1
+      ? optionalQuery(
+          '시간대별 조회',
+          warnings,
+          queryAggregate<VisitRow>({
             dataset: 'visits',
             since,
             until,
@@ -357,169 +563,167 @@ async function loadDashboard(
             filter: productionFilter,
             limit: 24,
           })
-        : Promise.resolve([]),
-    ]);
+        )
+      : Promise.resolve([]),
+  ]);
 
-    const trend = trendRows;
-    const summaryPageviews = trend.reduce(
-      (total, row) => total + row.pageviews,
-      0
-    );
-    const summaryVisitors = trend.reduce(
-      (total, row) => total + row.visitors,
-      0
-    );
+  const trend = trendRows;
+  const summaryPageviews = trend.reduce(
+    (total, row) => total + row.pageviews,
+    0
+  );
+  const summaryVisitors = trend.reduce((total, row) => total + row.visitors, 0);
 
-    const viewsByPath = new Map(
-      pageRows.map(row => [
-        normalizePath(row.requestPath ?? ''),
-        {
-          pageviews: toNumber(row.pageviews),
-          visitors: toNumber(row.visitors),
-        },
-      ])
-    );
-    const clicksByPostId = new Map(
-      clickRows.map(row => [row.eventData ?? '', toNumber(row.count)])
-    );
-
-    const postMetrics = getPosts()
-      .map(post => {
-        const views = viewsByPath.get(normalizePath(post.url));
-        return {
-          id: post.id,
-          title: post.title.replace(/\s+/g, ' ').trim(),
-          url: post.url,
-          category: post.category,
-          pageviews: views?.pageviews ?? 0,
-          visitors: views?.visitors ?? 0,
-          clicks: clicksByPostId.get(post.id) ?? 0,
-        };
-      })
-      .filter(post => post.pageviews > 0 || post.clicks > 0)
-      .sort(
-        (a, b) =>
-          b.pageviews - a.pageviews ||
-          b.clicks - a.clicks ||
-          b.visitors - a.visitors
-      );
-
-    const topPosts = postMetrics.slice(0, 20);
-
-    const categoryMap = new Map<
-      string,
-      { pageviews: number; visitors: number; clicks: number }
-    >();
-    for (const post of postMetrics) {
-      const current = categoryMap.get(post.category) ?? {
-        pageviews: 0,
-        visitors: 0,
-        clicks: 0,
-      };
-      current.pageviews += post.pageviews;
-      current.visitors += post.visitors;
-      current.clicks += post.clicks;
-      categoryMap.set(post.category, current);
-    }
-
-    const mapVisitRows = (
-      rows: VisitRow[],
-      key: keyof Pick<
-        VisitRow,
-        'referrerHostname' | 'deviceType' | 'browserName' | 'country'
-      >
-    ) =>
-      rows.map(row => ({
-        name: String(row[key] || 'Direct / Unknown'),
+  const viewsByPath = new Map(
+    pageRows.map(row => [
+      normalizePath(row.requestPath ?? ''),
+      {
         pageviews: toNumber(row.pageviews),
         visitors: toNumber(row.visitors),
-      }));
-
-    return {
-      status: 'ready',
-      actions: actionRows.map(r => ({
-        name: r.eventData || 'unknown',
-        count: toNumber(r.count),
-      })),
-      recommendations: impressionRows.map(r => ({
-        name: r.eventData || 'unknown',
-        impressions: toNumber(r.count),
-        clicks: toNumber(
-          recommendationClicks.find(c => c.eventData === r.eventData)?.count
-        ),
-      })),
-      hourly: hourlyRows
-        .filter(r => r.timestamp)
-        .map(r => ({
-          hour: new Intl.DateTimeFormat('ko-KR', {
-            timeZone: 'Asia/Seoul',
-            hour: '2-digit',
-            hourCycle: 'h23',
-          }).format(new Date(r.timestamp!)),
-          pageviews: toNumber(r.pageviews),
-        }))
-        .sort((a, b) => a.hour.localeCompare(b.hour)),
-      range,
-      since,
-      until,
-      generatedAt: new Date().toISOString(),
-      summary: {
-        visitors: summaryVisitors,
-        pageviews: summaryPageviews,
-        postClicks: trend.reduce((total, row) => total + row.clicks, 0),
-        viewsPerVisitor:
-          summaryVisitors > 0 ? summaryPageviews / summaryVisitors : 0,
       },
-      trend,
-      topPosts,
-      categories: [...categoryMap.entries()]
-        .map(([name, values]) => ({ name, ...values }))
-        .sort((a, b) => b.pageviews - a.pageviews),
-      referrers: mapVisitRows(referrerRows, 'referrerHostname'),
-      devices: mapVisitRows(deviceRows, 'deviceType'),
-      browsers: mapVisitRows(browserRows, 'browserName'),
-      countries: mapVisitRows(countryRows, 'country'),
-      placements: placementRows.map(row => ({
-        name: row.eventData || 'unknown',
-        clicks: toNumber(row.count),
-        visitors: toNumber(row.visitors),
-      })),
-    };
-  } catch (error) {
-    const code = error instanceof Error ? error.message : 'UNKNOWN';
-    const message =
-      code === 'ANALYTICS_UNAUTHORIZED'
-        ? 'Vercel Analytics 토큰 권한을 확인해 주세요.'
-        : code === 'ANALYTICS_NOT_ENABLED'
-          ? 'Vercel 프로젝트에서 Web Analytics를 활성화한 뒤 다시 배포해 주세요.'
-          : 'Vercel Analytics 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
+    ])
+  );
+  const clicksByPostId = new Map(
+    clickRows.map(row => [row.eventData ?? '', toNumber(row.count)])
+  );
 
-    console.error('Vercel Analytics dashboard query failed:', code);
-    return emptyDashboard(period, 'error', message);
+  const postMetrics = getPosts()
+    .map(post => {
+      const views = viewsByPath.get(normalizePath(post.url));
+      return {
+        id: post.id,
+        title: post.title.replace(/\s+/g, ' ').trim(),
+        url: post.url,
+        category: post.category,
+        pageviews: views?.pageviews ?? 0,
+        visitors: views?.visitors ?? 0,
+        clicks: clicksByPostId.get(post.id) ?? 0,
+      };
+    })
+    .filter(post => post.pageviews > 0 || post.clicks > 0)
+    .sort(
+      (a, b) =>
+        b.pageviews - a.pageviews ||
+        b.clicks - a.clicks ||
+        b.visitors - a.visitors
+    );
+
+  const topPosts = postMetrics.slice(0, 20);
+
+  const categoryMap = new Map<
+    string,
+    { pageviews: number; visitors: number; clicks: number }
+  >();
+  for (const post of postMetrics) {
+    const current = categoryMap.get(post.category) ?? {
+      pageviews: 0,
+      visitors: 0,
+      clicks: 0,
+    };
+    current.pageviews += post.pageviews;
+    current.visitors += post.visitors;
+    current.clicks += post.clicks;
+    categoryMap.set(post.category, current);
   }
+
+  const mapVisitRows = (
+    rows: VisitRow[],
+    key: keyof Pick<
+      VisitRow,
+      'referrerHostname' | 'deviceType' | 'browserName' | 'country'
+    >
+  ) =>
+    rows.map(row => ({
+      name: String(row[key] || 'Direct / Unknown'),
+      pageviews: toNumber(row.pageviews),
+      visitors: toNumber(row.visitors),
+    }));
+
+  return {
+    status: 'ready',
+    ...(warnings.length > 0 ? { warnings } : {}),
+    actions: actionRows.map(r => ({
+      name: r.eventData || 'unknown',
+      count: toNumber(r.count),
+    })),
+    recommendations: impressionRows.map(r => ({
+      name: r.eventData || 'unknown',
+      impressions: toNumber(r.count),
+      clicks: toNumber(
+        recommendationClicks.find(c => c.eventData === r.eventData)?.count
+      ),
+    })),
+    hourly: hourlyRows
+      .filter(r => r.timestamp)
+      .map(r => ({
+        hour: new Intl.DateTimeFormat('ko-KR', {
+          timeZone: 'Asia/Seoul',
+          hour: '2-digit',
+          hourCycle: 'h23',
+        }).format(new Date(r.timestamp!)),
+        pageviews: toNumber(r.pageviews),
+      }))
+      .sort((a, b) => a.hour.localeCompare(b.hour)),
+    range,
+    since,
+    until,
+    generatedAt: new Date().toISOString(),
+    summary: {
+      visitors: summaryVisitors,
+      pageviews: summaryPageviews,
+      postClicks: trend.reduce((total, row) => total + row.clicks, 0),
+      viewsPerVisitor:
+        summaryVisitors > 0 ? summaryPageviews / summaryVisitors : 0,
+    },
+    trend,
+    topPosts,
+    categories: [...categoryMap.entries()]
+      .map(([name, values]) => ({ name, ...values }))
+      .sort((a, b) => b.pageviews - a.pageviews),
+    referrers: mapVisitRows(referrerRows, 'referrerHostname'),
+    devices: mapVisitRows(deviceRows, 'deviceType'),
+    browsers: mapVisitRows(browserRows, 'browserName'),
+    countries: mapVisitRows(countryRows, 'country'),
+    placements: placementRows.map(row => ({
+      name: row.eventData || 'unknown',
+      clicks: toNumber(row.count),
+      visitors: toNumber(row.visitors),
+    })),
+  };
 }
 
+// Only successful dashboard responses are cached; errors throw and bypass cache.
 const getCachedDashboard = unstable_cache(
   async (period: AnalyticsPeriod) => loadDashboard(period),
-  ['admin-vercel-analytics-dashboard-v2'],
+  ['admin-vercel-analytics-dashboard-v3'],
   { revalidate: 60, tags: ['admin-analytics'] }
 );
 
 export async function getAnalyticsDashboard(period: AnalyticsPeriod) {
-  return getCachedDashboard(period);
+  if (!getAnalyticsToken()) {
+    return emptyDashboard(
+      period,
+      'unconfigured',
+      'VERCEL_ANALYTICS_TOKEN 환경변수가 아직 설정되지 않았습니다.'
+    );
+  }
+  try {
+    return await getCachedDashboard(period);
+  } catch (error) {
+    const code = error instanceof Error ? error.message : 'UNKNOWN';
+    console.error('Vercel Analytics dashboard query failed:', code);
+    return emptyDashboard(period, 'error', formatAnalyticsError(code));
+  }
 }
 
-export async function getPreviousSummary(period: AnalyticsPeriod) {
-  const until = shiftDate(period.since, -1);
-  const since = shiftDate(until, 1 - period.days);
-  try {
-    if (!getAnalyticsToken()) return null;
+const getCachedPreviousSummary = unstable_cache(
+  async (since: string, until: string, today: string) => {
     const previous = resolvePeriod({
       range: 'custom',
       start: since,
       end: until,
     });
-    const rows = await loadDays(previous.dates);
+    const rows = await loadTrend({ ...previous, today });
     return {
       since,
       until,
@@ -527,7 +731,20 @@ export async function getPreviousSummary(period: AnalyticsPeriod) {
       pageviews: rows.reduce((n, r) => n + r.pageviews, 0),
       postClicks: rows.reduce((n, r) => n + r.clicks, 0),
     };
-  } catch {
+  },
+  ['admin-vercel-analytics-previous-v3'],
+  { revalidate: 300, tags: ['admin-analytics'] }
+);
+
+export async function getPreviousSummary(period: AnalyticsPeriod) {
+  const until = shiftDate(period.since, -1);
+  const since = shiftDate(until, 1 - period.days);
+  try {
+    if (!getAnalyticsToken()) return null;
+    return await getCachedPreviousSummary(since, until, period.today);
+  } catch (error) {
+    const code = error instanceof Error ? error.message : 'UNKNOWN';
+    console.warn('Vercel Analytics previous summary query failed:', code);
     return null;
   }
 }

@@ -24,6 +24,7 @@ function load(file, mocks = {}, globals = {}) {
     URL,
     Intl,
     AbortSignal,
+    setTimeout,
     console,
     ...globals,
   });
@@ -130,6 +131,74 @@ test('API failure is an error state, not a successful zero report', async () => 
   const period = dates.resolvePeriod({ range: '1d' });
   assert.equal((await api.getAnalyticsDashboard(period)).status, 'error');
   assert.equal(await api.getPreviousSummary(period), null);
+});
+test('30d and 90d ranges use bulk by=day queries instead of per-day fan-out', async () => {
+  const requests = [];
+  const api = dashboard(async url => {
+    requests.push(url);
+    const by = url.searchParams.get('by');
+    if (by === 'day' && url.pathname.includes('/visits/')) {
+      return {
+        ok: true,
+        json: async () => ({
+          data: [
+            { timestamp: '2026-09-12T00:00:00Z', pageviews: 120, visitors: 50 },
+            { timestamp: '2026-09-13T00:00:00Z', pageviews: 80, visitors: 30 },
+          ],
+        }),
+      };
+    }
+    if (by === 'day' && url.pathname.includes('/events/')) {
+      return {
+        ok: true,
+        json: async () => ({
+          data: [{ timestamp: '2026-09-13T00:00:00Z', count: 15 }],
+        }),
+      };
+    }
+    return { ok: true, json: async () => ({ data: [] }) };
+  });
+  const period = dates.resolvePeriod({ range: '30d' }, now);
+  const data = await api.getAnalyticsDashboard(period);
+  assert.equal(data.status, 'ready');
+  assert.equal(data.summary.pageviews, 200);
+  assert.equal(data.summary.visitors, 80);
+  assert.equal(data.summary.postClicks, 15);
+  assert.equal(data.trend.length, 30);
+  // 2 bulk trend calls + 10 breakdown/event calls = 12 total (not 71+)
+  assert.ok(requests.length <= 14, `expected <= 14 requests, got ${requests.length}`);
+
+  const beforePrev = requests.length;
+  const previous = await api.getPreviousSummary(period);
+  assert.ok(previous);
+  assert.equal(requests.length - beforePrev, 2);
+});
+test('optional secondary query failure keeps dashboard ready with warnings and 429 retries', async () => {
+  let actionAttempts = 0;
+  const api = dashboard(async url => {
+    const by = url.searchParams.get('by');
+    if (by === 'eventData/action') {
+      actionAttempts++;
+      if (actionAttempts === 1) {
+        return {
+          ok: false,
+          status: 429,
+          headers: { get: () => '0.01' },
+        };
+      }
+      return { ok: false, status: 500 };
+    }
+    if (by === 'environment') {
+      return { ok: true, json: async () => ({ data: [{ pageviews: 42, visitors: 10 }] }) };
+    }
+    return { ok: true, json: async () => ({ data: [] }) };
+  });
+  const period = dates.resolvePeriod({ range: '1d' }, now);
+  const data = await api.getAnalyticsDashboard(period);
+  assert.equal(data.status, 'ready');
+  assert.equal(data.summary.pageviews, 42);
+  assert.equal(actionAttempts, 2);
+  assert.ok(Array.isArray(data.warnings) && data.warnings.length === 1);
 });
 test('recommendation clicks imply one impression and deduplicate by post and placement', () => {
   const events = [];
