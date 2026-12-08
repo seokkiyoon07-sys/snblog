@@ -8,6 +8,59 @@ import { historySupplementPosts } from './history-supplements';
 
 export const allPosts: Post[] = [
   {
+    id: '2027-admission-guide',
+    title: '2027년도 SN독학기숙학원 입소 안내',
+    excerpt:
+      '2028학년도 대입재도전반(PRE 포함) 및 2027 윈터스쿨 입소 일정, 당일 절차, 필수 준비물, 교습비, SNarLink·SNarGPT 학습환경 안내입니다.',
+    category: 'notice',
+    tags: ['입소', '안내', '대입재도전반', '윈터스쿨', '2027'],
+    author: 'SN독학기숙학원',
+    date: '2026-12-08',
+    readTime: '6',
+    featured: false,
+    published: true,
+    validUntil: '2027-11-18',
+    thumbnail:
+      '/images/notice/2027-admission-guide/2027-admission-guide-thumb.png',
+    url: '/notice/2027-admission-guide',
+    type: 'special',
+    related: [
+      '2027-winter-school',
+      '2027-repeater-class',
+      '2026-academic-calendar',
+    ],
+  },
+  {
+    id: 'sn-goyoui-sup-brand-story',
+    title: 'SN고요의숲이란? AI 독학관리학원 브랜드 철학과 대치점·반포점 안내',
+    excerpt:
+      "왜 SN독학기숙학원은 시내에 'SN고요의숲'을 만들었을까요? SNarLink·SNarGPT·학사 포탈과 현장 원장의 역할 분업, 그리고 대치점과 반포점의 특징과 차이를 정리했습니다.",
+    category: 'columns',
+    tags: [
+      'SN고요의숲',
+      '고요의숲',
+      '대치동 관리형 독서실',
+      '반포 관리형 독서실',
+      'AI 독학관리학원',
+      'SNarLink',
+      'SNarGPT',
+      '러닝 베이스캠프',
+    ],
+    author: 'SN고요의숲',
+    date: '2026-12-04',
+    readTime: '9',
+    featured: false,
+    published: true,
+    thumbnail: '/images/notice/2027-goyo-winter/web/4fstudy_room.jpg',
+    url: '/columns/sn-goyoui-sup-brand-story',
+    type: 'standard',
+    related: [
+      '2027-goyo-winter-daechi',
+      '2027-goyo-winter-banpo',
+      'goyoui-sup-ai-paradigm-shift',
+    ],
+  },
+  {
     id: 'guunmong',
     title:
       '조선판 환생 판타지, 구운몽 | SN오리지날 클래식 고전소설 김만중 「구운몽」',
@@ -60,7 +113,7 @@ export const allPosts: Post[] = [
     date: '2026-11-27',
     readTime: '6',
     featured: false,
-    published: false,
+    published: true,
     url: '/nonsul/kookmin-2027-sn-mock-02',
     thumbnail: '/images/thumbnail/nonsul/kookmin-sn-mock-02.png',
     related: [
@@ -89,7 +142,7 @@ export const allPosts: Post[] = [
     date: '2026-11-27',
     readTime: '6',
     featured: false,
-    published: false,
+    published: true,
     url: '/nonsul/kookmin-2027-sn-mock-01',
     thumbnail: '/images/thumbnail/nonsul/kookmin-sn-mock-01.png',
     related: [
@@ -728,6 +781,47 @@ export const allPosts: Post[] = [
     ],
   },
   {
+    id: 'korean-generation-notes',
+    title: '국어 문제 개발노트',
+    excerpt:
+      'SNarGEN으로 수능형 국어 문제를 만드는 과정에서 바뀐 점을 날짜별로 기록합니다. 생성 품질, 검수 방식, 참고 기출의 변화를 확인하세요.',
+    category: 'ai-problem',
+    problemContentType: 'devlog',
+    problemSubject: 'korean',
+    tags: ['AI출제', '수능국어', 'SNarGEN', '개발노트', 'SN독학기숙학원'],
+    author: 'SN독학기숙학원',
+    date: '2026-10-27',
+    readTime: '3',
+    featured: false,
+    published: false,
+    thumbnail: '/images/thumbnail/problems/korean-generation-notes.svg',
+    url: '/problems/korean-generation-notes',
+  },
+  {
+    id: 'math-generation-notes',
+    title: '수학 문제 개발노트',
+    excerpt:
+      'SNarGEN으로 수능형 수학 문제를 만드는 과정에서 바뀐 점을 날짜별로 기록합니다. 생성 품질, 풀이 검증, 참고 기출의 변화를 확인하세요.',
+    category: 'ai-problem',
+    problemContentType: 'devlog',
+    problemSubject: 'math',
+    tags: [
+      'AI출제',
+      '수능수학',
+      'SNarGEN',
+      'SNarGO',
+      '개발노트',
+      'SN독학기숙학원',
+    ],
+    author: 'SN독학기숙학원',
+    date: '2026-10-27',
+    readTime: '3',
+    featured: false,
+    published: false,
+    thumbnail: '/images/thumbnail/problems/math-generation-notes.svg',
+    url: '/problems/math-generation-notes',
+  },
+  {
     id: 'myeonangjeongga-2027',
     title:
       '굽어보면 면, 우러러보면 앙! 면앙정가 시선 정리 | EBS 2027 수능특강 문학 고전시가 송순 「면앙정가」',
@@ -829,6 +923,31 @@ export const allPosts: Post[] = [
       '2020-june-symbiogenesis',
       'suneung-korean-17',
     ],
+  },
+  {
+    id: '2027-goyo-winter-banpo',
+    title: '2027 반포 윈터스쿨 모집 | SN고요의숲 반포점 (예비 고1~고3·N수)',
+    excerpt:
+      'SN고요의숲 반포점 2027 윈터스쿨 모집. 예비 고1~고3·N수, 4주 80만 원. 상주 관리 원장과 대치 수학 원장의 2인 체제, SNarLink·SNarGPT·학사 포탈, 2028 수능 통합사회·통합과학 데일리 문항까지 안내합니다.',
+    category: 'notice',
+    tags: [
+      '반포 윈터스쿨',
+      '윈터스쿨',
+      'SN고요의숲',
+      '반포 관리형 독서실',
+      '겨울방학',
+      '모집요강',
+      '2027',
+    ],
+    author: 'SN고요의숲',
+    date: '2026-10-21',
+    readTime: '8',
+    featured: false,
+    published: true,
+    thumbnail:
+      '/images/notice/2027-goyo-winter/2027-goyo-winter-banpo-thumb.png',
+    url: '/notice/2027-goyo-winter-banpo',
+    type: 'standard',
   },
   {
     id: 'how-ai-makes-suneung-problems',
@@ -3562,6 +3681,10 @@ export const allPosts: Post[] = [
     featured: false,
     published: true,
     validUntil: '2026-11-19',
+    successor: {
+      title: '2027년도 SN독학기숙학원 입소 안내',
+      url: '/notice/2027-admission-guide',
+    },
     thumbnail: '/images/notice/2026-admission-guide/2026-admission-guide.png',
     url: '/notice/2026-admission-guide',
     type: 'special',

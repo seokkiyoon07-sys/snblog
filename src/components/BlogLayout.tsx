@@ -5,6 +5,7 @@ import Script from 'next/script';
 import SuneungNotice from './SuneungNotice';
 import SuneungNotice2027 from './SuneungNotice2027';
 import AdmissionGuide2026 from './posts/2026AdmissionGuide';
+import AdmissionGuide2027 from './posts/2027AdmissionGuide';
 import AcademicCalendar2026 from './posts/2026AcademicCalendar';
 import RepeaterClass2027 from './posts/RepeaterClass2027';
 import ProblemViewerModal from './ProblemViewerModal';
@@ -263,6 +264,7 @@ export default function BlogLayout({ post, lead, footer }: BlogLayoutProps) {
   const SPECIAL_COMPONENTS: Record<string, () => ReactNode> = {
     '261119suneungnotice': () => <SuneungNotice2027 />,
     '251113suneungnotice': () => <SuneungNotice />,
+    '2027-admission-guide': () => <AdmissionGuide2027 />,
     '2026-admission-guide': () => <AdmissionGuide2026 />,
     '2027-repeater-class': () => <RepeaterClass2027 />,
     '2026-academic-calendar': () => <AcademicCalendar2026 />,
