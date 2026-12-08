@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 
 const sections = [
@@ -67,8 +67,35 @@ const WINTER_ONLY_FAQ: FaqEntry[] = [
   },
 ];
 
+function parseTabFromSearch(search: string): TabType | null {
+  const raw = new URLSearchParams(search).get('tab')?.toLowerCase();
+  if (raw === 'winterschool' || raw === 'winter') return 'winterschool';
+  if (raw === 'retry') return 'retry';
+  return null;
+}
+
 export default function AdmissionGuide2027() {
   const [activeTab, setActiveTab] = useState<TabType>('retry');
+
+  useEffect(() => {
+    const syncFromUrl = () => {
+      const fromUrl = parseTabFromSearch(window.location.search);
+      if (fromUrl) setActiveTab(fromUrl);
+    };
+    syncFromUrl();
+    window.addEventListener('popstate', syncFromUrl);
+    return () => window.removeEventListener('popstate', syncFromUrl);
+  }, []);
+
+  const handleTabChange = (nextTab: TabType) => {
+    setActiveTab(nextTab);
+    const url = new URL(window.location.href);
+    url.searchParams.set(
+      'tab',
+      nextTab === 'winterschool' ? 'winter' : 'retry'
+    );
+    window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+  };
 
   const isWinter = activeTab === 'winterschool';
   const accentText = isWinter ? 'text-[#1e3a5f]' : 'text-[#29472b]';
@@ -82,9 +109,9 @@ export default function AdmissionGuide2027() {
   const faqList = isWinter ? [...WINTER_ONLY_FAQ, ...COMMON_FAQ] : COMMON_FAQ;
 
   return (
-    <main className="min-h-screen bg-[#faf9f6] text-slate-900">
+    <main className="min-h-screen break-keep bg-[#faf9f6] text-slate-900">
       {/* 상단 헤더 */}
-      <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur">
+      <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
           <div className="flex shrink-0 items-center gap-2 whitespace-nowrap">
             <span className="text-xs font-semibold tracking-[0.15em] text-[#29472b]">
@@ -107,6 +134,21 @@ export default function AdmissionGuide2027() {
             ))}
           </nav>
         </div>
+        {/* 모바일 가로 스크롤 빠른 이동 바 */}
+        <nav
+          aria-label="섹션 빠른 이동"
+          className="flex items-center gap-1.5 overflow-x-auto border-t border-slate-100 px-4 py-2 text-xs md:hidden"
+        >
+          {sections.map(s => (
+            <a
+              key={s.id}
+              href={`#${s.id}`}
+              className="shrink-0 whitespace-nowrap rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-medium text-slate-700 active:bg-slate-200"
+            >
+              {s.label}
+            </a>
+          ))}
+        </nav>
       </header>
 
       {/* 탭 선택 */}
@@ -115,8 +157,8 @@ export default function AdmissionGuide2027() {
           <div className="flex gap-0">
             <button
               type="button"
-              onClick={() => setActiveTab('retry')}
-              className={`border-b-2 px-6 py-3 text-sm font-semibold transition-colors ${
+              onClick={() => handleTabChange('retry')}
+              className={`flex-1 whitespace-nowrap border-b-2 px-3 py-3 text-center text-[13px] font-semibold transition-colors sm:flex-none sm:px-6 sm:text-sm ${
                 activeTab === 'retry'
                   ? 'border-[#29472b] text-[#29472b]'
                   : 'border-transparent text-slate-500 hover:text-slate-700'
@@ -126,8 +168,8 @@ export default function AdmissionGuide2027() {
             </button>
             <button
               type="button"
-              onClick={() => setActiveTab('winterschool')}
-              className={`border-b-2 px-6 py-3 text-sm font-semibold transition-colors ${
+              onClick={() => handleTabChange('winterschool')}
+              className={`flex-1 whitespace-nowrap border-b-2 px-3 py-3 text-center text-[13px] font-semibold transition-colors sm:flex-none sm:px-6 sm:text-sm ${
                 activeTab === 'winterschool'
                   ? 'border-[#1e3a5f] text-[#1e3a5f]'
                   : 'border-transparent text-slate-500 hover:text-slate-700'
@@ -201,7 +243,7 @@ export default function AdmissionGuide2027() {
       {/* 본문 컨테이너 */}
       <div className="mx-auto max-w-5xl space-y-12 px-4 py-10 md:py-14">
         {/* 1. 입소 일정 및 장소 */}
-        <section id="schedule" className="scroll-mt-24">
+        <section id="schedule" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="입소 일정 및 장소"
             subtitle={
@@ -347,7 +389,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 2. 입소 당일 절차 */}
-        <section id="procedure" className="scroll-mt-24">
+        <section id="procedure" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="입소 당일 진행 절차"
             subtitle="본원 도착 후 접수부터 기숙사 짐 정리, 좌석 배정까지의 순서입니다."
@@ -396,7 +438,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 3. 필수 준비물 */}
-        <section id="required-items" className="scroll-mt-24">
+        <section id="required-items" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="필수 준비물 안내"
             subtitle="제출서류와 생활·학습 준비물, 반입 금지 물품을 입소 전에 꼼꼼히 확인해 주세요."
@@ -535,7 +577,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 4. 교습비 및 입금 안내 */}
-        <section id="tuition" className="scroll-mt-24">
+        <section id="tuition" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="교습비 및 입금 안내"
             subtitle={
@@ -552,79 +594,79 @@ export default function AdmissionGuide2027() {
               </h3>
               {!isWinter ? (
                 <>
-                  <div className="overflow-hidden rounded-xl border border-slate-200 text-sm">
+                  <div className="overflow-x-auto rounded-xl border border-slate-200 text-xs sm:text-sm">
                     <table className="min-w-full border-collapse">
                       <thead className="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
                         <tr>
-                          <th className="border-b border-slate-200 px-4 py-3 text-left">
+                          <th className="border-b border-slate-200 px-3 py-2.5 text-left sm:px-4 sm:py-3">
                             항목
                           </th>
-                          <th className="border-b border-slate-200 px-4 py-3 text-right">
+                          <th className="whitespace-nowrap border-b border-slate-200 px-3 py-2.5 text-right sm:px-4 sm:py-3">
                             금액
                           </th>
-                          <th className="border-b border-slate-200 px-4 py-3 text-center">
+                          <th className="border-b border-slate-200 px-3 py-2.5 text-center sm:px-4 sm:py-3">
                             비고
                           </th>
                         </tr>
                       </thead>
                       <tbody className="bg-white">
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3 font-medium">
+                          <td className="border-b border-slate-100 px-3 py-2.5 font-medium sm:px-4 sm:py-3">
                             월 수강료
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right font-semibold text-[#29472b]">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right font-semibold tabular-nums text-[#29472b] sm:px-4 sm:py-3">
                             ￦ 2,550,000
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             3~4인실 기준
                           </td>
                         </tr>
                         <tr>
                           <td
                             colSpan={3}
-                            className="border-b border-slate-100 bg-slate-50 px-4 py-2 text-xs font-semibold text-slate-500"
+                            className="border-b border-slate-100 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-500 sm:px-4"
                           >
                             신청 시 추가 비용
                           </td>
                         </tr>
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3">
+                          <td className="border-b border-slate-100 px-3 py-2.5 sm:px-4 sm:py-3">
                             2인실 변경
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right tabular-nums sm:px-4 sm:py-3">
                             ￦ 200,000
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             본관·별관 비용 동일
                           </td>
                         </tr>
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3">
+                          <td className="border-b border-slate-100 px-3 py-2.5 sm:px-4 sm:py-3">
                             논술
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right tabular-nums sm:px-4 sm:py-3">
                             ￦ 250,000
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             3월부터 개강, 첨삭 비용 포함
                           </td>
                         </tr>
                         <tr>
                           <td
                             colSpan={3}
-                            className="border-b border-slate-100 bg-slate-50 px-4 py-2 text-xs font-semibold text-slate-500"
+                            className="border-b border-slate-100 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-500 sm:px-4"
                           >
                             그 외 별도 비용
                           </td>
                         </tr>
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3">
+                          <td className="border-b border-slate-100 px-3 py-2.5 sm:px-4 sm:py-3">
                             단체활동복 1벌
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right tabular-nums sm:px-4 sm:py-3">
                             ￦ 100,000
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             필수 구매
                           </td>
                         </tr>
@@ -636,7 +678,7 @@ export default function AdmissionGuide2027() {
                         ].map((exam, idx, arr) => (
                           <tr key={exam}>
                             <td
-                              className={`px-4 py-3 ${
+                              className={`px-3 py-2.5 sm:px-4 sm:py-3 ${
                                 idx < arr.length - 1
                                   ? 'border-b border-slate-100'
                                   : ''
@@ -645,7 +687,7 @@ export default function AdmissionGuide2027() {
                               {exam}
                             </td>
                             <td
-                              className={`px-4 py-3 text-right text-xs text-slate-500 ${
+                              className={`whitespace-nowrap px-3 py-2.5 text-right text-xs text-slate-500 sm:px-4 sm:py-3 ${
                                 idx < arr.length - 1
                                   ? 'border-b border-slate-100'
                                   : ''
@@ -654,7 +696,7 @@ export default function AdmissionGuide2027() {
                               추후 공지
                             </td>
                             <td
-                              className={`px-4 py-3 ${
+                              className={`px-3 py-2.5 sm:px-4 sm:py-3 ${
                                 idx < arr.length - 1
                                   ? 'border-b border-slate-100'
                                   : ''
@@ -672,69 +714,71 @@ export default function AdmissionGuide2027() {
                 </>
               ) : (
                 <>
-                  <div className="overflow-hidden rounded-xl border border-slate-200 text-sm">
+                  <div className="overflow-x-auto rounded-xl border border-slate-200 text-xs sm:text-sm">
                     <table className="min-w-full border-collapse">
                       <thead className="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
                         <tr>
-                          <th className="border-b border-slate-200 px-4 py-3 text-left">
+                          <th className="border-b border-slate-200 px-3 py-2.5 text-left sm:px-4 sm:py-3">
                             프로그램
                           </th>
-                          <th className="border-b border-slate-200 px-4 py-3 text-right">
+                          <th className="whitespace-nowrap border-b border-slate-200 px-3 py-2.5 text-right sm:px-4 sm:py-3">
                             금액
                           </th>
-                          <th className="border-b border-slate-200 px-4 py-3 text-center">
+                          <th className="border-b border-slate-200 px-3 py-2.5 text-center sm:px-4 sm:py-3">
                             비고
                           </th>
                         </tr>
                       </thead>
                       <tbody className="bg-white">
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3 font-medium">
+                          <td className="border-b border-slate-100 px-3 py-2.5 font-medium sm:px-4 sm:py-3">
                             5주 프로그램
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right font-semibold text-[#1e3a5f]">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right font-semibold tabular-nums text-[#1e3a5f] sm:px-4 sm:py-3">
                             ￦ 3,350,000
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             기숙사비·식비·세탁비 포함
                           </td>
                         </tr>
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3 font-medium">
+                          <td className="border-b border-slate-100 px-3 py-2.5 font-medium sm:px-4 sm:py-3">
                             8주 프로그램
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right font-semibold text-[#1e3a5f]">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right font-semibold tabular-nums text-[#1e3a5f] sm:px-4 sm:py-3">
                             ￦ 5,000,000
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             할인 적용 (중도 퇴소 시 5주 기준 정산)
                           </td>
                         </tr>
                         <tr>
                           <td
                             colSpan={3}
-                            className="border-b border-slate-100 bg-slate-50 px-4 py-2 text-xs font-semibold text-slate-500"
+                            className="border-b border-slate-100 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-500 sm:px-4"
                           >
                             별도 비용
                           </td>
                         </tr>
                         <tr>
-                          <td className="border-b border-slate-100 px-4 py-3">
+                          <td className="border-b border-slate-100 px-3 py-2.5 sm:px-4 sm:py-3">
                             2인실 선택
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-right">
+                          <td className="whitespace-nowrap border-b border-slate-100 px-3 py-2.5 text-right tabular-nums sm:px-4 sm:py-3">
                             ￦ 200,000 추가
                           </td>
-                          <td className="border-b border-slate-100 px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="border-b border-slate-100 px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             선택 사항
                           </td>
                         </tr>
                         <tr>
-                          <td className="px-4 py-3">일일 테스트지 제본비</td>
-                          <td className="px-4 py-3 text-right text-xs text-slate-600">
+                          <td className="px-3 py-2.5 sm:px-4 sm:py-3">
+                            일일 테스트지 제본비
+                          </td>
+                          <td className="whitespace-nowrap px-3 py-2.5 text-right text-xs text-slate-600 sm:px-4 sm:py-3">
                             실비 (과목당 5천 원 내외)
                           </td>
-                          <td className="px-4 py-3 text-center text-xs text-slate-600">
+                          <td className="px-3 py-2.5 text-center text-xs text-slate-600 sm:px-4 sm:py-3">
                             인터넷 강의는 개별 결제
                           </td>
                         </tr>
@@ -835,7 +879,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 5. 학습 환경 · AI · 2028 수능 콘텐츠 */}
-        <section id="learning" className="scroll-mt-24">
+        <section id="learning" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="학습 환경 및 콘텐츠 안내"
             subtitle="SNarLink 네트워크 관리, SNarGPT, 2028학년도 수능 통합 교육과정 대비 콘텐츠를 제공합니다."
@@ -934,7 +978,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 6. 생활 안내 */}
-        <section id="life" className="scroll-mt-24">
+        <section id="life" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="생활 안내"
             subtitle="SN독학기숙학원에서의 하루 일과와 생활 규정을 안내드립니다."
@@ -1080,7 +1124,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 7. FAQ */}
-        <section id="faq" className="scroll-mt-24">
+        <section id="faq" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="자주 묻는 질문 (FAQ)"
             subtitle="입소 전 학부모님과 학생이 자주 문의하시는 내용을 모았습니다."
@@ -1097,7 +1141,7 @@ export default function AdmissionGuide2027() {
         </section>
 
         {/* 8. 문의 */}
-        <section id="contact" className="scroll-mt-24">
+        <section id="contact" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="문의 및 상담"
             subtitle="입소와 관련하여 궁금한 점이 있으시면 언제든지 연락 주세요."
@@ -1121,7 +1165,7 @@ export default function AdmissionGuide2027() {
               <div className="flex flex-wrap gap-3">
                 <a
                   href="tel:031-771-0300"
-                  className={`inline-flex flex-1 items-center justify-center rounded-full px-4 py-2 text-sm font-medium text-white transition-colors ${accentBg} ${accentBgHover}`}
+                  className={`inline-flex min-w-[140px] flex-1 items-center justify-center whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-medium text-white transition-colors ${accentBg} ${accentBgHover}`}
                 >
                   전화 걸기
                 </a>
@@ -1129,7 +1173,7 @@ export default function AdmissionGuide2027() {
                   href="http://pf.kakao.com/_exjtgj/chat"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex flex-1 items-center justify-center rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-800 transition-colors ${accentBorderHover}`}
+                  className={`inline-flex min-w-[140px] flex-1 items-center justify-center whitespace-nowrap rounded-full border border-slate-300 px-4 py-2.5 text-sm font-medium text-slate-800 transition-colors ${accentBorderHover}`}
                 >
                   카카오 채널 열기
                 </a>
@@ -1169,11 +1213,11 @@ function InfoRow({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex gap-3 text-sm md:text-[15px]">
-      <div className="w-20 shrink-0 text-xs font-semibold text-slate-500 md:w-24">
+    <div className="flex gap-2.5 text-sm sm:gap-3 md:text-[15px]">
+      <div className="w-[4.5rem] shrink-0 text-xs font-semibold text-slate-500 sm:w-24">
         {label}
       </div>
-      <div className="flex-1 text-slate-800">{children}</div>
+      <div className="min-w-0 flex-1 text-slate-800">{children}</div>
     </div>
   );
 }

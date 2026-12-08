@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 
 export default function NoticePage() {
   // 상단 고정 공지 (배열 순서대로 맨 위에 노출)
-  const PINNED_NOTICE_IDS = ['261119suneungnotice'];
+  const PINNED_NOTICE_IDS: string[] = [];
   const allNotices = getPostsByCategory('notice');
   const notices = [
     ...PINNED_NOTICE_IDS.map(id => allNotices.find(p => p.id === id)).filter(
