@@ -317,6 +317,15 @@ export default async function AdminAnalyticsPage({
         </div>
       )}
 
+      {data.status === 'ready' && data.warnings && data.warnings.length > 0 && (
+        <div className="rounded-xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm leading-6 text-amber-800 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
+          <p className="font-semibold">일부 세부 지표를 불러오지 못했습니다.</p>
+          <p className="mt-1">
+            누락 항목: {data.warnings.join(', ')}. 잠시 후 새로고침해 주세요.
+          </p>
+        </div>
+      )}
+
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <MetricCard
           label="일별 방문자 합계"

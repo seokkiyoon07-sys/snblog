@@ -8,6 +8,29 @@ import { historySupplementPosts } from './history-supplements';
 
 export const allPosts: Post[] = [
   {
+    id: '2027-admission-guide',
+    title: '2027년도 SN독학기숙학원 입소 안내',
+    excerpt:
+      '2028학년도 대입재도전반(PRE 포함) 및 2027 윈터스쿨 입소 일정, 당일 절차, 필수 준비물, 교습비, SNarLink·SNarGPT 학습환경 안내입니다.',
+    category: 'notice',
+    tags: ['입소', '안내', '대입재도전반', '윈터스쿨', '2027'],
+    author: 'SN독학기숙학원',
+    date: '2026-12-08',
+    readTime: '6',
+    featured: false,
+    published: true,
+    validUntil: '2027-11-18',
+    thumbnail:
+      '/images/notice/2027-admission-guide/2027-admission-guide-thumb.png',
+    url: '/notice/2027-admission-guide',
+    type: 'special',
+    related: [
+      '2027-winter-school',
+      '2027-repeater-class',
+      '2026-academic-calendar',
+    ],
+  },
+  {
     id: 'sn-goyoui-sup-brand-story',
     title: 'SN고요의숲이란? AI 독학관리학원 브랜드 철학과 대치점·반포점 안내',
     excerpt:
@@ -880,6 +903,8 @@ export const allPosts: Post[] = [
     readTime: '8',
     featured: false,
     published: true,
+    thumbnail:
+      '/images/notice/2027-goyo-winter/2027-goyo-winter-banpo-thumb.png',
     url: '/notice/2027-goyo-winter-banpo',
     type: 'standard',
   },
@@ -3615,6 +3640,10 @@ export const allPosts: Post[] = [
     featured: false,
     published: true,
     validUntil: '2026-11-19',
+    successor: {
+      title: '2027년도 SN독학기숙학원 입소 안내',
+      url: '/notice/2027-admission-guide',
+    },
     thumbnail: '/images/notice/2026-admission-guide/2026-admission-guide.png',
     url: '/notice/2026-admission-guide',
     type: 'special',
