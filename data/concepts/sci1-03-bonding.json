@@ -1,0 +1,235 @@
+{
+  "slug": "sci1-03-bonding",
+  "subject": "통합과학",
+  "series": "통합과학1",
+  "unit_no": 3,
+  "unit_name": "원소의 주기성과 화학 결합",
+  "subtitle": "왜 소금은 물에 녹아 전기가 통하고 설탕은 안 통할까? — 주기율표 · 옥텟 규칙 · 이온 결합 · 공유 결합",
+  "tagline": "모든 원자의 꿈은 단 하나—18족 비활성 기체처럼 가장 바깥 껍질을 꽉 채우는 것(옥텟 규칙)! 전자를 주고받으면 이온 결합, 같이 나누면 공유 결합입니다.",
+  "reading_minutes": 17,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능형 전자 배치·전기 전도성 실험 분석",
+  "standards": ["[10통과1-02-03]", "[10통과1-02-04]"],
+  "sources": [
+    "2022 개정 교육과정 통합과학1 교과서 (비상·미래엔·천재·동아)",
+    "SN 통합과학 실전 사고력 · 수능형 실험·자료 분석 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "폭발하는 금속($\\mathrm{Na}$)과 독가스($\\mathrm{Cl_2}$)가 만나면 왜 맛있는 소금($\\mathrm{NaCl}$)이 될까?",
+    "body": "나트륨($\\mathrm{Na}$) 조각을 물에 던지면 불꽃을 튀기며 격렬히 반응합니다. 염소($\\mathrm{Cl_2}$) 기체는 제1차 세계대전에 쓰였을 만큼 치명적인 독가스죠. 그런데 이 두 물질이 반응($2\\mathrm{Na} + \\mathrm{Cl_2} \\to 2\\mathrm{NaCl}$)해 <b>염화 나트륨($\\mathrm{NaCl}$)</b>이 되는 순간, 우리가 매일 국에 넣어 먹는 안전하고 맛있는 소금으로 변신합니다!<br/><br/>비결은 딱 하나—<b>전자의 이동</b>입니다! 나트륨 원자 $2$개가 각각 남는 전자 $1$개씩을 염소 분자($\\mathrm{Cl_2}$)의 두 염소 원자에 넘겨주어 둘 다 가장 안정한 전자 배치를 이루는 순간, 성질이 180도 바뀐 것입니다. 이 단원에서 <b>주기율표의 규칙성부터 이온 결합·공유 결합의 성질 차이</b>까지 한 번에 꿰뚫어 봅시다!",
+    "figure_title": "원자가 안정해지는 2가지 길 — 전자 주고받기(이온 결합) vs 전자쌍 공유(공유 결합)",
+    "svg": "<svg role=\"img\" aria-label=\"금속과 비금속이 전자를 주고받는 이온 결합과 비금속끼리 전자쌍을 공유하는 공유 결합의 비교 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: Ionic -->\n  <rect x=\"24\" y=\"26\" width=\"286\" height=\"180\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"167\" y=\"48\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">이온 결합 (금속 + 비금속)</text>\n  <circle cx=\"96\" cy=\"108\" r=\"28\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"96\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">Na⁺</text>\n  <circle cx=\"238\" cy=\"108\" r=\"32\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"238\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\">Cl⁻</text>\n  <path d=\"M 122 86 Q 167 60 208 86\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s3h-arr)\"/>\n  <text x=\"167\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">전자(e⁻) 이동!</text>\n  <text x=\"167\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">양이온(+)과 음이온(−)의 정전기적 인력</text>\n  <text x=\"167\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">예: NaCl(소금), MgO, CaCl₂</text>\n\n  <!-- Right: Covalent -->\n  <rect x=\"330\" y=\"26\" width=\"286\" height=\"180\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"473\" y=\"48\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">공유 결합 (비금속 + 비금속)</text>\n  <circle cx=\"435\" cy=\"108\" r=\"32\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <circle cx=\"511\" cy=\"108\" r=\"32\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"421\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">H</text>\n  <text x=\"525\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">H</text>\n  <!-- Shared electron pair -->\n  <circle cx=\"473\" cy=\"99\" r=\"4.5\" fill=\"#16a34a\"/>\n  <circle cx=\"473\" cy=\"117\" r=\"4.5\" fill=\"#16a34a\"/>\n  <text x=\"473\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">전자를 내놓아 전자쌍을 함께 공유!</text>\n  <text x=\"473\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">예: H₂, H₂O(물), CO₂, CH₄, 설탕</text>\n</svg>",
+    "figure_caption": "이온 결합은 금속이 비금속에게 전자를 넘겨준 뒤 정전기적 인력으로 결합하고, 공유 결합은 비금속 원자들이 전자쌍을 공유해 분자를 이룬다.",
+    "roadmap": [
+      {
+        "step": "01. 현대 주기율표와 족·주기",
+        "desc": "원자 번호순 배열, 원자가 전자 수, 알칼리 금속(1족)과 할로젠(17족)"
+      },
+      {
+        "step": "02. 옥텟 규칙과 이온 결합",
+        "desc": "18족 전자 배치, 양이온·음이온 형성과 정전기적 인력"
+      },
+      {
+        "step": "03. 공유 결합과 전자쌍",
+        "desc": "단일·이중·삼중 결합과 물·이산화 탄소·질소 분자 구조"
+      },
+      {
+        "step": "04. 이온 vs 공유 결합 물질의 성질",
+        "desc": "고체·수용액 전기 전도성 실험, 녹는점·끓는점, 부서짐 비교"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "현대 주기율표와 알칼리 금속 · 할로젠 — 같은 족은 왜 성질이 닮았을까?",
+      "tldr": "현대 주기율표는 원자 번호(양성자 수)순 배열이다! 가로줄(주기)=전자 껍질 수, 세로줄(족)=원자가 전자 수가 같아 화학적 성질이 비슷하다.",
+      "concept_html": "<p>현대 주기율표는 모즐리가 확립한 대로 원소들을 <b>원자 번호(= 양성자 수)순</b>으로 배열했습니다. 이때 가로줄을 <b>주기</b>(1~7주기), 세로줄을 <b>족</b>(1~18족)이라고 부릅니다.</p><div class='formula-box'><div class='cond-tag'>주기율표 읽는 핵심 규칙 (1~20번 원소)</div><ul><li><b>주기 번호</b> $=$ 전자가 들어 있는 <b>전자 껍질 수</b> (예: $\\mathrm{Na}$은 3주기 $\\implies$ 껍질 3개: $2, 8, 1$).</li><li><b>족 번호의 일의 자리</b> $=$ <b>원자가 전자 수</b> (가장 바깥 껍질에서 화학 결합에 참여하는 전자 수!). 단, <b>18족(비활성 기체)의 원자가 전자 수는 $0$</b>!</li></ul></div><table><thead><tr><th>대표 족</th><th>원소 예시</th><th>원자가 전자</th><th>핵심 화학적 성질</th></tr></thead><tbody><tr><td><b>1족 (알칼리 금속)</b><br/>※ 수소($\\mathrm{H}$) 제외!</td><td>$\\mathrm{Li, Na, K}$</td><td>$1$개</td><td>• 은백색 광택, 칼로 잘릴 만큼 무름<br/>• 물과 격렬히 반응해 <b>수소($\\mathrm{H_2}$) 기체</b> 발생, 수용액은 <b>염기성</b>(페놀프탈레인 붉은색)<br/>• 산소·물과 잘 반응해 <b>석유나 액체 파라핀</b> 속에 보관!</td></tr><tr><td><b>17족 (할로젠)</b></td><td>원소: $\\mathrm{F, Cl, Br, I}$<br/>(단체: $\\mathrm{F_2, Cl_2, Br_2, I_2}$)</td><td>$7$개</td><td>• 비금속 원소, 상온에서 단체는 <b>이원자 분자($\\mathrm{X_2}$)</b>로 존재<br/>• 알칼리 금속과 잘 반응해 염 생성, 수소와 반응해 $\\mathrm{HCl}$ 등을 만들고 <b>$\\mathrm{HCl}$은 물에 녹아 산성</b>을 띰<br/>• 반응성: $\\mathrm{F_2 \\gt Cl_2 \\gt Br_2 \\gt I_2}$ (원자 번호 작을수록 큼!)</td></tr></tbody></table>",
+      "figure_title": "주기율표 핵심 구역 지도 — 1족(알칼리 금속) · 17족(할로젠) · 18족(비활성 기체)",
+      "svg": "<svg role=\"img\" aria-label=\"1~3주기 원소 주기율표에서 1족 알칼리 금속, 17족 할로젠, 18족 비활성 기체와 주기와 족의 의미를 보여주는 도식\" viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"206\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"36\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1~3주기 핵심 주기율표 (세로=족·원자가 전자, 가로=주기·전자 껍질)</text>\n\n  <!-- Column headers -->\n  <text x=\"98\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">1족</text>\n  <text x=\"160\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2족</text>\n  <text x=\"222\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">13족</text>\n  <text x=\"284\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">14족</text>\n  <text x=\"346\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">15족</text>\n  <text x=\"408\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">16족</text>\n  <text x=\"470\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#16a34a\">17족</text>\n  <text x=\"532\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">18족</text>\n\n  <!-- Row labels -->\n  <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">1주기</text>\n  <text x=\"44\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2주기</text>\n  <text x=\"44\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">3주기</text>\n\n  <!-- Row 1: H, He -->\n  <rect x=\"72\" y=\"66\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#f4f4f5\" stroke=\"#a1a1aa\"/>\n  <text x=\"98\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">₁H</text>\n  <rect x=\"506\" y=\"66\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"532\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">₂He</text>\n\n  <!-- Row 2: Li..Ne -->\n  <rect x=\"72\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n  <text x=\"98\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">₃Li</text>\n  <rect x=\"134\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"160\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₄Be</text>\n  <rect x=\"196\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"222\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₅B</text>\n  <rect x=\"258\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"284\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₆C</text>\n  <rect x=\"320\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"346\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₇N</text>\n  <rect x=\"382\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"408\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₈O</text>\n  <rect x=\"444\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"470\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">₉F</text>\n  <rect x=\"506\" y=\"108\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"532\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">₁₀Ne</text>\n\n  <!-- Row 3: Na..Ar -->\n  <rect x=\"72\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n  <text x=\"98\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">₁₁Na</text>\n  <rect x=\"134\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"160\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₁₂Mg</text>\n  <rect x=\"196\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"222\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₁₃Al</text>\n  <rect x=\"258\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"284\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₁₄Si</text>\n  <rect x=\"320\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"346\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₁₅P</text>\n  <rect x=\"382\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d4d4d8\"/>\n  <text x=\"408\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">₁₆S</text>\n  <rect x=\"444\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"470\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">₁₇Cl</text>\n  <rect x=\"506\" y=\"150\" width=\"52\" height=\"34\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"532\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">₁₈Ar</text>\n\n  <text x=\"98\" y=\"204\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">알칼리(H 제외)</text>\n  <text x=\"470\" y=\"204\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">할로젠</text>\n  <text x=\"532\" y=\"204\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">비활성 기체</text>\n</svg>",
+      "figure_caption": "수소($\\mathrm{H}$)는 1족이지만 비금속이므로 알칼리 금속에 포함되지 않으며, 알칼리 금속($\\mathrm{Li, Na, K}$)은 원자 번호가 클수록 반응성이 크고 할로젠($\\mathrm{F, Cl, Br, I}$)은 작을수록 반응성이 크다.",
+      "worked_example": {
+        "title": "알칼리 금속의 물 반응 실험 분석",
+        "problem": "쌀알 크기의 리튬($\\mathrm{Li}$), 나트륨($\\mathrm{Na}$), 칼륨($\\mathrm{K}$)을 각각 페놀프탈레인 용액을 몇 방울 떨어뜨린 물에 넣었다. (1) 세 금속의 반응성 크기를 비교하고, (2) 발생하는 기체의 종류와 수용액의 색 변화를 쓰시오.",
+        "idea": "알칼리 금속은 아래로 내려갈수록(원자 번호가 클수록) 전자를 잃기 쉬워져 물과 더 격렬히 반응한다!",
+        "steps": [
+          "(1) 반응성 크기: <b>$\\mathrm{Li \\lt Na \\lt K}$</b> (칼륨은 보라색 불꽃을 내며 가장 격렬하게 반응).",
+          "(2) 물과 반응하여 <b>수소($\\mathrm{H_2}$) 기체</b>가 발생하고, 반응 후 수용액은 $\\mathrm{OH^-}$가 생성되어 <b>염기성</b>이 되므로 페놀프탈레인 용액이 <b>붉은색</b>으로 변한다."
+        ],
+        "why": "알칼리 금속의 반응성 방향($\\mathrm{Li \\lt Na \\lt K}$)과 할로젠의 반응성 방향($\\mathrm{F_2 \\gt Cl_2 \\gt Br_2 \\gt I_2}$)이 서로 정반대임을 꼭 비교해 두세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁 · 18족 원자가 전자 수",
+        "title": "최외각 전자 수 ≠ 원자가 전자 수 (오직 18족에서만 차이!)",
+        "body": "네온($\\mathrm{Ne}$)의 가장 바깥 껍질 전자(최외각 전자)는 $8$개이지만, 화학 결합에 전혀 참여하지 않으므로 <b>원자가 전자 수는 $0$개</b>입니다! 시험에서 ‘18족 원소의 원자가 전자 수는 8개이다’라고 나오면 즉시 X 치세요!"
+      },
+      "think_break": {
+        "question": "원자 번호 12번 마그네슘($\\mathrm{Mg}$)은 몇 주기, 몇 족 원소이며, 원자가 전자 수는 몇 개인가요?",
+        "hint": "전자 껍질은 안쪽부터 2개, 8개, 8개 순으로 채워집니다 ($12 = 2 + 8 + 2$).",
+        "answer": "3주기 2족 원소이며, 원자가 전자 수는 2개입니다!",
+        "explanation": "전자 배치가 $(2, 8, 2)$이므로 껍질이 $3$개(3주기), 가장 바깥 껍질의 원자가 전자가 $2$개(2족)입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "옥텟 규칙과 이온 결합 — 주고받는 전자의 합이 0이 되도록!",
+      "tldr": "원자들은 18족 비활성 기체처럼 가장 바깥 껍질에 전자 8개(He은 2개, H는 결합 시 2개 공유)를 채우려 한다(옥텟 규칙). 금속 양이온과 비금속 음이온이 정전기적 인력으로 결합하면 이온 결합이다!",
+      "concept_html": "<p>왜 18족 비활성 기체($\\mathrm{He, Ne, Ar}$)는 다른 원소와 반응하지 않고 혼자서도 평화로울까요? $\\mathrm{He}$은 가장 바깥(첫 번째) 전자 껍질에 전자 <b>$2$개</b>, $\\mathrm{Ne}$과 $\\mathrm{Ar}$은 가장 바깥 껍질에 전자 <b>$8$개</b>가 꽉 차 있어 에너지적으로 가장 안정하기 때문입니다! 다른 원소들이 전자를 잃거나 얻거나 공유해서 18족과 같은 전자 배치를 이루려는 경향을 <b>옥텟 규칙(Octet Rule)</b>이라고 합니다. (예를 들어 수소($\\mathrm{H}$)는 공유 결합에서 전자 $2$개를 공유해 $\\mathrm{He}$과 같은 배치를 이루며, 리튬($\\mathrm{Li}$)은 전자 $1$개를 잃어 $\\mathrm{Li^+}$이 되면서 $\\mathrm{He}$과 같은 전자 배치가 됩니다.)</p><div class='formula-box'><div class='cond-tag'>이온 결합 물질의 화학식 세우기 (전하량 합 $= 0$)</div><ul><li><b>금속 원소</b>(1·2·13족): 전자 $1\\sim 3$개를 <b>잃고 양이온</b>이 됨 ($\\mathrm{Li^+}, \\mathrm{Na^+}, \\mathrm{Mg^{2+}}, \\mathrm{Al^{3+}}$).</li><li><b>비금속 원소</b>(15·16·17족): 전자 $1\\sim 3$개를 <b>얻고 음이온</b>이 됨 ($\\mathrm{N^{3-}}, \\mathrm{O^{2-}}, \\mathrm{Cl^-}$).</li><li><b>전기적 중성 조건</b>: 양이온 총전하량 $+$ 음이온 총전하량 $= 0$! (예: $\\mathrm{Mg^{2+}}$ $1$개 $+$ $\\mathrm{Cl^-}$ $2$개 $\\implies \\mathrm{MgCl_2}$)</li></ul></div><p>이온 결합 물질은 분자 단위로 떨어져 있지 않고, 수많은 양이온과 음이온이 상하좌우 3차원으로 규칙적으로 교대 배열된 <b>이온 결정</b>을 이룹니다!</p>",
+      "figure_title": "나트륨(Na)과 염소(Cl)의 전자 배치 변화 및 NaCl 이온 결정 형성",
+      "svg": "<svg role=\"img\" aria-label=\"나트륨 원자 2-8-1이 전자 1개를 염소 원자 2-8-7에게 넘겨주어 네온 배치의 Na+와 아르곤 배치의 Cl-가 되는 도식\" viewBox=\"0 0 640 228\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"204\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Na atom -> Na+ -->\n  <text x=\"116\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">Na (2, 8, 1) → 전자 1개 잃음</text>\n  <circle cx=\"95\" cy=\"112\" r=\"46\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"95\" cy=\"112\" r=\"32\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"95\" cy=\"112\" r=\"16\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"95\" y=\"117\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">+11</text>\n  <!-- valence e- leaving -->\n  <circle cx=\"141\" cy=\"112\" r=\"5\" fill=\"#dc2626\"/>\n  <path d=\"M 148 112 Q 200 72 252 104\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s3s2-arr)\"/>\n  <text x=\"200\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">e⁻ 1개 이동</text>\n  <text x=\"95\" y=\"182\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">Na⁺ (2, 8)</text>\n  <text x=\"95\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">Ne과 같은 전자 배치!</text>\n\n  <!-- Cl atom -> Cl- -->\n  <text x=\"308\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">Cl (2, 8, 7) → 전자 1개 얻음</text>\n  <circle cx=\"315\" cy=\"112\" r=\"46\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <circle cx=\"315\" cy=\"112\" r=\"32\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"1.4\"/>\n  <circle cx=\"315\" cy=\"112\" r=\"16\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"315\" y=\"117\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">+17</text>\n  <circle cx=\"269\" cy=\"112\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"315\" y=\"182\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">Cl⁻ (2, 8, 8)</text>\n  <text x=\"315\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">Ar과 같은 전자 배치!</text>\n\n  <!-- Right: Lattice -->\n  <line x1=\"406\" y1=\"26\" x2=\"406\" y2=\"202\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"514\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">NaCl 이온 결정 (3차원 격자)</text>\n  <!-- 3x3 alternating ions -->\n  <circle cx=\"468\" cy=\"80\" r=\"13\" fill=\"#2563eb\"/><text x=\"468\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Na⁺</text>\n  <circle cx=\"514\" cy=\"80\" r=\"17\" fill=\"#16a34a\"/><text x=\"514\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Cl⁻</text>\n  <circle cx=\"560\" cy=\"80\" r=\"13\" fill=\"#2563eb\"/><text x=\"560\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Na⁺</text>\n\n  <circle cx=\"468\" cy=\"122\" r=\"17\" fill=\"#16a34a\"/><text x=\"468\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Cl⁻</text>\n  <circle cx=\"514\" cy=\"122\" r=\"13\" fill=\"#2563eb\"/><text x=\"514\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Na⁺</text>\n  <circle cx=\"560\" cy=\"122\" r=\"17\" fill=\"#16a34a\"/><text x=\"560\" y=\"126\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Cl⁻</text>\n\n  <circle cx=\"468\" cy=\"164\" r=\"13\" fill=\"#2563eb\"/><text x=\"468\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Na⁺</text>\n  <circle cx=\"514\" cy=\"164\" r=\"17\" fill=\"#16a34a\"/><text x=\"514\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Cl⁻</text>\n  <circle cx=\"560\" cy=\"164\" r=\"13\" fill=\"#2563eb\"/><text x=\"560\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">Na⁺</text>\n\n  <text x=\"514\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#52525b\">분자가 아니라 규칙적 이온 격자!</text>\n</svg>",
+      "figure_caption": "나트륨 이온($\\mathrm{Na^+}$)은 네온($\\mathrm{Ne}$)과, 염화 이온($\\mathrm{Cl^-}$)은 아르곤($\\mathrm{Ar}$)과 같은 전자 배치를 이루며 정전기적 인력으로 강하게 결합한다.",
+      "worked_example": {
+        "title": "전자 배치 모형으로 이온 결합 화학식 추론하기",
+        "problem": "2~3주기 원소 A와 B가 이온 결합을 형성할 때, A는 전자 $2$개를 잃고 네온($\\mathrm{Ne}$)과 같은 전자 배치를, B는 전자 $1$개를 얻고 네온($\\mathrm{Ne}$)과 같은 전자 배치를 이룬다. 원소 A, B의 이름과 화합물의 화학식을 구하시오.",
+        "idea": "네온($\\mathrm{Ne}$)의 전자 수는 10개! A는 원래 $12$개($\\mathrm{Mg}$), B는 원래 $9$개($\\mathrm{F}$)였음을 역추적한다.",
+        "steps": [
+          "A는 전자 $2$개를 잃어 $10$개가 되었으므로 원자 번호 $12$번 <b>마그네슘($\\mathrm{Mg}$)</b>, 이온은 $\\mathrm{Mg^{2+}}$이다.",
+          "B는 전자 $1$개를 얻어 $10$개가 되었으므로 원자 번호 $9$번 <b>플루오린($\\mathrm{F}$)</b>, 이온은 $\\mathrm{F^-}$이다.",
+          "전기적 중성($+2 + 2(-1) = 0$)을 이루려면 $\\mathrm{Mg^{2+}} : \\mathrm{F^-} = 1 : 2$이므로 화학식은 <b>$\\mathrm{MgF_2}$</b>(플루오린화 마그네슘)이다."
+        ],
+        "why": "이온의 전자 배치가 같은 18족이라고 해서 원래 같은 주기는 아닙니다! 양이온($\\mathrm{Mg^{2+}}$)은 3주기, 음이온($\\mathrm{F^-}$)은 2주기 원소였습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 이온 결합의 전자 수 비교",
+        "title": "양이온이 되면 껍질이 1개 줄고, 음이온이 되면 껍질 수는 그대로!",
+        "body": "나트륨($\\mathrm{Na}$, 3주기)이 $\\mathrm{Na^+}$이 되면 가장 바깥 3번째 껍질이 통째로 사라져 껍질이 $2$개가 됩니다. 반면 염소($\\mathrm{Cl}$, 3주기)가 $\\mathrm{Cl^-}$이 되면 기존 3번째 껍질의 빈자리만 채우므로 껍질 수는 그대로 $3$개입니다!"
+      },
+      "think_break": {
+        "question": "알루미늄($\\mathrm{Al}$, 13족)과 산소($\\mathrm{O}$, 16족)가 이온 결합할 때 만들어지는 산화 알루미늄의 화학식은?",
+        "hint": "$\\mathrm{Al^{3+}}$과 $\\mathrm{O^{2-}}$의 전하량 합이 $0$이 되도록 최소공배수 $6$을 맞추세요!",
+        "answer": "$\\mathrm{Al_2O_3}$입니다!",
+        "explanation": "$\\mathrm{Al^{3+}}$ $2$개($+6$)와 $\\mathrm{O^{2-}}$ $3$개($-6$)가 결합해야 전기적으로 중성이 됩니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "공유 결합과 단일·이중·삼중 결합 — 부족한 만큼 서로 내놓고 함께 쓰자!",
+      "tldr": "비금속 원자끼리는 전자를 버리려 하지 않으므로, 부족한 전자 수만큼 서로 내놓아 전자쌍을 공유한다! 공유 전자쌍 수에 따라 단일(1)·이중(2)·삼중(3) 결합이 된다.",
+      "concept_html": "<p>염소 원자($\\mathrm{Cl}$) 둘이 만나면 둘 다 전자가 $1$개씩 부족해서 서로 전자를 뺏으려 하기만 하겠죠? 이때 둘이 평화롭게 합의하는 방법이 바로 <b>“각자 전자 $1$개씩 테이블 가운데 내놓고, 그 한 쌍을 네 것도 되고 내 것도 되게 같이 쓰자!”</b>—즉 <b>공유 결합</b>입니다!</p><table><thead><tr><th>결합 종류</th><th>공유 전자쌍 수</th><th>대표 분자</th><th>결합선 표기 &amp; 핵심 포인트</th></tr></thead><tbody><tr><td><b>단일 결합</b></td><td>$1$쌍 (전자 $2$개)</td><td>$\\mathrm{H_2, H_2O, CH_4, NH_3}$</td><td>$\\mathrm{H-H}$, $\\mathrm{H-O-H}$ (원자당 부족한 전자 수 $=$ 결합선 수!)</td></tr><tr><td><b>이중 결합</b></td><td>$2$쌍 (전자 $4$개)</td><td>$\\mathrm{O_2, CO_2}$</td><td>$\\mathrm{O=O}$, $\\mathrm{O=C=O}$ (산소는 전자 $2$개 부족 $\\implies$ 결합선 $2$개)</td></tr><tr><td><b>삼중 결합</b></td><td>$3$쌍 (전자 $6$개)</td><td>$\\mathrm{N_2}$</td><td>$\\mathrm{N\\equiv N}$ (결합이 매우 강해 대기 중 질소가 매우 안정!)</td></tr></tbody></table><p><b>꿀팁!</b> 2주기 대표 비금속 원자의 결합선(공유 전자쌍) 개수는 딱 정해져 있습니다: <b>수소($\\mathrm{H}$) $1$개, 산소($\\mathrm{O}$) $2$개, 질소($\\mathrm{N}$) $3$개, 탄소($\\mathrm{C}$) $4$개!</b> ($8 - \\text{원자가 전자 수}$만큼 공유!)</p>",
+      "figure_title": "대표 공유 결합 분자 3인방 — 결합 전자쌍(실선)과 비공유 전자쌍(점) 비교",
+      "svg": "<svg role=\"img\" aria-label=\"물 분자의 단일 결합과 비공유 전자쌍 2쌍, 이산화 탄소의 이중 결합과 비공유 전자쌍 4쌍, 질소 분자의 삼중 결합과 비공유 전자쌍 2쌍을 비교하는 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- H2O -->\n  <rect x=\"24\" y=\"26\" width=\"186\" height=\"178\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.3\"/>\n  <text x=\"117\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">단일 결합 · 물 (H₂O)</text>\n  <circle cx=\"117\" cy=\"108\" r=\"20\" fill=\"#2563eb\"/>\n  <text x=\"117\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\">O</text>\n  <!-- Nonbonding pairs on O (2 pairs) -->\n  <circle cx=\"107\" cy=\"80\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"115\" cy=\"78\" r=\"3\" fill=\"#dc2626\"/>\n  <circle cx=\"123\" cy=\"78\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"131\" cy=\"80\" r=\"3\" fill=\"#dc2626\"/>\n  <text x=\"117\" y=\"68\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">비공유 2쌍</text>\n  <circle cx=\"64\" cy=\"132\" r=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"64\" y=\"137\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">H</text>\n  <circle cx=\"170\" cy=\"132\" r=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"170\" y=\"137\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">H</text>\n  <line x1=\"77\" y1=\"126\" x2=\"98\" y2=\"117\" stroke=\"#111318\" stroke-width=\"2.5\"/>\n  <line x1=\"157\" y1=\"126\" x2=\"136\" y2=\"117\" stroke=\"#111318\" stroke-width=\"2.5\"/>\n  <text x=\"117\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">공유 2쌍 · 비공유 2쌍</text>\n  <text x=\"117\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">H−O−H (H는 2전자 공유)</text>\n\n  <!-- CO2 -->\n  <rect x=\"227\" y=\"26\" width=\"186\" height=\"178\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">이중 결합 · CO₂</text>\n  <circle cx=\"320\" cy=\"112\" r=\"19\" fill=\"#14532d\"/>\n  <text x=\"320\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\">C</text>\n  <circle cx=\"258\" cy=\"112\" r=\"16\" fill=\"#16a34a\"/>\n  <text x=\"258\" y=\"117\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#fff\">O</text>\n  <circle cx=\"382\" cy=\"112\" r=\"16\" fill=\"#16a34a\"/>\n  <text x=\"382\" y=\"117\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#fff\">O</text>\n  <!-- Nonbonding pairs on two Os (2 pairs each = 4 pairs) -->\n  <circle cx=\"252\" cy=\"90\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"262\" cy=\"90\" r=\"2.8\" fill=\"#dc2626\"/>\n  <circle cx=\"252\" cy=\"134\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"262\" cy=\"134\" r=\"2.8\" fill=\"#dc2626\"/>\n  <circle cx=\"377\" cy=\"90\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"387\" cy=\"90\" r=\"2.8\" fill=\"#dc2626\"/>\n  <circle cx=\"377\" cy=\"134\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"387\" cy=\"134\" r=\"2.8\" fill=\"#dc2626\"/>\n  <text x=\"320\" y=\"74\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">양쪽 O에 비공유 총 4쌍</text>\n  <line x1=\"275\" y1=\"108\" x2=\"300\" y2=\"108\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"275\" y1=\"116\" x2=\"300\" y2=\"116\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"340\" y1=\"108\" x2=\"365\" y2=\"108\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"340\" y1=\"116\" x2=\"365\" y2=\"116\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <text x=\"320\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">공유 4쌍 · 비공유 4쌍</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">O=C=O (양쪽 이중 결합)</text>\n\n  <!-- N2 -->\n  <rect x=\"430\" y=\"26\" width=\"186\" height=\"178\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#fcd34d\" stroke-width=\"1.3\"/>\n  <text x=\"523\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">삼중 결합 · 질소 (N₂)</text>\n  <circle cx=\"484\" cy=\"112\" r=\"19\" fill=\"#d97706\"/>\n  <text x=\"484\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\">N</text>\n  <circle cx=\"562\" cy=\"112\" r=\"19\" fill=\"#d97706\"/>\n  <text x=\"562\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\">N</text>\n  <!-- Nonbonding pairs on two Ns (1 pair each = 2 pairs) -->\n  <circle cx=\"458\" cy=\"107\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"458\" cy=\"117\" r=\"2.8\" fill=\"#dc2626\"/>\n  <circle cx=\"588\" cy=\"107\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"588\" cy=\"117\" r=\"2.8\" fill=\"#dc2626\"/>\n  <text x=\"523\" y=\"74\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">양쪽 N에 비공유 총 2쌍</text>\n  <line x1=\"504\" y1=\"105\" x2=\"542\" y2=\"105\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"504\" y1=\"112\" x2=\"542\" y2=\"112\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"504\" y1=\"119\" x2=\"542\" y2=\"119\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <text x=\"523\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">공유 3쌍 · 비공유 2쌍</text>\n  <text x=\"523\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">N≡N (매우 강하고 안정!)</text>\n</svg>",
+      "figure_caption": "실선은 공유 전자쌍, 붉은 점쌍은 결합에 참여하지 않는 비공유 전자쌍을 나타낸다. 질소($\\mathrm{N_2}$)는 삼중 결합으로 매우 안정해 과자 봉지 충전제로 쓰인다!",
+      "worked_example": {
+        "title": "분자 속 공유 전자쌍 수와 옥텟 규칙 확인",
+        "problem": "메테인($\\mathrm{CH_4}$), 암모니아($\\mathrm{NH_3}$), 이산화 탄소($\\mathrm{CO_2}$), 질소($\\mathrm{N_2}$) 중 (1) 다중 결합(이중·삼중 결합)이 존재하는 분자를 모두 고르고, (2) 분자 1개당 공유 전자쌍 수가 가장 많은 분자를 모두 고르시오.",
+        "idea": "각 원자의 결합선 수($\\mathrm{H}=1, \\mathrm{O}=2, \\mathrm{N}=3, \\mathrm{C}=4$)를 이용해 구조를 그리면 바로 보인다!",
+        "steps": [
+          "$\\mathrm{CH_4}$: $\\mathrm{C}$ 하나에 $\\mathrm{H}$ 네 개가 모두 단일 결합 $\\implies$ 공유 전자쌍 <b>4쌍</b>.",
+          "$\\mathrm{NH_3}$: $\\mathrm{N}$ 하나에 $\\mathrm{H}$ 세 개가 모두 단일 결합 $\\implies$ 공유 전자쌍 <b>3쌍</b>.",
+          "$\\mathrm{CO_2}$: $\\mathrm{O=C=O}$ (이중 결합 2개) $\\implies$ 공유 전자쌍 <b>4쌍</b>.",
+          "$\\mathrm{N_2}$: $\\mathrm{N\\equiv N}$ (삼중 결합 1개) $\\implies$ 공유 전자쌍 <b>3쌍</b>.",
+          "따라서 (1) 다중 결합 존재: <b>$\\mathrm{CO_2, N_2}$</b>, (2) 공유 전자쌍 최다: <b>$\\mathrm{CH_4, CO_2}$ (각 4쌍)</b>."
+        ],
+        "why": "질소($\\mathrm{N_2}$)가 삼중 결합이라서 공유 전자쌍이 제일 많을 거라고 착각하기 쉽지만, $\\mathrm{CH_4}$와 $\\mathrm{CO_2}$가 총 4쌍으로 더 많습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · 비공유 전자쌍 함정",
+        "title": "결합에 참여하지 않고 남은 ‘비공유 전자쌍’도 세어 두자!",
+        "body": "물($\\mathrm{H_2O}$)의 산소 원자는 원자가 전자 $6$개 중 $2$개만 수소와 공유하고, 나머지 $4$개(2쌍)는 산소 혼자 갖는 <b>비공유 전자쌍</b>으로 남습니다. $\\mathrm{NH_3}$는 1쌍, $\\mathrm{H_2O}$는 2쌍, $\\mathrm{HCl}$은 3쌍, $\\mathrm{CH_4}$는 0쌍!"
+      },
+      "think_break": {
+        "question": "공기 중 질소($\\mathrm{N_2}$)가 약 $78\\%$나 되는데도 우리가 숨 쉴 때 산소($\\mathrm{O_2}$)와 달리 체내에서 거의 반응하지 않는 이유는?",
+        "hint": "질소 분자 속 두 질소 원자 사이의 결합 차수(공유 전자쌍 수)를 떠올려 보세요!",
+        "answer": "질소 분자는 두 질소 원자 사이에 매우 강한 <b>삼중 결합($\\mathrm{N\\equiv N}$)</b>을 이루고 있어 결합을 끊기 어렵기 때문입니다.",
+        "explanation": "삼중 결합은 단일·이중 결합보다 결합 에너지가 매우 커서 상온에서 화학적으로 극도로 안정합니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "이온 결합 물질 vs 공유 결합 물질의 성질 — 전기 전도성 실험 100% 정복!",
+      "tldr": "이온 결합 물질(소금)은 고체에선 전기가 안 통하지만 액체·수용액에선 이온이 자유롭게 이동해 전기가 통한다! 공유 결합 물질(설탕)은 고체·수용액 모두 전기가 통하지 않는다.",
+      "concept_html": "<p>앞에 하얀 가루 A(소금, $\\mathrm{NaCl}$)와 하얀 가루 B(설탕, $\\mathrm{C_{12}H_{22}O_{11}}$)가 놓여 있습니다. 맛을 보지 않고 두 물질을 과학적으로 구별하는 가장 확실한 방법은? 바로 <b>물에 녹여 전기 전도성을 측정하는 것</b>입니다!</p><table><thead><tr><th>성질 비교</th><th>이온 결합 물질 (예: $\\mathrm{NaCl, CuSO_4}$)</th><th>공유 결합 물질 (예: 설탕, 포도당, 물)</th></tr></thead><tbody><tr><td><b>고체 전기 전도성</b></td><td><b>없음 (X)</b> — 이온이 결정에 고정되어 이동 불가!</td><td><b>없음 (X)</b> (예외: 흑연)</td></tr><tr><td><b>액체·수용액 전기 전도성</b></td><td><b>있음 (O)</b> — 이온이 자유롭게 이동하여 전류 흐름!</td><td><b>대부분 없음 (X)</b> — 전하를 띠지 않는 중성 분자!</td></tr><tr><td><b>녹는점 · 끓는점</b></td><td><b>매우 높음</b> (강한 정전기적 인력 $\\implies$ 상온에서 고체)</td><td><b>분자로 이루어진 물질은 대체로 낮음</b> (석영·다이아몬드 같은 망상 구조는 매우 높음)</td></tr><tr><td><b>외부 충격</b></td><td>이온층이 밀리며 같은 전하끼리 반발 $\\implies$ <b>쉽게 부서짐</b></td><td>분자 결정은 무르거나 부서짐</td></tr></tbody></table><p><b>잠깐!</b> 이온 결합 물질에 망치로 힘을 가해 쉽게 부서지는 이유도 시험 단골입니다! 평소엔 $+, -, +, -$가 교대로 붙어 끌어당기다가, 층이 한 칸 밀리는 순간 <b>$+$와 $+$, $-$와 $-$가 마주 보게 되어 강한 반발력으로 쩍 갈라지기 때문</b>이죠!</p>",
+      "figure_title": "이온 결합(소금) vs 공유 결합(설탕) 수용액 전기 전도성 및 충격 부서짐 원리",
+      "svg": "<svg role=\"img\" aria-label=\"소금 수용액에서는 Na+와 Cl-가 전극으로 이동해 전구에 불이 켜지고, 설탕 수용액에서는 중성 분자라 불이 꺼지는 실험 비교 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: NaCl(aq) -->\n  <rect x=\"24\" y=\"24\" width=\"286\" height=\"184\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"167\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">이온 결합 수용액 (소금물) — 전구 ON!</text>\n  <!-- Bulb ON -->\n  <circle cx=\"167\" cy=\"70\" r=\"12\" fill=\"#facc15\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/>\n  <text x=\"167\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#713f12\">ON</text>\n  <line x1=\"115\" y1=\"70\" x2=\"155\" y2=\"70\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <line x1=\"179\" y1=\"70\" x2=\"219\" y2=\"70\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <!-- Electrodes -->\n  <rect x=\"111\" y=\"70\" width=\"8\" height=\"90\" fill=\"#52525b\"/>\n  <rect x=\"215\" y=\"70\" width=\"8\" height=\"90\" fill=\"#52525b\"/>\n  <text x=\"100\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">−</text>\n  <text x=\"228\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">+</text>\n  <!-- Beaker -->\n  <path d=\"M 86 98 V 176 H 248 V 98\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <!-- Moving ions -->\n  <circle cx=\"145\" cy=\"126\" r=\"11\" fill=\"#2563eb\"/><text x=\"145\" y=\"130\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#fff\">Na⁺</text>\n  <text x=\"130\" y=\"130\" text-anchor=\"end\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">←</text>\n  <circle cx=\"188\" cy=\"152\" r=\"11\" fill=\"#dc2626\"/><text x=\"188\" y=\"156\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#fff\">Cl⁻</text>\n  <text x=\"204\" y=\"156\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">→</text>\n  <text x=\"167\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">양이온 → (−)극, 음이온 → (+)극 이동!</text>\n\n  <!-- Right: Sugar(aq) -->\n  <rect x=\"330\" y=\"24\" width=\"286\" height=\"184\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.3\"/>\n  <text x=\"473\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#52525b\">공유 결합 수용액 (설탕물) — 전구 OFF</text>\n  <!-- Bulb OFF -->\n  <circle cx=\"473\" cy=\"70\" r=\"12\" fill=\"#e4e4e7\" stroke=\"#71717a\" stroke-width=\"1.5\"/>\n  <text x=\"473\" y=\"74\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#52525b\">OFF</text>\n  <line x1=\"421\" y1=\"70\" x2=\"461\" y2=\"70\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <line x1=\"485\" y1=\"70\" x2=\"525\" y2=\"70\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <rect x=\"417\" y=\"70\" width=\"8\" height=\"90\" fill=\"#52525b\"/>\n  <rect x=\"521\" y=\"70\" width=\"8\" height=\"90\" fill=\"#52525b\"/>\n  <text x=\"406\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">−</text>\n  <text x=\"534\" y=\"88\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">+</text>\n  <path d=\"M 392 98 V 176 H 554 V 98\" fill=\"#f1f5f9\" fill-opacity=\"0.7\" stroke=\"#71717a\" stroke-width=\"1.6\"/>\n  <!-- Neutral molecules -->\n  <circle cx=\"452\" cy=\"132\" r=\"11\" fill=\"#94a3b8\"/><text x=\"452\" y=\"136\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">설탕</text>\n  <circle cx=\"496\" cy=\"148\" r=\"11\" fill=\"#94a3b8\"/><text x=\"496\" y=\"152\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">설탕</text>\n  <text x=\"473\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">전기적 중성 분자 → 전류 흐르지 않음!</text>\n</svg>",
+      "figure_caption": "이온 결합 물질은 물에 녹거나 액체 상태가 되어야 이온이 자유롭게 이동할 수 있으며, 양이온은 $(-)\\text{극}$, 음이온은 $(+)\\text{극}$으로 끌려간다.",
+      "worked_example": {
+        "title": "염화 나트륨 · 설탕 · 구리의 전기 전도성 관찰 및 판별",
+        "problem": "고체 물질 A, B, C는 각각 <b>염화 나트륨($\\mathrm{NaCl}$), 설탕, 구리($\\mathrm{Cu}$)</b> 중 하나이다. 같은 전기 전도성 측정 회로로 고체와 수용액 상태의 전구 점등 여부를 관찰한 결과가 다음과 같다.<br/>• A: 고체(꺼짐, X), 수용액(켜짐, O)<br/>• B: 고체(꺼짐, X), 수용액(꺼짐, X)<br/>• C: 고체(켜짐, O), 수용액(<b>물에 녹지 않아 측정하지 않음</b>)<br/>A, B, C에 해당하는 물질과 화학 결합의 종류를 각각 판별하시오.",
+        "idea": "고체 X · 수용액 O = 이온 결합(염화 나트륨), 고체 X · 수용액 X = 공유 결합(설탕), 고체 O · 물에 녹지 않음 = 금속(구리)!",
+        "steps": [
+          "<b>A: 염화 나트륨 (이온 결합 물질)</b> — 고체에서는 이온이 결정에 고정되어 전류가 흐르지 않으나, 수용액에서는 $\\mathrm{Na^+}$과 $\\mathrm{Cl^-}$이 자유롭게 이동해 전구에 불이 켜진다.",
+          "<b>B: 설탕 (공유 결합 물질)</b> — 고체와 수용액 모두 전기적 중성 분자로 존재해 전하를 운반할 입자가 없으므로 전구에 불이 켜지지 않는다.",
+          "<b>C: 구리 (금속 물질)</b> — 고체 상태에서도 자유 전자가 이동하므로 전구에 불이 켜지며, 물에 녹지 않아 수용액 측정에서 제외한다."
+        ],
+        "why": "이 실험표 판별 문제는 통합과학1의 대표 유형입니다! ‘고체 X / 수용액 O = 이온 결합’과 ‘물에 녹지 않는 금속은 수용액 측정 제외’ 조건을 함께 기억하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁 · 소금 고체 vs 소금물",
+        "title": "“소금 결정에는 이온이 없어서 전기가 안 통한다” → 100% 오답 함정!",
+        "body": "소금 고체($\\mathrm{NaCl(s)}$) 속에도 $\\mathrm{Na^+}$과 $\\mathrm{Cl^-}$ 이온은 <b>이미 존재</b>합니다! 다만 서로 강한 정전기적 인력으로 묶여 <b>자유롭게 이동하지 못할 뿐</b>이죠. ‘이온이 없어서’가 아니라 ‘이온이 이동하지 못해서’가 정확한 이유입니다!"
+      },
+      "think_break": {
+        "question": "순수한 증류수($\\mathrm{H_2O}$)에 전기를 연결하면 전구에 불이 켜질까요?",
+        "hint": "물($\\mathrm{H_2O}$)은 비금속인 수소와 산소의 어떤 결합으로 이루어진 물질인가요?",
+        "answer": "켜지지 않습니다! 순수한 물은 공유 결합 물질이라 자유롭게 이동하는 이온이 거의 없기 때문입니다.",
+        "explanation": "수돗물이나 바닷물에 전기가 통하는 것은 물 자체가 아니라 물속에 녹아 있는 각종 이온($\\mathrm{Na^+, Cl^-}$ 등) 때문입니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 바다의 염분과 전해질 음료",
+    "title": "땀을 많이 흘렸을 때 맹물보다 이온 음료를 마시는 이유!",
+    "story": "<p>여름철 격렬하게 운동하고 땀을 뻘뻘 흘리면 우리 몸에서는 수분과 함께 나트륨 이온($\\mathrm{Na^+}$), 칼륨 이온($\\mathrm{K^+}$), 염화 이온($\\mathrm{Cl^-}$) 같은 <b>이온 결합 물질(전해질)</b>이 대량으로 빠져나갑니다. 만약 이때 순수한 맹물만 급하게 들이켜면 혈액 속 이온 농도가 묽어져 신경 신호 전달과 근육 수축에 차질이 생기고 쥐가 나거나 어지러워지죠.</p><p>이온 음료는 바로 우리 체액의 이온 농도와 비슷하게 <b>이온 결합 물질을 물에 녹여 전하를 띤 이온 상태로 바로 흡수</b>되도록 설계한 과학 음료입니다. 소금물 실험에서 전구에 불을 켜던 그 이온들이 사실은 우리 몸의 신경 세포를 작동시키는 전기 신호의 주인공이었던 셈이죠!</p>",
+    "takeaway": "우리 몸의 신경 신호도 결국 수용액 속 이온($\\mathrm{Na^+, K^+}$)의 이동으로 작동하는 전기 회로다!"
+  },
+  "math_history": {
+    "era": "1869년 러시아 · 1913년 영국",
+    "mathematician": "드미트리 멘델레예프(Mendeleev) · 헨리 모즐리(Moseley)",
+    "title": "아직 발견되지 않은 원소의 자리까지 비워 둔 멘델레예프의 천재적 예언",
+    "story": "<p>1869년 러시아의 화학자 <strong>멘델레예프</strong>는 당시까지 알려진 63종의 원소를 카드에 적어 책상 위에 늘어놓으며 성질이 주기적으로 반복된다는 사실을 깨달았다. 그가 진정 위대했던 이유는, 규칙이 어긋나는 곳을 억지로 끼워 맞추지 않고 <strong>“여기는 아직 인류가 발견하지 못한 원소가 들어갈 빈자리다!”</strong>라며 과감히 칸을 비워 두고 그 원소의 밀도와 녹는점까지 예언했다는 점이다. 몇 년 뒤 갈륨($\\mathrm{Ga}$)과 저마늄($\\mathrm{Ge}$)이 발견되었는데, 성질이 그의 예언과 소름 돋게 일치했다!</p><p>다만 멘델레예프는 원소를 <strong>원자량순</strong>으로 배열했기 때문에 아르곤과 칼륨 같은 몇몇 원소의 순서가 어긋나는 한계가 있었다. 1913년 26세의 젊은 물리학자 <strong>헨리 모즐리</strong>가 X선 실험으로 원소의 본질이 원자량이 아니라 <strong>원자 번호(양성자 수)</strong>임을 밝혀내면서, 마침내 완벽한 현대 주기율표가 완성되었다.</p>",
+    "legacy": "주기율표는 인류가 물질의 규칙성을 한 장의 지도로 압축해 낸 화학 최대의 업적으로, 새로운 원소와 첨단 소재 설계의 나침반이 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "수소($\\mathrm{H}$)를 알칼리 금속에 포함시키기",
+      "wrong": "수소는 주기율표 1족에 속하므로 알칼리 금속이다.",
+      "missing_condition": "알칼리 금속은 ‘수소를 제외한’ 1족 금속 원소!",
+      "right": "수소($\\mathrm{H}$)는 1족이지만 <b>비금속 원소</b>이므로 알칼리 금속($\\mathrm{Li, Na, K}$ 등)에서 제외한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "18족 비활성 기체의 원자가 전자 수를 8개로 답하기",
+      "wrong": "네온($\\mathrm{Ne}$)과 아르곤($\\mathrm{Ar}$)의 원자가 전자 수는 $8$개이다.",
+      "missing_condition": "원자가 전자 = ‘화학 결합에 참여하는’ 최외각 전자!",
+      "right": "18족은 매우 안정해 화학 결합에 참여하지 않으므로 <b>원자가 전자 수는 $0$개</b>이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "고체 이온 결합 물질에 ‘이온이 없다’고 생각하기",
+      "wrong": "고체 $\\mathrm{NaCl}$에 전류가 흐르지 않는 이유는 이온이 존재하지 않기 때문이다.",
+      "missing_condition": "이온의 ‘존재’ 여부 vs ‘이동 가능’ 여부 구분!",
+      "right": "고체 $\\mathrm{NaCl}$에도 $\\mathrm{Na^+}$과 $\\mathrm{Cl^-}$ 이온은 존재하지만, 강하게 결합해 <b>이동할 수 없기 때문</b>에 전류가 흐르지 않는다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "주기율표 족과 주기",
+      "math": "주기 $=$ 전자 껍질 수, 족(일의 자리) $=$ 원자가 전자 수",
+      "condition": "현대 주기율표는 원자 번호(양성자 수)순 배열",
+      "counterexample": "18족(비활성 기체)의 원자가 전자 수는 $0$개!"
+    },
+    {
+      "label": "1족 vs 17족 반응성",
+      "math": "알칼리: $\\mathrm{Li \\lt Na \\lt K}$ / 할로젠: $\\mathrm{F_2 \\gt Cl_2 \\gt Br_2 \\gt I_2}$",
+      "condition": "알칼리+물 $\\to \\mathrm{H_2}$ 기체 + 염기성 수용액",
+      "counterexample": "수소($\\mathrm{H}$)는 1족이지만 알칼리 금속 아님"
+    },
+    {
+      "label": "이온 결합 화학식",
+      "math": "양이온 총전하량 $+$ 음이온 총전하량 $= 0$",
+      "condition": "금속(전자 잃음) + 비금속(전자 얻음) 정전기적 인력",
+      "counterexample": "이온 결합 물질은 분자가 아니라 이온 결정!"
+    },
+    {
+      "label": "전기 전도성 판별",
+      "math": "이온(고체 X, 수용액 O) vs 공유(고체 X, 수용액 X)",
+      "condition": "전하를 띤 입자의 자유로운 이동 여부",
+      "counterexample": "흑연은 공유 결합이지만 고체 전기 전도성 O"
+    }
+  ]
+}

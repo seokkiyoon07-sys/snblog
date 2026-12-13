@@ -1,7 +1,12 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { formatReadTime } from '@/lib/utils';
-import { BASE_URL, getCategoryEmoji, getCategoryRoute } from '@/lib/config';
+import {
+  BASE_URL,
+  getCategoryEmoji,
+  getCategoryLabel,
+  getCategoryRoute,
+} from '@/lib/config';
 import TrackedPostLink from '@/components/analytics/TrackedPostLink';
 import PostUpdateStatus from '@/components/PostUpdateStatus';
 
@@ -90,11 +95,11 @@ export default function PostCard({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema) }}
       />
 
-      <div className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-4 lg:gap-6">
+      <div className="sn-post-card grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-4 lg:gap-6">
         {/* 썸네일 */}
         {showThumbnail && post.thumbnail && (
           <div
-            className={`relative w-full sm:w-40 lg:w-48 h-48 sm:h-28 lg:h-32 overflow-hidden rounded-lg order-1 sm:order-1 ${
+            className={`sn-post-cover relative w-full sm:w-40 lg:w-48 h-48 sm:h-28 lg:h-32 overflow-hidden rounded-lg order-1 sm:order-1 ${
               shouldContainThumbnail ? 'bg-[#061719]' : ''
             }`}
           >
@@ -102,7 +107,7 @@ export default function PostCard({
               src={post.thumbnail}
               alt={post.title}
               fill
-              sizes="(max-width:640px) 100vw, (max-width:1024px) 10rem, 12rem"
+              sizes="(max-width:639px) 100px, (max-width:1024px) 10rem, 12rem"
               className={`transition-transform duration-300 hover:scale-105 ${
                 shouldContainThumbnail ? 'object-contain' : 'object-cover'
               }`}
@@ -111,7 +116,7 @@ export default function PostCard({
         )}
 
         {/* 콘텐츠 */}
-        <div className="space-y-3 order-2 sm:order-2">
+        <div className="sn-post-copy space-y-3 order-2 sm:order-2">
           {/* 태그 (데스크톱에서만 상단 표시) */}
           {post.tags && post.tags.length > 0 && (
             <ul
@@ -140,7 +145,7 @@ export default function PostCard({
               postId={post.id}
               placement={analyticsPlacement}
               itemProp="url"
-              className="inline-flex items-start"
+              className="sn-post-link inline-flex items-start"
             >
               <span className="mr-2">{emoji}</span>
               <span className="flex flex-col gap-2">
@@ -172,7 +177,7 @@ export default function PostCard({
 
           {/* 메타 정보 */}
           <PostUpdateStatus update={post.latestUpdate} />
-          <div className="flex items-center space-x-3 sm:space-x-4 text-sm lg:text-base text-gray-500 dark:text-gray-400">
+          <div className="sn-post-meta flex items-center space-x-3 sm:space-x-4 text-sm lg:text-base text-gray-500 dark:text-gray-400">
             <time
               dateTime={isoDate}
               className="font-medium"
@@ -188,14 +193,14 @@ export default function PostCard({
               className="text-sn-primary dark:text-sn-primary-light font-medium hover:underline"
               itemProp="articleSection"
             >
-              {post.category}
+              {getCategoryLabel(post.category)}
             </Link>
           </div>
 
           {/* 태그 (모바일에서만 하단 표시) */}
           {post.tags && post.tags.length > 0 && (
             <ul
-              className="flex sm:hidden flex-wrap gap-1.5"
+              className="sn-post-tags flex sm:hidden flex-wrap gap-1.5"
               aria-label="포스트 태그"
             >
               {post.tags.map(tag => (

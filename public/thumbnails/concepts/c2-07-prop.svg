@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 07단원 명제">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 07단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 07</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">명제</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">말싸움을 벤다이어그램 포함관계로 번역하고, 산술·기하로 최솟값을 뽑는 논리 도구</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 200" preserveAspectRatio="xMidYMid meet">
+  <rect x="14" y="14" width="356" height="172" rx="2" fill="#ffffff" stroke="#d6d2c9" stroke-width="1.3"/>
+  <text x="28" y="34" font-size="11.5" font-weight="700" fill="#6e6a62">U (전체 상황)</text>
+  <ellipse cx="180" cy="108" rx="116" ry="62" fill="#f2f5f8" stroke="#2b4560" stroke-width="2"/>
+  <text x="252" y="72" text-anchor="middle" font-size="12.5" font-weight="800" fill="#2b4560">Q (결론)</text>
+  <text x="248" y="90" text-anchor="middle" font-size="11" font-weight="700" fill="#243b53">땅이 젖음</text>
+  <ellipse cx="138" cy="112" rx="58" ry="36" fill="#c5d3e0" stroke="#243b53" stroke-width="2"/>
+  <text x="138" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">P (가정)</text>
+  <text x="138" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">비가 옴</text>
+  <circle cx="330" cy="146" r="5" fill="#8c3b32"/>
+  <text x="330" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">Q 바깥</text>
+  <text x="330" y="166" text-anchor="middle" font-size="11" fill="#4f4c46">땅이 마름</text>
+
+  <rect x="386" y="14" width="240" height="78" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="402" y="38" font-size="12" font-weight="800" fill="#243b53">1. 참인 명제의 그림</text>
+  <text x="402" y="58" font-size="11.5" font-weight="700" fill="#1a1917">가정 P가 결론 Q 안에 쏙!</text>
+  <text x="402" y="76" font-size="11" fill="#4f4c46">비가 오면 예외 없이 땅이 젖음</text>
+
+  <rect x="386" y="106" width="240" height="80" rx="2" fill="#ffffff" stroke="#e2c7c3" stroke-width="1.4"/>
+  <text x="402" y="130" font-size="12" font-weight="800" fill="#8c3b32">2. 대우도 자동으로 참!</text>
+  <text x="402" y="150" font-size="11.5" font-weight="700" fill="#1a1917">Q 밖이면 당연히 P 밖!</text>
+  <text x="402" y="168" font-size="11" fill="#4f4c46">땅이 마르면 비가 안 왔음</text>
+</svg>
+  </g>
+</svg>

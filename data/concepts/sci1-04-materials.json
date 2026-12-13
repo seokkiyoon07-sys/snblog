@@ -1,0 +1,232 @@
+{
+  "slug": "sci1-04-materials",
+  "subject": "통합과학",
+  "series": "통합과학1",
+  "unit_no": 4,
+  "unit_name": "자연의 구성 물질과 물질의 전기적 성질",
+  "subtitle": "바위(규소)와 생명(탄소), 그리고 반도체까지 — 규산염 광물 · 단백질과 핵산 · 도체·부도체·반도체와 도핑",
+  "tagline": "지각의 뼈대는 규소(Si)의 정사면체, 생명의 뼈대는 탄소(C)의 4개 팔! 둘 다 ‘14족 원소’라는 같은 규칙에서 출발합니다.",
+  "reading_minutes": 18,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능형 규산염 결합 구조·DNA 염기쌍·반도체 전류 자료 해석",
+  "standards": ["[10통과1-02-05]", "[10통과1-02-06]"],
+  "sources": [
+    "2022 개정 교육과정 통합과학1 교과서 (비상·미래엔·천재·동아)",
+    "SN 통합과학 실전 사고력 · 수능형 실험·자료 분석 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "단단한 바위와 부드러운 내 몸이 사실은 ‘같은 14족 형제 원소’로 지어졌다고?",
+    "body": "우리가 딛고 서 있는 단단한 땅(지각)에서 가장 흔한 원소는 <b>산소($\\mathrm{O}$)와 규소($\\mathrm{Si}$)</b>이고, 살아 숨 쉬는 우리 몸(생명체)을 이루는 핵심 뼈대는 <b>탄소($\\mathrm{C}$)</b>입니다. 주기율표를 살짝 들춰 보세요! 탄소($\\mathrm{C}$) 바로 아래 칸에 누가 살고 있나요? 바로 <b>규소($\\mathrm{Si}$)</b>입니다!<br/><br/>둘 다 <b>14족(원자가 전자 4개)</b>이라 사방으로 팔을 $4$개씩 뻗어 어마어마하게 다양한 입체 구조를 조립할 수 있거든요. 규소는 산소와 손잡아 <b>규산염 사면체($\\mathrm{SiO_4^{4-}}$)</b>로 암석을, 탄소는 사슬·가지·고리를 엮어 <b>단백질과 DNA</b>를 빚어냈습니다. 그리고 석영에서 얻은 규소에 소량의 불순물을 첨가(도핑)해 전기적 성질을 자유자재로 제어한 것이 바로 현대 문명의 심장 <b>반도체</b>입니다!",
+    "figure_title": "지각(SiO₄⁴⁻ 규산염) vs 생명체(탄소 화합물) — 14족 원소의 4개 결합 팔",
+    "svg": "<svg role=\"img\" aria-label=\"지각의 규소 SiO4 4- 정사면체 기본 구조와 생명체의 탄소 4개 공유 결합 기본 구조를 비교하는 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"></rect>\n  <!-- Left: Silicate tetrahedron -->\n  <rect x=\"24\" y=\"24\" width=\"286\" height=\"184\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"></rect>\n  <text x=\"167\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">지각의 뼈대 · 규산염 사면체 (SiO₄⁴⁻)</text>\n  <!-- Tetrahedron lines -->\n  <polygon points=\"167,64 114,142 220,142\" fill=\"#fde68a\" fill-opacity=\"0.45\" stroke=\"#b45309\" stroke-width=\"1.5\"></polygon>\n  <line x1=\"167\" y1=\"64\" x2=\"167\" y2=\"116\" stroke=\"#b45309\" stroke-width=\"1.6\"></line>\n  <line x1=\"114\" y1=\"142\" x2=\"167\" y2=\"116\" stroke=\"#b45309\" stroke-width=\"1.6\"></line>\n  <line x1=\"220\" y1=\"142\" x2=\"167\" y2=\"116\" stroke=\"#b45309\" stroke-width=\"1.6\"></line>\n  <!-- O atoms -->\n  <circle cx=\"167\" cy=\"64\" r=\"12\" fill=\"#dc2626\"></circle><text x=\"167\" y=\"68\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">O</text>\n  <circle cx=\"114\" cy=\"142\" r=\"12\" fill=\"#dc2626\"></circle><text x=\"114\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">O</text>\n  <circle cx=\"220\" cy=\"142\" r=\"12\" fill=\"#dc2626\"></circle><text x=\"220\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">O</text>\n  <circle cx=\"167\" cy=\"148\" r=\"11\" fill=\"#ef4444\" opacity=\"0.85\"></circle><text x=\"167\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">O</text>\n  <!-- Center Si -->\n  <circle cx=\"167\" cy=\"112\" r=\"14\" fill=\"#1d4ed8\"></circle><text x=\"167\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Si</text>\n  <text x=\"167\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">규소(Si) 1개 + 산소(O) 4개 공유 결합</text>\n  <text x=\"167\" y=\"197\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#78350f\">감람석·휘석·각섬석·흑운모·석영</text>\n\n  <!-- Right: Carbon backbone -->\n  <rect x=\"330\" y=\"24\" width=\"286\" height=\"184\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect>\n  <text x=\"473\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">생명의 뼈대 · 탄소(C)의 4개 공유 결합</text>\n  <!-- Chain C-C-C -->\n  <line x1=\"398\" y1=\"112\" x2=\"548\" y2=\"112\" stroke=\"#14532d\" stroke-width=\"2.4\"></line>\n  <line x1=\"423\" y1=\"78\" x2=\"423\" y2=\"146\" stroke=\"#14532d\" stroke-width=\"1.8\"></line>\n  <line x1=\"473\" y1=\"78\" x2=\"473\" y2=\"146\" stroke=\"#14532d\" stroke-width=\"1.8\"></line>\n  <line x1=\"523\" y1=\"78\" x2=\"523\" y2=\"146\" stroke=\"#14532d\" stroke-width=\"1.8\"></line>\n  <circle cx=\"423\" cy=\"112\" r=\"14\" fill=\"#14532d\"></circle><text x=\"423\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text>\n  <circle cx=\"473\" cy=\"112\" r=\"14\" fill=\"#14532d\"></circle><text x=\"473\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text>\n  <circle cx=\"523\" cy=\"112\" r=\"14\" fill=\"#14532d\"></circle><text x=\"523\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#fff\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text>\n  <text x=\"473\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">사슬·가지·고리·이중/삼중 결합 자유자재!</text>\n  <text x=\"473\" y=\"197\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#166534\">탄수화물 · 지질 · 단백질 · 핵산(DNA/RNA)</text>\n</svg>",
+    "figure_caption": "규소($\\mathrm{Si}$)와 탄소($\\mathrm{C}$)는 모두 14족 원소로 최대 4개의 공유 결합을 형성할 수 있어, 각각 지각과 생명체의 다양한 구조적 뼈대가 된다.",
+    "roadmap": [
+      {
+        "step": "01. 지각의 규산염 광물",
+        "desc": "$\\mathrm{SiO_4^{4-}}$ 정사면체와 독립형·단사슬·복사슬·판상·망상 구조"
+      },
+      {
+        "step": "02. 생명체의 탄소 화합물(단백질)",
+        "desc": "탄소의 결합 다양성, 아미노산의 펩타이드 결합과 입체 구조"
+      },
+      {
+        "step": "03. 핵산(DNA와 RNA)의 규칙성",
+        "desc": "뉴클레오타이드, DNA 이중 나선과 상보적 염기 결합(A–T, G–C)"
+      },
+      {
+        "step": "04. 물질의 전기적 성질과 반도체",
+        "desc": "도체·부도체·반도체 비교, 규소 도핑(불순물 첨가)과 전기적 성질 제어"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "지각을 이루는 규산염 광물 — 사면체들이 산소를 몇 개 공유하느냐의 싸움!",
+      "tldr": "규산염 사면체($\\mathrm{SiO_4^{4-}}$)가 이웃 사면체와 꼭짓점의 산소를 공유하는 개수(0→2→2~3→3→4개)에 따라 독립형·단사슬·복사슬·판상·망상 구조의 다양한 규산염 광물이 만들어진다!",
+      "concept_html": "<p>지각의 대부분(약 $92\\%$ 이상)은 <b>규산염 광물</b>로 이루어져 있습니다. 모든 규산염 광물의 기본 레고 블록은 규소 $1$개를 중심으로 산소 $4$개가 정사면체 꼭짓점에 공유 결합한 <b>규산염 사면체($\\mathrm{SiO_4^{4-}}$)</b>입니다.</p><p>이 사면체가 음전하($4-$)를 띠므로, ① 금속 양이온($\\mathrm{Fe^{2+}, Mg^{2+}}$ 등)과 결합하거나 ② 이웃한 사면체와 <b>꼭짓점의 산소($\\mathrm{O}$)를 공유</b>하면서 전기적 중성을 맞춥니다. 이때 공유 산소 수에 따라 5가지 결합 구조가 탄생합니다!</p><table><thead><tr><th>결합 구조</th><th>대표 광물</th><th>공유 산소 수</th><th>구조적 특징 (쪼개짐·깨짐)</th></tr></thead><tbody><tr><td><b>독립형</b></td><td>감람석</td><td>$0$개</td><td>사면체끼리 산소 공유 없이 금속 양이온과 결합, 깨짐</td></tr><tr><td><b>단사슬</b></td><td>휘석</td><td>$2$개</td><td>한 줄 사슬 모양으로 연결, 두 방향 쪼개짐</td></tr><tr><td><b>복사슬</b></td><td>각섬석</td><td>$2$개 또는 $3$개</td><td>두 줄 사슬 모양으로 연결, 두 방향 쪼개짐</td></tr><tr><td><b>판상</b></td><td>흑운모</td><td>$3$개</td><td>넓은 2차원 판 모양, 판 사이 결합이 약해 <b>얇은 판으로 쪼개짐</b>!</td></tr><tr><td><b>망상</b></td><td>석영, 장석</td><td><b>$4$개</b></td><td>사면체 4개 꼭짓점을 모두 공유한 3차원 입체 그물 구조 (석영은 쪼개짐 없이 불규칙하게 깨짐)</td></tr></tbody></table><p><b>주의!</b> 석영과 장석은 모두 망상 구조이지만, 장석은 화학적 풍화가 비교적 잘 일어나 점토 광물로 변하므로 ‘망상 구조이면 일괄적으로 풍화에 가장 강하다’고 일반화하지 않도록 주의하세요!</p>",
+      "figure_title": "규산염 광물의 5가지 결합 구조 (사면체의 공유 꼭짓점 표시)",
+      "svg": "<svg role=\"img\" aria-label=\"규산염 사면체의 독립형, 단사슬, 복사슬, 판상, 망상 5가지 결합 구조와 이웃 사면체와 공유하는 꼭짓점 산소 표시 도식\" viewBox=\"0 0 640 226\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"202\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">규산염 사면체의 5가지 결합 구조 (붉은 점 = 이웃 사면체와 공유하는 꼭짓점 산소)</text>\n\n  <!-- 1. 독립형 -->\n  <rect x=\"22\" y=\"48\" width=\"110\" height=\"128\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <polygon points=\"77,68 57,104 97,104\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/>\n  <text x=\"77\" y=\"126\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">독립형</text>\n  <text x=\"77\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">감람석</text>\n  <text x=\"77\" y=\"162\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">공유 O: 0개</text>\n\n  <!-- 2. 단사슬 -->\n  <rect x=\"142\" y=\"48\" width=\"110\" height=\"128\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <polygon points=\"168,72 154,98 182,98\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/>\n  <polygon points=\"196,72 182,98 210,98\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/>\n  <polygon points=\"224,72 210,98 238,98\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"/>\n  <circle cx=\"182\" cy=\"98\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"210\" cy=\"98\" r=\"3.5\" fill=\"#dc2626\"/>\n  <text x=\"197\" y=\"126\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">단사슬</text>\n  <text x=\"197\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">휘석</text>\n  <text x=\"197\" y=\"162\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">공유 O: 2개</text>\n\n  <!-- 3. 복사슬 -->\n  <rect x=\"262\" y=\"48\" width=\"110\" height=\"128\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#60a5fa\"/>\n  <polygon points=\"292,64 278,86 306,86\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <polygon points=\"320,64 306,86 334,86\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <polygon points=\"348,64 334,86 362,86\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <polygon points=\"292,108 278,86 306,86\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <polygon points=\"320,108 306,86 334,86\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <polygon points=\"348,108 334,86 362,86\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <circle cx=\"306\" cy=\"86\" r=\"3.2\" fill=\"#dc2626\"/>\n  <circle cx=\"334\" cy=\"86\" r=\"3.2\" fill=\"#dc2626\"/>\n  <text x=\"317\" y=\"126\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">복사슬</text>\n  <text x=\"317\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">각섬석</text>\n  <text x=\"317\" y=\"162\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">공유 O: 2~3개</text>\n\n  <!-- 4. 판상 -->\n  <rect x=\"382\" y=\"48\" width=\"110\" height=\"128\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\"/>\n  <rect x=\"404\" y=\"64\" width=\"66\" height=\"14\" rx=\"3\" fill=\"#fbbf24\" stroke=\"#b45309\"/>\n  <rect x=\"404\" y=\"84\" width=\"66\" height=\"14\" rx=\"3\" fill=\"#fde68a\" stroke=\"#b45309\"/>\n  <circle cx=\"426\" cy=\"71\" r=\"2.8\" fill=\"#dc2626\"/><circle cx=\"448\" cy=\"71\" r=\"2.8\" fill=\"#dc2626\"/>\n  <text x=\"437\" y=\"126\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">판상</text>\n  <text x=\"437\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#b45309\">흑운모</text>\n  <text x=\"437\" y=\"162\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#92400e\">공유 O: 3개</text>\n\n  <!-- 5. 망상 -->\n  <rect x=\"502\" y=\"48\" width=\"116\" height=\"128\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <rect x=\"526\" y=\"64\" width=\"68\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"526\" y1=\"84\" x2=\"594\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <line x1=\"548\" y1=\"64\" x2=\"548\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <line x1=\"572\" y1=\"64\" x2=\"572\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <circle cx=\"548\" cy=\"84\" r=\"3.2\" fill=\"#dc2626\"/><circle cx=\"572\" cy=\"84\" r=\"3.2\" fill=\"#dc2626\"/>\n  <text x=\"560\" y=\"126\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">망상 (3D)</text>\n  <text x=\"560\" y=\"144\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#991b1b\">석영 · 장석</text>\n  <text x=\"560\" y=\"162\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#991b1b\">공유 O: 4개</text>\n\n  <text x=\"320\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">암기 팁: 감(독립) · 휘(단사슬) · 각(복사슬) · 흑(판상) · 석(망상)!</text>\n</svg>",
+      "figure_caption": "감람석 → 휘석 → 각섬석 → 흑운모 → 석영·장석 순으로 사면체 사이에서 공유하는 꼭짓점 산소 수가 늘어나며, 결합 구조 차이에 따라 쪼개짐·깨짐 등 물리적 성질이 달라진다.",
+      "worked_example": {
+        "title": "흑운모와 석영의 결합 구조 및 쪼개짐·깨짐 비교",
+        "problem": "흑운모는 손톱으로도 얇은 판 모양으로 잘 쪼개지지만, 석영은 일정한 쪼개짐 면 없이 불규칙하게 깨진다. 두 광물의 규산염 결합 구조 차이로 이 현상을 설명하시오.",
+        "idea": "흑운모는 2차원 판상 구조(판과 판 사이 결합이 약함), 석영은 3차원 망상 구조(모든 방향이 강한 공유 결합)!",
+        "steps": [
+          "<b>흑운모(판상 구조)</b>: 규산염 사면체가 산소 $3$개를 공유해 넓은 2차원 판을 이루지만, 판과 판 사이는 약한 결합으로 이어져 있어 외부 힘을 받으면 얇은 판 모양으로 쉽게 쪼개진다.",
+          "<b>석영(망상 구조)</b>: 규산염 사면체가 산소 $4$개를 모두 공유해 3차원 입체 그물 구조를 이루므로, 특정 방향으로 약한 면이 없어 쪼개지지 않고 불규칙하게 깨진다."
+        ],
+        "why": "광물의 겉모습(쪼개짐·깨짐)은 결국 눈에 보이지 않는 미시적 결합 구조(공유 산소 수와 배열)가 결정합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 규산염 순서와 구조 연결",
+        "title": "“감-휘-각-흑-석” 순서로 공유 산소 수와 결합 구조를 연결하라!",
+        "body": "<b>감람석(0) → 휘석(2) → 각섬석(2~3) → 흑운모(3) → 석영·장석(4)</b> 순서로 공유 산소 수가 늘어납니다! 광물별 복잡한 화학식을 외우기보다, <b>결합 구조(사슬·판·3차원 그물)가 쪼개짐·깨짐 같은 성질을 어떻게 결정하는지</b>에 집중하세요."
+      },
+      "think_break": {
+        "question": "규산염 사면체($\\mathrm{SiO_4^{4-}}$) 내부에서 규소($\\mathrm{Si}$)와 산소($\\mathrm{O}$) 사이의 결합은 이온 결합일까요, 공유 결합일까요?",
+        "hint": "규소(14족)와 산소(16족)는 둘 다 비금속(또는 준금속+비금속)으로 전자를 공유합니다!",
+        "answer": "<b>공유 결합</b>입니다!",
+        "explanation": "사면체 내부의 $\\mathrm{Si-O}$ 결합은 강한 공유 결합이며, 사면체($-$)가 외부 금속 양이온($\\mathrm{Fe^{2+}, Mg^{2+}}$)과 결합할 때 이온 결합이 작용합니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "생명체의 탄소 화합물 — 아미노산이 펩타이드 결합으로 단백질이 되기까지",
+      "tldr": "생명체를 이루는 단백질은 20종류의 아미노산이 펩타이드 결합(물 1분자 빠짐)으로 연결되어 접힌 고분자이며, 아미노산의 종류·수·배열 순서가 단백질의 입체 구조와 기능을 결정한다!",
+      "concept_html": "<p>우리 몸에서 물을 제외하고 가장 많은 비율을 차지하는 물질이 바로 <b>단백질</b>입니다. 근육, 머리카락, 효소, 호르몬, 항체가 전부 단백질이죠! 어떻게 단 하나의 종류인 ‘단백질’이 이토록 수만 가지 다른 일을 해낼 수 있을까요?</p><div class='formula-box'><div class='cond-tag'>단백질의 조립 공식 (단위체 $=$ 아미노산 20종류)</div><ul><li><b>펩타이드 결합</b>: 아미노산 2개가 만나 물($\\mathrm{H_2O}$) $1$분자가 빠져나가며 결합! (아미노산 $n$개 연결 시 펩타이드 결합 $n-1$개, 물 $n-1$분자 생성!)</li><li><b>폴리펩타이드 $\\to$ 단백질</b>: 수많은 아미노산이 사슬처럼 연결된 폴리펩타이드가 고유한 <b>3차원 입체 구조</b>로 접혀야 비로소 기능을 가진 단백질이 된다!</li></ul></div><p><b>핵심!</b> 아미노산은 $20$종류뿐이지만, 이들을 어떤 <b>종류·개수·배열 순서</b>로 엮느냐에 따라 접히는 입체 구조가 완전히 달라집니다. 마치 한글 자모 24개로 무한한 책을 쓰는 것과 똑같죠!</p>",
+      "figure_title": "아미노산의 펩타이드 결합(물 1분자 방출) → 폴리펩타이드 → 입체 단백질",
+      "svg": "<svg role=\"img\" aria-label=\"아미노산들이 펩타이드 결합으로 물 분자를 방출하며 폴리펩타이드를 만들고 입체 구조로 접혀 단백질이 되는 과정 도식\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s4s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"196\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"36\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">단백질 형성 3단계 (아미노산 → 폴리펩타이드 → 고유 입체 구조)</text>\n\n  <!-- Step 1: Amino acids -->\n  <rect x=\"24\" y=\"54\" width=\"184\" height=\"134\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.3\"/>\n  <text x=\"116\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">1. 아미노산 (20종)</text>\n  <circle cx=\"72\" cy=\"116\" r=\"20\" fill=\"#2563eb\"/><text x=\"72\" y=\"120\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">AA₁</text>\n  <circle cx=\"160\" cy=\"116\" r=\"20\" fill=\"#16a34a\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">AA₂</text>\n  <line x1=\"94\" y1=\"116\" x2=\"138\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"116\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\">펩타이드 결합</text>\n  <text x=\"116\" y=\"160\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">물(H₂O) 1분자 빠짐!</text>\n  <text x=\"116\" y=\"177\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">결합 수 = 아미노산 수 − 1</text>\n\n  <line x1=\"212\" y1=\"121\" x2=\"236\" y2=\"121\" stroke=\"#16a34a\" stroke-width=\"2\" marker-end=\"url(#s4s2-arr)\"/>\n\n  <!-- Step 2: Polypeptide -->\n  <rect x=\"240\" y=\"54\" width=\"176\" height=\"134\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.3\"/>\n  <text x=\"328\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">2. 폴리펩타이드 사슬</text>\n  <circle cx=\"264\" cy=\"118\" r=\"11\" fill=\"#2563eb\"/>\n  <circle cx=\"290\" cy=\"118\" r=\"11\" fill=\"#16a34a\"/>\n  <circle cx=\"316\" cy=\"118\" r=\"11\" fill=\"#f59e0b\"/>\n  <circle cx=\"342\" cy=\"118\" r=\"11\" fill=\"#dc2626\"/>\n  <circle cx=\"368\" cy=\"118\" r=\"11\" fill=\"#2563eb\"/>\n  <circle cx=\"394\" cy=\"118\" r=\"11\" fill=\"#7c3aed\"/>\n  <text x=\"328\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">종류·개수·배열 순서가</text>\n  <text x=\"328\" y=\"174\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">다르면 다른 단백질!</text>\n\n  <line x1=\"420\" y1=\"121\" x2=\"444\" y2=\"121\" stroke=\"#16a34a\" stroke-width=\"2\" marker-end=\"url(#s4s2-arr)\"/>\n\n  <!-- Step 3: Folded Protein -->\n  <rect x=\"448\" y=\"54\" width=\"168\" height=\"134\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"532\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">3. 입체 구조 (단백질)</text>\n  <path d=\"M 488 122 C 488 92, 530 92, 530 118 C 530 144, 574 142, 574 114 C 574 96, 548 94, 542 112\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <text x=\"532\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">고유한 3D 모양으로 접힘</text>\n  <text x=\"532\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#78350f\">효소·항체·호르몬 기능!</text>\n</svg>",
+      "figure_caption": "아미노산 $n$개가 일렬로 연결된 폴리펩타이드에는 $(n-1)$개의 펩타이드 결합이 존재하며, 고유한 3차원 입체 구조가 망가지면(열·산성 변성) 기능을 잃는다.",
+      "worked_example": {
+        "title": "펩타이드 결합 수와 단백질 변성 해석",
+        "problem": "자유 아미노산 100개가 축합 모형으로 한 줄로 연결된 폴리펩타이드가 있다. (1) 이 폴리펩타이드가 합성될 때 형성된 펩타이드 결합 수와 빠져나온 물 분자 수는 각각 몇 개인가? (2) 달걀을 삶으면 투명한 흰자가 하얗게 굳어 다시 돌아오지 않는 이유를 단백질 구조와 연결해 설명하시오.",
+        "idea": "사슬에서 고리(결합) 수는 구슬(아미노산) 수보다 항상 1개 적다! (자유 아미노산의 축합 모형 기준)",
+        "steps": [
+          "(1) 아미노산 $100$개 사이사이의 연결이므로 펩타이드 결합 수는 $100 - 1 =$ <b>$99$개</b>이고, 자유 아미노산의 축합 모형에서 빠져나온 물 분자 수도 <b>$99$분자</b>이다.",
+          "(2) 높은 열을 가하면 단백질의 <b>3차원 입체 구조가 변형(변성)</b>되어 원래의 성질과 기능을 영구적으로 잃기 때문이다."
+        ],
+        "why": "단백질은 입체 구조가 곧 기능입니다! 이 원리는 7단원 ‘효소의 온도 민감성’과도 그대로 이어집니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · 탄소 골격의 다양성",
+        "title": "탄소가 생명체 고분자의 주인공인 이유 = 원자가 전자 4개!",
+        "body": "탄소($\\mathrm{C}$)는 원자가 전자가 $4$개라 최대 $4$개의 다른 원자와 공유 결합할 수 있고, 탄소끼리 연속 결합해 <b>사슬·가지·고리 모양</b>과 <b>단일·이중·삼중 결합</b>을 자유롭게 만들 수 있기 때문입니다."
+      },
+      "think_break": {
+        "question": "아미노산의 종류와 개수가 완전히 똑같은 두 폴리펩타이드라도, 서로 다른 기능을 하는 단백질이 될 수 있을까요?",
+        "hint": "‘가나다’와 ‘다나가’는 같은 글자 3개지만 뜻이 다릅니다!",
+        "answer": "네! 아미노산의 <b>배열 순서</b>가 다르면 접히는 입체 구조가 달라져 완전히 다른 단백질이 됩니다.",
+        "explanation": "단백질의 입체 구조는 아미노산의 종류, 개수뿐만 아니라 ‘배열 순서’에 의해 결정됩니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "핵산(DNA와 RNA)의 규칙성 — 상보적 염기쌍 A–T, G–C!",
+      "tldr": "핵산의 단위체는 뉴클레오타이드(인산:당:염기 = 1:1:1)다! DNA는 두 가닥이 상보적 염기 결합(A–T, G–C)으로 이중 나선을 이루며 유전 정보를 저장하고, RNA는 단일 가닥으로 유전 정보를 전달한다.",
+      "concept_html": "<p>단백질의 아미노산 배열 순서를 적어 둔 설계도가 바로 <b>핵산(DNA, RNA)</b>입니다. 핵산의 레고 블록(단위체)은 <b>인산 : 당 : 염기 $= 1 : 1 : 1$</b>로 결합한 <b>뉴클레오타이드</b>입니다!</p><table><thead><tr><th>구분</th><th>DNA (디옥시리보핵산)</th><th>RNA (리보핵산)</th></tr></thead><tbody><tr><td><b>당의 종류</b></td><td>디옥시리보스</td><td>리보스</td></tr><tr><td><b>염기의 종류</b></td><td>$\\mathrm{A, G, C, }$ <b>$\\mathrm{T}$(타이민)</b></td><td>$\\mathrm{A, G, C, }$ <b>$\\mathrm{U}$(유라실)</b></td></tr><tr><td><b>입체 구조</b></td><td><b>이중 나선 구조</b> (2가닥)</td><td><b>단일 가닥 구조</b> (1가닥)</td></tr><tr><td><b>주요 기능</b></td><td><b>유전 정보 저장</b></td><td><b>유전 정보 전달</b> 및 단백질 합성 관여</td></tr></tbody></table><div class='formula-box'><div class='cond-tag'>DNA 이중 나선의 상보적 염기 결합 (A–T, G–C)</div>$$\\mathrm{A} - \\mathrm{T}, \\qquad \\mathrm{G} - \\mathrm{C}$$$$\\therefore\\; \\mathrm{A} = \\mathrm{T}, \\quad \\mathrm{G} = \\mathrm{C}, \\quad \\frac{\\mathrm{A}+\\mathrm{G}}{\\mathrm{T}+\\mathrm{C}} = 1$$<p style='margin-top:6px;'>※ 두 염기 사이에는 약한 <b>수소 결합</b>이 작용한다 (A–T 사이는 2개, G–C 사이는 3개).</p></div>",
+      "figure_title": "뉴클레오타이드(인산·당·염기)와 DNA 이중 나선의 상보적 염기 결합",
+      "svg": "<svg role=\"img\" aria-label=\"인산, 당, 염기로 구성된 뉴클레오타이드와 아데닌-타이민, 구아닌-사이토신 상보적 결합을 이루는 DNA 이중 나선 도식\" viewBox=\"0 0 640 228\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"204\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: Nucleotide -->\n  <rect x=\"24\" y=\"26\" width=\"236\" height=\"176\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.3\"/>\n  <text x=\"142\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">단위체: 뉴클레오타이드</text>\n  <circle cx=\"64\" cy=\"108\" r=\"18\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <text x=\"64\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">인산</text>\n  <line x1=\"82\" y1=\"108\" x2=\"106\" y2=\"108\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <polygon points=\"130,88 154,104 146,130 114,130 106,104\" fill=\"#2563eb\"/>\n  <text x=\"130\" y=\"115\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">당</text>\n  <line x1=\"152\" y1=\"108\" x2=\"176\" y2=\"108\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <rect x=\"176\" y=\"92\" width=\"66\" height=\"32\" rx=\"7\" fill=\"#16a34a\"/>\n  <text x=\"209\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">염기(A,T,G,C)</text>\n  <text x=\"142\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">인산 : 당 : 염기 = 1 : 1 : 1</text>\n  <text x=\"142\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">인산-당이 바깥쪽 골격 형성!</text>\n\n  <!-- Right: DNA complementary pairing -->\n  <rect x=\"278\" y=\"26\" width=\"336\" height=\"176\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"446\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">DNA 이중 가닥 상보적 결합 (A−T, G−C)</text>\n  <!-- Backbones -->\n  <line x1=\"336\" y1=\"64\" x2=\"336\" y2=\"174\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"556\" y1=\"64\" x2=\"556\" y2=\"174\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <!-- Rung 1: A - T -->\n  <rect x=\"342\" y=\"70\" width=\"82\" height=\"22\" rx=\"5\" fill=\"#dc2626\"/><text x=\"383\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">A (아데닌)</text>\n  <line x1=\"428\" y1=\"78\" x2=\"464\" y2=\"78\" stroke=\"#52525b\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"428\" y1=\"84\" x2=\"464\" y2=\"84\" stroke=\"#52525b\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"468\" y=\"70\" width=\"82\" height=\"22\" rx=\"5\" fill=\"#f59e0b\"/><text x=\"509\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">T (타이민)</text>\n  <!-- Rung 2: G - C -->\n  <rect x=\"342\" y=\"106\" width=\"82\" height=\"22\" rx=\"5\" fill=\"#16a34a\"/><text x=\"383\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">G (구아닌)</text>\n  <line x1=\"428\" y1=\"112\" x2=\"464\" y2=\"112\" stroke=\"#52525b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"428\" y1=\"117\" x2=\"464\" y2=\"117\" stroke=\"#52525b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"428\" y1=\"122\" x2=\"464\" y2=\"122\" stroke=\"#52525b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"468\" y=\"106\" width=\"82\" height=\"22\" rx=\"5\" fill=\"#2563eb\"/><text x=\"509\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">C (사이토신)</text>\n  <!-- Rung 3: C - G -->\n  <rect x=\"342\" y=\"142\" width=\"82\" height=\"22\" rx=\"5\" fill=\"#2563eb\"/><text x=\"383\" y=\"157\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">C (사이토신)</text>\n  <line x1=\"428\" y1=\"148\" x2=\"464\" y2=\"148\" stroke=\"#52525b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"428\" y1=\"153\" x2=\"464\" y2=\"153\" stroke=\"#52525b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"428\" y1=\"158\" x2=\"464\" y2=\"158\" stroke=\"#52525b\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"468\" y=\"142\" width=\"82\" height=\"22\" rx=\"5\" fill=\"#16a34a\"/><text x=\"509\" y=\"157\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">G (구아닌)</text>\n\n  <text x=\"446\" y=\"192\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">항상 A = T, G = C! 한 가닥만 알면 맞은편 자동 복제!</text>\n</svg>",
+      "figure_caption": "DNA는 바깥쪽에 인산-당 골격이 있고 안쪽에서 $\\mathrm{A}$와 $\\mathrm{T}$, $\\mathrm{G}$와 $\\mathrm{C}$가 상보적으로 수소 결합하여 이중 나선을 안정하게 유지한다.",
+      "worked_example": {
+        "title": "DNA 이중 가닥 염기 비율 계산 문제",
+        "problem": "총 200개의 염기(100쌍)로 이루어진 어떤 이중 가닥 DNA에서 아데닌($\\mathrm{A}$)의 비율이 $22\\%$이다. 이 DNA에 포함된 사이토신($\\mathrm{C}$)의 개수는 몇 개인가?",
+        "idea": "이중 가닥 DNA에서는 항상 $\\mathrm{A} = \\mathrm{T}$, $\\mathrm{G} = \\mathrm{C}$이고, 네 염기 비율의 합은 $100\\%$다!",
+        "steps": [
+          "$\\mathrm{A} = 22\\%$이므로 상보적 염기 $\\mathrm{T} = 22\\%$. 따라서 $\\mathrm{A} + \\mathrm{T} = 44\\%$.",
+          "나머지 $\\mathrm{G} + \\mathrm{C} = 100\\% - 44\\% = 56\\%$.",
+          "$\\mathrm{G} = \\mathrm{C}$이므로 $\\mathrm{C} = 28\\%$.",
+          "전체 염기 $200$개 중 $28\\%$이므로 사이토신($\\mathrm{C}$)의 개수는 $200 \\times 0.28 =$ <b>$56$개</b>이다."
+        ],
+        "why": "이중 가닥 전체에서 $\\mathrm{A} + \\mathrm{G} = 50\\%$, $\\mathrm{T} + \\mathrm{C} = 50\\%$임을 알면 어떤 염기 비율이 주어져도 즉시 계산됩니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · DNA vs RNA 1초 구별",
+        "title": "염기에 T가 보이면 DNA, U가 보이면 RNA!",
+        "body": "실험 자료에 염기 서열이나 비율 표가 주어졌을 때, <b>타이민($\\mathrm{T}$)</b>이 있으면 <b>DNA</b>이고, <b>유라실($\\mathrm{U}$)</b>이 있으면 <b>RNA</b>입니다! 또 RNA는 단일 가닥이므로 $\\mathrm{A} = \\mathrm{U}$나 $\\mathrm{G} = \\mathrm{C}$가 성립하지 않을 수 있습니다!"
+      },
+      "think_break": {
+        "question": "DNA 한쪽 가닥의 염기 서열이 `A-T-G-C-C-A`라면, 맞은편 상보적 DNA 가닥의 염기 서열은 무엇일까요?",
+        "hint": "DNA에서는 $\\mathrm{A \\leftrightarrow T}$, $\\mathrm{G \\leftrightarrow C}$로 짝을 지어 주세요!",
+        "answer": "`T-A-C-G-G-T`입니다!",
+        "explanation": "A→T, T→A, G→C, C→G, C→G, A→T로 상보적 결합을 이룹니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "물질의 전기적 성질과 반도체 — 규소(Si)에 불순물을 더해 전류를 제어하라!",
+      "tldr": "물질은 전기 전도성에 따라 도체·부도체·반도체로 나뉜다. 석영에서 얻은 순수 규소(Si)에 15족(P)이나 13족(B) 불순물을 소량 첨가(도핑)하면 전기 전도성이 크게 높아져 다이오드·트랜지스터 등 반도체 소자로 활용된다!",
+      "concept_html": "<p>지각의 대표 광물인 석영($\\mathrm{SiO_2}$)에서 산소를 떼어 내 정제하면 순수한 <b>규소($\\mathrm{Si}$)</b>를 얻을 수 있습니다. 물질은 전기가 잘 통하는 정도(전기 전도성)에 따라 <b>도체 · 부도체 · 반도체</b>로 구분합니다.</p><table><thead><tr><th>구분</th><th>대표 물질</th><th>전기적 성질의 특징</th></tr></thead><tbody><tr><td><b>도체</b></td><td>구리($\\mathrm{Cu}$), 은($\\mathrm{Ag}$), 알루미늄</td><td>전류가 매우 잘 흐름 (전기 저항 매우 작음)</td></tr><tr><td><b>부도체(절연체)</b></td><td>유리, 고무, 플라스틱</td><td>전류가 거의 흐르지 않음 (전기 저항 매우 큼)</td></tr><tr><td><b>반도체</b></td><td>규소($\\mathrm{Si}$), 저마늄($\\mathrm{Ge}$)</td><td>도체와 부도체의 중간 성질! <b>온도·빛·불순물 첨가(도핑)</b>에 따라 전기 전도성을 정밀하게 제어 가능!</td></tr></tbody></table><div class='formula-box'><div class='cond-tag'>규소($\\mathrm{Si}$) 반도체의 불순물 첨가(도핑)와 활용 사례</div><ul><li><b>순수 규소($\\mathrm{Si}$, 14족)</b>: 원자가 전자 $4$개가 이웃 규소와 모두 공유 결합해 상온에서 전류가 약하게 흐름.</li><li><b>불순물 첨가(도핑)</b>: 원자가 전자 $5$개인 <b>15족 원소(인 $\\mathrm{P}$ 등)</b>를 소량 첨가하면 여분의 전자가 생겨(참고: <b>n형 반도체</b>), 원자가 전자 $3$개인 <b>13족 원소(붕소 $\\mathrm{B}$ 등)</b>를 소량 첨가하면 전자가 빈자리(참고: 양공)가 생겨(참고: <b>p형 반도체</b>) 같은 전압에서도 <b>전류가 훨씬 잘 흐른다</b>!</li><li><b>활용 사례</b>: 도핑된 반도체를 조합해 만든 <b>다이오드(LED 등)</b>와 <b>트랜지스터(집적 회로·마이크로프로세서)</b>는 스마트폰과 컴퓨터의 핵심 부품으로 쓰인다. 또한 터치스크린이나 태양 전지판처럼 한 제품 안에서도 <b>부도체(강화 유리·보호 필름) · 반도체(투명 전극·태양 전지) · 도체(금속 배선)</b>가 함께 조합되어 기능을 구현한다.</li></ul></div>",
+      "figure_title": "석영(SiO₂)에서 얻은 규소(Si)의 불순물 첨가(도핑)와 동일 전압에서의 전류 관찰 비교",
+      "svg": "<svg role=\"img\" aria-label=\"석영에서 얻은 순수 규소, 15족 인 도핑 n형 반도체, 13족 붕소 도핑 p형 반도체의 결합 구조와 같은 전압에서의 전류 세기 비교 막대 그래프 도식\" viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"></rect>\n  <!-- Left: Si doping concept -->\n  <text x=\"182\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">규소(Si)에 불순물 첨가(도핑) 원리</text>\n  <!-- n-type box -->\n  <rect x=\"26\" y=\"48\" width=\"150\" height=\"156\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"></rect>\n  <text x=\"101\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">n형 (Si + 15족 P)</text>\n  <circle cx=\"101\" cy=\"112\" r=\"16\" fill=\"#2563eb\"></circle><text x=\"101\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">P</text>\n  <circle cx=\"62\" cy=\"112\" r=\"11\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"62\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"140\" cy=\"112\" r=\"11\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"140\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"101\" cy=\"82\" r=\"10\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"101\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"101\" cy=\"144\" r=\"10\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"101\" y=\"148\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"126\" cy=\"92\" r=\"5\" fill=\"#dc2626\"></circle>\n  <text x=\"142\" y=\"92\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\">남는 e⁻</text>\n  <text x=\"101\" y=\"174\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">원자가 전자 5개 →</text>\n  <text x=\"101\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">자유 전자 이동!</text>\n\n  <!-- p-type box -->\n  <rect x=\"186\" y=\"48\" width=\"150\" height=\"156\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.3\"></rect>\n  <text x=\"261\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">p형 (Si + 13족 B)</text>\n  <circle cx=\"261\" cy=\"112\" r=\"16\" fill=\"#16a34a\"></circle><text x=\"261\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">B</text>\n  <circle cx=\"222\" cy=\"112\" r=\"11\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"222\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"300\" cy=\"112\" r=\"11\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"300\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"261\" cy=\"82\" r=\"10\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"261\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"261\" cy=\"144\" r=\"10\" fill=\"#e4e4e7\" stroke=\"#52525b\"></circle><text x=\"261\" y=\"148\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#111318\">Si</text>\n  <circle cx=\"286\" cy=\"92\" r=\"5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"2 1\"></circle>\n  <text x=\"302\" y=\"92\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\">양공(+)</text>\n  <text x=\"261\" y=\"174\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#166534\">원자가 전자 3개 →</text>\n  <text x=\"261\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">빈자리(양공) 이동!</text>\n\n  <!-- Divider -->\n  <line x1=\"350\" y1=\"26\" x2=\"350\" y2=\"210\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"></line>\n\n  <!-- Right: Current comparison under same voltage/size -->\n  <text x=\"486\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">같은 전압·크기 시료의 전류 관찰 비교</text>\n  <line x1=\"382\" y1=\"176\" x2=\"606\" y2=\"176\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <line x1=\"382\" y1=\"54\" x2=\"382\" y2=\"176\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <text x=\"366\" y=\"64\" font-size=\"10\" fill=\"#52525b\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">전류</text>\n  <text x=\"366\" y=\"76\" font-size=\"10\" fill=\"#52525b\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">세기</text>\n  <!-- Bar 1: 유리(부도체) -->\n  <rect x=\"398\" y=\"172\" width=\"36\" height=\"4\" fill=\"#94a3b8\"></rect>\n  <text x=\"416\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#52525b\">유리</text>\n  <text x=\"416\" y=\"166\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#71717a\">≈0</text>\n  <!-- Bar 2: 순수 Si -->\n  <rect x=\"452\" y=\"150\" width=\"36\" height=\"26\" fill=\"#f59e0b\"></rect>\n  <text x=\"470\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\">순수 Si</text>\n  <text x=\"470\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">약함</text>\n  <!-- Bar 3: 도핑 Si -->\n  <rect x=\"506\" y=\"96\" width=\"36\" height=\"80\" fill=\"#2563eb\"></rect>\n  <text x=\"524\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1d4ed8\">도핑 Si</text>\n  <text x=\"524\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1d4ed8\">크게 ↑</text>\n  <!-- Bar 4: 구리(도체) -->\n  <rect x=\"560\" y=\"62\" width=\"36\" height=\"114\" fill=\"#16a34a\"></rect>\n  <text x=\"578\" y=\"192\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#14532d\">구리</text>\n  <text x=\"578\" y=\"56\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#14532d\">매우 큼</text>\n\n  <text x=\"486\" y=\"212\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">활용: 다이오드(LED) · 트랜지스터(집적 회로)</text>\n</svg>",
+      "figure_caption": "석영에서 얻은 순수 규소($\\mathrm{Si}$)에 15족($\\mathrm{P}$) 또는 13족($\\mathrm{B}$) 불순물을 첨가하면 같은 조건에서 흐르는 전류가 크게 증가해 전기적 성질을 제어할 수 있다.",
+      "worked_example": {
+        "title": "같은 조건에서 측정한 4가지 시료의 전류 자료 해석",
+        "problem": "크기와 모양이 같은 시료 A(유리), B(순수 규소), C(15족 인을 소량 첨가한 규소), D(구리)에 같은 전압을 걸어 흐르는 전류의 세기를 측정했더니, 전류의 세기 순서는 $A \\lt B \\lt C \\lt D$였다. (1) B보다 C에서 전류가 훨씬 크게 흐르는 까닭을 원자가 전자 수와 연결해 설명하고, (2) 이러한 원리가 활용된 전자 부품 2가지를 쓰시오.",
+        "idea": "규소(14족, 원자가 전자 4개)에 15족 인(원자가 전자 5개)을 소량 첨가하면 공유 결합 후 남는 전자가 전류를 운반한다!",
+        "steps": [
+          "(1) 순수 규소(B)는 원자가 전자 $4$개가 모두 이웃 규소와 공유 결합을 이루고 있어 전류가 약하게 흐른다. 반면 15족 인($\\mathrm{P}$, 원자가 전자 $5$개)을 첨가한 C(n형 반도체)는 $4$개의 공유 결합 후 남는 <b>여분의 전자 $1$개</b>가 비교적 자유롭게 이동할 수 있어 같은 전압에서 전류가 훨씬 크게 흐른다.",
+          "(2) 불순물 첨가로 전기적 성질을 제어한 반도체는 빛을 내는 <b>다이오드(LED)</b>, 전류를 증폭·스위칭하는 <b>트랜지스터</b>(컴퓨터 CPU·스마트폰 칩) 등에 활용된다."
+        ],
+        "why": "2022 개정 통합과학1은 석영(지각 광물)에서 얻은 규소에 불순물을 첨가해 전기적 성질을 제어하는 원리를 핵심으로 다룹니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 도핑 1초 판별",
+        "title": "14족 규소(Si) + 15족(P) → n형(전자 남음), + 13족(B) → p형(양공 생성)!",
+        "body": "규소의 원자가 전자는 <b>4개</b>입니다! 하나 더 많은 <b>15족(5개)</b>을 넣으면 음전하(negative) 전자가 남아 <b>n형</b>, 하나 적은 <b>13족(3개)</b>을 넣으면 양전하(positive)처럼 행동하는 빈자리(양공)가 생겨 <b>p형</b> 반도체가 됩니다!"
+      },
+      "think_break": {
+        "question": "순수한 규소($\\mathrm{Si}$) 반도체에 13족 붕소($\\mathrm{B}$)를 소량 첨가하면 순수 규소보다 전기가 잘 통할까요, 안 통할까요?",
+        "hint": "붕소는 원자가 전자가 3개뿐이라 규소와 공유 결합할 때 전자 자리가 1개 빕니다!",
+        "answer": "<b>훨씬 잘 통합니다!</b> 전자가 빈자리인 <b>양공</b>으로 주변 전자가 이동하면서 전류가 잘 흐르는 p형 반도체가 됩니다.",
+        "explanation": "15족(n형)이든 13족(p형)이든 순수 규소에 불순물을 적절히 첨가(도핑)하면 순수 규소보다 전기 전도성이 크게 높아집니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 모래에서 스마트폰의 두뇌까지",
+    "title": "터치스크린 한 장 속에 도체·부도체·반도체가 함께 산다!",
+    "story": "<p>우리가 매일 손가락으로 두드리는 스마트폰 화면(<b>터치스크린</b>)은 단 하나의 재료로 만들어지지 않습니다. 가장 바깥쪽에는 긁힘을 막고 전기를 차단하는 <b>부도체(강화 유리·보호 필름)</b>가 자리하고, 그 아래에는 손가락의 미세한 전기 신호 변화를 감지하면서도 화면 빛을 통과시키는 <b>반도체(투명 전극)</b>와 신호를 빠르게 전달하는 <b>도체(금속 배선)</b>가 층층이 결합해 있습니다.</p><p>결국 바위(석영, $\\mathrm{SiO_2}$)에서 정제한 순수 규소 웨이퍼에 불순물을 소량 첨가(도핑)한 반도체 소자와 도체·부도체 소재가 서로의 역할을 나누어 협업한 덕분에, 얇은 유리판 위에서 수십억 개의 전기적 신호를 처리하는 첨단 기기가 탄생한 것입니다.</p>",
+    "takeaway": "일상생활과 첨단 제품 속에서는 전류를 잘 흐르게 하는 도체, 막아 주는 부도체, 조건에 따라 제어하는 반도체가 역할을 나누어 함께 쓰인다!"
+  },
+  "math_history": {
+    "era": "1953년 영국 케임브리지 · 런던",
+    "mathematician": "로잘린드 프랭클린(Franklin) · 제임스 왓슨(Watson) · 프랜시스 크릭(Crick)",
+    "title": "‘사진 51번’이 열어젖힌 생명의 비밀 — DNA 이중 나선 발견의 빛과 그림자",
+    "story": "<p>1950년대 초, 전 세계 생물학자들은 유전 물질 DNA의 정확한 3차원 구조를 찾기 위해 치열한 경쟁을 벌였다. 결정적인 돌파구를 연 사람은 런던 킹스칼리지의 화학자 <strong>로잘린드 프랭클린</strong>이었다. 그녀는 정교한 X선 회절 실험 끝에 DNA가 뚜렷한 X자 무늬—즉 <strong>나선 구조</strong>임을 증명하는 유명한 ‘사진 51번(Photo 51)’을 촬영하는 데 성공했다.</p><p>이 X선 사진과 샤가프의 염기 비율 법칙($\\mathrm{A}=\\mathrm{T}, \\mathrm{G}=\\mathrm{C}$)을 바탕으로, 케임브리지의 <strong>제임스 왓슨</strong>과 <strong>프랜시스 크릭</strong>은 1953년 마침내 <strong>DNA 이중 나선 모형</strong>을 발표했다. 안타깝게도 프랭클린은 37세의 젊은 나이로 세상을 떠나 1962년 노벨상을 함께 받지 못했지만, 오늘날 과학사는 그녀를 DNA 구조 규명의 결정적 주역으로 기리고 있다.</p>",
+    "legacy": "DNA 이중 나선 구조의 규명은 유전 정보의 복제와 단백질 합성 원리를 밝혀 현대 분자생물학과 유전자 치료 시대를 열었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "석영의 규소 : 산소 원자 수 비를 1 : 4로 착각하기",
+      "wrong": "규산염 사면체가 $\\mathrm{SiO_4^{4-}}$이므로 석영의 화학식도 $\\mathrm{SiO_4}$이다.",
+      "missing_condition": "망상 구조에서는 4개의 산소를 이웃 사면체와 모두 공유($\\div 2$)!",
+      "right": "석영은 사면체 꼭짓점의 산소 $4$개를 모두 공유하므로 규소 : 산소 $= 1 : 2$, 화학식은 <b>$\\mathrm{SiO_2}$</b>이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "RNA에서도 항상 A = U, G = C라고 믿기",
+      "wrong": "RNA도 핵산이므로 염기 비율에서 $\\mathrm{A} = \\mathrm{U}$, $\\mathrm{G} = \\mathrm{C}$가 성립한다.",
+      "missing_condition": "상보적 염기쌍($\\mathrm{A}=\\mathrm{T}, \\mathrm{G}=\\mathrm{C}$)은 ‘이중 가닥’ DNA만의 성질!",
+      "right": "RNA는 <b>단일 가닥</b>이므로 $\\mathrm{A}$와 $\\mathrm{U}$, $\\mathrm{G}$와 $\\mathrm{C}$의 개수가 서로 다를 수 있다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "순수 규소에 불순물을 넣으면 전류가 줄어든다고 오해하기",
+      "wrong": "순수한 규소($\\mathrm{Si}$)에 불순물을 첨가하면 결정이 불순해져 전기 전도성이 떨어진다.",
+      "missing_condition": "15족(여분 전자) 또는 13족(양공) 첨가로 전하 운반자 증가!",
+      "right": "규소에 15족($\\mathrm{P}$)이나 13족($\\mathrm{B}$) 불순물을 소량 첨가(도핑)하면 <b>전하 운반자가 늘어나 전기 전도성이 크게 높아진다</b>."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "규산염 광물 5구조",
+      "math": "감람석(0) $\\to$ 휘석(2) $\\to$ 각섬석(2~3) $\\to$ 흑운모(3) $\\to$ 석영·장석(4)",
+      "condition": "이웃 사면체와 공유하는 꼭짓점 산소 수에 따라 구조 결정",
+      "counterexample": "흑운모(판상)는 얇게 쪼개지나 석영(망상)은 안 쪼개짐"
+    },
+    {
+      "label": "단백질 합성 규칙",
+      "math": "아미노산 $n$개 $\\implies$ 펩타이드 결합 $(n-1)$개 + $\\mathrm{H_2O}$ $(n-1)$분자",
+      "condition": "자유 아미노산 축합 모형 기준 · 배열 순서가 입체 구조 결정",
+      "counterexample": "열·산성으로 입체 구조가 망가지면 기능 상실(변성)"
+    },
+    {
+      "label": "DNA vs RNA",
+      "math": "DNA(이중, $\\mathrm{A-T, G-C}$) vs RNA(단일, $\\mathrm{A, U, G, C}$)",
+      "condition": "단위체 뉴클레오타이드(인산:당:염기 $= 1:1:1$)",
+      "counterexample": "RNA는 단일 가닥이라 $\\mathrm{A=U}$ 성립 보장 안 됨"
+    },
+    {
+      "label": "반도체와 불순물 첨가",
+      "math": "규소($\\mathrm{Si}$, 14족) + 15족($\\mathrm{P}$, n형) / + 13족($\\mathrm{B}$, p형)",
+      "condition": "불순물 첨가(도핑)로 전기 전도성 제어 → 다이오드·트랜지스터",
+      "counterexample": "부도체(유리)와 달리 반도체는 조건에 따라 전류 제어 가능"
+    }
+  ]
+}

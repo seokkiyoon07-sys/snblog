@@ -1,0 +1,128 @@
+{
+  "slug": "mid-04-pythagoras-trig",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 4,
+  "unit_name": "피타고라스 정리와 특수각 삼각비",
+  "subtitle": "직각삼각형 $a^2+b^2=c^2$, 특수각 $30^\\circ·45^\\circ·60^\\circ$ 비율과 삼각형 넓이 $\\frac{1}{2}ab\\sin\\theta$",
+  "tagline": "직각삼각형에서 빗변 $c$와 각 $\\theta$를 알면 밑변은 $c\\cos\\theta$, 높이는 $c\\sin\\theta$ — 이 한 줄이 고등 삼각함수의 모든 출발점입니다.",
+  "reading_minutes": 11,
+  "difficulty_range": "중학 기하 핵심 · 수능 필수 계산 도구",
+  "standards": ["[9수02-15]", "[9수02-16]"],
+  "sources": ["중학수학 기하 핵심", "수능 도형 연결 정리"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "수능에서 직각삼각형 하나만 만들면 모든 길이가 풀리는 이유",
+    "body": "직각삼각형은 수학에서 가장 강력한 도구입니다. 두 변을 알면 <b>피타고라스 정리</b>로 나머지 한 변을 구하고, 한 변과 예각 하나를 알면 <b>삼각비($\\sin, \\cos, \\tan$)</b>로 나머지 두 변을 즉시 표현할 수 있기 때문입니다.<br/><br/>특히 $30^\\circ, 45^\\circ, 60^\\circ$ 특수각과 피타고라스 수($3:4:5$, $5:12:13$, $8:15:17$)는 계산 없이 보자마자 튀어나와야 합니다.",
+    "figure_title": "특수각 직각삼각형(45°, 30°·60°)과 빗변 기반 길이 표현",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 200\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"45도, 30도-60도 특수각 비율과 빗변 c로 표현한 직각삼각형\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- 45-45-90 -->\n    <polygon points=\"38,154 156,154 156,36\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <rect x=\"144\" y=\"142\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1a1917\" stroke-width=\"1.3\"/>\n    <text x=\"66\" y=\"146\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">45°</text>\n    <text x=\"98\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">1</text>\n    <text x=\"168\" y=\"100\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">1</text>\n    <text x=\"84\" y=\"88\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2b4560\">√2</text>\n\n    <!-- 30-60-90 -->\n    <polygon points=\"224,154 388,154 388,60\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <rect x=\"376\" y=\"142\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1a1917\" stroke-width=\"1.3\"/>\n    <text x=\"262\" y=\"146\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">30°</text>\n    <text x=\"362\" y=\"84\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">60°</text>\n    <text x=\"306\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">√3</text>\n    <text x=\"400\" y=\"112\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">1</text>\n    <text x=\"296\" y=\"96\" font-size=\"12.5\" font-weight=\"700\" fill=\"#8c3b32\">2</text>\n\n    <!-- General c cos theta, c sin theta -->\n    <polygon points=\"448,154 598,154 598,54\" fill=\"#f2f5f8\" stroke=\"#2b4560\" stroke-width=\"1.8\"/>\n    <rect x=\"586\" y=\"142\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.3\"/>\n    <text x=\"480\" y=\"146\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">θ</text>\n    <text x=\"512\" y=\"96\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">c</text>\n    <text x=\"524\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">c cos θ</text>\n    <text x=\"604\" y=\"108\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">c sin θ</text>\n  </g>\n</svg>",
+    "figure_caption": "직각삼각형에서 빗변 c에 cos θ를 곱하면 각 θ를 끼는 변, sin θ를 곱하면 마주 보는 변이 된다.",
+    "roadmap": [
+      {
+        "step": "03. 도형의 닮음",
+        "desc": "직각삼각형 닮음과 넓이비"
+      },
+      {
+        "step": "04. 피타고라스와 삼각비 (지금 여기)",
+        "desc": "특수각 비율, 직각삼각형 변 표현, 삼각형 넓이"
+      },
+      {
+        "step": "05. 원의 성질과 원주각",
+        "desc": "수능 도형의 꽃, 원주각·접현각·방멱 정리"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "피타고라스 정리와 삼각형의 예각·직각·둔각 판별",
+      "tldr": "직각삼각형에서는 $a^2+b^2=c^2$이며, 가장 긴 변 $c$에 대해 $c^2$과 $a^2+b^2$의 대소로 예각·둔각을 판별한다.",
+      "concept_html": "<p>직각삼각형에서 빗변의 길이가 $c$이고 나머지 두 변이 $a, b$일 때 $a^2 + b^2 = c^2$이 성립합니다. 또한 세 변의 길이 $a, b, c$ ($c$가 가장 긴 변)만 알아도 삼각형의 모양을 바로 판별할 수 있습니다.</p><div class='formula-box'><div class='cond-tag'>가장 긴 변 $c$에 대한 삼각형 판별 ($a + b > c$)</div><ul><li>$c^2 < a^2 + b^2 \\iff$ 예각삼각형</li><li>$c^2 = a^2 + b^2 \\iff$ 직각삼각형</li><li>$c^2 > a^2 + b^2 \\iff$ 둔각삼각형</li></ul></div><p><b>자주 나오는 피타고라스 수:</b> $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$와 그 실수배.</p>",
+      "figure_title": "삼각비 정의와 넓이 공식 S = ½ab sin θ",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 176\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"삼각형의 두 변과 끼인각으로 높이를 b sin θ로 구해 넓이를 계산하는 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <polygon points=\"66,142 290,142 152,38\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"152\" y1=\"38\" x2=\"152\" y2=\"142\" stroke=\"#8c3b32\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/>\n    <rect x=\"152\" y=\"130\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.3\"/>\n    <text x=\"96\" y=\"135\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">θ</text>\n    <text x=\"98\" y=\"84\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1a1917\">b</text>\n    <text x=\"178\" y=\"160\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1a1917\">a</text>\n    <text x=\"162\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#8c3b32\">h = b sin θ</text>\n\n    <rect x=\"344\" y=\"34\" width=\"264\" height=\"108\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\"/>\n    <text x=\"362\" y=\"64\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">삼각형의 넓이 공식</text>\n    <text x=\"362\" y=\"94\" font-size=\"14\" font-weight=\"700\" fill=\"#2b4560\">S = ½ × a × (b sin θ)</text>\n    <text x=\"362\" y=\"122\" font-size=\"11.5\" fill=\"#57534e\">둔각 θ이면 sin(180° − θ) = sin θ 그대로!</text>\n  </g>\n</svg>",
+      "figure_caption": "밑변 a에 수직인 높이 h가 b sin θ이므로, 두 변과 끼인각만으로 넓이 S = ½ab sin θ가 나온다.",
+      "worked_example": {
+        "title": "정삼각형의 높이와 넓이 공식 유도",
+        "problem": "한 변의 길이가 $a$인 정삼각형의 높이 $h$와 넓이 $S$를 구하시오.",
+        "idea": "정삼각형을 반으로 자르면 $30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ$ 직각삼각형이 된다.",
+        "steps": [
+          "밑변의 절반은 $\\dfrac{a}{2}$, 높이는 $1 : \\sqrt{3}$ 비율에 의해 $h = \\dfrac{\\sqrt{3}}{2}a$.",
+          "넓이 $S = \\dfrac{1}{2} \\times a \\times \\dfrac{\\sqrt{3}}{2}a = \\dfrac{\\sqrt{3}}{4}a^2$."
+        ],
+        "why": "정삼각형 높이 $\\frac{\\sqrt{3}}{2}a$와 넓이 $\\frac{\\sqrt{3}}{4}a^2$는 고등 기하와 미적분에서 매번 쓰이므로 즉답할 수 있어야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "30°, 45°, 60°, 120°, 135°, 150°가 보이면 수선을 내려라",
+        "body": "예각이든 둔각이든 특수각($120^\\circ$의 외각은 $60^\\circ$, $135^\\circ$의 외각은 $45^\\circ$)이 보이면 수선을 내려 특수각 직각삼각형을 만드는 것이 코사인법칙보다 훨씬 빠를 때가 많습니다."
+      },
+      "think_break": {
+        "question": "두 변의 길이가 $4, 6$이고 끼인각이 $150^\\circ$인 삼각형의 넓이는?",
+        "hint": "$\\sin 150^\\circ = \\sin(180^\\circ - 150^\\circ) = \\sin 30^\\circ = \\frac{1}{2}$입니다.",
+        "answer": "$6$입니다.",
+        "explanation": "$S = \\dfrac{1}{2} \\times 4 \\times 6 \\times \\sin 150^\\circ = 12 \\times \\dfrac{1}{2} = 6$입니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "가장 긴 변을 확인하지 않고 피타고라스 판별 적용하기",
+      "wrong": "세 변 $x, 3, 4$가 직각삼각형이면 무조건 $x = 5$다.",
+      "missing_condition": "$4$가 가장 긴 변(빗변)일 수도 있음",
+      "right": "$x$가 빗변이면 $x = 5$, $4$가 빗변이면 $x = \\sqrt{16-9} = \\sqrt{7}$로 2가지 답이 나온다."
+    },
+    {
+      "num": "02",
+      "title": "삼각형 결정 조건($a+b>c$) 놓치기",
+      "wrong": "$1, 2, 4$는 $4^2 > 1^2+2^2$이므로 둔각삼각형이다.",
+      "right": "$1 + 2 = 3 < 4$이므로 아예 삼각형 자체가 만들어지지 않는다."
+    },
+    {
+      "num": "03",
+      "title": "$\\sin 30^\\circ$와 $\\cos 30^\\circ$ 헷갈리기",
+      "wrong": "$30^\\circ$에서 높이가 $\\frac{\\sqrt{3}}{2}$라고 착각한다.",
+      "right": "$30^\\circ$는 작은 각이므로 마주 보는 짧은 변($\\sin 30^\\circ$)이 $\\frac{1}{2}$, 긴 밑변($\\cos 30^\\circ$)이 $\\frac{\\sqrt{3}}{2}$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "피타고라스 정리",
+      "math": "$a^2 + b^2 = c^2$ ($c$: 빗변)",
+      "condition": "직각삼각형",
+      "counterexample": "가장 긴 변이 미지수인지 확인 필수"
+    },
+    {
+      "label": "특수각 삼각비",
+      "math": "$30^\\circ: (\\frac{1}{2}, \\frac{\\sqrt{3}}{2}, \\frac{1}{\\sqrt{3}})$, $45^\\circ: (\\frac{\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{2}, 1)$",
+      "condition": "$\\sin, \\cos, \\tan$ 순서",
+      "counterexample": "$60^\\circ$는 $30^\\circ$의 $\\sin, \\cos$ 뒤바뀜"
+    },
+    {
+      "label": "정삼각형",
+      "math": "높이 $h = \\frac{\\sqrt{3}}{2}a$, 넓이 $S = \\frac{\\sqrt{3}}{4}a^2$",
+      "condition": "한 변의 길이 $a$",
+      "counterexample": "이등변삼각형에 바로 쓰면 안 됨"
+    },
+    {
+      "label": "삼각형 넓이",
+      "math": "$S = \\frac{1}{2}ab\\sin\\theta$",
+      "condition": "두 변 $a, b$와 끼인각 $\\theta$",
+      "counterexample": "끼인각이 아닌 각이면 적용 불가"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "12칸 고리 밧줄($)로 각도기 없이 직각 만들기",
+    "story": "같은 간격으로 매듭  묶인 닫힌 고리 밧줄을 상상해 보세요. 세 사람이 각각 , ,  간격의 매듭을 잡고 팽팽하게 당기면 ^2 + 4^2 = 5^2 성립해 <b>피타고라스 정리의 역</b>에 따라   사이의 각이 완벽한 ^\\\\circ$ 직각이 됩니다.<br/><br/>(고대 이집트 측량사들이 이 특정 밧줄을 썼다는 대중적 이야기가 널리 알려져 있지만 직접 사료는 확인되지 않았으며, 오늘날에도 직각을 만드는 대표적인 기하 활동으로 쓰입니다.)",
+    "takeaway": "변의 길이 비 $3:4:5$만으로 각도기 없이 완벽한 직각을 만들어 낼 수 있다."
+  },
+  "math_history": {
+    "era": "BC 1800년경",
+    "mathematician": "고대 바빌로니아 서기관들",
+    "title": "피타고라스보다 1000년 앞선 점토판 ‘플림프턴 322’",
+    "story": "피타고라스 정리는 BC 500년경 그리스에서 증명되었지만, 사실 그보다 $1{,}000$년 이상 앞선 고대 바빌로니아의 점토판 <b>플림프턴 322(Plimpton 322)</b>에는 이미 $(3,4,5)$를 넘어 $(119, 120, 169)$, $(3367, 3456, 4825)$ 같은 거대한 피타고라스 수 $15$쌍이 60진법으로 정교하게 기록되어 있었습니다.",
+    "legacy": "바빌로니아인은 경험과 계산 표로 직각삼각형을 활용했고, 피타고라스와 유클리드는 이를 모든 직각삼각형에 성립하는 보편적 증명으로 끌어올렸습니다."
+  }
+}

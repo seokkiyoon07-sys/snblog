@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 04단원 도형의 이동">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 04단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 04</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">도형의 이동</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">점은 +인데 도형 식은 왜 -일까? — 평행이동 · 대칭이동 · 꺾인 선 펴기 최단거리</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 205" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="c2u04h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+    <marker id="c2u04h-rarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3b32"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Point translation -->
+  <rect x="14" y="12" width="298" height="181" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <rect x="28" y="24" width="132" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="94" y="39" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">1. 점의 평행이동 (+)</text>
+
+  <circle cx="88" cy="134" r="5" fill="#1a1917"/>
+  <circle cx="232" cy="84" r="5.2" fill="#2b4560" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="88" y1="134" x2="232" y2="134" stroke="#6e6a62" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="232" y1="134" x2="232" y2="90" stroke="#6e6a62" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="94" y1="132" x2="224" y2="87" stroke="#2b4560" stroke-width="2.2" marker-end="url(#c2u04h-arr)"/>
+  <text x="88" y="154" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">P(1, 2)</text>
+  <text x="236" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">P'(4, 4)</text>
+  <text x="160" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">+3칸</text>
+  <text x="256" y="114" font-size="11" font-weight="700" fill="#4f4c46">+2칸</text>
+  <text x="163" y="180" text-anchor="middle" font-size="11.5" font-weight="700" fill="#243b53">좌표 그대로 더하기: (x+3, y+2)</text>
+
+  <!-- Right panel: Figure equation translation -->
+  <rect x="328" y="12" width="298" height="181" rx="2" fill="#ffffff" stroke="#e2c7c3" stroke-width="1.4"/>
+  <rect x="342" y="24" width="146" height="22" rx="2" fill="#f8f2f1"/>
+  <text x="415" y="39" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">2. 도형의 방정식 (−)</text>
+
+  <!-- Old parabola at (416, 134), New parabola at (526, 94) -->
+  <path d="M 374 86 Q 416 174 458 86" fill="none" stroke="#6e6a62" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M 484 52 Q 526 140 568 52" fill="none" stroke="#8c3b32" stroke-width="2.6"/>
+  <circle cx="416" cy="130" r="4" fill="#6e6a62"/>
+  <circle cx="526" cy="96" r="4.5" fill="#8c3b32"/>
+  <line x1="422" y1="128" x2="518" y2="98" stroke="#8c3b32" stroke-width="2" marker-end="url(#c2u04h-rarr)"/>
+  <text x="416" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4f4c46">꼭짓점 (0, 0)</text>
+  <text x="546" y="116" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">꼭짓점 (3, 2)</text>
+  <text x="477" y="180" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">식에는 반대로: x−3, y−2 대입!</text>
+</svg>
+  </g>
+</svg>

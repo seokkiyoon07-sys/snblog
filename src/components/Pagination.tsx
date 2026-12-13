@@ -1,3 +1,5 @@
+'use client';
+import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 
 interface PaginationProps {
@@ -11,6 +13,7 @@ export default function Pagination({
   totalPages,
   baseUrl,
 }: PaginationProps) {
+  const router = useRouter();
   if (totalPages <= 1) return null;
 
   const getPageNumbers = () => {
@@ -52,7 +55,32 @@ export default function Pagination({
 
   return (
     <nav aria-label="페이지네이션" className="flex justify-center mt-8">
-      <div className="flex items-center space-x-2">
+      <div className="sn-pager sm:hidden">
+        {currentPage > 1 ? (
+          <Link href={baseUrl + '?page=' + (currentPage - 1)}>이전</Link>
+        ) : (
+          <span aria-disabled="true">이전</span>
+        )}
+        <select
+          aria-label="페이지 이동"
+          value={currentPage}
+          onChange={event =>
+            router.push(baseUrl + '?page=' + event.target.value)
+          }
+        >
+          {Array.from({ length: totalPages }, (_, i) => (
+            <option key={i} value={i + 1}>
+              {i + 1} / {totalPages}
+            </option>
+          ))}
+        </select>
+        {currentPage < totalPages ? (
+          <Link href={baseUrl + '?page=' + (currentPage + 1)}>다음</Link>
+        ) : (
+          <span aria-disabled="true">다음</span>
+        )}
+      </div>
+      <div className="hidden sm:flex items-center space-x-2">
         {/* 이전 버튼 */}
         {currentPage > 1 ? (
           <Link

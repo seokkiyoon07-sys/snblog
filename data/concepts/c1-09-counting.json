@@ -1,0 +1,255 @@
+{
+  "slug": "c1-09-counting",
+  "subject": "수학",
+  "series": "공통수학1",
+  "unit_no": 9,
+  "unit_name": "경우의 수",
+  "subtitle": "‘더할까, 곱할까?’에서 ‘줄 세우기(순열) vs 대표 뽑기(조합)’까지 그림으로 꿰뚫기",
+  "tagline": "공식 기호 $_n\\mathrm{P}_r, {_n\\mathrm{C}_r}$부터 외우지 마세요 — 빈 의자를 채우고 순서를 지우는 ‘장면’만 떠올리면 다 풀립니다!",
+  "reading_minutes": 16,
+  "difficulty_range": "교과서 직관 ~ 내신 고난도 · 확률과 통계 직결 기초",
+  "standards": ["[10공수1-03-01]", "[10공수1-03-02]", "[10공수1-03-03]"],
+  "sources": [
+    "22개정 공통수학1 교과서 (합의 법칙과 곱의 법칙 · 순열 · 조합)",
+    "SN 1:1 과외 개념서 사고력 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "집에서 학교 가는 길이 버스 3개·지하철 2개면 왜 5가지인데, A→B→C 경로는 왜 6가지일까?",
+    "body": "경우의 수를 풀 때 가장 먼저 헷갈리는 질문이 바로 <b>“이거 더해야 해, 곱해야 해?”</b>입니다. 구체적인 장면 두 개만 비교해 볼까요?<br/><br/>① 집에서 학교로 갈 때 버스 $3$개 노선과 지하철 $2$개 노선 중 하나를 골라 탑니다. 버스와 지하철을 동시에 탈 수는 없죠? 이렇게 <b>‘또는(갈림길, 동시 불가)’</b>이면 가짓수를 <b>더해서 $3 + 2 = 5$가지</b>(합의 법칙)!<br/>② 반면 A에서 B로 가는 길 $3$가지 중 하나를 고르고, <b>이어서</b> B에서 C로 가는 길 $2$가지 중 하나를 고릅니다. 이렇게 <b>‘그리고(연속 단계)’</b>이면 매 선택마다 $2$가지씩 뻗어 나가므로 <b>곱해서 $3 \\times 2 = 6$가지</b>(곱의 법칙)입니다!",
+    "figure_title": "합의 법칙(갈림길 $3+2=5$) vs 곱의 법칙(연속 단계 $3\\times 2=6$)",
+    "svg": "<svg role=\"img\" aria-label=\"동시에 일어나지 않는 갈림길 경로 합의 법칙 3더하기2는 5와 연이어 선택하는 연속 단계 곱의 법칙 3곱하기2는 6 비교 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left panel: Sum rule -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"180\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <rect x=\"56\" y=\"21\" width=\"214\" height=\"22\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">합의 법칙 · 갈림길 (또는)</text>\n\n  <path d=\"M 76 98 Q 163 44 250 98\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <path d=\"M 76 100 Q 163 60 250 100\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <path d=\"M 76 102 Q 163 76 250 102\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"121\" y=\"54\" width=\"84\" height=\"20\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"163\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">버스 3가지</text>\n\n  <path d=\"M 76 106 Q 163 130 250 106\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.7\"/>\n  <path d=\"M 76 108 Q 163 148 250 108\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.7\"/>\n  <rect x=\"117\" y=\"126\" width=\"92\" height=\"20\" rx=\"6\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"163\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">지하철 2가지</text>\n\n  <circle cx=\"62\" cy=\"103\" r=\"17\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"62\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">집</text>\n  <circle cx=\"264\" cy=\"103\" r=\"17\" fill=\"#111318\"/>\n  <text x=\"264\" y=\"107\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">학교</text>\n\n  <rect x=\"48\" y=\"159\" width=\"230\" height=\"24\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"163\" y=\"175\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">택 1 (동시 불가) → 3 + 2 = 5가지</text>\n\n  <!-- Right panel: Product rule -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"180\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <rect x=\"366\" y=\"21\" width=\"222\" height=\"22\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">곱의 법칙 · 연속 단계 (그리고)</text>\n\n  <path d=\"M 384 99 Q 424 68 462 99\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"384\" y1=\"103\" x2=\"462\" y2=\"103\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <path d=\"M 384 107 Q 424 138 462 107\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"423\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">3가지</text>\n\n  <path d=\"M 490 99 Q 530 74 568 99\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.8\"/>\n  <path d=\"M 490 107 Q 530 132 568 107\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.8\"/>\n  <text x=\"529\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">2가지</text>\n\n  <circle cx=\"368\" cy=\"103\" r=\"16\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"368\" y=\"108\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">A</text>\n  <circle cx=\"476\" cy=\"103\" r=\"16\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <text x=\"476\" y=\"108\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <circle cx=\"584\" cy=\"103\" r=\"16\" fill=\"#111318\"/>\n  <text x=\"584\" y=\"108\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#ffffff\">C</text>\n\n  <rect x=\"362\" y=\"159\" width=\"230\" height=\"24\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"477\" y=\"175\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">연속 선택 → 3 × 2 = 6가지</text>\n</svg>",
+    "figure_caption": "상황이 갈림길로 나뉘어 하나만 고르면 <b>합의 법칙($+$)</b>, 단계별로 연이어 모두 선택하면 <b>곱의 법칙($\\times$)</b>을 적용한다.",
+    "roadmap": [
+      {
+        "step": "01. 합의 법칙 · 곱의 법칙",
+        "desc": "포함·배제, 약수 격자표, 지불 방법/금액, 색칠하기"
+      },
+      {
+        "step": "02. 순열과 조합 (지금 여기)",
+        "desc": "빈 의자 채우기(순열)와 순서 지우기(조합)의 결정적 차이"
+      },
+      {
+        "step": "03. 확률과 통계 (선택과목)",
+        "desc": "중복순열·중복조합·이항정리·확률 계산의 든든한 뿌리"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "합의 법칙 · 곱의 법칙 — 겹침 빼기 & 약수 격자표 직관!",
+      "tldr": "동시에 일어나는 경우가 있으면 겹침을 한 번 빼고(포함·배제), 자연수 $N = p^a q^b$의 약수 개수는 소인수 선택지 $(a+1)(b+1)$ 격자표로 센다.",
+      "concept_html": "<p><b>잠깐, $1$부터 $20$까지 자연수 중 $2$의 배수 또는 $3$의 배수는 몇 개일까요?</b> $2$의 배수 $10$개, $3$의 배수 $6$개니까 $10 + 6 = 16$개라고 하면 <b>함정에 빠진 겁니다!</b> $6, 12, 18$처럼 $6$의 배수 $3$개가 양쪽에서 두 번 세어졌기 때문이죠. 그래서 겹친 $3$개를 딱 한 번 빼서 $10 + 6 - 3 = 13$개가 됩니다!</p><div class='formula-box'><div class='cond-tag'>합의 법칙(포함·배제)과 곱의 법칙</div>$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B), \\qquad \\text{연속 단계 선택} = m \\times n$$</div><p>이제 곱의 법칙의 대표 보물, <b>약수의 개수 공식</b>이 왜 $(a+1)(b+1)$인지 그림으로 확인해 볼까요? $12 = 2^2 \\times 3^1$의 약수는 $2$를 몇 개 쓸지($1, 2, 4$ → $3$가지)와 $3$을 몇 개 쓸지($1, 3$ → $2$가지)를 조합하는 <b>$3 \\times 2$ 격자표</b>의 칸 수와 정확히 같습니다!</p><div class='formula-box'><div class='cond-tag'>약수의 개수와 총합 · $N = p^a q^b$ ($p, q$는 서로 다른 소수, $a, b \\in \\mathbb{N}$)</div>$$\\text{약수의 개수} = (a+1)(b+1), \\qquad \\text{약수의 총합} = (1+p+\\dots+p^a)(1+q+\\dots+q^b)$$</div>",
+      "figure_title": "포함·배제 벤다이어그램(겹침 $1$번 빼기)과 $12 = 2^2 \\times 3^1$의 약수 $3\\times 2$ 격자표",
+      "svg": "<svg role=\"img\" aria-label=\"겹치는 교집합을 한 번 빼는 포함배제 벤다이어그램과 12의 약수 6개를 가로 3칸 세로 2칸 격자표로 세는 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left card: Inclusion-Exclusion -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 겹치면 한 번 빼라! (포함·배제)</text>\n\n  <circle cx=\"132\" cy=\"102\" r=\"46\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\" opacity=\"0.85\"/>\n  <circle cx=\"194\" cy=\"102\" r=\"46\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\" opacity=\"0.75\"/>\n  <text x=\"108\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2의 배수</text>\n  <text x=\"218\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">3의 배수</text>\n  <rect x=\"139\" y=\"88\" width=\"48\" height=\"28\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">6의 배수</text>\n\n  <text x=\"163\" y=\"174\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">두 번 센 가운데 겹침을 딱 1번 뺀다!</text>\n\n  <!-- Right card: Divisors of 12 grid (1, 2, 4) x (1, 3) -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 12의 약수 = 3 × 2 격자표 (6개)</text>\n\n  <!-- Headers -->\n  <text x=\"438\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1</text>\n  <text x=\"498\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <text x=\"558\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">4</text>\n  <text x=\"382\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">× 1</text>\n  <text x=\"382\" y=\"134\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">× 3</text>\n\n  <!-- 6 cells -->\n  <rect x=\"412\" y=\"74\" width=\"52\" height=\"32\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"438\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">1</text>\n  <rect x=\"472\" y=\"74\" width=\"52\" height=\"32\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"498\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">2</text>\n  <rect x=\"532\" y=\"74\" width=\"52\" height=\"32\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"558\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">4</text>\n\n  <rect x=\"412\" y=\"112\" width=\"52\" height=\"32\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"438\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">3</text>\n  <rect x=\"472\" y=\"112\" width=\"52\" height=\"32\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"498\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">6</text>\n  <rect x=\"532\" y=\"112\" width=\"52\" height=\"32\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"558\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">12</text>\n\n  <text x=\"477\" y=\"174\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">각 소인수 선택지 (지수+1)끼리 곱하기!</text>\n</svg>",
+      "figure_caption": "겹치는 사건은 $n(A\\cap B)$를 $1$번 빼서 중복을 제거하고, 약수는 각 소인수의 선택지 $(a+1)$과 $(b+1)$의 곱으로 빠짐없이 센다.",
+      "worked_example": {
+        "title": "동전 지불 ‘방법의 수’ vs ‘금액의 수’ 구별하기",
+        "problem": "$100$원짜리 동전 $3$개, $50$원짜리 동전 $3$개로 지불할 수 있는 방법의 수와 금액의 수를 각각 구하시오. (단, $0$원 지불은 제외한다.)",
+        "idea": "‘방법’은 동전 개수의 조합이므로 $(3+1)(3+1)-1$이지만, ‘금액’은 $50$원 $2$개 = $100$원 $1$개처럼 겹치는 금액이 생긴다! <b>큰 동전을 작은 동전으로 환전</b>해 중복을 없애자.",
+        "steps": [
+          "지불 방법의 수: $100$원($0\\sim 3$개, $4$가지) $\\times$ $50$원($0\\sim 3$개, $4$가지) $-$ ($0$원 제외 $1$가지) $= 4\\times 4 - 1 = 15$가지.",
+          "지불 금액의 수: $50$원짜리 $3$개로 $150$원까지 만들 수 있으므로 상위 화폐 $100$원짜리를 전부 커버한다!",
+          "따라서 $100$원 $3$개를 $50$원 $6$개로 환전하면 총 $50$원짜리 $6 + 3 = 9$개가 된다.",
+          "$50$원부터 $450$원까지 $50$원 단위로 빈틈없이 만들 수 있으므로 금액의 수는 $9$가지이다."
+        ],
+        "why": "작은 동전들의 최대 합이 큰 동전 $1$개의 액수 이상일 때만 환전합니다! (만약 $50$원이 $1$개뿐이었다면 $100$원과 겹치지 않으므로 환전하지 않고 방법과 금액이 같습니다.)"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 부정방정식과 색칠하기 순서",
+        "title": "부정방정식은 ‘계수 큰 문자’부터, 색칠하기는 ‘인접 면이 가장 많은 영역’부터!",
+        "body": "$3x + 2y + z = 10$의 자연수 해를 셀 때는 계수가 가장 큰 $x$에 $1, 2$를 먼저 대입하면 경우의 수가 확 줄어듭니다. 지도 색칠하기 역시 맞닿은 영역이 가장 많은 곳부터 칠하고, <b>마주 보는 두 영역이 같은 색일 때 / 다른 색일 때</b>로 나누어 세면 절대 중복되지 않습니다."
+      },
+      "think_break": {
+        "question": "$72 = 2^3 \\times 3^2$의 양의 약수 중 <b>짝수</b>인 약수는 몇 개일까요?",
+        "hint": "짝수가 되려면 소인수 $2$를 최소 $1$개 이상($2^1, 2^2, 2^3$) 골라야 합니다!",
+        "answer": "$3 \\times 3 = 9$개입니다!",
+        "explanation": "$2$의 선택지는 $2^0(=1)$을 제외한 $3$가지($2^1, 2^2, 2^3$), $3$의 선택지는 $3$가지($3^0, 3^1, 3^2$)이므로 $3 \\times 3 = 9$개입니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #60",
+        "label": "합·곱의 법칙 · 약수 · 지불 방법/금액 · 부정방정식 해 · 색칠하기"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "순열 $_n\\mathrm{P}_r$ — ‘빈 의자 채우기’ & 이웃·비이웃 핵심 전략",
+      "tldr": "순열은 순서가 다르면 다른 경우로 세는 ‘빈 의자 채우기’이며, 이웃하면 한 덩어리로 묶고, 이웃하지 말라면 나머지를 먼저 세운 뒤 사이 칸에 끼워 넣는다.",
+      "concept_html": "<p>서로 다른 $5$명 중 $3$명을 뽑아 1번, 2번, 3번 의자에 앉혀 볼까요? 1번 의자엔 $5$명 중 아무나, 2번 의자엔 남은 $4$명, 3번 의자엔 남은 $3$명이 앉을 수 있으니 <b>$5 \\times 4 \\times 3 = 60$가지</b>죠! 이렇게 서로 다른 $n$개에서 $r$개를 택해 <b>순서를 따져 일렬로 나열</b>하는 가짓수가 바로 순열 <b>$_n\\mathrm{P}_r$</b>입니다.</p><div class='formula-box'><div class='cond-tag'>순열과 계승 · $0 \\le r \\le n$ ($0! = 1$, $_n\\mathrm{P}_0 = 1$ 약속)</div>$$_n\\mathrm{P}_r = n(n-1)(n-2)\\cdots(n-r+1) = \\frac{n!}{(n-r)!}, \\qquad _n\\mathrm{P}_n = n!$$</div><p>순열 실전 문제의 80%를 차지하는 <b>이웃 · 비이웃 · 여사건 3대 무기</b>를 장면으로 기억하세요!</p><ul><li><b>① 이웃하는 순열</b>: 이웃해야 할 사람들을 테이프로 <b>한 덩어리</b>로 묶어 전체 배열 $\\times$ <b>(묶음 내부 자리바꿈!)</b></li><li><b>② 이웃하지 않는 순열</b>: 조건 없는 나머지 사람들을 먼저 일렬로 세운 뒤, <b>양끝과 사이 빈칸</b>에 이웃 금지 대상들을 골라 끼워 넣는다!</li><li><b>③ ‘적어도 하나’ 조건</b>: <b>(전체 경우의 수) $-$ (모두 반대인 여사건)</b>으로 뒤집어 빼면 계산이 훨씬 짧아진다!</li></ul>",
+      "figure_title": "순열 ‘빈 의자 채우기’($_5\\mathrm{P}_3 = 5\\times 4\\times 3 = 60$)와 이웃 ‘한 덩어리 묶기’ 전략",
+      "svg": "<svg role=\"img\" aria-label=\"5명 중 3명을 1번, 2번, 3번 의자에 차례로 앉히는 순열 5곱하기4곱하기3과 이웃하는 사람을 하나로 묶는 전략 도식\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left card: Filling 3 chairs -->\n  <rect x=\"14\" y=\"12\" width=\"328\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"178\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 순열 = 빈 의자 차례로 채우기 (5명 중 3명)</text>\n\n  <rect x=\"34\" y=\"56\" width=\"82\" height=\"68\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"75\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">1번 의자</text>\n  <text x=\"75\" y=\"106\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#111318\">5명</text>\n\n  <text x=\"128\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#52525b\">×</text>\n\n  <rect x=\"138\" y=\"56\" width=\"82\" height=\"68\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"179\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">2번 의자</text>\n  <text x=\"179\" y=\"106\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#111318\">4명</text>\n\n  <text x=\"232\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#52525b\">×</text>\n\n  <rect x=\"242\" y=\"56\" width=\"82\" height=\"68\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"283\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">3번 의자</text>\n  <text x=\"283\" y=\"106\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#111318\">3명</text>\n\n  <rect x=\"64\" y=\"142\" width=\"228\" height=\"28\" rx=\"8\" fill=\"#eff4ff\"/>\n  <text x=\"178\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">총 5 × 4 × 3 = 60가지 (순서 중요!)</text>\n\n  <!-- Right card: Adjacent bundling -->\n  <rect x=\"356\" y=\"12\" width=\"270\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"491\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 이웃하면 ‘한 덩어리’로 묶어라!</text>\n\n  <!-- Bundled pair -->\n  <rect x=\"378\" y=\"64\" width=\"110\" height=\"54\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"408\" cy=\"91\" r=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"408\" y=\"96\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">A</text>\n  <circle cx=\"458\" cy=\"91\" r=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"458\" y=\"96\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">B</text>\n\n  <circle cx=\"524\" cy=\"91\" r=\"17\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"524\" y=\"96\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">C</text>\n  <circle cx=\"574\" cy=\"91\" r=\"17\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"574\" y=\"96\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">D</text>\n\n  <text x=\"491\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">3덩어리 배열 × 묶음 안 자리바꿈!</text>\n  <text x=\"491\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">이웃 금지면? 나머지를 세우고 ‘사이 칸’ 끼워넣기!</text>\n</svg>",
+      "figure_caption": "순열은 자리에 순서를 부여해 곱의 법칙으로 세며, 이웃 조건에서는 묶음 전체 배열 후 <b>묶음 내부 자리바꿈($2!$)</b>을 반드시 곱한다.",
+      "worked_example": {
+        "title": "남학생 3명, 여학생 2명이 여학생끼리 이웃하지 않게 서는 방법",
+        "problem": "남학생 $3$명과 여학생 $2$명이 일렬로 설 때, 여학생 $2$명이 서로 이웃하지 않도록 서는 경우의 수를 구하시오.",
+        "idea": "조건이 없는 남학생 $3$명을 먼저 세우고, 남학생들 사이와 양끝에 생기는 $4$개의 빈칸 중 $2$곳에 여학생을 차례로 끼워 넣자!",
+        "steps": [
+          "먼저 남학생 $3$명을 일렬로 세우는 방법: $3! = 6$가지.",
+          "남학생 $3$명 사이와 양끝에는 `_ 남 _ 남 _ 남 _`처럼 총 $4$개의 빈칸이 생긴다.",
+          "$4$개의 빈칸 중 $2$곳을 골라 여학생 $2$명을 순서대로 배치: $_4\\mathrm{P}_2 = 4 \\times 3 = 12$가지.",
+          "곱의 법칙에 의해 $6 \\times 12 = 72$가지이다."
+        ],
+        "why": "여학생이 $2$명뿐이므로 (전체 $5! = 120$) $-$ (여학생 이웃 $4! \\times 2! = 48$) $= 72$로도 같지만, <b>$3$명 이상이 모두 이웃하지 않을 때</b>는 여사건을 쓰면 틀리므로 ‘사이 칸 끼워 넣기’가 만능 정석입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 3명 이상 비이웃 함정 주의",
+        "title": "‘여학생 3명이 어느 두 명도 이웃하지 않는다’는 절대 여사건으로 풀지 마라",
+        "body": "여학생 $3$명이 모두 한 덩어리로 붙는 경우만 빼면, ‘$2$명만 붙고 $1$명은 떨어진 경우’가 빠져 버려 오답이 됩니다! $3$명 이상 비이웃 조건은 고민 없이 <b>나머지를 먼저 세우고 사이 빈칸에 끼워 넣기</b>로 푸세요."
+      },
+      "think_break": {
+        "question": "숫자 $0, 1, 2, 3$을 한 번씩만 사용해 만들 수 있는 세 자리 자연수는 모두 몇 개일까요?",
+        "hint": "백의 자리(맨 앞 칸)에는 숫자 $0$이 들어갈 수 없습니다!",
+        "answer": "$3 \\times 3 \\times 2 = 18$개입니다!",
+        "explanation": "백의 자리는 $0$을 뺀 $3$가지($1, 2, 3$), 십의 자리는 $0$이 다시 합류해 남은 $3$가지, 일의 자리는 남은 $2$가지이므로 $3 \\times 3 \\times 2 = 18$개입니다."
+      },
+      "linked_items": {
+        "range": "#61 ~ #105",
+        "label": "순열 계산 · 이웃/비이웃 · 여사건 · 자연수 개수 · 사전식 배열"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "조합 $_n\\mathrm{C}_r$ — 순열에서 ‘순서만 지워 버려라(÷ r!)’",
+      "tldr": "조합은 순서 없이 뽑기만 하는 가짓수이므로, 일단 순열 $_n\\mathrm{P}_r$로 줄을 세운 뒤 같은 팀끼리의 자리바꿈 $r!$로 나누어 순서를 지운다.",
+      "concept_html": "<p><b>잠깐, 회장·부회장·총무 $3$명을 뽑는 것과 그냥 대표 $3$명을 뽑는 건 뭐가 다를까요?</b> A, B, C 세 명이 뽑혔을 때, 회장·부회장·총무는 <code>A-B-C</code>, <code>A-C-B</code>, <code>B-A-C</code>, <code>B-C-A</code>, <code>C-A-B</code>, <code>C-B-A</code> $3! = 6$가지가 <b>전부 다른 경우</b>입니다. 그런데 그냥 대표 $3$명을 뽑을 땐 이 $6$가지가 <b>전부 똑같은 한 팀</b>이죠!</p><p><b>아하!</b> 그래서 조합 $_n\\mathrm{C}_r$은 따로 어렵게 구할 필요 없이, 일단 순열 $_n\\mathrm{P}_r$로 줄 세운 다음 <b>순서가 겹치는 $r!$만큼 나누어 순서를 싹 지워 버리면 끝</b>입니다!</p><div class='formula-box'><div class='cond-tag'>조합의 수와 핵심 성질 · $0 \\le r \\le n$ ($_n\\mathrm{C}_0 = {_n\\mathrm{C}_n} = 1$)</div>$$\\begin{aligned}_n\\mathrm{C}_r &= \\frac{_n\\mathrm{P}_r}{r!} = \\frac{n!}{r!(n-r)!} \\\\_n\\mathrm{C}_r &= {_n\\mathrm{C}_{n-r}} \\qquad (\\text{대칭성: } r\\text{명 뽑기} = \\text{탈락자 } n-r\\text{명 고르기!}) \\\\_n\\mathrm{C}_r &= {_{n-1}\\mathrm{C}_{r-1}} + {_{n-1}\\mathrm{C}_r} \\qquad (\\text{파스칼 항등식: 특정 } 1\\text{명 포함} + \\text{제외!})\\end{aligned}$$</div><p>예를 들어 $10$명 중 $8$명을 뽑는 $_{10}\\mathrm{C}_8$을 계산할 땐, 뽑지 않을 $2$명을 고르는 <b>$_{10}\\mathrm{C}_2 = \\dfrac{10\\times 9}{2\\times 1} = 45$</b>로 바꾸면 훨씬 빠르죠!</p>",
+      "figure_title": "순열에서 순서를 지우면 조합 — $3! = 6$가지 줄 세우기가 딱 $1$개 팀으로 합쳐진다",
+      "svg": "<svg role=\"img\" aria-label=\"세 명 A, B, C를 줄 세우는 6가지 순열이 순서를 지우면 똑같은 1개 팀 조합으로 합쳐지므로 6으로 나눈다는 도식\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c09s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: 6 permutations -->\n  <rect x=\"16\" y=\"14\" width=\"254\" height=\"172\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"143\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">순열 (줄 세우기: 6가지)</text>\n\n  <rect x=\"34\" y=\"52\" width=\"102\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"85\" y=\"73\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">A − B − C</text>\n  <rect x=\"148\" y=\"52\" width=\"102\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"199\" y=\"73\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">A − C − B</text>\n\n  <rect x=\"34\" y=\"94\" width=\"102\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"85\" y=\"115\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">B − A − C</text>\n  <rect x=\"148\" y=\"94\" width=\"102\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"199\" y=\"115\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">B − C − A</text>\n\n  <rect x=\"34\" y=\"136\" width=\"102\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"85\" y=\"157\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">C − A − B</text>\n  <rect x=\"148\" y=\"136\" width=\"102\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"199\" y=\"157\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">C − B − A</text>\n\n  <!-- Center arrow: Divide by 6 -->\n  <line x1=\"278\" y1=\"100\" x2=\"380\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#c09s3-arr)\"/>\n  <rect x=\"284\" y=\"64\" width=\"90\" height=\"26\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"329\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">순서 지우기</text>\n  <text x=\"329\" y=\"124\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">÷ 6 (3명 배열)</text>\n\n  <!-- Right: 1 combination team -->\n  <rect x=\"388\" y=\"34\" width=\"236\" height=\"132\" rx=\"16\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"506\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">조합 (대표 뽑기: 딱 1팀!)</text>\n  <circle cx=\"456\" cy=\"108\" r=\"20\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"456\" y=\"113\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14532d\">A</text>\n  <circle cx=\"506\" cy=\"108\" r=\"20\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"506\" y=\"113\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14532d\">B</text>\n  <circle cx=\"556\" cy=\"108\" r=\"20\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"556\" y=\"113\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14532d\">C</text>\n  <text x=\"506\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">누가 먼저 뽑혔든 똑같은 한 팀!</text>\n</svg>",
+      "figure_caption": "같은 원소 $r$개를 나열하는 $r!$가지가 조합에서는 모두 하나의 팀이므로 $_n\\mathrm{C}_r = \\dfrac{_n\\mathrm{P}_r}{r!}$이 성립한다.",
+      "worked_example": {
+        "title": "특정 원소 포함·제외와 ‘뽑아서 나열하기(C × !)’",
+        "problem": "남학생 $5$명, 여학생 $4$명 중에서 남학생 $2$명과 여학생 $2$명을 뽑아 일렬로 세우는 경우의 수를 구하시오.",
+        "idea": "복잡한 조건이 섞여 있으면 <b>① 먼저 조합으로 멤버를 뽑고(C) → ② 마지막에 일렬로 줄 세운다(!)</b> — ‘선선택 후배열’ 2단계 전략!",
+        "steps": [
+          "Step 1 (멤버 뽑기): 남학생 $5$명 중 $2$명($_5\\mathrm{C}_2 = 10$), 여학생 $4$명 중 $2$명($_4\\mathrm{C}_2 = 6$)을 뽑는다 $\\implies 10 \\times 6 = 60$가지.",
+          "Step 2 (줄 세우기): 뽑힌 총 $4$명을 일렬로 세우는 방법 $\\implies 4! = 24$가지.",
+          "곱의 법칙에 의해 $60 \\times 24 = 1440$가지이다."
+        ],
+        "why": "순열로 한 번에 해결하려 하면 순서가 꼬이기 쉽습니다. 항상 <b>‘누구를 뽑을지(조합)’</b>와 <b>‘어떻게 세울지(순열)’</b>를 두 단계로 분리하세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 조합 방정식 두 갈래 해",
+        "title": "$_n\\mathrm{C}_a = {_n\\mathrm{C}_b}$이면 해가 $a = b$ 하나뿐이 아니다 — $a + b = n$을 꼭 챙겨라!",
+        "body": "대칭성 $_n\\mathrm{C}_r = {_n\\mathrm{C}_{n-r}}$ 때문에, 예를 들어 $_{10}\\mathrm{C}_x = {_{10}\\mathrm{C}_3}$을 풀면 <b>① $x = 3$</b>뿐만 아니라 <b>② $x + 3 = 10 \\implies x = 7$</b>도 해가 됩니다! 조합 방정식이 나오면 습관적으로 <b>‘같거나($a=b$), 더해서 $n$이거나($a+b=n$)’</b> 두 갈래를 적으세요."
+      },
+      "think_break": {
+        "question": "$7$명 중에서 대표 $3$명을 뽑을 때, 특정한 학생 A는 <b>반드시 포함</b>하고 B는 <b>포함하지 않는</b> 경우의 수는?",
+        "hint": "A는 이미 합격 명단에 올려놓고, B는 명단에서 지운 뒤 남은 인원에서 부족한 자리만 채워 보세요!",
+        "answer": "$_5\\mathrm{C}_2 = 10$가지입니다!",
+        "explanation": "A와 B를 제외한 $5$명 중에서 A와 함께할 나머지 $2$명만 뽑으면 되므로 $_5\\mathrm{C}_2 = \\dfrac{5\\times 4}{2} = 10$가지입니다."
+      },
+      "linked_items": {
+        "range": "#106 ~ #130",
+        "label": "조합 계산 · 조합 방정식 · 특정 원소 포함/제외 · 뽑아서 나열하기"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "조합의 3대 고급 활용 — 도형 · 증가함수 · 조 나누기(분할)",
+      "tldr": "삼각형·평행사변형 개수, 크기순 증가함수($x_1 \\lt x_2 \\Rightarrow f(x_1) \\lt f(x_2)$), 그리고 조 나누기(같은 인원 조 개수만큼 $k!$ 나누기)까지 모두 조합으로 해결된다.",
+      "concept_html": "<p>조합은 단순히 ‘대표 뽑기’에서 끝나지 않습니다. 시험에 단골로 출제되는 <b>조합의 3대 변신</b>을 직관으로 정리해 봅시다!</p><div class='formula-box'><div class='cond-tag'>조합의 3대 핵심 활용</div><ul><li><b>① 도형의 개수</b>: 원 위의 $n$개 점으로 만드는 직선 $_n\\mathrm{C}_2$, 삼각형 $_n\\mathrm{C}_3$. (단, <b>한 직선 위에 $k$개 점이 있으면</b> 중복 직선은 $-{_k\\mathrm{C}_2} + 1$, 안 되는 삼각형은 $-{_k\\mathrm{C}_3}$!)<br/>평행선 $m$개와 $n$개가 만나 만드는 평행사변형 = 가로 $2$개 $\\times$ 세로 $2$개 = <b>$_m\\mathrm{C}_2 \\times {_n\\mathrm{C}_2}$</b>!</li><li><b>② 증가함수 / 감소함수의 개수</b>: 정의역 $r$개, 공역 $n$개일 때 $x_1 \\lt x_2 \\Rightarrow f(x_1) \\lt f(x_2)$인 함수는 <b>공역에서 $r$개만 고르면 작은 수부터 화살표가 자동 배정</b>되므로 <b>$_n\\mathrm{C}_r$</b>!</li><li><b>③ 분할과 분배 (조 나누기)</b>: $n$명을 $p, q, r$명 조로 나눌 때, <b>인원수가 같은 조가 $k$개 있으면 조 사이의 순서 중복을 지우기 위해 $\\dfrac{1}{k!}$을 곱한다!</b> 그 뒤 $3$개 방에 배정(분배)할 때만 $3!$을 다시 곱한다.</li></ul></div><p><b>잠깐, 왜 $4$명을 $2$명, $2$명으로 나눌 때 $\\dfrac{1}{2!}$을 곱할까요?</b> $_4\\mathrm{C}_2 \\times {_2\\mathrm{C}_2} = 6$ 안에는 ‘앞 조 $\\{A,B\\}$, 뒤 조 $\\{C,D\\}$’와 ‘앞 조 $\\{C,D\\}$, 뒤 조 $\\{A,B\\}$’가 두 번 세어져 있기 때문입니다! 조에 이름이 없다면 둘은 똑같은 분할이므로 $2!$로 나누어 $3$가지가 됩니다.</p>",
+      "figure_title": "원 위 $5$점으로 삼각형 만들기($_5\\mathrm{C}_3$)와 증가함수($f(1) \\lt f(2) \\lt f(3) \\Rightarrow {_5\\mathrm{C}_3}$)",
+      "svg": "<svg role=\"img\" aria-label=\"원 위의 5개 점에서 3개를 고르면 삼각형이 1개 결정되는 도식과 증가함수에서 공역 원소 3개를 고르면 크기순으로 자동 대응되는 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c09s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left card: Triangle from 5 points on circle -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 원 위 5점 중 3점 선택 → 삼각형</text>\n\n  <circle cx=\"163\" cy=\"106\" r=\"48\" fill=\"none\" stroke=\"#d4d4d8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <!-- Chosen triangle (top, bottom-left, bottom-right) -->\n  <polygon points=\"163,58 117,121 209,121\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"163\" cy=\"58\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"117\" cy=\"121\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"209\" cy=\"121\" r=\"5\" fill=\"#2563eb\"/>\n  <!-- Unchosen 2 points -->\n  <circle cx=\"122\" cy=\"82\" r=\"4.5\" fill=\"#a1a1aa\"/>\n  <circle cx=\"204\" cy=\"82\" r=\"4.5\" fill=\"#a1a1aa\"/>\n\n  <text x=\"163\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">순서 무관! 3점만 고르면 삼각형 1개 확정</text>\n\n  <!-- Right card: Strictly increasing function -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 증가함수 = 공역에서 뽑기만 하면 끝!</text>\n\n  <!-- Domain box -->\n  <rect x=\"358\" y=\"54\" width=\"66\" height=\"96\" rx=\"12\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <text x=\"391\" y=\"78\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1</text>\n  <text x=\"391\" y=\"106\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">2</text>\n  <text x=\"391\" y=\"134\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">3</text>\n\n  <!-- Codomain box -->\n  <rect x=\"520\" y=\"48\" width=\"76\" height=\"110\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"558\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">10 (선택)</text>\n  <text x=\"558\" y=\"88\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#a1a1aa\">20</text>\n  <text x=\"558\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">30 (선택)</text>\n  <text x=\"558\" y=\"128\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#a1a1aa\">40</text>\n  <text x=\"558\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">50 (선택)</text>\n\n  <!-- Non-crossing arrows -->\n  <line x1=\"428\" y1=\"74\" x2=\"516\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#c09s4-arr)\"/>\n  <line x1=\"428\" y1=\"102\" x2=\"516\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#c09s4-arr)\"/>\n  <line x1=\"428\" y1=\"130\" x2=\"516\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#c09s4-arr)\"/>\n\n  <text x=\"477\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">크기순 자동 배정 → 순열이 아닌 조합!</text>\n</svg>",
+      "figure_caption": "삼각형은 점 $3$개만 고르면 완성되고, 증가함수도 공역에서 값 $3$개만 고르면 크기순으로 짝이 자동 확정되므로 둘 다 조합이다.",
+      "worked_example": {
+        "title": "[심화] 6명을 2명, 2명, 2명 세 조로 분할한 뒤 세 교실에 분배하기",
+        "problem": "서로 다른 학생 $6$명을 $2$명씩 $3$개 조로 나누는 방법의 수(분할)와, 나눈 $3$개 조를 서로 다른 $3$개 교실 A, B, C에 배정하는 방법의 수(분배)를 각각 구하시오.",
+        "idea": "인원수가 $(2, 2, 2)$로 똑같은 조가 $3$개이므로 분할할 때 $\\dfrac{1}{3!}$을 곱해 조 이름을 지우고, 교실 A, B, C에 배정할 때 $3!$을 다시 곱한다.",
+        "steps": [
+          "분할(조 나누기): $_6\\mathrm{C}_2 \\times {_4\\mathrm{C}_2} \\times {_2\\mathrm{C}_2} \\times \\dfrac{1}{3!} = 15 \\times 6 \\times 1 \\times \\dfrac{1}{6} = 15$가지.",
+          "분배(교실 배정): 나뉜 $3$개 조를 서로 다른 $3$개 교실에 줄 세우므로 $15 \\times 3! = 15 \\times 6 = 90$가지."
+        ],
+        "why": "조의 인원이 $(3, 2, 1)$처럼 모두 다르면 애초에 크기로 조가 구별되므로 나누지 않고, $(2, 2, 2)$나 $(3, 3, 2)$처럼 <b>같은 인원 조가 있을 때만</b> 그 개수만큼 $k!$로 나눕니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 직선 개수에서 ‘+1’ 잊지 마라!",
+        "title": "한 직선 위에 $k$개 점이 있을 때, 삼각형은 $-{_k\\mathrm{C}_3}$ 끝이지만 직선은 $-{_k\\mathrm{C}_2} + 1$!",
+        "body": "한 직선 위의 $k$개 점으로는 삼각형을 하나도 못 만드니 $_k\\mathrm{C}_3$을 통째로 빼면 끝입니다. 하지만 직선은 그 $k$개 점이 모여 <b>그 직선 자체 $1$개는 분명히 존재</b>하므로, 중복을 다 뺀 뒤에 반드시 <b>$+ 1$</b>을 되살려 주어야 합니다!"
+      },
+      "think_break": {
+        "question": "정의역 $X = \\{1, 2, 3\\}$에서 공역 $Y = \\{1, 2, 3, 4, 5\\}$로 가는 함수 중 $f(1) \\gt f(2) \\gt f(3)$을 만족하는 감소함수는 몇 개일까요?",
+        "hint": "감소함수도 공역 $5$개 중 $3$개를 고르기만 하면 가장 큰 수가 $f(1)$로 자동 배정됩니다!",
+        "answer": "$_5\\mathrm{C}_3 = 10$개입니다!",
+        "explanation": "증가함수든 감소함수든 크기 순서가 이미 고정되어 있으므로, 공역에서 치역이 될 $3$개의 수만 고르면 대응이 단 하나로 결정됩니다."
+      },
+      "linked_items": {
+        "range": "#131 ~ #150",
+        "label": "직선·삼각형·평행사변형 · 증가함수 개수 · 분할과 분배"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "한 직선 위 점들의 직선 개수에서 ‘+1’ 누락",
+      "wrong": "점 $7$개 중 $4$개가 한 직선 위에 있고(그 직선 밖에 세 점 이상이 놓인 다른 직선은 없다), 직선 개수는 $_7\\mathrm{C}_2 - {_4\\mathrm{C}_2} = 15$개다.",
+      "missing_condition": "그 $4$개의 점이 이루는 직선 $1$개 자체까지 모두 빼 버림!",
+      "right": "중복을 뺀 뒤 그 직선 $1$개를 다시 더해 $_7\\mathrm{C}_2 - {_4\\mathrm{C}_2} + 1 = 16$개이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "3명 이상 비이웃 문제에 여사건 잘못 적용",
+      "wrong": "여학생 $3$명이 서로 이웃하지 않는 경우 = (전체) $-$ ($3$명이 모두 붙는 경우).",
+      "missing_condition": "$2$명만 이웃하고 $1$명은 떨어진 경우가 그대로 남아 버림!",
+      "right": "나머지 인원을 먼저 세운 뒤 양끝과 사이 빈칸에 $3$명을 끼워 넣는 정석을 써야 한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "같은 인원 조 나누기(분할)에서 $k!$ 나눗셈 누락",
+      "wrong": "$6$명을 $3$명, $3$명 두 조로 나누는 방법은 $_6\\mathrm{C}_3 \\times {_3\\mathrm{C}_3} = 20$가지다.",
+      "missing_condition": "이름 없는 두 조의 순서 중복($2!$)을 제거하지 않음!",
+      "right": "인원이 같은 조가 $2$개이므로 $\\dfrac{1}{2!}$을 곱해 $20 \\div 2 = 10$가지이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "합의 법칙 · 포함배제",
+      "math": "$n(A\\cup B) = n(A) + n(B) - n(A\\cap B)$",
+      "condition": "동시 발생($A\\cap B$) 유무 먼저 체크",
+      "counterexample": "$2$의 배수 또는 $3$의 배수에서 $6$의 배수 빼기"
+    },
+    {
+      "label": "약수의 개수와 합",
+      "math": "$(a+1)(b+1)$, $\\; (1+\\dots+p^a)(1+\\dots+q^b)$",
+      "condition": "$N = p^a q^b$ (소인수분해 완료 상태)",
+      "counterexample": "짝수 약수는 $2^0$ 제외 → $a(b+1)$"
+    },
+    {
+      "label": "순열과 계승",
+      "math": "$_n\\mathrm{P}_r = \\dfrac{n!}{(n-r)!}$ (순서 O)",
+      "condition": "$0 \\le r \\le n$, $0! = 1$",
+      "counterexample": "자연수 맨 앞자리에 $0$ 불가"
+    },
+    {
+      "label": "조합과 대칭성",
+      "math": "$_n\\mathrm{C}_r = \\dfrac{_n\\mathrm{P}_r}{r!} = {_n\\mathrm{C}_{n-r}}$ (순서 X)",
+      "condition": "$_n\\mathrm{C}_a = {_n\\mathrm{C}_b} \\iff a=b$ 또는 $a+b=n$",
+      "counterexample": "파스칼: $_n\\mathrm{C}_r = {_{n-1}\\mathrm{C}_{r-1}} + {_{n-1}\\mathrm{C}_r}$"
+    },
+    {
+      "label": "증가함수 · 분할",
+      "math": "증가함수 $_n\\mathrm{C}_r$ · 분할(동일 $k$조) $\\times \\dfrac{1}{k!}$",
+      "condition": "분배 = 분할의 수 × (조 개수)! (서로 다른 방 배정 시)",
+      "counterexample": "한 직선 위 $k$점 직선 수: $-{_k\\mathrm{C}_2} + 1$"
+    }
+  ],
+  "linked_basic_set_id": "dd2c6868-49f2-4843-941a-0274a19cadcd",
+  "linked_basic_set_title": "공통수학1 SN기초훈련 09단원 — 경우의 수 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 조합론 & 비둘기집",
+    "title": "루빅스 큐브 4,300경 가지와 ‘서울에 머리카락 수가 똑같은 두 사람’",
+    "story": "<p>손바닥만 한 $3\\times 3\\times 3$ 루빅스 큐브의 가능한 배치 수는 정확히 $43{,}252{,}003{,}274{,}489{,}856{,}000$가지, 무려 <b>약 4,325경 가지</b>입니다! 이 엄청난 숫자는 모서리 조각 $8$개의 순열($8!$), 변 조각 $12$개의 순열($12!$), 각 조각의 회전 방향($3^7 \\times 2^{11}$)을 곱의 법칙으로 엮은 뒤, 물리적으로 불가능한 홀짝 제약으로 $\\div 2$를 적용해 $8!\\cdot 12!\\cdot 3^7\\cdot 2^{11} \\div 2 = 43{,}252{,}003{,}274{,}489{,}856{,}000$을 얻은 결과죠. 그런데도 어떤 상태에서든 최대 20회 회전(‘신의 수’) 이내에 풀린다는 사실이 슈퍼컴퓨터로 증명됐습니다.</p><p>반면 아주 단순한 세기만으로 충격적인 진실을 증명하는 <b>비둘기집 원리</b>도 있습니다. 비둘기가 $n+1$마리인데 집이 $n$개뿐이면, 적어도 한 집에는 $2$마리 이상이 들어가야 하죠. 사람의 머리카락 개수는 많아야 약 $15$만 가닥($0 \\sim 150{,}000$)인데 서울 인구는 약 $940$만 명입니다. 머리카락 수라는 ‘집’보다 사람이라는 ‘비둘기’가 압도적으로 많으므로, <b>서울에는 머리카락 가닥 수가 단 한 올도 안 틀리고 똑같은 사람들이 반드시 존재</b>합니다!</p>",
+    "takeaway": "경우의 수는 단순한 ‘노가다 세기’가 아니라, 우주급 조합을 압축하고 존재를 증명하는 논리의 무기다!"
+  },
+  "math_history": {
+    "era": "고대~16세기 인도·이슬람 · 17세기 독일",
+    "mathematician": "핑갈라(Pingala) · 알칼릴(Al-Khalil) · 고트프리트 라이프니츠(Leibniz)",
+    "title": "시의 운율과 암호를 세던 기술이 ‘모든 지식을 조합하는 꿈’으로 자라나다",
+    "story": "<p>경우의 수와 순열·조합은 도박판보다 훨씬 오래전, 시인들과 언어학자들의 고민에서 싹텄다. 고대 인도의 운율학자 <strong>핑갈라</strong>는 짧은 음절과 긴 음절을 섞어 몇 가지 시의 리듬을 만들 수 있는지 세다가 이항계수 배열의 초기 형태를 탐구했고, 8세기 아랍의 언어학자 <strong>알칼릴</strong>은 자음 배열로 가능한 어근의 수를 체계적으로 세며 초기 조합적 사고를 발전시켰다. 16세기 유럽에서는 외교 암호를 해독하고 주사위 게임의 공정한 분배를 따지기 위해 경우의 수 연구가 폭발적으로 성장했다.</p><p>1666년, 불과 스무 살의 <strong>고트프리트 라이프니츠</strong>는 《조합술(Dissertatio de Arte Combinatoria)》을 발표하며 이 기술을 인류 지식 전체로 확장하려는 대담한 꿈을 품었다. 그는 세상의 모든 개념을 기본 원소로 분해해 조합하면 법률·철학·과학의 모든 진리를 계산하듯 도출할 수 있다고 믿었다. 비록 그 꿈이 그대로 실현되지는 않았지만, ‘체계적으로 빠짐없이 중복 없이 세는’ 조합론은 오늘날 컴퓨터 과학과 정보 이론의 토대가 되었다.</p>",
+    "legacy": "시의 운율과 암호 해독에서 출발한 경우의 수와 순열·조합은 현대 확률론·알고리즘 복잡도·데이터 암호화의 근간이 되었다."
+  }
+}

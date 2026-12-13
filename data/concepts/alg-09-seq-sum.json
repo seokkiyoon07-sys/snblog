@@ -1,0 +1,262 @@
+{
+  "slug": "alg-09-seq-sum",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 9,
+  "unit_name": "수열의 합",
+  "subtitle": "합의 기호 $\\Sigma$로 덧셈을 압축하고, 망원합으로 100개 항을 2개로 줄이는 기술",
+  "tagline": "시그마가 낯설면 ‘1부터 n까지 대입해서 더하라’는 반복문으로 번역하세요. 모든 소거형 합은 ‘이웃 두 항의 차’에서 시작합니다!",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3·4점 수열 합 계산",
+  "standards": ["[12대수03-04]", "[12대수03-05]"],
+  "sources": [
+    "22개정 대수 교과서 (04. 합의 기호 Σ와 여러 가지 수열의 합)",
+    "SN 실전 핵심 정리 · 3-2 수열의 합 · 거듭제곱 합 유도 · 소거형 망원합"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "분수 99개를 통분 없이 3초 만에 더하는 마법 — 시그마와 망원합!",
+    "body": "누군가 $\\dfrac{1}{1\\cdot 2} + \\dfrac{1}{2\\cdot 3} + \\dfrac{1}{3\\cdot 4} + \\dots + \\dfrac{1}{99\\cdot 100}$을 계산하라고 하면 어떨까요? 직접 통분하다간 시험 시간이 다 끝날 겁니다!<br/><br/>그런데 각 항을 $\\dfrac{1}{k(k+1)} = \\dfrac{1}{k} - \\dfrac{1}{k+1}$로 살짝 쪼개기만 하면, $\\left(1 - \\dfrac{1}{2}\\right) + \\left(\\dfrac{1}{2} - \\dfrac{1}{3}\\right) + \\dots + \\left(\\dfrac{1}{99} - \\dfrac{1}{100}\\right)$이 되어 <b>원래 $99$개의 분수를 $198$개의 항으로 쪼갠 뒤 가운데 $196$개의 항이 도미노처럼 사라지고</b> $1 - \\dfrac{1}{100} = \\dfrac{99}{100}$만 남습니다! <b>이처럼 복잡한 덧셈을 깔끔하게 표기하는 기호 $\\Sigma$와, 여러 가지 수열의 합을 한 방에 계산하는 기술을 지금부터 배워 봅시다!</b>",
+    "figure_title": "수학의 반복문 압축기 — 합의 기호 $\\Sigma$의 3요소(시작 · 끝 · 규칙) 해부도",
+    "svg": "<svg role=\"img\" aria-label=\"합의 기호 시그마는 길게 늘어선 덧셈을 시작값, 끝값, 일반항 세 요소로 압축하는 수학의 반복문 기호임을 보여 주는 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u09h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: Long messy sum -->\n  <rect x=\"14\" y=\"16\" width=\"218\" height=\"170\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"123\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">길고 불편한 덧셈 나열</text>\n  <rect x=\"30\" y=\"60\" width=\"186\" height=\"44\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#d4d4d8\"/>\n  <text x=\"123\" y=\"87\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#52525b\">1² + 2² + 3² + ⋯ + 10²</text>\n  <text x=\"123\" y=\"130\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">점 세 개(⋯)는 모호하다!</text>\n  <text x=\"123\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">어디서 시작해 어디서 끝나는지</text>\n  <text x=\"123\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">규칙이 한눈에 안 들어옴</text>\n\n  <!-- Arrow -->\n  <line x1=\"238\" y1=\"101\" x2=\"282\" y2=\"101\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u09h-arr)\"/>\n  <text x=\"260\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">압축!</text>\n\n  <!-- Right: Sigma Anatomy -->\n  <rect x=\"290\" y=\"16\" width=\"336\" height=\"170\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"458\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">시그마(Σ) 3요소 해부도</text>\n\n  <!-- Big Sigma -->\n  <rect x=\"334\" y=\"64\" width=\"66\" height=\"72\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"367\" y=\"114\" text-anchor=\"middle\" font-size=\"42\" font-weight=\"800\" fill=\"#1d4ed8\">Σ</text>\n  <text x=\"367\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">10 (끝)</text>\n  <text x=\"367\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">k = 1 (시작)</text>\n\n  <!-- General term box -->\n  <rect x=\"412\" y=\"80\" width=\"52\" height=\"42\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <text x=\"438\" y=\"107\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#b45309\">k²</text>\n\n  <!-- Callout badges on right -->\n  <rect x=\"478\" y=\"52\" width=\"134\" height=\"32\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"545\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">위: 끝 번호 (10까지)</text>\n\n  <rect x=\"478\" y=\"92\" width=\"134\" height=\"32\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"545\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">오른쪽: 더할 규칙</text>\n\n  <rect x=\"478\" y=\"132\" width=\"134\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"545\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">아래: 시작 (1부터)</text>\n</svg>",
+    "figure_caption": "$\\displaystyle\\sum_{k=1}^{10} k^2 = 1^2 + 2^2 + 3^2 + \\dots + 10^2$ : $k$에 $1$부터 $10$까지 차례로 넣어 전부 더하라!",
+    "roadmap": [
+      {
+        "step": "08. 등차·등비수열 (지난 단원)",
+        "desc": "등차합과 등비합이라는 가장 기본적인 두 합 공식을 익힘"
+      },
+      {
+        "step": "09. 수열의 합 (지금 여기)",
+        "desc": "$\\Sigma$의 성질 · 거듭제곱의 합 · $S_n$ 역추출 · 망원합 3대장"
+      },
+      {
+        "step": "10. 수학적 귀납법 (다음 단원)",
+        "desc": "점화식과 도미노 증명으로 수열 단원 대단원 완성"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "합의 기호 $\\Sigma$의 정의와 선형 성질 — 덧셈은 쪼개고, 곱셈은 절대 금지!",
+      "tldr": "$\\Sigma$는 덧셈·뺄셈·상수배에 대해서만 자유롭게 분리되며, 상수 $c$를 $n$번 더하면 $c$가 아니라 $nc$가 된다.",
+      "concept_html": "<p>합의 기호 $\\displaystyle\\sum_{k=1}^{n} a_k$를 처음 보면 기호가 무섭게 느껴지지만, 뜻은 아주 단순합니다. <b>“$k$ 자리에 $1, 2, 3, \\dots, n$을 차례로 집어넣어 다 더해라!”</b> 이때 $k$는 그냥 카운터(가짜 변수)라서 $\\sum_{i=1}^{n} a_i$나 $\\sum_{m=1}^{n} a_m$이나 전부 똑같은 합입니다.</p><div class='formula-box'><div class='cond-tag'>합의 기호 $\\Sigma$의 선형 성질 · $c, p, q$는 $k$와 무관한 상수, $n \\in \\mathbb{N}$</div>$$\\sum_{k=1}^{n}(p a_k + q b_k) = p\\sum_{k=1}^{n} a_k + q\\sum_{k=1}^{n} b_k, \\qquad \\sum_{k=1}^{n} c = nc$$</div><p><b>잠깐! 실전에서 가장 많이 당하는 함정 2가지만 미리 막아 둡시다.</b></p><ul><li><b>함정 ① 상수항 실수</b>: $\\displaystyle\\sum_{k=1}^{10} 3$은 $3$이 아니라 $3$을 $10$번 더한 <b>$30$</b>입니다!</li><li><b>함정 ② 곱셈 분배 금지</b>: 일반적으로 일반적으로 $\\sum(a_k b_k) \\neq (\\sum a_k)(\\sum b_k)$! ($n=1$일 때 등식이 성립하는 특수 사례를 제외하면 곱셈 분배 불가) ($n=1$일 때 등식이 성립하는 특수 사례를 제외하면 곱셈 분배 불가) 괄호 안에 곱셈이나 제곱이 있으면 <b>반드시 먼저 전개한 뒤</b> 덧셈으로 쪼개세요!</li></ul>",
+      "figure_title": "시그마의 교통정리 — 선형성(덧셈·뺄셈·상수배) 통과 vs 곱셈·나눗셈 분배 차단",
+      "svg": "<svg role=\"img\" aria-label=\"시그마의 성질 비교: 덧셈, 뺄셈, 상수배는 시그마 밖으로 자유롭게 분리되지만 곱셈과 나눗셈은 절대 분리할 수 없음을 경고하는 도표\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: ALLOWED (Linearity) -->\n  <rect x=\"14\" y=\"14\" width=\"300\" height=\"170\" rx=\"16\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"164\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">통과 OK! (덧셈 · 뺄셈 · 상수배)</text>\n\n  <rect x=\"30\" y=\"52\" width=\"268\" height=\"34\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"164\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">① 덧셈·뺄셈: 따로 쪼개서 더하기 OK</text>\n\n  <rect x=\"30\" y=\"94\" width=\"268\" height=\"34\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"164\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 상수배 c: 시그마 앞으로 꺼내기 OK</text>\n\n  <rect x=\"30\" y=\"136\" width=\"268\" height=\"34\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"164\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">③ 상수 c만 n번 더하면 → n × c!</text>\n\n  <!-- Right: FORBIDDEN (Mult / Div) -->\n  <rect x=\"326\" y=\"14\" width=\"300\" height=\"170\" rx=\"16\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"476\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">절대 금지! (곱셈 · 나눗셈 분배)</text>\n\n  <rect x=\"342\" y=\"54\" width=\"268\" height=\"48\" rx=\"9\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"476\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">곱셈을 두 시그마의 곱으로 쪼개기 불가!</text>\n  <text x=\"476\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">반례: (1×1 + 2×2 = 5) ≠ (1+2)(1+2) = 9</text>\n\n  <rect x=\"342\" y=\"112\" width=\"268\" height=\"56\" rx=\"9\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"476\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">나눗셈·제곱도 그대로 분배 불가!</text>\n  <text x=\"476\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">해결책: 먼저 전개한 뒤 항별로 쪼개라!</text>\n</svg>",
+      "figure_caption": "$\\sum_{k=1}^{n}(a_k + b_k) = \\sum a_k + \\sum b_k$ (OK) &nbsp;·&nbsp; $\\sum_{k=1}^{n} a_k b_k \\neq (\\sum a_k)(\\sum b_k)$ (절대 금지!)",
+      "worked_example": {
+        "title": "전개 후 시그마의 선형성 적용하기",
+        "problem": "$\\displaystyle\\sum_{k=1}^{10} a_k = 5$, $\\displaystyle\\sum_{k=1}^{10} a_k^2 = 20$일 때, $\\displaystyle\\sum_{k=1}^{10} (2a_k - 1)^2$의 값을 구하시오.",
+        "idea": "제곱을 시그마 밖으로 꺼내면 오답! 먼저 $(2a_k - 1)^2 = 4a_k^2 - 4a_k + 1$로 전개한 뒤 선형성으로 쪼개고, 마지막 상수 $1$은 $10$번 더해 $10$이 됨을 챙긴다.",
+        "steps": [
+          "식 전개: $\\displaystyle\\sum_{k=1}^{10} (4a_k^2 - 4a_k + 1)$.",
+          "선형성으로 분리: $4\\displaystyle\\sum_{k=1}^{10} a_k^2 - 4\\displaystyle\\sum_{k=1}^{10} a_k + \\displaystyle\\sum_{k=1}^{10} 1$.",
+          "주어진 값 대입: $4(20) - 4(5) + (1 \\times 10) = 80 - 20 + 10 = 70$."
+        ],
+        "why": "마지막 $+1$을 $+10$이 아니라 $+1$로 적는 실수가 정말 잦습니다. 시그마 끝 번호 $10$을 항상 상수에 곱해 주세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 시그마가 막힐 때의 만능 열쇠",
+        "title": "시그마 식이 한눈에 안 보이면 주저하지 말고 앞 3~4개 항을 직접 나열하라",
+        "body": "시그마 풀이에서 가장 중요한 기본 태도입니다! $\\displaystyle\\sum_{k=1}^{10} (a_{2k-1} + a_{2k})$처럼 낯선 꼴이 나오면, $k=1, 2, 3$을 넣어 $(a_1 + a_2) + (a_3 + a_4) + \\dots + (a_{19} + a_{20}) = \\displaystyle\\sum_{k=1}^{20} a_k$로 풀어 써 보세요. 기호에 압도되지 않고 ‘나열’로 번역하는 순간 문제가 절반은 풀립니다!"
+      },
+      "think_break": {
+        "question": "$\\displaystyle\\sum_{k=3}^{10} 2$의 값은 얼마일까요?",
+        "hint": "$k$가 $3$부터 $10$까지이면 항의 개수가 $10 - 3 = 7$개가 아니라 $(10 - 3 + 1)$개입니다!",
+        "answer": "$16$입니다!",
+        "explanation": "$k = 3, 4, 5, 6, 7, 8, 9, 10$으로 항이 총 $10 - 3 + 1 = 8$개이므로 $2 \\times 8 = 16$입니다. 시작 번호가 $1$이 아닐 때는 항의 개수를 <b>(끝 − 시작 + 1)</b>로 세세요!"
+      },
+      "linked_items": {
+        "range": "#1 ~ #40",
+        "label": "$\\sum$의 뜻 · 상수항 · 선형 성질 · 시작 인덱스 · 결합과 분리"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "자연수의 거듭제곱의 합과 등비수열의 $\\Sigma$ — 3형제 공식 완전 체화!",
+      "tldr": "다항식 $\\sum k, \\sum k^2, \\sum k^3$는 공식 3형제로, 지수 꼴 $\\sum r^k$는 등비수열의 합 공식으로 처리한다.",
+      "concept_html": "<p>$1 + 2 + \\dots + n = \\dfrac{n(n+1)}{2}$은 등차합으로 이미 알죠? 그럼 제곱의 합 $1^2 + 2^2 + \\dots + n^2$은 어떻게 구할까요? 교과서에서 증명하는 핵심 항등식 <b>$(k+1)^3 - k^3 = 3k^2 + 3k + 1$</b>에 $k = 1$부터 $n$까지 넣어 싹 더하면 좌변이 $(n+1)^3 - 1$로 망원 소거되면서 $\\sum k^2$ 공식이 짜잔 하고 튀어나옵니다!</p><div class='formula-box'><div class='cond-tag'>자연수의 거듭제곱의 합 3형제 · $n \\in \\mathbb{N}$</div>$$\\sum_{k=1}^{n} k = \\frac{n(n+1)}{2}, \\qquad \\sum_{k=1}^{n} k^2 = \\frac{n(n+1)(2n+1)}{6}, \\qquad \\sum_{k=1}^{n} k^3 = \\left\\{\\frac{n(n+1)}{2}\\right\\}^2$$</div><p><b>주의! 시그마 안에 $2^k$나 $3^{k-1}$처럼 지수에 $k$가 올라가 있으면?</b> 거듭제곱 합 공식이 아니라 <b>등비수열의 합 공식</b>을 써야 합니다! $k = 1$을 넣어 첫째항을 확인하고, 공비 $r$과 항의 개수 $n$을 챙겨 $\\dfrac{a(r^n - 1)}{r - 1}$에 넣으세요.</p>",
+      "figure_title": "자연수 거듭제곱 합 3형제 — 1차 삼각수 · 2차 피라미드 · 3차는 1차의 제곱!",
+      "svg": "<svg role=\"img\" aria-label=\"자연수의 거듭제곱 합 3형제 비교: 1제곱 합은 삼각수, 2제곱 합은 사각 피라미드, 3제곱 합은 정확히 1제곱 합의 제곱과 같음\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Card 1: Sum of k -->\n  <rect x=\"12\" y=\"12\" width=\"196\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"1.4\"/>\n  <text x=\"110\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 1제곱의 합 (삼각수)</text>\n  <!-- Triangle dots 1+2+3+4 -->\n  <circle cx=\"110\" cy=\"58\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"98\" cy=\"76\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"122\" cy=\"76\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"86\" cy=\"94\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"110\" cy=\"94\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"134\" cy=\"94\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"74\" cy=\"112\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"98\" cy=\"112\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"122\" cy=\"112\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"146\" cy=\"112\" r=\"5\" fill=\"#2563eb\"/>\n  <rect x=\"26\" y=\"132\" width=\"168\" height=\"42\" rx=\"9\" fill=\"#eff4ff\"/>\n  <text x=\"110\" y=\"150\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1 + 2 + 3 + 4 = 10</text>\n  <text x=\"110\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">분모 2 · 가우스 합 그대로!</text>\n\n  <!-- Card 2: Sum of k^2 -->\n  <rect x=\"222\" y=\"12\" width=\"196\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"1.4\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 2제곱의 합 (피라미드)</text>\n  <!-- Stacked layers 1, 4, 9, 16 -->\n  <rect x=\"306\" y=\"52\" width=\"28\" height=\"14\" rx=\"3\" fill=\"#16a34a\"/>\n  <rect x=\"292\" y=\"70\" width=\"56\" height=\"14\" rx=\"3\" fill=\"#22c55e\"/>\n  <rect x=\"278\" y=\"88\" width=\"84\" height=\"14\" rx=\"3\" fill=\"#4ade80\"/>\n  <rect x=\"264\" y=\"106\" width=\"112\" height=\"14\" rx=\"3\" fill=\"#86efac\"/>\n  <rect x=\"236\" y=\"132\" width=\"168\" height=\"42\" rx=\"9\" fill=\"#f0fdf4\"/>\n  <text x=\"320\" y=\"150\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">1 + 4 + 9 + 16 = 30</text>\n  <text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">분모 6 · (2n+1)이 핵심!</text>\n\n  <!-- Card 3: Sum of k^3 -->\n  <rect x=\"432\" y=\"12\" width=\"196\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fcd34d\" stroke-width=\"1.5\"/>\n  <text x=\"530\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">③ 3제곱의 합 (정사각형!)</text>\n  <!-- Nested L-shapes forming 10x10 square -->\n  <rect x=\"492\" y=\"50\" width=\"76\" height=\"72\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <rect x=\"492\" y=\"50\" width=\"46\" height=\"44\" rx=\"2\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <rect x=\"492\" y=\"50\" width=\"24\" height=\"22\" rx=\"2\" fill=\"#fcd34d\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <rect x=\"492\" y=\"50\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#d97706\"/>\n  <rect x=\"446\" y=\"132\" width=\"168\" height=\"42\" rx=\"9\" fill=\"#fef3c7\"/>\n  <text x=\"530\" y=\"150\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">1 + 8 + 27 + 64 = 100</text>\n  <text x=\"530\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">딱 1제곱 합(10)의 제곱!</text>\n</svg>",
+      "figure_caption": "$\\sum_{k=1}^{4} k = 10$, $\\sum_{k=1}^{4} k^2 = 30$, $\\sum_{k=1}^{4} k^3 = 100 = 10^2$ (신기하게도 세제곱의 합은 늘 일차 합의 제곱!)",
+      "worked_example": {
+        "title": "다항식 시그마와 지수(등비) 시그마 혼합 계산",
+        "problem": "$\\displaystyle\\sum_{k=1}^{5} (k^2 + 2^k)$의 값을 구하시오.",
+        "idea": "덧셈이므로 $\\sum k^2$ (2제곱 합 공식)과 $\\sum 2^k$ (첫째항 $2$, 공비 $2$, 항 $5$개인 등비수열의 합)로 쪼개어 따로 계산한다!",
+        "steps": [
+          "$\\displaystyle\\sum_{k=1}^{5} k^2 = \\dfrac{5 \\cdot 6 \\cdot 11}{6} = 55$.",
+          "$\\displaystyle\\sum_{k=1}^{5} 2^k = 2 + 2^2 + 2^3 + 2^4 + 2^5 = \\dfrac{2(2^5 - 1)}{2 - 1} = 2 \\times 31 = 62$.",
+          "두 값을 더하면 $55 + 62 = 117$."
+        ],
+        "why": "$\\sum_{k=1}^{5} 2^k$의 첫째항을 습관적으로 $1$로 넣는 실수가 많습니다. 반드시 $k=1$을 직접 대입해 첫째항이 $2^1 = 2$임을 확인하세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 자주 나오는 시그마 준공식",
+        "title": "$\\displaystyle\\sum_{k=1}^{n} k(k+1) = \\dfrac{n(n+1)(n+2)}{3}$을 알아 두면 계산이 쾌적해진다",
+        "body": "$\\sum k^2 + \\sum k$를 통분해 정리하면 $\\dfrac{n(n+1)(2n+1)}{6} + \\dfrac{3n(n+1)}{6} = \\dfrac{n(n+1)(n+2)}{3}$이 됩니다. 또한 $\\sum_{k=1}^{n} (2k - 1) = n^2$ (홀수를 $1$부터 $n$개 더하면 $n^2$!)도 수능에서 암산 도구로 엄청나게 자주 등장합니다."
+      },
+      "think_break": {
+        "question": "$1 + 3 + 5 + \\dots + 19$ (처음 $10$개의 홀수의 합)은 얼마일까요?",
+        "hint": "일반항은 $2k - 1$이고 항이 $10$개입니다! $\\sum_{k=1}^{10}(2k-1) = 10^2$을 확인해 보세요.",
+        "answer": "$100$입니다!",
+        "explanation": "$\\displaystyle\\sum_{k=1}^{10}(2k - 1) = 2\\cdot\\dfrac{10\\cdot 11}{2} - 10 = 110 - 10 = 100 = 10^2$. 홀수를 $1$부터 차례로 $n$개 더하면 언제나 $n^2$이 됩니다!"
+      },
+      "linked_items": {
+        "range": "#41 ~ #80",
+        "label": "자연수 거듭제곱의 합 $\\sum k, \\sum k^2, \\sum k^3$ · 등비수열의 $\\sum$"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "합 $S_n$에서 일반항 $a_n$ 역추출 & 이중 시그마 — 안쪽부터 차근차근!",
+      "tldr": "$\\sum_{k=1}^{n} a_k = f(n)$이 주어지면 $a_n = f(n) - f(n-1)\\;(n \\ge 2)$와 $a_1 = f(1)$로 역추출하고, 이중 시그마는 안쪽 변수만 움직인다.",
+      "concept_html": "<p>문제에서 일반항 $a_n$은 안 주고, 대신 <b>$\\displaystyle\\sum_{k=1}^{n} a_k = n^2 + 2n$</b>처럼 ‘$n$항까지의 합 $S_n$’만 툭 던져 줄 때가 많습니다. 어떻게 $a_n$을 꺼낼까요? 08단원에서 배운 블록 잘라내기 <b>$a_n = S_n - S_{n-1}\\;(n \\ge 2)$</b>가 모든 수열에서 똑같이 통합니다! 특히 $\\displaystyle\\sum_{k=1}^{n} k a_k = f(n)$처럼 시그마 안쪽이 통째로 $k a_k$라면, $S_n - S_{n-1}$로 튀어나오는 것도 $a_n$이 아니라 <b>통째로 $n a_n$</b>이라는 점만 조심하세요!</p><div class='formula-box'><div class='cond-tag'>합에서 일반항 역추출 & 이중 시그마 · $n \\ge 2$와 $n = 1$ 분리 필수!</div>$$\\sum_{k=1}^{n} b_k = S_n \\implies b_1 = S_1,\\;\\; b_n = S_n - S_{n-1}\\;(n \\ge 2), \\qquad \\sum_{m=1}^{n}\\left(\\sum_{k=1}^{m} a_k\\right)$$</div><p><b>이중 시그마 $\\displaystyle\\sum_{m=1}^{n}\\left(\\sum_{k=1}^{m} (m + k)\\right)$가 나오면 겁먹지 마세요!</b> 안쪽 시그마 $\\sum_{k=1}^{m}$를 계산할 때는 <b>$k$만 변수이고 $m$은 그냥 숫자(상수) 취급</b>하면 됩니다. 안쪽을 $m$에 대한 식으로 깔끔하게 정리한 뒤, 바깥쪽 $\\sum_{m=1}^{n}$을 한 번 더 계산하면 끝!</p>",
+      "figure_title": "블록 잘라내기 원리 — $S_n$에서 $S_{n-1}$을 빼면 마지막 항 $a_n$만 남고, $n=1$은 따로 챙긴다",
+      "svg": "<svg role=\"img\" aria-label=\"합 Sn에서 일반항 an을 추출하는 원리: 1번부터 n번까지 블록에서 1번부터 n-1번까지 블록을 빼면 마지막 블록 an만 남으며, 1번 항은 반드시 S1로 따로 확인해야 함\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"174\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">블록 잘라내기 — 전체 합에서 앞부분을 덜어내면 마지막 항만 남는다!</text>\n\n  <!-- Row 1: S_n bar -->\n  <text x=\"58\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">n항까지 합</text>\n  <rect x=\"108\" y=\"50\" width=\"84\" height=\"36\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"150\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">1번째</text>\n  <rect x=\"198\" y=\"50\" width=\"84\" height=\"36\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"240\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">2번째</text>\n  <text x=\"304\" y=\"73\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n  <rect x=\"326\" y=\"50\" width=\"110\" height=\"36\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"381\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">(n−1)번째</text>\n  <rect x=\"444\" y=\"50\" width=\"152\" height=\"36\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"520\" y=\"73\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">n번째 항 (생존!)</text>\n\n  <!-- Row 2: S_{n-1} bar -->\n  <text x=\"58\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">앞부분 빼기</text>\n  <rect x=\"108\" y=\"96\" width=\"84\" height=\"36\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"150\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">1번째</text>\n  <rect x=\"198\" y=\"96\" width=\"84\" height=\"36\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"240\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">2번째</text>\n  <text x=\"304\" y=\"119\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n  <rect x=\"326\" y=\"96\" width=\"110\" height=\"36\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"381\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">(n−1)번째</text>\n\n  <!-- Warning badge on bottom right -->\n  <rect x=\"444\" y=\"96\" width=\"152\" height=\"36\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"520\" y=\"119\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">n이 2 이상일 때만!</text>\n\n  <!-- Bottom rule -->\n  <rect x=\"36\" y=\"144\" width=\"568\" height=\"32\" rx=\"9\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"165\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">0번째 합은 없으므로 첫째항은 반드시 S₁에서 따로 구해 일치하는지 검산한다!</text>\n</svg>",
+      "figure_caption": "$\\sum_{k=1}^{n} b_k = S_n$에서 $b_n = S_n - S_{n-1}$ ($n \\ge 2$), 그리고 첫째항은 반드시 $b_1 = S_1$로 확인!",
+      "worked_example": {
+        "title": "통째로 $k a_k$의 합이 주어졌을 때 $a_n$ 구하기",
+        "problem": "수열 $\\{a_n\\}$이 모든 자연수 $n$에 대하여 $\\displaystyle\\sum_{k=1}^{n} k a_k = n^2 + n$을 만족시킬 때, $a_5$의 값을 구하시오.",
+        "idea": "시그마 안쪽 덩어리 전체를 $b_k = k a_k$라고 보자! 그러면 $b_n = S_n - S_{n-1}$로 $n a_n$이 바로 나오고, $n$으로 나누면 $a_n$ 완성!",
+        "steps": [
+          "$S_n = n^2 + n$이라 두면 $n \\ge 2$일 때 $n a_n = S_n - S_{n-1} = (n^2 + n) - \\{(n-1)^2 + (n-1)\\}$.",
+          "우변을 정리하면 $(n^2 + n) - (n^2 - n) = 2n$.",
+          "따라서 $n a_n = 2n \\implies a_n = 2\\;(n \\ge 2)$. ($n=1$일 때도 $1\\cdot a_1 = S_1 = 2 \\implies a_1 = 2$로 일치!)",
+          "그러므로 $a_5 = 2$."
+        ],
+        "why": "‘$\\sum_{k=1}^{n} (\\text{알맹이}) = S_n$’에서 $S_n - S_{n-1}$은 언제나 <b>$k$ 자리에 $n$을 넣은 알맹이 전체</b>입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 이중 시그마의 변수 감각",
+        "title": "안쪽 시그마 $\\sum_{k=1}^{m} m$은 $\\dfrac{m(m+1)}{2}$이 아니라 $m^2$이다!",
+        "body": "이중 시그마에서 가장 흔한 실수입니다! $\\displaystyle\\sum_{k=1}^{m} m$에서 움직이는 변수는 $k$이지 $m$이 아닙니다. $m$은 $k$ 입장에서 완벽한 상수이므로 $m$을 $m$번 더해 <b>$m \\times m = m^2$</b>이 됩니다. 항상 시그마 아래 적힌 문자($k=$인지 $m=$인지)에 형광펜으로 동그라미를 치세요!"
+      },
+      "think_break": {
+        "question": "$\\displaystyle\\sum_{m=1}^{3}\\left(\\sum_{k=1}^{m} 2k\\right)$의 값은 얼마일까요?",
+        "hint": "안쪽 시그마 $\\sum_{k=1}^{m} 2k = 2\\cdot\\dfrac{m(m+1)}{2} = m^2 + m$부터 구한 뒤 $m=1, 2, 3$을 넣어 더해 보세요!",
+        "answer": "$20$입니다!",
+        "explanation": "안쪽: $\\sum_{k=1}^{m} 2k = m(m+1) = m^2 + m$. 바깥쪽: $\\sum_{m=1}^{3} (m^2 + m) = (1+1) + (4+2) + (9+3) = 2 + 6 + 12 = 20$입니다."
+      },
+      "linked_items": {
+        "range": "#81 ~ #105",
+        "label": "합 $S_n$에서 일반항 $a_n$ 구하기 · 이중 시그마"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "망원합(소거형 수열의 합) 3대장 — 이웃끼리 지워지고 앞·뒤 대칭 생존!",
+      "tldr": "부분분수 · 무리식 유리화 · 로그는 모두 ‘두 항의 차 $f(k) - f(k+d)$’로 변형해 중간 항을 도미노처럼 소거한다.",
+      "concept_html": "<p>거듭제곱 공식도 안 통하고 등비수열도 아닌데 항이 $100$개나 되는 합이 나오면? <b>십중팔구 ‘망원합(소거형)’입니다!</b> 망원경을 쭉 접으면 길이가 확 줄어들듯, 각 항을 <b>‘앞 항 − 뒤 항’</b> 꼴로 쪼개면 중간 항들이 연쇄적으로 사라집니다.</p><div class='formula-box'><div class='cond-tag'>수능·내신 망원합 3대장 · 소거 핵심은 $A - B$ 꼴 만들기!</div>$$\\begin{aligned}\\text{① 부분분수: } &\\frac{1}{AB} = \\frac{1}{B-A}\\left(\\frac{1}{A} - \\frac{1}{B}\\right) \\quad (A \\neq B) \\\\\\text{② 무리식 유리화: } &\\frac{1}{\\sqrt{k+1} + \\sqrt{k}} = \\sqrt{k+1} - \\sqrt{k} \\\\\\text{③ 로그의 합: } &\\sum_{k=1}^{n} \\log\\frac{k+1}{k} = \\sum_{k=1}^{n}\\{\\log(k+1) - \\log k\\} = \\log(n+1)\\end{aligned}$$</div><p><b>망원합 계산의 황금 법칙 (대칭 생존)!</b> 항을 나열해서 소거할 때, <b>앞쪽에서 작은 번호가 $1$개 남으면 뒤쪽에서도 큰 번호가 정확히 $1$개 남고</b>, 두 칸 차이($\\frac{1}{k} - \\frac{1}{k+2}$)라서 <b>앞쪽에서 $2$개 남으면 뒤쪽에서도 정확히 $2$개가 남습니다!</b> 반드시 $k=1, 2, 3$과 $k=n-1, n$을 나란히 적어 눈으로 확인하세요.</p>",
+      "figure_title": "망원합(도미노 소거) — 이웃한 $-, +$가 연쇄 소거되고 맨 앞과 맨 뒤만 대칭 생존!",
+      "svg": "<svg role=\"img\" aria-label=\"망원합의 도미노 연쇄 소거 그림: 각 항을 두 항의 차로 쪼개어 나열하면 이웃한 마이너스와 플러스가 연쇄적으로 지워지고 맨 앞 항과 맨 뒤 항이 대칭으로 살아남음\" viewBox=\"0 0 640 212\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"188\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">망원합(도미노 소거) — 이웃끼리 짝지어 사라지고 맨 앞과 맨 뒤만 대칭 생존!</text>\n\n  <!-- Term 1: (1 - 1/2) -->\n  <rect x=\"26\" y=\"54\" width=\"128\" height=\"44\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <rect x=\"32\" y=\"60\" width=\"48\" height=\"32\" rx=\"7\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <text x=\"56\" y=\"81\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">+1</text>\n  <rect x=\"86\" y=\"60\" width=\"62\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"117\" y=\"81\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">−반쪽</text>\n\n  <!-- Term 2: (1/2 - 1/3) -->\n  <rect x=\"170\" y=\"54\" width=\"136\" height=\"44\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <rect x=\"176\" y=\"60\" width=\"58\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"205\" y=\"81\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">+반쪽</text>\n  <rect x=\"240\" y=\"60\" width=\"60\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"270\" y=\"81\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">−삼분의1</text>\n\n  <!-- Term 3: (1/3 - 1/4) -->\n  <rect x=\"322\" y=\"54\" width=\"136\" height=\"44\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <rect x=\"328\" y=\"60\" width=\"60\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"358\" y=\"81\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">+삼분의1</text>\n  <rect x=\"394\" y=\"60\" width=\"58\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"423\" y=\"81\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">−사분의1</text>\n\n  <text x=\"474\" y=\"82\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <!-- Term n: (1/n - 1/(n+1)) -->\n  <rect x=\"490\" y=\"54\" width=\"124\" height=\"44\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <rect x=\"496\" y=\"60\" width=\"48\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"520\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">+앞</text>\n  <rect x=\"550\" y=\"60\" width=\"58\" height=\"32\" rx=\"7\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"579\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">−끝</text>\n\n  <!-- Cancellation arcs underneath -->\n  <path d=\"M 117 98 Q 161 128 205 98\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/>\n  <text x=\"161\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">소거 0!</text>\n\n  <path d=\"M 270 98 Q 314 128 358 98\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/>\n  <text x=\"314\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">소거 0!</text>\n\n  <path d=\"M 423 98 Q 471 128 520 98\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/>\n  <text x=\"471\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">연쇄 소거!</text>\n\n  <!-- Survival highlight bar -->\n  <rect x=\"46\" y=\"150\" width=\"548\" height=\"36\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"320\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">대칭 생존 법칙: 앞에서 1개 남으면 뒤에서도 1개, 앞에서 2개 남으면 뒤에서도 2개!</text>\n</svg>",
+      "figure_caption": "$\\displaystyle\\sum_{k=1}^{n}\\left(\\frac{1}{k} - \\frac{1}{k+1}\\right) = 1 - \\frac{1}{n+1} = \\frac{n}{n+1}$ (앞 $1$개 + 뒤 $1$개 대칭 생존!)",
+      "worked_example": {
+        "title": "무리식 유리화로 망원합 계산하기",
+        "problem": "$\\displaystyle\\sum_{k=1}^{15} \\frac{1}{\\sqrt{k+1} + \\sqrt{k}}$의 값을 구하시오.",
+        "idea": "분모에 루트 덧셈이 보인다! 유리화하면 $\\sqrt{k+1} - \\sqrt{k}$ (두 항의 차)로 바뀌어 연쇄 소거된다.",
+        "steps": [
+          "분모 유리화: $\\dfrac{1}{\\sqrt{k+1} + \\sqrt{k}} = \\dfrac{\\sqrt{k+1} - \\sqrt{k}}{(k+1) - k} = \\sqrt{k+1} - \\sqrt{k}$.",
+          "$k = 1, 2, \\dots, 15$를 차례로 대입해 나열: $(\\sqrt{2} - \\sqrt{1}) + (\\sqrt{3} - \\sqrt{2}) + \\dots + (\\sqrt{16} - \\sqrt{15})$.",
+          "$+\\sqrt{2}$와 $-\\sqrt{2}$, $+\\sqrt{3}$과 $-\\sqrt{3}$, …, $+\\sqrt{15}$와 $-\\sqrt{15}$가 모두 소거!",
+          "남는 항은 $-\\sqrt{1} + \\sqrt{16} = -1 + 4 = 3$."
+        ],
+        "why": "작은 쪽을 뒤에 두고 $(\\sqrt{k+1} - \\sqrt{k})$로 쓰면 앞 항의 $+\\sqrt{2}$와 뒤 항의 $-\\sqrt{2}$가 지워져, 맨 앞의 $-\\sqrt{1}$과 맨 뒤의 $+\\sqrt{16}$이 대칭으로 남습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 소거형 판독과 $B-A$ 계수 챙기기",
+        "title": "부분분수에서 앞의 계수 $\\dfrac{1}{B-A}$를 빠뜨리지 말고 시그마 밖으로 먼저 빼라",
+        "body": "예를 들어 $\\dfrac{1}{k(k+2)}$는 $B - A = 2$이므로 반드시 <b>$\\dfrac{1}{2}$</b>을 시그마 앞으로 먼저 꺼낸 뒤 $\\left(\\dfrac{1}{k} - \\dfrac{1}{k+2}\\right)$를 나열하세요! 그리고 두 칸 차이이므로 앞에서는 $\\dfrac{1}{1} + \\dfrac{1}{2}$ (2개), 뒤에서는 $-\\dfrac{1}{n+1} - \\dfrac{1}{n+2}$ (2개)가 대칭으로 남는다는 것을 검산 도구로 쓰세요."
+      },
+      "think_break": {
+        "question": "$\\displaystyle\\sum_{k=1}^{9} \\log_{10}\\frac{k+1}{k}$의 값은 얼마일까요?",
+        "hint": "로그의 덧셈은 진수의 곱셈! $\\log_{10}\\left(\\dfrac{2}{1}\\cdot\\dfrac{3}{2}\\cdot\\dfrac{4}{3}\\cdots\\dfrac{10}{9}\\right)$로 약분해 보세요!",
+        "answer": "$1$입니다!",
+        "explanation": "진수끼리 대각선으로 싹 약분되어 $\\log_{10}\\dfrac{10}{1} = \\log_{10} 10 = 1$이 됩니다. 로그 망원합은 차로 쪼개어 빼도 되고, 진수의 곱으로 합쳐 약분해도 똑같이 풀립니다!"
+      },
+      "linked_items": {
+        "range": "#106 ~ #150",
+        "label": "부분분수 · 무리식 · 로그 망원합 · 교대합 · 군수열 · 실생활"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "상수항 $\\sum_{k=1}^{n} c$를 $c$로 그대로 적기",
+      "wrong": "$\\displaystyle\\sum_{k=1}^{10} (2k + 3) = 2\\cdot\\dfrac{10\\cdot 11}{2} + 3 = 113$",
+      "missing_condition": "상수 $3$도 $k=1$부터 $10$까지 $10$번 더해지므로 $3 \\times 10 = 30$!",
+      "right": "$\\displaystyle\\sum_{k=1}^{10} (2k + 3) = 110 + 30 = 140$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "시그마 안의 곱셈을 각 시그마의 곱으로 쪼개기",
+      "wrong": "$\\displaystyle\\sum_{k=1}^{n} k(k+1) = \\left(\\sum_{k=1}^{n} k\\right)\\left(\\sum_{k=1}^{n} (k+1)\\right)$",
+      "missing_condition": "시그마는 덧셈·뺄셈·상수배(선형성)만 분리 가능, 곱셈 분배 불가!",
+      "right": "$k(k+1) = k^2 + k$로 먼저 전개한 뒤 $\\sum k^2 + \\sum k = \\dfrac{n(n+1)(n+2)}{3}$으로 계산한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "부분분수에서 $\\dfrac{1}{B-A}$ 계수 누락 & 대칭 개수 착각",
+      "wrong": "$\\dfrac{1}{k(k+2)} = \\dfrac{1}{k} - \\dfrac{1}{k+2}$이고, 소거 후 맨 앞 $1$개와 맨 뒤 $1$개만 남는다.",
+      "missing_condition": "$B - A = 2$이므로 앞에 $\\dfrac{1}{2}$ 필수, $2$칸 차이이므로 앞 $2$개 · 뒤 $2$개 생존!",
+      "right": "$\\dfrac{1}{k(k+2)} = \\dfrac{1}{2}\\left(\\dfrac{1}{k} - \\dfrac{1}{k+2}\\right)$이고, 소거 후 $\\dfrac{1}{2}\\left(1 + \\dfrac{1}{2} - \\dfrac{1}{n+1} - \\dfrac{1}{n+2}\\right)$가 남는다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "시그마 선형성 & 상수항",
+      "math": "$\\sum(pa_k + qb_k) = p\\sum a_k + q\\sum b_k$, $\\; \\sum_{k=1}^{n} c = nc$",
+      "condition": "$p, q, c$는 $k$와 무관한 상수",
+      "counterexample": "$\\sum a_k b_k \\neq (\\sum a_k)(\\sum b_k)$ (곱셈 분배 금지)"
+    },
+    {
+      "label": "거듭제곱의 합 3형제",
+      "math": "$\\sum k = \\dfrac{n(n+1)}{2}$, $\\; \\sum k^2 = \\dfrac{n(n+1)(2n+1)}{6}$, $\\; \\sum k^3 = \\left\\{\\dfrac{n(n+1)}{2}\\right\\}^2$",
+      "condition": "$k = 1$부터 $n$까지 ($k=0$이나 $k=2$ 시작 주의)",
+      "counterexample": "지수 꼴 $\\sum r^k$는 이 공식이 아니라 등비수열 합!"
+    },
+    {
+      "label": "합에서 일반항 역추출",
+      "math": "$\\sum_{k=1}^{n} b_k = S_n \\implies b_1 = S_1,\\; b_n = S_n - S_{n-1}\\;(n \\ge 2)$",
+      "condition": "모든 수열에 공통 성립 ($n = 1$ 별도 확인)",
+      "counterexample": "$\\sum k a_k = S_n$이면 $S_n - S_{n-1} = n a_n$ (알맹이 전체!)"
+    },
+    {
+      "label": "부분분수 망원합",
+      "math": "$\\dfrac{1}{AB} = \\dfrac{1}{B-A}\\left(\\dfrac{1}{A} - \\dfrac{1}{B}\\right)$",
+      "condition": "$A \\neq B$, 앞·뒤 남는 항의 개수는 대칭!",
+      "counterexample": "$\\dfrac{1}{k(k+2)}$에서 $\\dfrac{1}{2}$ 누락 주의"
+    },
+    {
+      "label": "무리식·로그 망원합",
+      "math": "$\\dfrac{1}{\\sqrt{k+1}+\\sqrt{k}} = \\sqrt{k+1}-\\sqrt{k}$, $\\; \\log\\dfrac{k+1}{k} = \\log(k+1)-\\log k$",
+      "condition": "유리화·로그 성질로 두 항의 차 꼴로 변환",
+      "counterexample": "유리화 시 분모 차 $(k+d)-k = d$를 분모에 남기기"
+    },
+    {
+      "label": "시작 인덱스 항 개수",
+      "math": "$\\displaystyle\\sum_{k=m}^{n} c = (n - m + 1)c$",
+      "condition": "$m \\le n$인 정수",
+      "counterexample": "$k=3$부터 $10$까지는 $7$개가 아니라 $8$개!"
+    }
+  ],
+  "linked_basic_set_id": "f3420705-f2cc-49d3-a091-0b360790f7f8",
+  "linked_basic_set_title": "대수 SN기초훈련 09단원 — 수열의 합 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 물리 역설",
+    "title": "책상 밖으로 무한히 삐져나오게 쌓는 탑: 조화급수와 ‘리라의 탑’",
+    "story": "<p>길이가 $1$인 똑같은 도미노 블록 여러 개를 책상 끝에 겹쳐 쌓아 보자. 블록이 떨어지지 않으려면 위에 쌓인 블록들의 전체 무게중심이 아래 블록 위에 걸쳐 있으면 된다. 맨 위 블록은 $\\frac{1}{2}$만큼, 그 아래는 $\\frac{1}{4}$만큼, 다음은 $\\frac{1}{6}$만큼씩 살짝 엇갈려 쌓아 올리면 놀랍게도 탑이 무너지지 않고 아슬아슬하게 균형을 잡는다.</p><p>그렇다면 블록 $n$개를 쌓았을 때 맨 위 블록이 책상 끝에서 바깥으로 삐져나온 총길이는 얼마일까? 바로 $\\sum_{k=1}^{n} \\frac{1}{2k} = \\frac{1}{2}\\left(1 + \\frac{1}{2} + \\frac{1}{3} + \\dots + \\frac{1}{n}\\right)$이다. 더하는 항 $\\frac{1}{n}$은 점점 $0$에 가까워지니 어느 한계에서 멈출 것 같지만, 수학자들은 이 <b>조화급수</b>가 항을 계속 더하면 <b>끝없이 커진다(발산한다)</b>는 사실을 증명했다. 이론상 블록만 충분하면 책상 바깥 허공으로 $10\\,\\text{m}$든 $100\\,\\text{m}$든 원하는 만큼 삐져나온 공중 다리를 쌓을 수 있다는 뜻이다!</p>",
+    "takeaway": "더하는 수가 $0$에 가까워져도 합이 무한히 커질 수 있다 — 시그마($\\sum$)는 직관이 놓치는 무한의 역설을 정확히 계산해 낸다."
+  },
+  "math_history": {
+    "era": "1755년 독일 · 스위스",
+    "mathematician": "레온하르트 오일러",
+    "title": "길고 지저분한 덧셈을 그리스 대문자 $\\Sigma$ 하나로 압축한 오일러의 결단",
+    "story": "<p>18세기 중반까지 수학자들이 수열의 합을 적는 방식은 지금 눈으로 보면 꽤나 답답했다. ‘$a_1 + a_2 + a_3 + \\dots + a_n$’처럼 점 세 개($\\dots$)에 기대어 길게 늘어놓아야 했는데, 항의 규칙이 복잡하거나 합 안에 또 다른 합이 들어가는 이중 덧셈이 나오면 어디서 시작해 어디서 끝나는지 눈으로 파악하기조차 어려웠다. 게다가 학자마다 자기만의 약어를 제각각 써서 논문을 읽을 때마다 기호를 다시 해독해야 하는 불편이 컸다.</p><p>이 혼란을 단칼에 정리한 인물이 바로 ‘기호의 마법사’ <b>레온하르트 오일러(Leonhard Euler)</b>였다. 오일러는 1755년 출간한 《미분학 원리(Institutiones calculi differentialis)》에서 ‘합’을 뜻하는 라틴어 <b>숨마(Summa)</b>의 첫 글자 S에 해당하는 그리스 대문자 <b>$\\Sigma$(시그마)</b>를 수열의 합 기호로 공식 도입했다. 이후 푸리에가 위아래에 시작과 끝 번호를 적는 $\\sum_{k=1}^{n} a_k$ 형식을 다듬어 완성하면서, 수백 개의 항이 줄 선 긴 식도 단 한 덩어리의 깔끔한 대수 대상으로 다룰 수 있게 되었다.</p>",
+    "legacy": "긴 덧셈을 $\\sum_{k=1}^{n} a_k$로 압축한 기호 통일 덕분에, 수열의 합과 급수는 물론 현대 통계학과 인공지능 행렬 연산까지 간결하게 표현할 수 있게 되었다."
+  }
+}

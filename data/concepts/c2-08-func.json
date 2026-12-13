@@ -1,0 +1,255 @@
+{
+  "slug": "c2-08-func",
+  "subject": "수학",
+  "series": "공통수학2",
+  "unit_no": 8,
+  "unit_name": "함수",
+  "subtitle": "입력 하나에 출력 딱 하나 — 합성(이어 붙이기)과 역함수(되돌리기)의 모든 것",
+  "tagline": "함수는 식이 아니라 ‘화살표 대응 규칙’입니다. 일대일대응, 합성 순서, $y=x$ 대칭 세 가지만 잡으면 고교 함수 전체의 뼈대가 섭니다.",
+  "reading_minutes": 16,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·4점 함수 해석",
+  "standards": ["[10공수2-03-01]", "[10공수2-03-02]", "[10공수2-03-03]"],
+  "sources": [
+    "22개정 공통수학2 교과서 (01. 함수의 뜻과 그래프 · 02. 합성함수 · 03. 역함수)",
+    "SN 실전 핵심·SN 실전 함수 해석 관점 반영"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "자판기 버튼을 눌렀는데 음료가 2개 나오거나 안 나오면 고장이다 — 그게 바로 함수의 규칙!",
+    "body": "음료수 자판기에서 ‘사이다’ 버튼을 누르면 사이다가 <b>딱 하나</b> 나와야 정상이죠. 버튼 하나를 눌렀는데 콜라와 사이다가 동시에 튀어나오거나(양다리), 아예 아무것도 안 나오면(누락) 그 자판기는 고장 난 겁니다.<br/><br/>수학의 <b>함수($f: X \\to Y$)</b>도 정확히 똑같습니다! 정의역 $X$의 모든 원소가 공역 $Y$의 원소로 <b>빠짐없이, 그리고 오직 하나씩만</b> 화살표를 쏘면 함수가 됩니다. 나아가 이 단원에서는 두 기계를 이어 붙이는 <b>합성함수</b>와, 출력을 입력으로 거꾸로 되돌리는 <b>역함수</b>를 배워 앞으로 나올 유리·무리·지수·로그·삼각함수의 공통 언어를 완성합니다.",
+    "figure_title": "함수의 3대 핵심 직관: 함수 OK · 함수 NO(양다리·누락) · 역함수 되돌리기(일대일대응)",
+    "svg": "<svg role=\"img\" aria-label=\"입력 집합 X에서 출력 집합 Y로의 함수 가능 대응, 함수 불가 대응, 역함수 되돌리기 3패널 비교 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08h-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u08h-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"u08h-k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#111318\"/>\n    </marker>\n  </defs>\n\n  <!-- Panel 1: Function OK -->\n  <rect x=\"10\" y=\"12\" width=\"198\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <rect x=\"64\" y=\"22\" width=\"90\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"109\" y=\"37\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">함수 OK</text>\n  <ellipse cx=\"56\" cy=\"112\" rx=\"25\" ry=\"48\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <ellipse cx=\"162\" cy=\"112\" rx=\"25\" ry=\"48\" fill=\"#fafafa\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"56\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">X</text>\n  <text x=\"162\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">Y</text>\n  <text x=\"56\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <text x=\"56\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"56\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">3</text>\n  <text x=\"162\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">a</text>\n  <text x=\"162\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">b</text>\n  <text x=\"162\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">c</text>\n  <line x1=\"68\" y1=\"84\" x2=\"146\" y2=\"84\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u08h-b)\"/>\n  <line x1=\"68\" y1=\"112\" x2=\"146\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u08h-b)\"/>\n  <line x1=\"68\" y1=\"140\" x2=\"146\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u08h-b)\"/>\n  <text x=\"109\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">모든 입력에 출력 딱 1개</text>\n\n  <!-- Panel 2: Function NO -->\n  <rect x=\"221\" y=\"12\" width=\"198\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.3\"/>\n  <rect x=\"275\" y=\"22\" width=\"90\" height=\"22\" rx=\"11\" fill=\"#fef2f2\"/>\n  <text x=\"320\" y=\"37\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">함수 NO</text>\n  <ellipse cx=\"267\" cy=\"112\" rx=\"25\" ry=\"48\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <ellipse cx=\"373\" cy=\"112\" rx=\"25\" ry=\"48\" fill=\"#fafafa\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n  <text x=\"267\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">X</text>\n  <text x=\"373\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#71717a\">Y</text>\n  <text x=\"267\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">1</text>\n  <text x=\"267\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"267\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">3</text>\n  <text x=\"373\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">a</text>\n  <text x=\"373\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">b</text>\n  <text x=\"373\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">c</text>\n  <line x1=\"279\" y1=\"84\" x2=\"357\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"1.7\" marker-end=\"url(#u08h-r)\"/>\n  <line x1=\"279\" y1=\"88\" x2=\"357\" y2=\"110\" stroke=\"#dc2626\" stroke-width=\"1.7\" marker-end=\"url(#u08h-r)\"/>\n  <line x1=\"279\" y1=\"114\" x2=\"357\" y2=\"140\" stroke=\"#71717a\" stroke-width=\"1.4\" marker-end=\"url(#u08h-k)\"/>\n  <text x=\"302\" y=\"146\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">짝 없음!</text>\n  <text x=\"320\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">양다리 · 누락은 실격</text>\n\n  <!-- Panel 3: Inverse -->\n  <rect x=\"432\" y=\"12\" width=\"198\" height=\"182\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <rect x=\"476\" y=\"22\" width=\"110\" height=\"22\" rx=\"11\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"531\" y=\"37\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">역함수 되돌리기</text>\n  <ellipse cx=\"478\" cy=\"112\" rx=\"25\" ry=\"48\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <ellipse cx=\"584\" cy=\"112\" rx=\"25\" ry=\"48\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"478\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">X</text>\n  <text x=\"584\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">Y</text>\n  <text x=\"478\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <text x=\"478\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"478\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">3</text>\n  <text x=\"584\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">a</text>\n  <text x=\"584\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">b</text>\n  <text x=\"584\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">c</text>\n  <line x1=\"490\" y1=\"80\" x2=\"568\" y2=\"80\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u08h-b)\"/>\n  <line x1=\"568\" y1=\"90\" x2=\"490\" y2=\"90\" stroke=\"#111318\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#u08h-k)\"/>\n  <line x1=\"490\" y1=\"112\" x2=\"568\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u08h-b)\"/>\n  <line x1=\"490\" y1=\"142\" x2=\"568\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u08h-b)\"/>\n  <text x=\"531\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">일대일대응 → 거꾸로 OK</text>\n</svg>",
+    "figure_caption": "정의역 $X$의 모든 원소가 출력 $1$개씩에 대응하면 함수이고, 겹침 없이 치역=공역인 일대일대응이어야 거꾸로 되돌리는 역함수가 존재한다.",
+    "roadmap": [
+      {
+        "step": "08. 함수 (지금 여기)",
+        "desc": "함수의 정의, 일대일대응, 합성함수, 역함수와 $y=x$ 대칭"
+      },
+      {
+        "step": "09. 유리식과 유리함수",
+        "desc": "점근선과 대칭성을 가진 분수함수 및 자기역함수($f=f^{-1}$)"
+      },
+      {
+        "step": "10. 무리식과 무리함수",
+        "desc": "이차함수의 반쪽 역함수로 탄생하는 무리함수와 직선 교점"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "함수의 정의, 서로 같은 함수, 일대일대응과 함수의 개수",
+      "tldr": "식이 달라도 정의역의 모든 원소에서 함숫값이 같으면 ‘서로 같은 함수’! 일대일대응은 안 겹치고(일대일) + 치역=공역이어야 한다.",
+      "concept_html": "<p>잠깐, 두 함수 $f(x) = x$와 $g(x) = x^3$은 같은 함수일까요? 실수 전체에서는 당연히 다르죠! 그런데 만약 정의역이 <b>$X = \\{-1, 0, 1\\}$</b>뿐이라면 어떨까요? 직접 넣어 보면 $f(-1) = g(-1) = -1$, $f(0) = g(0) = 0$, $f(1) = g(1) = 1$로 모든 입력의 출력이 완벽히 똑같습니다! 아하! 그래서 <b>식이 달라도 정의역·공역이 같고 모든 $x \\in X$에서 $f(x) = g(x)$이면 ‘서로 같은 함수($f = g$)’</b>입니다.</p><p>이제 여러 종류의 함수를 화살표로 구분해 볼까요? 특히 <b>일대일함수</b>와 <b>일대일대응</b>의 차이를 꼭 짚고 넘어가야 합니다. 일대일함수는 ‘$x_1 \\neq x_2 \\implies f(x_1) \\neq f(x_2)$’(화살표가 안 겹침)만 만족하면 되지만, <b>일대일대응</b>은 거기에 더해 <b>치역 $=$ 공역</b>(공역 $Y$에 노는 원소가 하나도 없음)까지 만족해야 합니다!</p><div class='formula-box'><div class='cond-tag'>함수의 개수 공식 · $n(X) = m,\\; n(Y) = n$</div>$$\\begin{aligned}\\text{① 전체 함수의 개수: } & n^m &\\qquad \\text{② 상수함수의 개수: } & n \\\\\\text{③ 일대일함수의 개수 } (m \\le n): &\\; _n\\mathrm{P}_m = n(n-1)\\cdots(n-m+1) &\\qquad \\text{④ 일대일대응 } (m = n): &\\; n!\\end{aligned}$$</div>",
+      "figure_title": "일대일함수(공역에 남는 원소 허용) vs 일대일대응(치역=공역) vs 상수함수(하나로 집중)",
+      "svg": "<svg role=\"img\" aria-label=\"일대일함수, 일대일대응, 상수함수의 화살표 대응 차이를 비교한 3패널 도식\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08s1-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u08s1-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#14532d\"/>\n    </marker>\n    <marker id=\"u08s1-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#b45309\"/>\n    </marker>\n  </defs>\n\n  <!-- Panel 1: One-to-one function (surplus in Y) -->\n  <rect x=\"10\" y=\"12\" width=\"198\" height=\"176\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"109\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 일대일함수</text>\n  <ellipse cx=\"56\" cy=\"108\" rx=\"24\" ry=\"46\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <ellipse cx=\"162\" cy=\"108\" rx=\"24\" ry=\"48\" fill=\"#fafafa\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"56\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <text x=\"56\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"56\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">3</text>\n  <text x=\"162\" y=\"78\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">a</text>\n  <text x=\"162\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">b</text>\n  <text x=\"162\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">c</text>\n  <text x=\"162\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#a1a1aa\">d</text>\n  <line x1=\"68\" y1=\"84\" x2=\"146\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#u08s1-b)\"/>\n  <line x1=\"68\" y1=\"110\" x2=\"146\" y2=\"98\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#u08s1-b)\"/>\n  <line x1=\"68\" y1=\"136\" x2=\"146\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#u08s1-b)\"/>\n  <text x=\"109\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">안 겹치지만 d가 남음</text>\n\n  <!-- Panel 2: Bijection -->\n  <rect x=\"221\" y=\"12\" width=\"198\" height=\"176\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 일대일대응 (완벽 짝)</text>\n  <ellipse cx=\"267\" cy=\"108\" rx=\"24\" ry=\"46\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <ellipse cx=\"373\" cy=\"108\" rx=\"24\" ry=\"46\" fill=\"#ffffff\" stroke=\"#14532d\" stroke-width=\"1.3\"/>\n  <text x=\"267\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <text x=\"267\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"267\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">3</text>\n  <text x=\"373\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">a</text>\n  <text x=\"373\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">b</text>\n  <text x=\"373\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">c</text>\n  <line x1=\"279\" y1=\"82\" x2=\"357\" y2=\"108\" stroke=\"#14532d\" stroke-width=\"1.7\" marker-end=\"url(#u08s1-g)\"/>\n  <line x1=\"279\" y1=\"108\" x2=\"357\" y2=\"82\" stroke=\"#14532d\" stroke-width=\"1.7\" marker-end=\"url(#u08s1-g)\"/>\n  <line x1=\"279\" y1=\"134\" x2=\"357\" y2=\"134\" stroke=\"#14532d\" stroke-width=\"1.7\" marker-end=\"url(#u08s1-g)\"/>\n  <text x=\"320\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">안 겹치고 치역 = 공역!</text>\n\n  <!-- Panel 3: Constant function -->\n  <rect x=\"432\" y=\"12\" width=\"198\" height=\"176\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fde68a\" stroke-width=\"1.4\"/>\n  <text x=\"531\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">③ 상수함수 (몰빵)</text>\n  <ellipse cx=\"478\" cy=\"108\" rx=\"24\" ry=\"46\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <ellipse cx=\"584\" cy=\"108\" rx=\"24\" ry=\"46\" fill=\"#fafafa\" stroke=\"#b45309\" stroke-width=\"1.3\"/>\n  <text x=\"478\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <text x=\"478\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"478\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">3</text>\n  <text x=\"584\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#a1a1aa\">a</text>\n  <text x=\"584\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">b</text>\n  <text x=\"584\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#a1a1aa\">c</text>\n  <line x1=\"490\" y1=\"84\" x2=\"568\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"1.6\" marker-end=\"url(#u08s1-a)\"/>\n  <line x1=\"490\" y1=\"110\" x2=\"568\" y2=\"110\" stroke=\"#b45309\" stroke-width=\"1.6\" marker-end=\"url(#u08s1-a)\"/>\n  <line x1=\"490\" y1=\"136\" x2=\"568\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.6\" marker-end=\"url(#u08s1-a)\"/>\n  <text x=\"531\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">모두 한 원소 b로 집중</text>\n</svg>",
+      "figure_caption": "일대일대응은 정의역과 공역이 $1:1$로 남김없이 짝지어지므로 $n(X) = n(Y)$일 때만 가능하며, 역함수 존재의 필요충분조건이다.",
+      "worked_example": {
+        "title": "제한된 구간에서 일차함수가 일대일대응이 될 조건",
+        "problem": "정의역 $X = \\{x \\mid 1 \\le x \\le 3\\}$에서 공역 $Y = \\{y \\mid 2 \\le y \\le 8\\}$로의 함수 $f(x) = ax + b$ ($a \\gt 0$)가 일대일대응일 때, 상수 $a, b$의 값을 구하시오.",
+        "idea": "$a \\gt 0$이므로 $f(x)$는 계속 올라가는 증가함수! 치역이 공역 $[2, 8]$과 일치하려면 <b>왼쪽 끝점이 바닥($2$), 오른쪽 끝점이 천장($8$)</b>을 찍어야 한다.",
+        "steps": [
+          "$a \\gt 0$이므로 $f(x)$는 구간 $[1, 3]$에서 증가하며, 치역은 $[f(1),\\; f(3)]$이다.",
+          "일대일대응이므로 치역 $=$ 공역, 즉 $f(1) = 2$이고 $f(3) = 8$이다.",
+          "$a + b = 2$, $3a + b = 8$을 연립하면 $2a = 6 \\implies a = 3$, $b = -1$."
+        ],
+        "why": "만약 $a \\lt 0$이었다면 감소함수이므로 반대로 $f(1) = 8,\\; f(3) = 2$가 됩니다! 부호 조건이 없으면 두 경우를 모두 풀어야 해요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 그래프 판정법",
+        "title": "세로선 테스트는 ‘함수 여부’, 가로선 테스트는 ‘일대일 여부’",
+        "body": "좌표평면에서 <b>세로선($x=k$)</b>을 그었을 때 교점이 항상 $1$개면 함수! 여기에 <b>가로선($y=k$)</b>을 그었을 때도 교점이 $1$개 이하면 일대일함수, 치역이 공역 전체를 꽉 채우면 일대일대응입니다. 특히 구간이 나뉜 함수가 실수 전체에서 일대일대응이 되려면 <b>경계에서 이어지고 + 기울기 부호가 같아야($a_1 a_2 \\gt 0$)</b> 합니다!"
+      },
+      "think_break": {
+        "question": "정의역 $X = \\{1, 2, 3\\}$, 공역 $Y = \\{a, b, c, d\\}$일 때, $X$에서 $Y$로의 일대일함수의 개수는 몇 개일까요?",
+        "hint": "$1$이 고를 수 있는 후보 $4$개, $2$는 남은 $3$개, $3$은 남은 $2$개입니다!",
+        "answer": "$4 \\times 3 \\times 2 = 24$개입니다!",
+        "explanation": "서로 다른 원소로 화살표를 쏘아야 하므로 $_4\\mathrm{P}_3 = 4 \\times 3 \\times 2 = 24$개입니다. (참고로 전체 함수는 $4^3 = 64$개, 상수함수는 $4$개, 일대일대응은 $n(X) \\neq n(Y)$이므로 $0$개!)"
+      },
+      "linked_items": {
+        "range": "#1 ~ #60",
+        "label": "함수의 뜻, 치역, 서로 같은 함수, 일대일대응 조건, 함수의 개수"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "합성함수 — 오른쪽($f$)부터 먼저 통과하는 2단계 컨베이어 벨트!",
+      "tldr": "$(g \\circ f)(x) = g(f(x))$는 $x$와 가까운 오른쪽 $f$부터 먼저 계산한다. 교환법칙은 깨지지만 결합법칙은 성립한다!",
+      "concept_html": "<p>두 함수 $f(x) = 2x + 1$과 $g(x) = x^2$이 있다고 해 봅시다. 숫자 $2$를 먼저 $f$에 넣으면 $f(2) = 5$가 나오고, 그 결과를 곧바로 $g$에 넣으면 $g(5) = 25$가 나오죠! 이렇게 <b>$f$의 출력을 $g$의 입력으로 바로 이어 붙인 함수</b>를 합성함수라 하고 <b>$(g \\circ f)(x) = g(f(x))$</b>라 씁니다.</p><p><b>잠깐! 순서를 바꿔서 $(f \\circ g)(2)$를 계산하면 어떨까요?</b> $g(2) = 4$를 먼저 구한 뒤 $f(4) = 9$가 되어 아까 나온 $25$와 완전히 다릅니다! 아하! 합성함수는 <b>순서가 생명이라 교환법칙($g \\circ f = f \\circ g$)이 일반적으로 성립하지 않습니다.</b> 반면 3개를 연달아 통과시킬 때 괄호를 어디에 묶든 결과는 똑같아서 <b>결합법칙은 항상 성립</b>합니다!</p><div class='formula-box'><div class='cond-tag'>합성함수의 정의와 3대 성질</div>$$\\begin{aligned}(g \\circ f)(x) &= g\\bigl(f(x)\\bigr) \\qquad (x\\text{와 가까운 오른쪽 } f\\text{부터 먼저 적용!}) \\\\\\text{① } g \\circ f &\\neq f \\circ g \\;(\\text{교환법칙 불가}) \\qquad \\text{② } h \\circ (g \\circ f) = (h \\circ g) \\circ f \\;(\\text{결합법칙 성립}) \\\\\\text{③ } f \\circ I &= I \\circ f = f \\qquad (I(x) = x:\\; \\text{항등함수})\\end{aligned}$$</div>",
+      "figure_title": "합성함수 $(g \\circ f)(2) = g(f(2))$ 컨베이어 벨트 — $f$ 먼저($2 \\to 5$), $g$ 나중($5 \\to 25$)",
+      "svg": "<svg role=\"img\" aria-label=\"합성함수 g 합성 f가 x를 먼저 f에 통과시키고 그 결과를 g에 넣는 2단계 기계임을 보여주는 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08s2-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u08s2-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#14532d\"/>\n    </marker>\n  </defs>\n\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">합성함수 컨베이어 벨트: x와 가까운 오른쪽 함수 f부터 먼저 작동!</text>\n\n  <!-- Input x=2 -->\n  <rect x=\"20\" y=\"66\" width=\"84\" height=\"68\" rx=\"12\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <text x=\"62\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">처음 입력</text>\n  <text x=\"62\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111318\">x = 2</text>\n\n  <line x1=\"108\" y1=\"100\" x2=\"146\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u08s2-b)\"/>\n\n  <!-- Machine 1: f -->\n  <rect x=\"154\" y=\"54\" width=\"124\" height=\"92\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"216\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">1단계 기계 f</text>\n  <text x=\"216\" y=\"104\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">2배 후 +1</text>\n  <text x=\"216\" y=\"128\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">2 → 5 출력</text>\n\n  <line x1=\"282\" y1=\"100\" x2=\"328\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u08s2-b)\"/>\n  <text x=\"305\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">5</text>\n\n  <!-- Machine 2: g -->\n  <rect x=\"336\" y=\"54\" width=\"124\" height=\"92\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"398\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">2단계 기계 g</text>\n  <text x=\"398\" y=\"104\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">제곱하기</text>\n  <text x=\"398\" y=\"128\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">5 → 25 출력</text>\n\n  <line x1=\"464\" y1=\"100\" x2=\"504\" y2=\"100\" stroke=\"#14532d\" stroke-width=\"2\" marker-end=\"url(#u08s2-g)\"/>\n\n  <!-- Output 25 -->\n  <rect x=\"512\" y=\"66\" width=\"108\" height=\"68\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1.6\"/>\n  <text x=\"566\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">최종 결과</text>\n  <text x=\"566\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#14532d\">25</text>\n\n  <!-- Bottom note -->\n  <text x=\"320\" y=\"178\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">순서를 바꾸면 2 → 4 → 9 (전혀 다른 값! 교환법칙 성립 안 함)</text>\n</svg>",
+      "figure_caption": "$(g \\circ f)(2) = 25$이지만 순서를 바꾼 $(f \\circ g)(2) = 9$로 다르다. 항상 괄호 안쪽(오른쪽) 함수부터 계산하자!",
+      "worked_example": {
+        "title": "거듭 합성 $f^{2026}(x)$의 주기성 찾기",
+        "problem": "집합 $X = \\{1, 2, 3\\}$에서 $X$로의 함수 $f$가 $f(1) = 2,\\; f(2) = 3,\\; f(3) = 1$일 때, $f^{2026}(1)$의 값을 구하시오. (단, $f^1 = f,\\; f^{n+1} = f \\circ f^n$)",
+        "idea": "$2026$번을 진짜 계산할 수는 없다! $f^1(1),\\; f^2(1),\\; f^3(1),\\dots$을 몇 번만 직접 써 보면 <b>반복되는 주기</b>가 바로 보인다.",
+        "steps": [
+          "$f^1(1) = 2$, $\\; f^2(1) = f(2) = 3$, $\\; f^3(1) = f(3) = 1$.",
+          "$3$번 합성할 때마다 제자리($1$)로 돌아오므로 주기는 $3$이다!",
+          "$2026 = 3 \\times 675 + 1$이므로 $f^{2026}(1) = f^1(1) = 2$."
+        ],
+        "why": "거듭 합성 문제는 거의 항상 $2, 3, 4$번 안에 항등함수($I$)나 규칙적인 등차·등비 패턴이 나타납니다. 처음 $3\\sim 4$항만 직접 구해 보세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 치환으로 미지 함수 구하기",
+        "title": "$f(2x - 1) = 4x + 3$이 보이면 속알맹이를 통째로 $t$로 치환하라",
+        "body": "$f(x)$를 구하고 싶을 때는 $2x - 1 = t$로 두고 $x = \\dfrac{t+1}{2}$을 우변에 대입해 $f(t) = 4\\cdot\\dfrac{t+1}{2} + 3 = 2t + 5 \\implies f(x) = 2x + 5$로 정리하면 어떤 복잡한 합성 방정식도 깔끔하게 풀립니다!"
+      },
+      "think_break": {
+        "question": "두 함수 $f(x) = 3x - 2,\\; g(x) = ax + 4$에 대하여 $f \\circ g = g \\circ f$가 항상 성립하도록 하는 상수 $a$의 값은?",
+        "hint": "$(f \\circ g)(x) = 3(ax+4) - 2$와 $(g \\circ f)(x) = a(3x-2) + 4$의 상수항을 비교해 보세요!",
+        "answer": "$a = -3$입니다!",
+        "explanation": "좌변 $= 3ax + 10$, 우변 $= 3ax - 2a + 4$. 두 식이 항등식이 되려면 $10 = -2a + 4 \\implies 2a = -6 \\implies a = -3$입니다."
+      },
+      "linked_items": {
+        "range": "#61 ~ #105",
+        "label": "합성함수 함숫값·식 구하기, 교환법칙, 미지 함수 h, 거듭 합성과 주기성"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "역함수의 존재 조건과 성질 — 양말·신발을 벗듯 순서가 뒤집힌다!",
+      "tldr": "역함수 $f^{-1}$는 일대일대응일 때만 존재! $f^{-1}(b)=a \\iff f(a)=b$로 풀고, $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$로 순서가 반전된다.",
+      "concept_html": "<p>잠깐, 역함수 문제를 풀 때 학생들이 가장 많이 하는 시간 낭비가 뭔지 아세요? 바로 $f^{-1}(7)$을 구하라고 했는데 <b>굳이 역함수 식 $f^{-1}(x)$를 직접 구해서 $7$을 대입하는 것</b>입니다! 역함수는 화살표 방향만 반대로 뒤집은 것이므로, <b>$f^{-1}(7) = k \\iff f(k) = 7$</b>로 번역해 방정식 하나만 풀면 끝납니다!</p><p>또 하나, 합성함수 $g \\circ f$의 역함수는 왜 <b>$(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$</b>처럼 순서가 뒤집힐까요? 아침에 <b>① 양말($f$)을 신고 → ② 신발($g$)을 신었으면</b>, 집에 와서 되돌릴 때는 <b>① 신발($g^{-1}$)부터 먼저 벗고 → ② 양말($f^{-1}$)을 벗어야</b> 하니까요! 정말 명쾌하죠?</p><div class='formula-box'><div class='cond-tag'>역함수의 존재 조건 & 4대 핵심 성질 · $f, g$가 일대일대응</div>$$\\begin{aligned}\\text{① 핵심 번역: } & f^{-1}(b) = a \\iff f(a) = b \\\\\\text{② 상쇄 성질: } & (f^{-1} \\circ f)(x) = x, \\qquad (f \\circ f^{-1})(y) = y, \\qquad (f^{-1})^{-1} = f \\\\\\text{③ 순서 반전: } & (g \\circ f)^{-1} = f^{-1} \\circ g^{-1}\\end{aligned}$$</div><p>직접 역함수 식을 구해야 할 때도 간단합니다: <b>① $y = f(x)$를 $x$에 대해 정리 → ② $x$와 $y$의 자리를 맞바꾸고 → ③ 원래 치역을 새 정의역으로</b> 적어 주면 완성!</p>",
+      "figure_title": "합성함수의 역함수 $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$ — 양말($f$)과 신발($g$)을 거꾸로 벗기!",
+      "svg": "<svg role=\"img\" aria-label=\"합성함수의 역함수가 양말과 신발을 벗는 것처럼 순서가 반대로 뒤집힘을 보여주는 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08s3-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u08s3-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">합성함수의 역함수 = ‘양말 신고 신발 신기’를 거꾸로 되돌리기!</text>\n\n  <!-- 3 Nodes -->\n  <rect x=\"34\" y=\"64\" width=\"128\" height=\"68\" rx=\"14\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <text x=\"98\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">맨발 (X)</text>\n  <text x=\"98\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">출발 상태</text>\n\n  <rect x=\"256\" y=\"64\" width=\"128\" height=\"68\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">양말 신음 (Y)</text>\n  <text x=\"320\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1d4ed8\">중간 상태</text>\n\n  <rect x=\"478\" y=\"64\" width=\"128\" height=\"68\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"542\" y=\"94\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">신발 신음 (Z)</text>\n  <text x=\"542\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">완료 상태</text>\n\n  <!-- Forward arrows (Top) -->\n  <path d=\"M 166 78 Q 210 44 252 78\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u08s3-b)\"/>\n  <text x=\"209\" y=\"52\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">① 양말 (f)</text>\n\n  <path d=\"M 388 78 Q 432 44 474 78\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u08s3-b)\"/>\n  <text x=\"431\" y=\"52\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">② 신발 (g)</text>\n\n  <!-- Reverse arrows (Bottom) -->\n  <path d=\"M 474 120 Q 432 154 388 120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#u08s3-r)\"/>\n  <text x=\"431\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">① 신발 벗기 (g 역)</text>\n\n  <path d=\"M 252 120 Q 210 154 166 120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#u08s3-r)\"/>\n  <text x=\"209\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">② 양말 벗기 (f 역)</text>\n\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">나중에 한 g부터 먼저 풀어야 하므로, 역함수 기호를 풀면 순서가 뒤집힌다!</text>\n</svg>",
+      "figure_caption": "나중에 적용한 $g$(신발)를 먼저 되돌려야($g^{-1}$) 하므로, 괄호 밖의 $^{-1}$을 풀면 함수의 순서가 반대로 뒤집힌다.",
+      "worked_example": {
+        "title": "합성함수의 역함수 정리 + 역함수 식 없이 함숫값 구하기",
+        "problem": "두 일차함수 $f(x) = 2x - 1$, $g(x) = 3x + 2$에 대하여 $\\bigl(f \\circ (g \\circ f)^{-1} \\circ f\\bigr)(3)$의 값을 구하시오.",
+        "idea": "괄호 밖 $^{-1}$을 먼저 풀어 순서가 뒤집히는 성질을 쓰면 $f$와 $f^{-1}$가 만나 <b>통째로 사라진다!</b>",
+        "steps": [
+          "$(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$이므로 식은 $f \\circ (f^{-1} \\circ g^{-1}) \\circ f$.",
+          "결합법칙에 의해 $(f \\circ f^{-1}) \\circ g^{-1} \\circ f = I \\circ g^{-1} \\circ f = g^{-1} \\circ f$로 확 줄어든다!",
+          "먼저 $f(3) = 2(3) - 1 = 5$. 이제 $g^{-1}(5) = k$라 두면 $g(k) = 5$.",
+          "$3k + 2 = 5 \\implies k = 1$. 따라서 정답은 $1$!"
+        ],
+        "why": "역함수 식을 하나도 안 구하고도 $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$와 $f \\circ f^{-1} = I$만으로 4중 합성이 2줄 만에 끝납니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 역함수 식 구하기 금지 원칙",
+        "title": "문제가 역함수 ‘식’을 묻지 않는 한, $f^{-1}(x)$를 구하지 마라",
+        "body": "수능·내신에서 $f^{-1}(a)$ 값이나 $(f \\circ g)^{-1}(a)$ 값을 물을 때 역함수 식을 구하려 들면 계산 실수가 잦아집니다. 항상 <b>$f^{-1}(a) = k \\iff f(k) = a$</b>로 되돌려 원래 함수 $f$의 방정식으로 푸는 습관을 들이세요!"
+      },
+      "think_break": {
+        "question": "일차함수 $f(x) = 3x - 5$에 대하여 $f^{-1}(7)$의 값을 역함수 식을 구하지 않고 암산해 볼까요?",
+        "hint": "$f^{-1}(7) = k \\iff f(k) = 7$, 즉 $3k - 5 = 7$을 풀면 됩니다!",
+        "answer": "$k = 4$입니다!",
+        "explanation": "$3k - 5 = 7 \\implies 3k = 12 \\implies k = 4$. 역함수 식을 구할 필요가 전혀 없죠!"
+      },
+      "linked_items": {
+        "range": "#106 ~ #135",
+        "label": "역함수 존재 조건, 함숫값, 일차함수 역함수 식, 합성함수의 역함수"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "함수와 역함수의 그래프 대칭성과 교점 — 왜 $y = x$가 거울일까?",
+      "tldr": "$y = f(x)$와 $y = f^{-1}(x)$는 직선 $y = x$ 대칭! 증가함수의 교점은 항상 $y = x$ 위에 있으므로 $f(x) = x$로 푼다.",
+      "concept_html": "<p>함수 $y = f(x)$ 위에 점 $(1, 3)$이 있으면, 역함수 $y = f^{-1}(x)$ 위에는 $x$와 $y$가 뒤바뀐 점 $(3, 1)$이 있습니다. 좌표평면에서 $(a, b)$와 $(b, a)$는 정확히 <b>직선 $y = x$를 거울 삼아 접었을 때 포개지는 대칭점</b>이죠! 따라서 $y = f^{-1}(x)$의 그래프는 $y = f(x)$의 그래프를 <b>직선 $y = x$에 대하여 대칭이동</b>한 도형입니다.</p><p><b>여기서 시험 초빈출 포인트!</b> 두 그래프 $y = f(x)$와 $y = f^{-1}(x)$의 교점을 구할 때, 역함수 식을 구해서 연립할 필요가 있을까요? $f(x)$가 <b>증가함수</b>라면 두 그래프의 교점은 <b>반드시 거울 선 $y = x$ 위에서만</b> 만나므로, 복잡한 $f(x) = f^{-1}(x)$ 대신 간단한 방정식 <b>$f(x) = x$</b>만 풀면 모든 교점이 나옵니다!</p><div class='formula-box'><div class='cond-tag'>역함수 그래프 대칭성 & 교점 주의사항</div>$$\\begin{aligned}\\text{① 증가함수 } f: &\\quad y = f(x)\\text{와 } y = f^{-1}(x)\\text{의 교점} \\;\\Longleftrightarrow\\; f(x) = x \\text{ 의 실근} \\\\\\text{② 감소함수 주의! } &\\quad y = f(x)\\text{가 감소함수이면 } y = x \\text{ 바깥에 대칭쌍 } (a,b), (b,a)\\text{로 교점이 생길 수 있다!}\\end{aligned}$$</div>",
+      "figure_title": "직선 $y = x$ 대칭인 증가함수 $f(x) = \\frac{1}{4}x^2 + \\frac{3}{4}\\;(x \\ge 0)$ 와 $f^{-1}(x)$ 의 교점 $(1,1),\\; (3,3)$",
+      "svg": "<svg role=\"img\" aria-label=\"직선 y=x를 거울로 대칭인 증가함수 f와 그 역함수가 직선 y=x 위의 두 점 (1,1)과 (3,3)에서 만나는 그래프\" viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <clipPath id=\"u08s4-clip\"><rect x=\"46\" y=\"26\" width=\"558\" height=\"154\"/></clipPath>\n  </defs>\n  <line x1=\"110.4\" y1=\"26\" x2=\"110.4\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"217.7\" y1=\"26\" x2=\"217.7\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"325.0\" y1=\"26\" x2=\"325.0\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"432.3\" y1=\"26\" x2=\"432.3\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"539.6\" y1=\"26\" x2=\"539.6\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"164.6\" x2=\"604\" y2=\"164.6\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"133.8\" x2=\"604\" y2=\"133.8\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"103.0\" x2=\"604\" y2=\"103.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"72.2\" x2=\"604\" y2=\"72.2\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"41.4\" x2=\"604\" y2=\"41.4\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"164.6\" x2=\"614\" y2=\"164.6\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#u08s4-arr)\"/><text x=\"619\" y=\"168.6\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text><line x1=\"110.4\" y1=\"188\" x2=\"110.4\" y2=\"16\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#u08s4-arr)\"/><text x=\"117.4\" y=\"20\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text><text x=\"97.4\" y=\"178.6\" font-size=\"11\" fill=\"#71717a\">O</text><path d=\"M 46.0,183.1 L 50.5,181.8 L 54.9,180.5 L 59.4,179.2 L 63.9,177.9 L 68.4,176.7 L 72.8,175.4 L 77.3,174.1 L 81.8,172.8 L 86.2,171.5 L 90.7,170.2 L 95.2,169.0 L 99.7,167.7 L 104.1,166.4 L 108.6,165.1 L 113.1,163.8 L 117.5,162.5 L 122.0,161.3 L 126.5,160.0 L 131.0,158.7 L 135.4,157.4 L 139.9,156.1 L 144.4,154.8 L 148.8,153.6 L 153.3,152.3 L 157.8,151.0 L 162.2,149.7 L 166.7,148.4 L 171.2,147.1 L 175.7,145.9 L 180.1,144.6 L 184.6,143.3 L 189.1,142.0 L 193.5,140.7 L 198.0,139.4 L 202.5,138.2 L 207.0,136.9 L 211.4,135.6 L 215.9,134.3 L 220.4,133.0 L 224.8,131.7 L 229.3,130.5 L 233.8,129.2 L 238.3,127.9 L 242.7,126.6 L 247.2,125.3 L 251.7,124.0 L 256.1,122.8 L 260.6,121.5 L 265.1,120.2 L 269.6,118.9 L 274.0,117.6 L 278.5,116.3 L 283.0,115.1 L 287.4,113.8 L 291.9,112.5 L 296.4,111.2 L 300.9,109.9 L 305.3,108.6 L 309.8,107.4 L 314.3,106.1 L 318.7,104.8 L 323.2,103.5 L 327.7,102.2 L 332.2,100.9 L 336.6,99.7 L 341.1,98.4 L 345.6,97.1 L 350.0,95.8 L 354.5,94.5 L 359.0,93.2 L 363.5,92.0 L 367.9,90.7 L 372.4,89.4 L 376.9,88.1 L 381.3,86.8 L 385.8,85.5 L 390.3,84.3 L 394.8,83.0 L 399.2,81.7 L 403.7,80.4 L 408.2,79.1 L 412.6,77.8 L 417.1,76.6 L 421.6,75.3 L 426.0,74.0 L 430.5,72.7 L 435.0,71.4 L 439.5,70.1 L 443.9,68.9 L 448.4,67.6 L 452.9,66.3 L 457.3,65.0 L 461.8,63.7 L 466.3,62.4 L 470.8,61.2 L 475.2,59.9 L 479.7,58.6 L 484.2,57.3 L 488.6,56.0 L 493.1,54.7 L 497.6,53.5 L 502.1,52.2 L 506.5,50.9 L 511.0,49.6 L 515.5,48.3 L 519.9,47.0 L 524.4,45.8 L 528.9,44.5 L 533.4,43.2 L 537.8,41.9 L 542.3,40.6 L 546.8,39.3 L 551.2,38.1 L 555.7,36.8 L 560.2,35.5 L 564.7,34.2 L 569.1,32.9 L 573.6,31.6 L 578.1,30.4 L 582.5,29.1\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\" clip-path=\"url(#u08s4-clip)\"/><path d=\"M 110.4,141.5 L 114.0,141.5 L 117.5,141.5 L 121.1,141.4 L 124.7,141.4 L 128.3,141.3 L 131.8,141.2 L 135.4,141.1 L 139.0,141.0 L 142.6,140.8 L 146.2,140.6 L 149.7,140.5 L 153.3,140.3 L 156.9,140.1 L 160.5,139.8 L 164.0,139.6 L 167.6,139.3 L 171.2,139.0 L 174.8,138.7 L 178.3,138.4 L 181.9,138.1 L 185.5,137.7 L 189.1,137.4 L 192.7,137.0 L 196.2,136.6 L 199.8,136.2 L 203.4,135.7 L 207.0,135.3 L 210.5,134.8 L 214.1,134.3 L 217.7,133.8 L 221.3,133.3 L 224.8,132.7 L 228.4,132.2 L 232.0,131.6 L 235.6,131.0 L 239.2,130.4 L 242.7,129.8 L 246.3,129.1 L 249.9,128.5 L 253.5,127.8 L 257.0,127.1 L 260.6,126.4 L 264.2,125.7 L 267.8,124.9 L 271.3,124.2 L 274.9,123.4 L 278.5,122.6 L 282.1,121.8 L 285.7,121.0 L 289.2,120.1 L 292.8,119.2 L 296.4,118.4 L 300.0,117.5 L 303.5,116.6 L 307.1,115.6 L 310.7,114.7 L 314.3,113.7 L 317.8,112.7 L 321.4,111.7 L 325.0,110.7 L 328.6,109.7 L 332.2,108.6 L 335.7,107.5 L 339.3,106.5 L 342.9,105.4 L 346.5,104.2 L 350.0,103.1 L 353.6,101.9 L 357.2,100.8 L 360.8,99.6 L 364.3,98.4 L 367.9,97.1 L 371.5,95.9 L 375.1,94.6 L 378.7,93.4 L 382.2,92.1 L 385.8,90.8 L 389.4,89.4 L 393.0,88.1 L 396.5,86.7 L 400.1,85.4 L 403.7,84.0 L 407.3,82.6 L 410.8,81.1 L 414.4,79.7 L 418.0,78.2 L 421.6,76.7 L 425.2,75.2 L 428.7,73.7 L 432.3,72.2 L 435.9,70.7 L 439.5,69.1 L 443.0,67.5 L 446.6,65.9 L 450.2,64.3 L 453.8,62.7 L 457.3,61.0 L 460.9,59.3 L 464.5,57.6 L 468.1,55.9 L 471.7,54.2 L 475.2,52.5 L 478.8,50.7 L 482.4,49.0 L 486.0,47.2 L 489.5,45.4 L 493.1,43.5 L 496.7,41.7 L 500.3,39.9 L 503.8,38.0 L 507.4,36.1 L 511.0,34.2 L 514.6,32.3 L 518.2,30.3 L 521.7,28.4 L 525.3,26.4 L 528.9,24.4 L 532.5,22.4 L 536.0,20.3 L 539.6,18.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" clip-path=\"url(#u08s4-clip)\"/><path d=\"M 190.9,164.6 L 194.1,153.9 L 197.4,149.4 L 200.7,146.0 L 203.9,143.1 L 207.2,140.6 L 210.4,138.3 L 213.7,136.2 L 217.0,134.2 L 220.2,132.4 L 223.5,130.6 L 226.8,129.0 L 230.0,127.4 L 233.3,125.9 L 236.6,124.4 L 239.8,123.0 L 243.1,121.6 L 246.4,120.3 L 249.6,119.0 L 252.9,117.8 L 256.1,116.6 L 259.4,115.4 L 262.7,114.2 L 265.9,113.1 L 269.2,112.0 L 272.5,110.9 L 275.7,109.8 L 279.0,108.8 L 282.3,107.8 L 285.5,106.7 L 288.8,105.8 L 292.0,104.8 L 295.3,103.8 L 298.6,102.9 L 301.8,102.0 L 305.1,101.0 L 308.4,100.1 L 311.6,99.3 L 314.9,98.4 L 318.2,97.5 L 321.4,96.7 L 324.7,95.8 L 328.0,95.0 L 331.2,94.2 L 334.5,93.3 L 337.7,92.5 L 341.0,91.7 L 344.3,90.9 L 347.5,90.2 L 350.8,89.4 L 354.1,88.6 L 357.3,87.9 L 360.6,87.1 L 363.9,86.4 L 367.1,85.7 L 370.4,84.9 L 373.6,84.2 L 376.9,83.5 L 380.2,82.8 L 383.4,82.1 L 386.7,81.4 L 390.0,80.7 L 393.2,80.0 L 396.5,79.3 L 399.8,78.7 L 403.0,78.0 L 406.3,77.3 L 409.5,76.7 L 412.8,76.0 L 416.1,75.4 L 419.3,74.7 L 422.6,74.1 L 425.9,73.4 L 429.1,72.8 L 432.4,72.2 L 435.7,71.6 L 438.9,70.9 L 442.2,70.3 L 445.5,69.7 L 448.7,69.1 L 452.0,68.5 L 455.2,67.9 L 458.5,67.3 L 461.8,66.7 L 465.0,66.1 L 468.3,65.6 L 471.6,65.0 L 474.8,64.4 L 478.1,63.8 L 481.4,63.2 L 484.6,62.7 L 487.9,62.1 L 491.1,61.6 L 494.4,61.0 L 497.7,60.4 L 500.9,59.9 L 504.2,59.3 L 507.5,58.8 L 510.7,58.2 L 514.0,57.7 L 517.3,57.2 L 520.5,56.6 L 523.8,56.1 L 527.1,55.6 L 530.3,55.0 L 533.6,54.5 L 536.8,54.0 L 540.1,53.5 L 543.4,53.0 L 546.6,52.4 L 549.9,51.9 L 553.2,51.4 L 556.4,50.9 L 559.7,50.4 L 563.0,49.9 L 566.2,49.4 L 569.5,48.9 L 572.7,48.4 L 576.0,47.9 L 579.3,47.4 L 582.5,46.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.4\" clip-path=\"url(#u08s4-clip)\"/><circle cx=\"217.7\" cy=\"133.8\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"225.7\" y=\"147.8\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">교점 (1, 1)</text><circle cx=\"432.3\" cy=\"72.2\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"440.3\" y=\"66.2\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">교점 (3, 3)</text><text x=\"507.4\" y=\"39.9\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">대칭축 y = x</text><text x=\"131.8\" y=\"96.8\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">원래 함수 f</text><text x=\"357.2\" y=\"130.7\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">역함수 (거울상)</text>\n</svg>",
+      "figure_caption": "증가함수 $f$와 역함수 $f^{-1}$의 교점은 항상 $y = x$ 위에 놓이므로 $f(x) = x$만 풀면 된다.",
+      "worked_example": {
+        "title": "이차함수의 반쪽과 역함수의 두 교점 사이의 거리 구하기",
+        "problem": "함수 $f(x) = \\dfrac{1}{4}x^2 + \\dfrac{3}{4}$ ($x \\ge 0$)의 역함수를 $g(x)$라 할 때, 두 곡선 $y = f(x)$와 $y = g(x)$의 두 교점 사이의 거리를 구하시오.",
+        "idea": "$x \\ge 0$에서 $f(x)$는 증가함수이므로 교점은 모두 직선 $y = x$ 위에 있다! $f(x) = x$를 풀어 교점 좌표를 구하자.",
+        "steps": [
+          "$\\dfrac{1}{4}x^2 + \\dfrac{3}{4} = x \\implies x^2 - 4x + 3 = 0 \\implies (x - 1)(x - 3) = 0$.",
+          "$x \\ge 0$을 모두 만족하므로 두 교점은 $(1, 1)$과 $(3, 3)$이다.",
+          "두 점 사이의 거리는 $\\sqrt{(3-1)^2 + (3-1)^2} = \\sqrt{8} = 2\\sqrt{2}$."
+        ],
+        "why": "직선 $y = x$ 위의 두 점 $(a, a)$와 $(b, b)$ 사이의 거리는 항상 $\\sqrt{2}|b - a|$이므로, 근과 계수의 관계로 $|\\beta - \\alpha|$만 구해도 바로 답이 나옵니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 감소함수 반례 기억하기",
+        "title": "‘$f$와 $f^{-1}$의 교점은 항상 $y=x$ 위에 있다’는 거짓 명제다!",
+        "body": "내신 참·거짓 문제의 단골 함정입니다! 예를 들어 감소함수 $f(x) = -x + 2$는 자기 자신이 역함수($f = f^{-1}$)라서 $(0, 2)$나 $(2, 0)$처럼 $y = x$ 바깥의 무수히 많은 점에서도 만납니다. <b>증가함수일 때만 교점이 $y=x$ 위에만 존재</b>한다는 점을 꼭 기억하세요!"
+      },
+      "think_break": {
+        "question": "함수 $f(x) = -x^3$ (감소함수)와 역함수 $f^{-1}(x)$는 직선 $y = x$ 위에서만 만날까요?",
+        "hint": "점 $(1, -1)$과 $(-1, 1)$을 $y = -x^3$에 각각 대입해 보세요!",
+        "answer": "아니요! $(0, 0)$ 외에도 $y = x$ 바깥의 $(1, -1)$과 $(-1, 1)$에서도 만납니다!",
+        "explanation": "$f(1) = -1$이고 $f(-1) = 1$이므로 두 점 $(1, -1), (-1, 1)$ 모두 $f$와 $f^{-1}$ 위에 동시에 놓입니다. 감소함수는 $y=x$ 바깥 교점을 꼭 의심하세요!"
+      },
+      "linked_items": {
+        "range": "#136 ~ #150",
+        "label": "함수와 역함수의 교점(일차·이차), 실생활 활용"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "합성함수에 교환법칙 적용하기",
+      "wrong": "임의의 두 함수 $f, g$에 대하여 $(g \\circ f)(x) = (f \\circ g)(x)$이다.",
+      "missing_condition": "합성함수는 일반적으로 교환법칙이 성립하지 않음",
+      "right": "괄호 안쪽(오른쪽) 함수부터 계산해야 하며, $g \\circ f = f \\circ g$는 특수한 경우에만 성립한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "합성함수의 역함수에서 순서를 안 바꾸기",
+      "wrong": "$(g \\circ f)^{-1} = g^{-1} \\circ f^{-1}$",
+      "missing_condition": "역함수를 풀 때는 나중에 적용된 함수부터 먼저 되돌려야 함",
+      "right": "$(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$로 순서가 반드시 반대로 뒤집힌다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "감소함수의 역함수 교점도 $y = x$ 위에만 있다고 착각",
+      "wrong": "모든 일대일대응 $f$에 대하여 $f$와 $f^{-1}$의 교점은 $y = x$ 위에만 존재한다.",
+      "missing_condition": "‘증가함수’ 조건 누락!",
+      "right": "감소함수에서는 $y = x$ 바깥에 대칭쌍 $(a, b), (b, a)$ 형태의 교점이 추가로 생길 수 있다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "일대일대응 조건",
+      "math": "$x_1 \\neq x_2 \\implies f(x_1) \\neq f(x_2)$ 이고 치역 $=$ 공역",
+      "condition": "역함수가 존재하기 위한 필요충분조건",
+      "counterexample": "공역에 남는 원소가 있으면 일대일함수일 뿐 일대일대응 아님"
+    },
+    {
+      "label": "함수의 개수",
+      "math": "전체 $n^m$, 일대일 $_n\\mathrm{P}_m$ ($m \\le n$), 일대일대응 $n!$ ($m = n$), 상수 $n$",
+      "condition": "$n(X)=m,\\; n(Y)=n$ (일대일에서 $m \\gt n$이면 $0$, 일대일대응에서 $m \\neq n$이면 $0$)",
+      "counterexample": "밑이 정의역($m$)이 아니라 공역($n$)임에 주의 ($n^m$)"
+    },
+    {
+      "label": "합성함수 성질",
+      "math": "$(g \\circ f)(x) = g(f(x))$, $\\; (h \\circ g) \\circ f = h \\circ (g \\circ f)$",
+      "condition": "$f$의 치역 $\\subset g$의 정의역",
+      "counterexample": "$g \\circ f \\neq f \\circ g$ (교환법칙 불성립)"
+    },
+    {
+      "label": "역함수 핵심 성질",
+      "math": "$f^{-1}(b)=a \\iff f(a)=b$, $\\; (g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$",
+      "condition": "$f, g$가 모두 일대일대응",
+      "counterexample": "$(g \\circ f)^{-1} \\neq g^{-1} \\circ f^{-1}$"
+    },
+    {
+      "label": "역함수 그래프 교점",
+      "math": "$y = f(x)$와 $y = f^{-1}(x)$는 직선 $y = x$ 대칭",
+      "condition": "증가함수 $f$의 교점 $\\iff f(x) = x$",
+      "counterexample": "감소함수 $f(x)=-x^3$은 $(1,-1), (-1,1)$에서도 만남"
+    }
+  ],
+  "linked_basic_set_id": "cbf28200-bac8-48c3-8d98-bdb968a5f8e8",
+  "linked_basic_set_title": "공통수학2 SN기초훈련 08단원 — 함수 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 비트코인 & 비밀번호 보안",
+    "title": "순방향은 쉬운데 역함수는 불가능? — 비밀번호를 지키는 ‘일방향 해시 함수’",
+    "story": "<p>고등학교에서는 $y = 2x + 3$의 역함수 $y = \\dfrac{x-3}{2}$를 쉽게 구하지만, 사이버 보안 세계에서는 <b>“정방향 $f(x)$는 눈 깜짝할 새 계산되지만, 출력값 $y$에서 원래 입력 $x$를 복원하는 것이 계산상 불가능한 일방향 함수”</b>가 보물처럼 쓰입니다! (실제로 해시 함수는 무한히 많은 입력을 고정 길이 출력으로 압축하므로 일대일대응이 아니며 역함수 자체가 존재하지 않습니다.) 바로 <b>암호화 해시 함수(SHA-256 등)</b>입니다.</p><p>웹사이트는 여러분의 비밀번호 $x$를 그대로 저장하지 않고 함숫값 $y = f(x)$만 저장해 둡니다. 로그인할 때 입력한 값에 $f$를 적용해 저장된 $y$와 같은지만 비교하죠. 설령 해커가 서버를 털어 $y$를 훔쳐 가도 일방향성 때문에 원래 비밀번호 $x$를 역추적할 수 없고, 비트코인 채굴 역시 조건을 만족하는 입력값 $x$를 역함수 없이 무작위로 대입해 찾아내는 거대한 수학 퍼즐입니다!</p>",
+    "takeaway": "일대일대응의 역함수가 되돌리기를 가능하게 해 주는 수학의 축복이라면, 입력 복원을 막는 일방향 해시 함수는 현대 보안을 지키는 방패다!"
+  },
+  "math_history": {
+    "era": "17~19세기 유럽",
+    "mathematician": "라이프니츠(Leibniz) · 오일러(Euler) · 페터 디리클레(Dirichlet)",
+    "title": "‘수식’이라는 감옥에서 함수를 ‘대응 규칙’으로 해방시킨 200년의 진화",
+    "story": "<p>‘함수(Function)’라는 용어는 1673년 <strong>라이프니츠</strong>가 곡선 위의 점에 따라 변하는 접선이나 길이를 가리키며 처음 썼고, 1734년 <strong>오일러</strong>가 오늘날 우리에게 친숙한 기호 $f(x)$를 발명하면서 폭발적으로 퍼져 나갔다. 하지만 18세기까지 수학자들에게 함수란 $x^2 + 1$이나 $\\sin x$처럼 반드시 ‘하나의 매끄러운 수식’으로 적을 수 있는 것만을 뜻했다. 그러다 열전도와 진동하는 현의 파동을 연구하던 19세기 초, 구간마다 식이 다르거나 뾰족하게 꺾인 그래프를 설명할 수 없는 위기가 찾아왔다.</p><p>1837년 독일의 수학자 <strong>페터 디리클레</strong>는 이 족쇄를 과감히 끊어 냈다. 그는 ‘수식이 있든 없든, 정의역의 원소 $x$ 하나마다 공역의 원소 $y$가 오직 하나씩만 대응되면 모두 함수다!’라는 현대적 정의를 제시했다. 심지어 $x$가 유리수이면 $1$, 무리수이면 $0$을 대응시키는 ‘디리클레 함수’처럼 모든 점에서 불연속인 함수까지 탄생시켰다. 함수가 수식에서 해방되어 ‘입력과 출력의 대응’이 되면서, 오늘날 프로그래밍의 함수와 AI 신경망 모델까지 포괄하는 만능 개념이 완성되었다.</p>",
+    "legacy": "함수를 ‘수식’에서 ‘집합 사이의 대응 규칙’으로 확장한 디리클레의 정의는 현대 해석학·컴퓨터 프로그래밍·인공지능 모델링의 공통 토대가 되었다."
+  }
+}

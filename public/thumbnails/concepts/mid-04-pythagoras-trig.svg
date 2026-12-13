@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="중학수학 04단원 피타고라스 정리와 특수각 삼각비">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">중학수학 · 04단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 04</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="38" font-weight="700" letter-spacing="-0.6" fill="#141413">피타고라스 정리와 특수각 삼각비</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">직각삼각형 a^2+b^2=c^2, 특수각 30^·45^·60^ 비율과 삼각형 넓이 12ab</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 200" preserveAspectRatio="xMidYMid meet">
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <!-- 45-45-90 -->
+    <polygon points="38,154 156,154 156,36" fill="#faf9f5" stroke="#1a1917" stroke-width="1.8"/>
+    <rect x="144" y="142" width="12" height="12" fill="none" stroke="#1a1917" stroke-width="1.3"/>
+    <text x="66" y="146" font-size="11" font-weight="700" fill="#2b4560">45°</text>
+    <text x="98" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">1</text>
+    <text x="168" y="100" font-size="12" font-weight="700" fill="#1a1917">1</text>
+    <text x="84" y="88" font-size="12.5" font-weight="700" fill="#2b4560">√2</text>
+
+    <!-- 30-60-90 -->
+    <polygon points="224,154 388,154 388,60" fill="#faf9f5" stroke="#1a1917" stroke-width="1.8"/>
+    <rect x="376" y="142" width="12" height="12" fill="none" stroke="#1a1917" stroke-width="1.3"/>
+    <text x="262" y="146" font-size="11" font-weight="700" fill="#8c3b32">30°</text>
+    <text x="362" y="84" font-size="11" font-weight="700" fill="#2b4560">60°</text>
+    <text x="306" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">√3</text>
+    <text x="400" y="112" font-size="12" font-weight="700" fill="#1a1917">1</text>
+    <text x="296" y="96" font-size="12.5" font-weight="700" fill="#8c3b32">2</text>
+
+    <!-- General c cos theta, c sin theta -->
+    <polygon points="448,154 598,154 598,54" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.8"/>
+    <rect x="586" y="142" width="12" height="12" fill="none" stroke="#2b4560" stroke-width="1.3"/>
+    <text x="480" y="146" font-size="12" font-weight="700" fill="#2b4560">θ</text>
+    <text x="512" y="96" font-size="13" font-weight="700" fill="#1a1917">c</text>
+    <text x="524" y="174" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">c cos θ</text>
+    <text x="604" y="108" font-size="11.5" font-weight="700" fill="#8c3b32">c sin θ</text>
+  </g>
+</svg>
+  </g>
+</svg>

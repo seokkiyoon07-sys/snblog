@@ -34,6 +34,8 @@ export default function TrackedPostLink({
   const pathname = usePathname();
   const recommended = [
     'home_featured',
+    'home_experiment',
+    'home_exam',
     'featured_post',
     'sidebar_popular',
     'sidebar_related',

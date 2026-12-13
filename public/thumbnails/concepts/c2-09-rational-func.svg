@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 09단원 유리식과 유리함수">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 09단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 09</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">유리식과 유리함수</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">점근선 교점 (p, q) 하나만 찍으면 그래프·대칭성·역함수까지 자동으로 풀리는 분수함수</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 205" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u09h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+    <clipPath id="u09h-clip"><rect x="46" y="26" width="558" height="149"/></clipPath>
+  </defs>
+  <line x1="92.5" y1="26" x2="92.5" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="170.0" y1="26" x2="170.0" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="247.5" y1="26" x2="247.5" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="325.0" y1="26" x2="325.0" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="402.5" y1="26" x2="402.5" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="480.0" y1="26" x2="480.0" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="557.5" y1="26" x2="557.5" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="170.3" x2="604" y2="170.3" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="147.1" x2="604" y2="147.1" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="123.8" x2="604" y2="123.8" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="100.5" x2="604" y2="100.5" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="77.2" x2="604" y2="77.2" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="53.9" x2="604" y2="53.9" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="30.7" x2="604" y2="30.7" stroke="#eceae4" stroke-width="0.9"/><line x1="38" y1="123.8" x2="614" y2="123.8" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u09h-arr)"/><text x="619" y="127.8" font-size="11.5" font-style="italic" fill="#4f4c46">x</text><line x1="247.5" y1="183" x2="247.5" y2="16" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u09h-arr)"/><text x="254.5" y="20" font-size="11.5" font-style="italic" fill="#4f4c46">y</text><text x="234.5" y="137.8" font-size="11" fill="#6e6a62">O</text><line x1="46" y1="100.5" x2="604" y2="100.5" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="5 3"/><text x="600" y="95.5" text-anchor="end" font-size="11" font-weight="700" fill="#8c3b32">가로 점근선</text><line x1="325.0" y1="26" x2="325.0" y2="175" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="5 3"/><text x="330.0" y="40" font-size="11" font-weight="700" fill="#8c3b32">세로 점근선</text><path d="M 46.0,107.0 L 48.3,107.0 L 50.6,107.1 L 52.9,107.1 L 55.1,107.2 L 57.4,107.2 L 59.7,107.3 L 62.0,107.4 L 64.3,107.4 L 66.6,107.5 L 68.9,107.5 L 71.1,107.6 L 73.4,107.7 L 75.7,107.7 L 78.0,107.8 L 80.3,107.9 L 82.6,107.9 L 84.9,108.0 L 87.2,108.1 L 89.4,108.2 L 91.7,108.2 L 94.0,108.3 L 96.3,108.4 L 98.6,108.5 L 100.9,108.6 L 103.2,108.6 L 105.4,108.7 L 107.7,108.8 L 110.0,108.9 L 112.3,109.0 L 114.6,109.1 L 116.9,109.2 L 119.2,109.3 L 121.4,109.4 L 123.7,109.5 L 126.0,109.6 L 128.3,109.7 L 130.6,109.8 L 132.9,109.9 L 135.2,110.0 L 137.4,110.1 L 139.7,110.2 L 142.0,110.4 L 144.3,110.5 L 146.6,110.6 L 148.9,110.7 L 151.2,110.9 L 153.5,111.0 L 155.7,111.2 L 158.0,111.3 L 160.3,111.5 L 162.6,111.6 L 164.9,111.8 L 167.2,111.9 L 169.5,112.1 L 171.7,112.3 L 174.0,112.5 L 176.3,112.6 L 178.6,112.8 L 180.9,113.0 L 183.2,113.2 L 185.5,113.4 L 187.7,113.6 L 190.0,113.9 L 192.3,114.1 L 194.6,114.3 L 196.9,114.6 L 199.2,114.8 L 201.5,115.1 L 203.8,115.4 L 206.0,115.7 L 208.3,116.0 L 210.6,116.3 L 212.9,116.6 L 215.2,116.9 L 217.5,117.3 L 219.8,117.6 L 222.0,118.0 L 224.3,118.4 L 226.6,118.8 L 228.9,119.3 L 231.2,119.7 L 233.5,120.2 L 235.8,120.7 L 238.0,121.2 L 240.3,121.8 L 242.6,122.4 L 244.9,123.0 L 247.2,123.7 L 249.5,124.4 L 251.8,125.1 L 254.0,125.9 L 256.3,126.8 L 258.6,127.7 L 260.9,128.7 L 263.2,129.7 L 265.5,130.8 L 267.8,132.0 L 270.1,133.3 L 272.3,134.8 L 274.6,136.3 L 276.9,138.0 L 279.2,139.9 L 281.5,142.0 L 283.8,144.3 L 286.1,146.8 L 288.3,149.7 L 290.6,153.0 L 292.9,156.7 L 295.2,161.0 L 297.5,166.1 L 299.8,172.0 L 302.1,179.2 L 304.3,187.9" fill="none" stroke="#2b4560" stroke-width="2.5" clip-path="url(#u09h-clip)"/><path d="M 345.7,13.1 L 347.9,21.8 L 350.2,29.0 L 352.5,34.9 L 354.8,40.0 L 357.1,44.3 L 359.4,48.0 L 361.7,51.3 L 363.9,54.2 L 366.2,56.7 L 368.5,59.0 L 370.8,61.1 L 373.1,63.0 L 375.4,64.7 L 377.7,66.2 L 379.9,67.7 L 382.2,69.0 L 384.5,70.2 L 386.8,71.3 L 389.1,72.3 L 391.4,73.3 L 393.7,74.2 L 396.0,75.1 L 398.2,75.9 L 400.5,76.6 L 402.8,77.3 L 405.1,78.0 L 407.4,78.6 L 409.7,79.2 L 412.0,79.8 L 414.2,80.3 L 416.5,80.8 L 418.8,81.3 L 421.1,81.7 L 423.4,82.2 L 425.7,82.6 L 428.0,83.0 L 430.2,83.4 L 432.5,83.7 L 434.8,84.1 L 437.1,84.4 L 439.4,84.7 L 441.7,85.0 L 444.0,85.3 L 446.2,85.6 L 448.5,85.9 L 450.8,86.2 L 453.1,86.4 L 455.4,86.7 L 457.7,86.9 L 460.0,87.1 L 462.3,87.4 L 464.5,87.6 L 466.8,87.8 L 469.1,88.0 L 471.4,88.2 L 473.7,88.4 L 476.0,88.5 L 478.3,88.7 L 480.5,88.9 L 482.8,89.1 L 485.1,89.2 L 487.4,89.4 L 489.7,89.5 L 492.0,89.7 L 494.3,89.8 L 496.5,90.0 L 498.8,90.1 L 501.1,90.3 L 503.4,90.4 L 505.7,90.5 L 508.0,90.6 L 510.3,90.8 L 512.5,90.9 L 514.8,91.0 L 517.1,91.1 L 519.4,91.2 L 521.7,91.3 L 524.0,91.4 L 526.3,91.5 L 528.6,91.6 L 530.8,91.7 L 533.1,91.8 L 535.4,91.9 L 537.7,92.0 L 540.0,92.1 L 542.3,92.2 L 544.6,92.3 L 546.8,92.4 L 549.1,92.4 L 551.4,92.5 L 553.7,92.6 L 556.0,92.7 L 558.3,92.8 L 560.6,92.8 L 562.8,92.9 L 565.1,93.0 L 567.4,93.1 L 569.7,93.1 L 572.0,93.2 L 574.3,93.3 L 576.6,93.3 L 578.9,93.4 L 581.1,93.5 L 583.4,93.5 L 585.7,93.6 L 588.0,93.6 L 590.3,93.7 L 592.6,93.8 L 594.9,93.8 L 597.1,93.9 L 599.4,93.9 L 601.7,94.0 L 604.0,94.0" fill="none" stroke="#2b4560" stroke-width="2.5" clip-path="url(#u09h-clip)"/><circle cx="325.0" cy="100.5" r="4.2" fill="#ffffff" stroke="#8c3b32" stroke-width="1.5"/><text x="333.0" y="92.5" font-size="11" font-weight="700" fill="#8c3b32">점근선 교점</text><text x="394.8" y="64.4" font-size="11.5" font-weight="700" fill="#2b4560">한없이 가까워지지만 닿지 않음!</text>
+</svg>
+  </g>
+</svg>

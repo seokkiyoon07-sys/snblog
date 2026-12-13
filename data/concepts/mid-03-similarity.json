@@ -1,0 +1,129 @@
+{
+  "slug": "mid-03-similarity",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 3,
+  "unit_name": "도형의 닮음과 넓이·부피비",
+  "subtitle": "AA·SAS·SSS 닮음, 직각삼각형 닮음(소 공식), 평행선 선분 비와 닮음비 k → k² → k³",
+  "tagline": "수능 도형에서 막힐 때 90%의 돌파구는 ‘AA 닮음(각 두 개가 같은 두 삼각형)’을 찾는 것입니다.",
+  "reading_minutes": 12,
+  "difficulty_range": "중학 기하 핵심 · 수능 도형 최빈출",
+  "standards": ["[9수02-13]", "[9수02-14]"],
+  "sources": ["중학수학 기하 핵심", "수능 도형 연결 정리"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "크기는 달라도 비율은 같다 — 닮음 하나로 복잡한 길이를 한 번에",
+    "body": "사진을 $2$배로 확대하면 모든 변의 길이는 $2$배, 넓이는 $2^2 = 4$배, 입체 모형이라면 부피는 $2^3 = 8$배가 됩니다. 모양이 같아 확대·축소하면 포개지는 두 도형을 <b>닮음($\\sim$)</b>이라고 합니다.<br/><br/>수능에서 도형 극한이나 무한등비급수, 삼각함수 도형 문제를 풀 때 가장 강력한 무기가 바로 <b>AA 닮음</b>과 <b>닮음비 $k \\to$ 넓이비 $k^2$</b>입니다.",
+    "figure_title": "AA 닮음과 닮음비 k → 넓이비 k² → 부피비 k³",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 200\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"평행선으로 생기는 AA 닮음과 닮음비, 넓이비, 부피비 관계\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- Left: Parallel line similarity -->\n    <polygon points=\"146,28 56,164 256,164\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"101\" y1=\"96\" x2=\"201\" y2=\"96\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <text x=\"146\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">A</text>\n    <text x=\"88\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">D</text>\n    <text x=\"208\" y=\"96\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">E</text>\n    <text x=\"44\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">B</text>\n    <text x=\"262\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">C</text>\n    <text x=\"152\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">DE ∥ BC ⇒ △ADE ∽ △ABC (AA)</text>\n\n    <line x1=\"304\" y1=\"24\" x2=\"304\" y2=\"184\" stroke=\"#d6d2c9\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n\n    <!-- Right: k, k^2, k^3 -->\n    <rect x=\"344\" y=\"34\" width=\"264\" height=\"40\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\"/>\n    <text x=\"362\" y=\"59\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">길이비 (닮음비)   m : n</text>\n    <rect x=\"344\" y=\"84\" width=\"264\" height=\"40\" rx=\"2\" fill=\"#f2f5f8\" stroke=\"#2b4560\"/>\n    <text x=\"362\" y=\"109\" font-size=\"13\" font-weight=\"700\" fill=\"#2b4560\">넓이비              m² : n²</text>\n    <rect x=\"344\" y=\"134\" width=\"264\" height=\"40\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#8c3b32\"/>\n    <text x=\"362\" y=\"159\" font-size=\"13\" font-weight=\"700\" fill=\"#8c3b32\">부피비              m³ : n³</text>\n  </g>\n</svg>",
+    "figure_caption": "삼각형 내부에 밑변과 평행한 선을 그으면 즉시 AA 닮음이 만들어지며, 넓이비는 닮음비의 제곱이다.",
+    "roadmap": [
+      {
+        "step": "02. 외심·내심·무게중심",
+        "desc": "각의 이등분선 정리와 중선 2:1"
+      },
+      {
+        "step": "03. 도형의 닮음 (지금 여기)",
+        "desc": "AA 닮음, 직각삼각형 닮음 공식, 넓이·부피비"
+      },
+      {
+        "step": "04. 피타고라스와 삼각비",
+        "desc": "직각삼각형 변의 길이와 특수각 비율"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "삼각형 닮음 조건과 직각삼각형 닮음 공식 (소 공식)",
+      "tldr": "실전에서 가장 많이 쓰이는 닮음은 AA(두 각이 같음)이며, 직각삼각형에 수선을 내리면 3개의 닮은 직각삼각형이 생긴다.",
+      "concept_html": "<p>두 삼각형의 닮음 조건은 <b>SSS(세 변의 비가 같음)</b>, <b>SAS(두 변의 비와 끼인각 같음)</b>, <b>AA(두 내각의 크기가 같음)</b> 3가지입니다. 그중 수능에서는 각 두 개만 같아도 성립하는 <b>AA 닮음</b>이 압도적으로 많이 출제됩니다.</p><p>특히 직각삼각형 $ABC$($\\angle A = 90^\\circ$)의 꼭짓점 $A$에서 빗변 $BC$에 수선 $AH$를 내리면 $\\triangle ABC \\sim \\triangle HBA \\sim \\triangle HAC$가 되어 아래 4가지 공식이 쏟아집니다.</p><div class='formula-box'><div class='cond-tag'>직각삼각형 닮음 공식 ($\\angle A = 90^\\circ$, $AH \\perp BC$)</div><ul><li>$AB^2 = BH \\cdot BC$, $\\; AC^2 = CH \\cdot CB$</li><li><b>높이 제곱</b>: $AH^2 = BH \\cdot CH$</li><li><b>넓이(소 공식)</b>: $AB \\cdot AC = BC \\cdot AH$</li></ul></div>",
+      "figure_title": "직각삼각형 수선 분할과 닮음 공식 4종",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 190\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"직각삼각형의 빗변에 수선을 내렸을 때 성립하는 닮음 공식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <polygon points=\"58.0,148.0 294.0,148.0 103.4,55.0\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"103.4\" y1=\"55.0\" x2=\"103.4\" y2=\"148.0\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <rect x=\"103.4\" y=\"137.0\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.3\"/>\n    <path d=\"M 98.5 64.9 L 108.4 69.7 L 113.2 59.8\" fill=\"none\" stroke=\"#1a1917\" stroke-width=\"1.3\"/>\n    <text x=\"103.4\" y=\"45.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$A$ ($90^\\circ$)</text>\n    <text x=\"44.0\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$B$</text>\n    <text x=\"302.0\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$C$</text>\n    <text x=\"103.4\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">$H$</text>\n    <text x=\"66.7\" y=\"101.5\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$c$</text>\n    <text x=\"208.7\" y=\"97.5\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$b$</text>\n    <text x=\"115.4\" y=\"105.5\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">$h$</text>\n    <text x=\"80.7\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#57534e\">$x$</text>\n    <text x=\"198.7\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#57534e\">$y$</text>\n\n    <rect x=\"344\" y=\"28\" width=\"268\" height=\"134\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\"/>\n    <text x=\"362\" y=\"58\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1a1917\">$c^2 = x(x+y),\\; b^2 = y(x+y)$</text>\n    <text x=\"362\" y=\"88\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2b4560\">$h^2 = xy$ (기하평균)</text>\n    <text x=\"362\" y=\"118\" font-size=\"12.5\" font-weight=\"700\" fill=\"#8c3b32\">$bc = (x+y)h$ (소 공식)</text>\n    <text x=\"362\" y=\"146\" font-size=\"11\" fill=\"#57534e\">3개 직각삼각형이 모두 AA 닮음</text>\n  </g>\n</svg>",
+      "figure_caption": "반원 위의 점 A에서 지름 BC에 수선을 내리면 바로 이 직각삼각형 구조가 되며, h = √(xy)가 산술·기하평균 도식의 핵심이다.",
+      "worked_example": {
+        "title": "직각삼각형 수선의 길이 한 번에 구하기",
+        "problem": "$\\angle A = 90^\\circ$인 직각삼각형 $ABC$에서 $AB = 6, AC = 8$이고, $A$에서 빗변 $BC$에 내린 수선의 발을 $H$라 할 때, $AH$와 $BH$의 길이를 구하시오.",
+        "idea": "피타고라스로 $BC=10$을 구한 뒤, 소 공식과 $AB^2 = BH \\cdot BC$를 쓴다.",
+        "steps": [
+          "$BC = \\sqrt{6^2 + 8^2} = 10$.",
+          "소 공식: $6 \\times 8 = 10 \\times AH \\implies AH = \\dfrac{24}{5}$.",
+          "$AB^2 = BH \\cdot BC \\implies 36 = 10 \\cdot BH \\implies BH = \\dfrac{18}{5}$."
+        ],
+        "why": "좌표나 연립방정식 없이 닮음 공식 2줄로 빗변 위 수선의 발 위치를 정확히 잡을 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "직각이 2개 이상 보이면 각도를 ○, ×로 표시하라",
+        "body": "직각삼각형이 겹쳐 있는 문제에서는 한 예각을 $\\circ$, 다른 예각을 $\\times$($\\circ + \\times = 90^\\circ$)로 표시해 보세요. 숨어 있던 AA 닮음 쌍이 즉시 드러납니다."
+      },
+      "think_break": {
+        "question": "닮음비가 $2 : 3$인 두 원뿔이 있습니다. 작은 원뿔의 부피가 $16\\pi$일 때, 큰 원뿔의 부피는?",
+        "hint": "부피비는 닮음비의 세제곱($2^3 : 3^3$)입니다.",
+        "answer": "$54\\pi$입니다.",
+        "explanation": "부피비가 $8 : 27$이므로 $16\\pi : V = 8 : 27 \\implies V = 54\\pi$입니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "평행선 닮음에서 밑변의 비를 부분:부분으로 잘못 쓰기",
+      "wrong": "$DE \\parallel BC$일 때 $AD : DB = DE : BC$이다.",
+      "missing_condition": "밑변의 비는 반드시 ‘작은 삼각형 : 큰 삼각형’($AD : AB$)으로 잡아야 함",
+      "right": "$AD : AB = DE : BC$이다. ($AD : DB = AE : EC$는 옆변끼리만 성립)"
+    },
+    {
+      "num": "02",
+      "title": "넓이비나 부피비에 닮음비를 그대로 곱하기",
+      "wrong": "길이가 $3$배면 넓이도 $3$배, 부피도 $3$배다.",
+      "right": "길이비 $k$, 넓이비 $k^2$, 부피비 $k^3$을 항상 구분한다."
+    },
+    {
+      "num": "03",
+      "title": "대응 꼭짓점 순서를 섞어서 비례식 세우기",
+      "wrong": "눈대중으로 비슷한 위치의 변끼리 비례식을 세운다.",
+      "right": "같은 각과 마주 보는 변(대응변)끼리 짝지어 비례식을 세워야 역수 실수가 없다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "닮음 조건",
+      "math": "SSS, SAS, AA (실전 최빈출은 AA)",
+      "condition": "대응각 2개만 같아도 성립",
+      "counterexample": "변 1개와 각 1개만 같으면 부족"
+    },
+    {
+      "label": "직각삼각형 닮음",
+      "math": "$h^2 = xy,\\; c^2 = x(x+y),\\; bc = (x+y)h$",
+      "condition": "직각 꼭짓점에서 빗변에 수선",
+      "counterexample": "직각삼각형이 아니면 성립 안 함"
+    },
+    {
+      "label": "평행선 선분 비",
+      "math": "$AD : AB = DE : BC$, $AD : DB = AE : EC$",
+      "condition": "$DE \\parallel BC$",
+      "counterexample": "$AD : DB \\neq DE : BC$"
+    },
+    {
+      "label": "넓이비·부피비",
+      "math": "길이 $m:n \\implies$ 넓이 $m^2:n^2 \\implies$ 부피 $m^3:n^3$",
+      "condition": "닮은 도형",
+      "counterexample": "밑변만 다르고 높이가 같으면 넓이비는 $m:n$"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "몸이 커지면 다리에 걸리는 부담은 얼마나 늘까? — 제곱-세제곱 법칙",
+    "story": "만약 사람의 키를 모든 방향으로 똑같이 $10$배 키운 거인이 있다고 상상해 봅시다. 닮음비가 $10$이므로 다리뼈의 <b>단면적(무게를 버티는 힘)</b>은 넓이비에 따라 $10^2 = 100$배 커집니다.<br/><br/>그런데 몸무게는 <b>부피비</b>에 비례하므로 $10^3 = 1{,}000$배나 무거워집니다! 버티는 힘은 $100$배인데 짊어져야 할 무게는 $1{,}000$배가 되니, 거인은 한 걸음만 내디뎌도 자기 무게에 다리뼈가 부러지고 맙니다. 코끼리의 다리가 사슴에 비해 훨씬 굵고 뭉툭하게 진화한 이유도 바로 이 $k^2$ 대 $k^3$의 싸움 때문입니다.",
+    "takeaway": "길이가 $k$배 커질 때 넓이는 $k^2$배, 부피는 $k^3$배로 커진다는 닮음의 원리가 자연계 동물의 체형을 결정한다."
+  },
+  "math_history": {
+    "era": "BC 600년경",
+    "mathematician": "탈레스 (Thales of Miletus)",
+    "title": "피라미드에 올라가지 않고 그림자 닮음으로 높이를 잰 탈레스",
+    "story": "고대 그리스의 수학자 탈레스가 이집트를 방문했을 때, 아무도 거대한 쿠푸왕 피라미드의 높이를 직접 잴 수 없었습니다. 탈레스는 모래밭에 서서 <b>자신의 그림자 길이가 자신의 키와 정확히 같아지는 순간</b>을 기다렸다가, 곧바로 피라미드의 그림자 길이를 재어 피라미드의 높이를 구했습니다.<br/><br/>햇빛이 이루는 두 직각삼각형이 <b>AA 닮음</b>이라는 사실을 이용한 인류 최초의 간접 측량이었습니다.",
+    "legacy": "직접 잴 수 없는 높이나 거리를 작은 닮은 도형으로 옮겨 계산하는 발상은 현대 측량학과 천문학의 뿌리가 되었습니다."
+  }
+}

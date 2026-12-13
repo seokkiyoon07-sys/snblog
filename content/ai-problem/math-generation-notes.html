@@ -1,0 +1,44 @@
+---
+id: math-generation-notes
+title: 수학 문제 개발노트
+excerpt: SNarGEN으로 수능형 수학 문제를 만드는 과정에서 바뀐 점을 날짜별로 기록합니다. 생성 품질, 풀이 검증, 참고 기출의 변화를 확인하세요.
+category: ai-problem
+problemContentType: devlog
+problemSubject: math
+tags:
+  - AI출제
+  - 수능수학
+  - SNarGEN
+  - SNarGO
+  - 개발노트
+  - SN독학기숙학원
+author: SN독학기숙학원
+date: 2026-10-27
+readTime: "3"
+featured: false
+# 수학 전용 항목이 쌓이면 공개
+published: false
+thumbnail: /images/thumbnail/problems/math-generation-notes.svg
+url: /problems/math-generation-notes
+---
+<div class="sn-update-timeline not-prose">
+<div class="sn-update-intro"><p>2026.02.24 — 10.21 <span>8개 날짜 · 최신순</span></p><p>SNarGEN으로 수능형 수학 문제를 만드는 과정에서 바뀐 점을 날짜별로 모았습니다. 날마다의 출제 기록은 AI 출제 로그에서 확인하세요.</p></div>
+<nav class="sn-update-months" aria-label="업데이트 월별 이동"><a href="#updates-2026-10">10월</a><a href="#updates-2026-06">6월</a><a href="#updates-2026-03">3월</a><a href="#updates-2026-02">2월</a></nav>
+<p class="sn-update-note">‘공통’ 표시 항목은 수학을 포함한 전 과목 문제 생성 파이프라인의 변경으로, SNarGPT 업데이트 노트에서 옮겨 왔습니다. 프롬프트는 요약만 공개합니다.</p>
+<div class="sn-update-month" id="updates-2026-10"><h2>10월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-10-21">10.21</time><div class="sn-update-card"><h3>출제 과정 공개</h3><p class="sn-update-brief">사람의 출제 설계 · SNarGEN 초안 · SNarGO 등 AI 교차 검수 · 교과 선생님 최종 검증</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">안내</span><div><h4>출제 과정과 검토 기준</h4><p>출제 담당자가 범위·평가 능력·난도를 정하면 SNarGEN이 문제와 해설 초안을 쓰고, SNarGO를 포함한 여러 AI의 교차 검수와 수정을 거친 뒤 수학 선생님이 최종 검증합니다. 통과하지 못한 문항은 수정 단계로 돌아갑니다. 자세한 과정은 <a href="/problems/how-ai-makes-suneung-problems">AI는 수능형 문제를 어떻게 만들까?</a>에 정리했습니다.</p></div></div></div></details></div></div>
+<div class="sn-update-entry"><time datetime="2026-10-17">10.17</time><div class="sn-update-card"><h3>출제 노하우 전면 반영</h3><p class="sn-update-brief">공통 · 검수 포인트와 선생님 피드백을 생성 파이프라인에 반영</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>문제 생성 품질</h4><p>그동안 쌓은 문제 생성 노하우를 snargen_genesis 파이프라인에 전면 반영했습니다. 생성 품질은 수치보다 체감으로 판단하는 영역이어서, 선생님 대상 테스트를 거치며 계속 개선합니다.</p></div></div></div></details></div></div>
+<div class="sn-update-entry"><time datetime="2026-10-14">10.14</time><div class="sn-update-card"><h3>생성 모델 일부 교체</h3><p class="sn-update-brief">공통 · 파이프라인 일부에 Gemini 4 Argon 적용</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>Gemini 4 Argon 적용</h4><p>snargen_genesis 파이프라인의 일부 단계에 Gemini 4 Argon을 적용했습니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-06"><h2>6월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-06-06">06.06</time><div class="sn-update-card"><h3>동시 생성·풀이 한도 확대</h3><p class="sn-update-brief">공통 · 동시 생성 5문제 · SNarGO 수학 동시 풀이 10문제</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">한도</span><div><h4>동시 생성과 풀이</h4><p>snargen_genesis가 한 번에 만들 수 있는 문제 수를 5문제로, snargo_math가 한 번에 풀 수 있는 문제 수를 10문제로 늘렸습니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-03"><h2>3월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-03-27">03.27</time><div class="sn-update-card"><h3>피드백 반영 품질 개선</h3><p class="sn-update-brief">공통 · 교사·학생 피드백 반영</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>SNarGen Genesis</h4><p>교사와 학생의 피드백을 반영해 문제 생성 품질을 개선했습니다.</p></div></div></div></details></div></div>
+<div class="sn-update-entry"><time datetime="2026-03-08">03.08</time><div class="sn-update-card"><h3>수학 기출 2,160문제 추가</h3><p class="sn-update-brief">고1·고2 학력평가 수록 · SNarGO 내부 풀이 정답률 99.814%</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">추가</span><div><h4>참고 기출 확대</h4><p>고1 2013~2025년, 고2 2025년까지의 학력평가 수학 2,160문제를 RAG에 추가했습니다. 수록된 문제는 공식 해설과 SNarGO 해설을 함께 참고할 수 있습니다.</p></div></div><div class="sn-update-change"><span class="sn-update-badge">검증</span><div><h4>SNarGO 내부 풀이 결과</h4><p>추가한 2,160문제 중 최초 풀이에서 4문제를 틀려 정답률 99.814%를 기록했고, 재풀이에서는 모두 맞혔습니다. 내부 시험 결과이며, 촬영 이미지 등 모든 입력에 대한 보장 수치는 아닙니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-02"><h2>2월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-02-25">02.25</time><div class="sn-update-card"><h3>수학 특화에서 전 과목으로</h3><p class="sn-update-brief">공통 · 수학 특화 SNarGen Genesis를 전 과목으로 확장</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">추가</span><div><h4>전 과목 문제 생성</h4><p>수학 문제 생성에 특화해 만든 SNarGen Genesis를 전 과목 문제 생성으로 확장했습니다. 도표·실사 이미지가 들어간 문제도 지원합니다.</p></div></div></div></details></div></div>
+<div class="sn-update-entry"><time datetime="2026-02-24">02.24</time><div class="sn-update-card"><h3>하이브리드 기출 검색</h3><p class="sn-update-brief">정확 검색 + 유사 검색 · 병렬 생성 실패 처리</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>하이브리드 문제 검색</h4><p>정확 검색과 유사 검색을 결합한 2세대 검색엔진으로 바꿔, 개념·풀이 구조가 비슷한 기출을 찾으면서 특정 문항도 정확하게 찾을 수 있게 했습니다.</p></div></div><div class="sn-update-change"><span class="sn-update-badge">수정</span><div><h4>병렬 생성 실패 처리</h4><p>병렬 문제 생성이 모두 실패했을 때의 종료 처리를 보완했습니다.</p></div></div></div></details></div></div>
+</div></div>
+</div>

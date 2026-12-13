@@ -2,7 +2,8 @@
 
 `main`에 SNarGPT 업데이트 노트를 반영하면 기존 잔디 웹훅으로 새 날짜 항목을 한 메시지에 묶어 전송합니다. 로컬 파일 저장만으로는 전송하지 않습니다. GitHub push 기준이므로 운영 배포 완료를 보장하는 알림은 아닙니다.
 
-- 대상: `content/startup/snargpt-development-2026.html`
+- 대상: `content/startup/snargpt-development-2026.html`, `content/ai-problem/korean-generation-notes.html`(국어 문제 개발노트), `content/ai-problem/math-generation-notes.html`(수학 문제 개발노트)
+- 타임라인 글을 추가하려면 `src/lib/post-updates.ts`의 `UPDATE_TIMELINE_IDS`, `scripts/notify-posts.cjs`의 `TIMELINES`, 워크플로 `paths`를 함께 수정합니다.
 - 각 날짜 카드의 제목과 `sn-update-brief`를 알림 요약으로 사용합니다.
 - 글 작성 시 공개 가능한 기능과 이용 주의사항을 짧게 요약하세요. 내부 서버 구성, 접속 정보, 장비 연결 방식은 요약에 포함하지 않습니다.
 - 별도 AI API나 API 키는 필요하지 않습니다. 작성자가 준비한 요약을 기존 스크립트가 전달합니다.

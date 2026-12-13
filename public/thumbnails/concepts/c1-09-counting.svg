@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학1 09단원 경우의 수">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학1 · 09단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 09</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">경우의 수</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">‘더할까, 곱할까?’에서 ‘줄 세우기(순열) vs 대표 뽑기(조합)’까지 그림으로 꿰뚫기</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 204" preserveAspectRatio="xMidYMid meet">
+  <!-- Left panel: Sum rule -->
+  <rect x="14" y="12" width="298" height="180" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <rect x="56" y="21" width="214" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="163" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">합의 법칙 · 갈림길 (또는)</text>
+
+  <path d="M 76 98 Q 163 44 250 98" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+  <path d="M 76 100 Q 163 60 250 100" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+  <path d="M 76 102 Q 163 76 250 102" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+  <rect x="121" y="54" width="84" height="20" rx="2" fill="#f2f5f8" stroke="#c5d3e0"/>
+  <text x="163" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#243b53">버스 3가지</text>
+
+  <path d="M 76 106 Q 163 130 250 106" fill="none" stroke="#1a1917" stroke-width="1.7"/>
+  <path d="M 76 108 Q 163 148 250 108" fill="none" stroke="#1a1917" stroke-width="1.7"/>
+  <rect x="117" y="126" width="92" height="20" rx="2" fill="#f5f3ed" stroke="#d6d2c9"/>
+  <text x="163" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">지하철 2가지</text>
+
+  <circle cx="62" cy="103" r="17" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/>
+  <text x="62" y="107" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">집</text>
+  <circle cx="264" cy="103" r="17" fill="#1a1917"/>
+  <text x="264" y="107" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff">학교</text>
+
+  <rect x="48" y="159" width="230" height="24" rx="2" fill="#f2f5f8"/>
+  <text x="163" y="175" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">택 1 (동시 불가) → 3 + 2 = 5가지</text>
+
+  <!-- Right panel: Product rule -->
+  <rect x="328" y="12" width="298" height="180" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <rect x="366" y="21" width="222" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="477" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">곱의 법칙 · 연속 단계 (그리고)</text>
+
+  <path d="M 384 99 Q 424 68 462 99" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+  <line x1="384" y1="103" x2="462" y2="103" stroke="#2b4560" stroke-width="1.8"/>
+  <path d="M 384 107 Q 424 138 462 107" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+  <text x="423" y="69" text-anchor="middle" font-size="11" font-weight="700" fill="#243b53">3가지</text>
+
+  <path d="M 490 99 Q 530 74 568 99" fill="none" stroke="#1a1917" stroke-width="1.8"/>
+  <path d="M 490 107 Q 530 132 568 107" fill="none" stroke="#1a1917" stroke-width="1.8"/>
+  <text x="529" y="69" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">2가지</text>
+
+  <circle cx="368" cy="103" r="16" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/>
+  <text x="368" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#243b53">A</text>
+  <circle cx="476" cy="103" r="16" fill="#ffffff" stroke="#1a1917" stroke-width="1.6"/>
+  <text x="476" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">B</text>
+  <circle cx="584" cy="103" r="16" fill="#1a1917"/>
+  <text x="584" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">C</text>
+
+  <rect x="362" y="159" width="230" height="24" rx="2" fill="#f2f5f8"/>
+  <text x="477" y="175" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">연속 선택 → 3 × 2 = 6가지</text>
+</svg>
+  </g>
+</svg>

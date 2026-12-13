@@ -1,0 +1,240 @@
+{
+  "slug": "sci2-04-energy",
+  "subject": "통합과학",
+  "series": "통합과학2",
+  "unit_no": 4,
+  "unit_name": "태양 에너지와 전기 에너지",
+  "subtitle": "태양의 수소 핵융합에서 자석–코일 전자기 유도 · 에너지 효율 · 지속 가능한 신재생 에너지까지",
+  "tagline": "지구의 거의 모든 에너지는 태양의 수소 핵융합에서 시작되고, 우리가 쓰는 전기는 자석과 코일의 상대 운동(전자기 유도)이나 태양 전지·연료전지로 전환하여 효율적으로 사용합니다!",
+  "reading_minutes": 17,
+  "difficulty_range": "교과서 핵심 ~ 수능형 전자기 유도 실험·에너지 효율·발전 방식 자료 해석",
+  "standards": ["[10통과2-02-04]", "[10통과2-02-05]", "[10통과2-02-06]"],
+  "sources": [
+    "22개정 통합과학2 교과서 (태양 에너지의 생성과 전환 · 전기 에너지의 생산 · 에너지 효율과 신재생 에너지)",
+    "SN 실전 사고력 구성 (질량 결손 개념 · 자석–코일 검류계 실험 · 입력/유용한 출력 효율 비교 · 발전 방식 분석)"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "태양 빛에서 시작된 에너지가 어떻게 전기가 되고, 전구에 넣은 에너지의 몇 %가 빛이 될까요?",
+    "body": "우리가 매일 켜는 스마트폰과 조명, 바람을 가르는 풍력 발전기, 지붕 위의 태양광 패널까지 — 이 모든 에너지는 어디서 와서 어떻게 전기 에너지로 바뀔까요?<br/><br/>거슬러 올라가면 그 출발점은 1억 5천만 km 떨어진 태양 중심부의 <b>수소 핵융합</b>입니다. 지구에 도착한 태양 에너지는 물과 바람을 움직이고 식물의 광합성에 저장되며, 발전소에서는 자석과 코일의 상대 운동을 이용한 <b>전자기 유도</b>로 전기를 만듭니다. 또 전기 기기를 쓸 때는 공급한 <b>입력 에너지</b> 중 얼마가 우리가 원하는 <b>유용한 출력 에너지</b>로 바뀌고 얼마가 주위로 열로 퍼지는지(<b>에너지 효율</b>)를 따져야 하죠.<br/><br/>이번 단원에서는 22개정 통합과학2의 핵심 흐름에 맞춰 <b>태양의 핵융합 → 자석–코일 전자기 유도 → 에너지 효율 비교 → 다양한 발전 방식과 신재생 에너지</b>까지 한눈에 정복해 봅시다!",
+    "figure_title": "태양 핵융합에서 전기 생산 · 에너지 효율 · 신재생 에너지까지 전체 흐름",
+    "svg": "<svg role=\"img\" aria-label=\"태양의 수소 핵융합에서 시작된 에너지가 자석과 코일의 전자기 유도 발전, 에너지 전환 효율 비교, 다양한 신재생 에너지로 이어지는 4단계 흐름도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s4h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">태양에서 지속 가능한 전기 문명까지 — 에너지 전환 4단계</text>\n\n  <!-- Step 1: Sun -->\n  <rect x=\"26\" y=\"58\" width=\"132\" height=\"144\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <circle cx=\"92\" cy=\"96\" r=\"22\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"92\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#92400e\">태양</text>\n  <text x=\"92\" y=\"140\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">수소 핵융합</text>\n  <text x=\"92\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#78350f\">수소→헬륨(다단계)</text>\n  <text x=\"92\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">질량 감소 → 에너지</text>\n\n  <line x1=\"162\" y1=\"130\" x2=\"178\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s4h-arr)\"/>\n\n  <!-- Step 2: Electromagnetic Induction -->\n  <rect x=\"182\" y=\"58\" width=\"132\" height=\"144\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"204\" y=\"76\" width=\"88\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"248\" y=\"99\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">발전기</text>\n  <text x=\"248\" y=\"140\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a8a\">전자기 유도</text>\n  <text x=\"248\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#334155\">자석·코일 상대 운동</text>\n  <text x=\"248\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">검류계 유도 전류</text>\n\n  <line x1=\"318\" y1=\"130\" x2=\"334\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s4h-arr)\"/>\n\n  <!-- Step 3: Energy Efficiency -->\n  <rect x=\"338\" y=\"58\" width=\"132\" height=\"144\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <rect x=\"360\" y=\"76\" width=\"88\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#dc2626\"/>\n  <text x=\"404\" y=\"99\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b91c1c\">에너지 효율</text>\n  <text x=\"404\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#991b1b\">유용한 출력 / 입력</text>\n  <text x=\"404\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#7f1d1d\">일부는 주위 열 전달</text>\n  <text x=\"404\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">고효율 기기 절약</text>\n\n  <line x1=\"474\" y1=\"130\" x2=\"490\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s4h-arr)\"/>\n\n  <!-- Step 4: Power Generation & Renewables -->\n  <rect x=\"494\" y=\"58\" width=\"120\" height=\"144\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <rect x=\"512\" y=\"76\" width=\"84\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16a34a\"/>\n  <text x=\"554\" y=\"99\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">미래 발전</text>\n  <text x=\"554\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">화력·핵·수력·풍력</text>\n  <text x=\"554\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#166534\">태양광 (광기전)</text>\n  <text x=\"554\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\">수소 연료전지</text>\n</svg>",
+    "figure_caption": "에너지의 총량은 전환 과정에서 보존되지만, 일부가 주위로 열에너지로 퍼지면 다시 모으기 어려우므로 에너지 효율을 높이고 지속 가능한 발전 방식으로 전환해야 한다.",
+    "roadmap": [
+      {
+        "step": "01. 태양의 수소 핵융합",
+        "desc": "다단계 핵융합과 질량 감소에 따른 에너지 방출, 지구 에너지 전환"
+      },
+      {
+        "step": "02. 전자기 유도와 발전기",
+        "desc": "자석–코일 상대 운동과 닫힌 회로의 검류계 유도 전류 관찰"
+      },
+      {
+        "step": "03. 에너지 전환과 효율",
+        "desc": "입력·유용한 출력·주위 전달 에너지 비교를 통한 효율 해석"
+      },
+      {
+        "step": "04. 발전 방식과 신재생 에너지",
+        "desc": "화력·핵·수력·풍력 vs 태양광(광기전)·수소 연료전지 비교"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "태양의 수소 핵융합 반응과 에너지 전환 — 사라진 질량의 정체!",
+      "tldr": "태양 중심부에서 수소 원자핵이 여러 단계를 거쳐 헬륨 원자핵을 만들 때, 줄어든 질량에 해당하는 막대한 에너지가 방출된다!",
+      "concept_html": "<p>태양은 무려 46억 년 동안 한순간도 쉬지 않고 어마어마한 빛과 열을 뿜어내고 있습니다. 석탄이나 가스를 태우는 화학 연소라면 몇천 년 만에 다 타 버렸을 텐데, 태양의 비결은 무엇일까요? 바로 중심부(약 $1,500\\text{만 K}$)의 초고온·초고압 상태에서 일어나는 <b>수소 핵융합 반응</b>입니다!</p><div class='formula-box'><div class='cond-tag'>태양의 수소 핵융합과 질량–에너지 전환</div><p style='margin:0 0 6px;font-weight:700;color:#1e3a8a;'>수소 원자핵이 여러 단계를 거쳐 헬륨 원자핵을 만들고, 줄어든 질량에 해당하는 에너지가 방출된다.</p>$$E = \\Delta m c^2 \\quad (\\Delta m: \\text{줄어든 질량},\\; c = 3 \\times 10^8\\,\\mathrm{m/s}: \\text{진공에서의 빛의 속력})$$</div><p>반응 전 수소 원자핵들의 질량 합이 반응 후 만들어진 헬륨 원자핵의 질량보다 아주 살짝 큽니다. 이 줄어든 질량 $\\Delta m$(<b>질량 결손</b>)에 빛의 속력의 제곱($c^2$)을 곱한 막대한 에너지가 태양 복사 에너지로 방출되는 것이죠!</p><p>지구에 도달한 태양 에너지는 우리 주변의 거의 모든 에너지원으로 변신합니다:</p><ul><li><b>화석 연료</b>: 태양 빛 → 광합성(화학 에너지) → 지층 매몰 → 석탄·석유</li><li><b>풍력·수력·파력</b>: 태양 열 → 대기·물 순환(바람의 운동 에너지, 댐의 퍼텐셜 에너지)</li><li><b>주의! 태양 에너지가 근원이 아닌 3가지</b>: <b>조력 에너지</b>(달·태양의 인력), <b>지열 에너지</b>(지구 내부 방사성 원소 붕괴열), <b>핵에너지</b>(우라늄 핵분열)!</li></ul>",
+      "figure_title": "태양 중심부의 다단계 수소 핵융합과 질량 감소(E = Δmc²) 개념도",
+      "svg": "<svg role=\"img\" aria-label=\"태양 중심부에서 수소 원자핵이 여러 단계를 거쳐 헬륨 원자핵을 만들고 줄어든 질량에 해당하는 에너지가 방출되는 개념도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s4f1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#ea580c\"></path>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"></rect>\n\n  <!-- Left: Hydrogen nuclei -->\n  <rect x=\"30\" y=\"34\" width=\"174\" height=\"172\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect>\n  <text x=\"117\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">반응 전: 수소 원자핵들</text>\n  <circle cx=\"82\" cy=\"96\" r=\"16\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></circle>\n  <text x=\"82\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">p</text>\n  <circle cx=\"152\" cy=\"96\" r=\"16\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></circle>\n  <text x=\"152\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">p</text>\n  <circle cx=\"82\" cy=\"142\" r=\"16\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></circle>\n  <text x=\"82\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">p</text>\n  <circle cx=\"152\" cy=\"142\" r=\"16\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></circle>\n  <text x=\"152\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">p</text>\n  <text x=\"117\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">반응 전 총질량이 더 큼</text>\n\n  <!-- Fusion Arrow -->\n  <line x1=\"210\" y1=\"120\" x2=\"296\" y2=\"120\" stroke=\"#ea580c\" stroke-width=\"2.6\" marker-end=\"url(#s4f1-arr)\"></line>\n  <rect x=\"210\" y=\"84\" width=\"88\" height=\"28\" rx=\"8\" fill=\"#fff7ed\" stroke=\"#ea580c\"></rect>\n  <text x=\"254\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#c2410c\">여러 단계 융합</text>\n  <text x=\"254\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7c2d12\">약 1,500만 K</text>\n\n  <!-- Right: Helium + Energy -->\n  <rect x=\"304\" y=\"34\" width=\"306\" height=\"172\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.5\"></rect>\n  <text x=\"457\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">반응 후: 헬륨 원자핵 + 에너지 방출</text>\n\n  <!-- He nucleus cluster -->\n  <circle cx=\"364\" cy=\"108\" r=\"14\" fill=\"#3b82f6\" stroke=\"#1d4ed8\"></circle>\n  <text x=\"364\" y=\"112\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">p</text>\n  <circle cx=\"388\" cy=\"108\" r=\"14\" fill=\"#94a3b8\" stroke=\"#475569\"></circle>\n  <text x=\"388\" y=\"112\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">n</text>\n  <circle cx=\"364\" cy=\"132\" r=\"14\" fill=\"#94a3b8\" stroke=\"#475569\"></circle>\n  <text x=\"364\" y=\"136\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">n</text>\n  <circle cx=\"388\" cy=\"132\" r=\"14\" fill=\"#3b82f6\" stroke=\"#1d4ed8\"></circle>\n  <text x=\"388\" y=\"136\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">p</text>\n  <text x=\"376\" y=\"166\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">헬륨 원자핵 (질량↓)</text>\n\n  <text x=\"434\" y=\"126\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#dc2626\">+</text>\n\n  <!-- Energy Burst Box -->\n  <rect x=\"454\" y=\"76\" width=\"142\" height=\"86\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.6\"></rect>\n  <text x=\"525\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b91c1c\">줄어든 질량 Δm</text>\n  <text x=\"525\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\">E = Δmc²</text>\n  <text x=\"525\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#7f1d1d\">빛·열 복사 에너지 방출!</text>\n\n  <text x=\"457\" y=\"192\" text-anchor=\"middle\" font-size=\"9.7\" font-weight=\"700\" fill=\"#92400e\">여러 단계를 거쳐 헬륨 원자핵이 생성되며 태양 질량은 서서히 감소</text>\n</svg>",
+      "figure_caption": "태양 중심부에서 수소 원자핵이 여러 단계를 거쳐 헬륨 원자핵을 만들 때 반응 후 총질량이 줄어들며, 그 질량 감소(Δm)에 해당하는 에너지가 방출된다.",
+      "worked_example": {
+        "title": "태양 에너지의 근원 구별 및 전환 과정 추적하기",
+        "problem": "다음 에너지원 중 근원이 태양 에너지인 것만을 모두 고르시오: [ㄱ. 화석 연료, ㄴ. 수력 에너지, ㄷ. 조력 에너지, ㄹ. 지열 에너지, ㅁ. 풍력 에너지]",
+        "idea": "태양 에너지가 근원이 ‘아닌’ 3대 예외(조력·지열·핵)만 걸러내면 나머지는 전부 태양 에너지!",
+        "steps": [
+          "화석 연료(ㄱ): 과거 생물이 태양 빛으로 광합성해 저장한 화학 에너지 → 태양 에너지 O.",
+          "수력(ㄴ)·풍력(ㅁ): 태양 열로 물과 대기가 순환해 생기는 에너지 → 태양 에너지 O.",
+          "조력(ㄷ)은 달·태양의 인력, 지열(ㄹ)은 지구 내부 열이 근원이므로 제외! 정답은 ㄱ, ㄴ, ㅁ."
+        ],
+        "why": "조력·지열·핵에너지 3가지만 예외로 정확히 묶어 두면 에너지 근원 문제는 절대 틀리지 않습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "태양의 질량은 점점 줄어든다! (질량 결손)",
+        "body": "수소 핵융합 반응이 일어날 때마다 질량의 일부($\\Delta m$)가 빛과 열에너지로 바뀌어 우주로 날아갑니다. 따라서 <b>태양의 전체 질량은 시간이 지날수록 서서히 감소</b>하고, 중심부의 수소 비율은 줄어들고 헬륨 비율은 늘어납니다!"
+      },
+      "think_break": {
+        "question": "수력 발전에서 댐에 고인 물이 떨어지며 터빈을 돌릴 때, 태양 에너지가 전기 에너지로 바뀌기까지의 에너지 전환 순서를 적어 보세요!",
+        "hint": "태양 복사 에너지 → 물 증발·강수(높은 곳의 퍼텐셜 에너지) → 낙하(운동 에너지) → 발전기(전기 에너지)!",
+        "answer": "태양 복사(열) 에너지 → 물의 중력 퍼텐셜 에너지 → 물의 운동 에너지 → 전기 에너지!",
+        "explanation": "태양 열이 바닷물을 증발시켜 산에 비로 내리게 한 덕분에 댐에 퍼텐셜 에너지가 저장됩니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "전자기 유도와 전기 에너지 생산 — 자석–코일 상대 운동과 검류계 관찰!",
+      "tldr": "닫힌 코일을 통과하는 자기장이 변하면 유도 전류가 흐른다! 자석과 코일의 상대 운동 방향이 바뀌면 검류계 바늘 방향이 반대가 되고, 빠르게 움직일수록 바늘이 크게 움직인다.",
+      "concept_html": "<p>발전소에서 터빈을 돌려 전기를 만드는 핵심 원리는 <b>전자기 유도</b>입니다. 닫힌 회로(검류계에 연결된 코일) 근처에서 자석을 움직이거나, 자석 사이에서 코일을 회전시켜 <b>코일을 통과하는 자기장이 변할 때 유도 전류가 흐르는 현상</b>이죠!</p><p>실험실에서 검류계(전류의 방향과 세기를 재는 장치)에 코일을 연결하고 막대자석을 움직여 보면 다음 4가지 규칙을 직접 확인할 수 있습니다:</p><ul><li><b>자석을 코일에 가까이하거나 멀리할 때</b>: 코일 내부의 자기장이 변하므로 검류계 바늘이 움직입니다(유도 전류 발생).</li><li><b>자석이 코일 안에서 정지해 있을 때</b>: 자기장이 강하더라도 <b>변화가 없으므로</b> 유도 전류는 $0$입니다!</li><li><b>유도 전류의 방향</b>: 자석의 이동 방향(접근 vs 후퇴)을 반대로 하거나 자석의 극(N극 vs S극)을 반대로 하면 검류계 바늘이 <b>반대 방향</b>으로 움직입니다(자기장 변화를 방해하는 방향).</li><li><b>유도 전류의 세기</b>: 자석을 더 <b>빠르게</b> 움직일수록, 더 <b>센 자석</b>을 쓸수록, 코일의 <b>감은 수</b>가 많을수록 검류계 바늘이 더 크게 흔들립니다.</li></ul><div class='formula-box'><div class='cond-tag'>발전기의 에너지 전환 원리</div>$$\\text{자석, 코일의 상대 운동 (역학적 에너지)} \\;\\xrightarrow{\\;\\text{전자기 유도}\\;}\\; \\text{유도 전류 (전기 에너지)}$$</div>",
+      "figure_title": "자석–코일 상대 운동에 따른 닫힌 회로의 검류계 바늘 변화 비교",
+      "svg": "<svg role=\"img\" aria-label=\"막대자석 N극이 코일에 접근할 때, 정지할 때, 멀어질 때, 빠르게 접근할 때 닫힌 회로의 검류계 바늘 방향과 흔들림 크기를 비교한 실험 모식도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s4f2-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"s4f2-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">자석–코일 상대 운동 조건에 따른 검류계(G) 바늘 변화</text>\n\n  <!-- Case 1: N approaches slowly -->\n  <rect x=\"26\" y=\"46\" width=\"142\" height=\"168\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"97\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">① N극 천천히 접근</text>\n  <rect x=\"44\" y=\"74\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#3b82f6\"/>\n  <text x=\"56\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">S</text>\n  <rect x=\"68\" y=\"74\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#ef4444\"/>\n  <text x=\"80\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">N</text>\n  <line x1=\"96\" y1=\"82\" x2=\"116\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#s4f2-r)\"/>\n  <rect x=\"122\" y=\"70\" width=\"34\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"139\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">코일</text>\n  <!-- Galvanometer 1 (slight right) -->\n  <circle cx=\"97\" cy=\"142\" r=\"24\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.4\"/>\n  <text x=\"97\" y=\"131\" text-anchor=\"middle\" font-size=\"9\" fill=\"#64748b\">0</text>\n  <line x1=\"97\" y1=\"158\" x2=\"108\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <text x=\"97\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e3a8a\">오른쪽 약간 편향</text>\n  <text x=\"97\" y=\"198\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(유도 전류 발생)</text>\n\n  <!-- Case 2: Magnet stops -->\n  <rect x=\"176\" y=\"46\" width=\"142\" height=\"168\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"247\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#475569\">② 자석 정지 (속력 0)</text>\n  <rect x=\"200\" y=\"74\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#3b82f6\"/>\n  <text x=\"212\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">S</text>\n  <rect x=\"224\" y=\"74\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#ef4444\"/>\n  <text x=\"236\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">N</text>\n  <rect x=\"258\" y=\"70\" width=\"34\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n  <text x=\"275\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">코일</text>\n  <!-- Galvanometer 2 (zero) -->\n  <circle cx=\"247\" cy=\"142\" r=\"24\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.4\"/>\n  <text x=\"247\" y=\"131\" text-anchor=\"middle\" font-size=\"9\" fill=\"#64748b\">0</text>\n  <line x1=\"247\" y1=\"158\" x2=\"247\" y2=\"124\" stroke=\"#64748b\" stroke-width=\"2.2\"/>\n  <text x=\"247\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#475569\">바늘 0 (전류 없음)</text>\n  <text x=\"247\" y=\"198\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#64748b\">(자기장 변화 없음)</text>\n\n  <!-- Case 3: N moves away -->\n  <rect x=\"326\" y=\"46\" width=\"142\" height=\"168\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"397\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b91c1c\">③ N극 멀어짐</text>\n  <line x1=\"364\" y1=\"82\" x2=\"342\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s4f2-b)\"/>\n  <rect x=\"368\" y=\"74\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#3b82f6\"/>\n  <text x=\"380\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">S</text>\n  <rect x=\"392\" y=\"74\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#ef4444\"/>\n  <text x=\"404\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">N</text>\n  <rect x=\"424\" y=\"70\" width=\"34\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"441\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">코일</text>\n  <!-- Galvanometer 3 (left) -->\n  <circle cx=\"397\" cy=\"142\" r=\"24\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.4\"/>\n  <text x=\"397\" y=\"131\" text-anchor=\"middle\" font-size=\"9\" fill=\"#64748b\">0</text>\n  <line x1=\"397\" y1=\"158\" x2=\"386\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"397\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">왼쪽 편향 (반대 방향)</text>\n  <text x=\"397\" y=\"198\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#7f1d1d\">(자기장 감소 방해)</text>\n\n  <!-- Case 4: N approaches fast -->\n  <rect x=\"476\" y=\"46\" width=\"138\" height=\"168\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"545\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#15803d\">④ N극 빠르게 접근</text>\n  <rect x=\"488\" y=\"74\" width=\"22\" height=\"16\" rx=\"2\" fill=\"#3b82f6\"/>\n  <text x=\"499\" y=\"86\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ffffff\">S</text>\n  <rect x=\"510\" y=\"74\" width=\"22\" height=\"16\" rx=\"2\" fill=\"#ef4444\"/>\n  <text x=\"521\" y=\"86\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"800\" fill=\"#ffffff\">N</text>\n  <line x1=\"535\" y1=\"82\" x2=\"564\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.8\" marker-end=\"url(#s4f2-r)\"/>\n  <rect x=\"570\" y=\"70\" width=\"34\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"587\" y=\"86\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#15803d\">코일</text>\n  <!-- Galvanometer 4 (strong right) -->\n  <circle cx=\"545\" cy=\"142\" r=\"24\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.4\"/>\n  <text x=\"545\" y=\"131\" text-anchor=\"middle\" font-size=\"9\" fill=\"#64748b\">0</text>\n  <line x1=\"545\" y1=\"158\" x2=\"564\" y2=\"136\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <text x=\"545\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#15803d\">오른쪽 크게 편향!</text>\n  <text x=\"545\" y=\"198\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#166534\">(속력↑ → 전류 세기↑)</text>\n</svg>",
+      "figure_caption": "자석을 움직이거나 코일을 움직여 둘 사이에 ‘상대 운동’이 생길 때만 닫힌 회로의 검류계 바늘이 움직이며, 이동 방향·극성에 따라 전류 방향이 달라진다.",
+      "worked_example": {
+        "title": "자석–코일 상대 운동에 따른 검류계 바늘 변화 해석하기",
+        "problem": "검류계에 연결된 코일에 막대자석의 N극을 속력 $v$로 가까이했더니 검류계 바늘이 오른쪽으로 $2$칸 움직였다. 다음 (가)~(다) 조건에서 검류계 바늘의 움직임을 각각 예측하시오.<br/>(가) 자석의 N극을 속력 $2v$로 가까이할 때 / (나) 자석의 S극을 속력 $v$로 가까이할 때 / (다) 자석과 코일이 같은 방향으로 같은 속력 $v$로 함께 움직일 때",
+        "idea": "속력이 커지면 바늘이 더 크게 흔들리고, 극이나 이동 방향이 반대가 되면 바늘 방향이 반대가 되며, 상대 운동이 없으면 전류는 0이다!",
+        "steps": [
+          "(가) 극과 이동 방향은 같고 속력만 빨라졌으므로, 바늘은 오른쪽으로 $2$칸보다 더 크게 움직인다.",
+          "(나) 접근 방향은 같지만 자석의 극(N극 → S극)이 반대가 되었으므로, 바늘은 반대쪽(왼쪽)으로 $2$칸 움직인다.",
+          "(다) 자석과 코일이 같은 방향으로 같은 속력으로 움직이면 둘 사이의 상대적 위치가 변하지 않아 코일 내부 자기장 변화가 없으므로 바늘은 $0$(움직이지 않음)이다."
+        ],
+        "why": "전자기 유도의 핵심은 ‘자석이 움직이느냐’ 자체가 아니라 ‘자석과 코일 사이의 상대 운동으로 코일 속 자기장이 변하느냐’입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁",
+        "title": "‘자석 고정 + 코일 이동’도 전자기 유도가 일어난다!",
+        "body": "학생들이 자주 놓치는 함정이 “자석을 움직이지 않고 코일을 자석 쪽으로 움직이면 유도 전류가 흐르지 않는다”는 선지입니다. <b>자석이든 코일이든 서로 가까워지거나 멀어지는 상대 운동만 있으면 자기장이 변해 유도 전류가 흐릅니다!</b> 반대로 둘이 같이 같은 속도로 움직이면 전류는 $0$입니다."
+      },
+      "think_break": {
+        "question": "발전소에서 더 센 전기 에너지를 얻기 위해 발전기의 터빈을 더 빠르게 돌리거나 코일의 감은 수를 늘리면, 유도 전류의 세기는 어떻게 될까요?",
+        "hint": "단위 시간 동안 코일을 통과하는 자기장의 변화가 더 커지네요!",
+        "answer": "유도 전류의 세기가 커져 더 많은 전기 에너지가 생산됩니다!",
+        "explanation": "자석과 코일의 상대 운동 속력이 빨라지거나 코일 감은 수가 많을수록 시간당 자기장 변화가 커져 유도 전류가 세집니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "에너지 전환과 에너지 효율 — 입력 · 유용한 출력 · 주위 전달 에너지 비교!",
+      "tldr": "에너지는 전환 과정에서 총량이 보존되지만(입력 = 유용한 출력 + 주위 전달 에너지), 일부가 주위로 열로 퍼지므로 유용한 출력 비율(에너지 효율)이 높은 기기를 선택해야 한다!",
+      "concept_html": "<p>우리가 사용하는 모든 전기 기기와 자동차는 에너지를 원하는 형태로 바꾸는 에너지 전환 장치입니다. 이때 공급된 <b>입력 에너지</b>의 총량은 전환 후 <b>유용한 출력 에너지</b>와 <b>주위로 전달된 에너지(주로 열·소리 등)</b>의 합과 항상 같습니다(<b>에너지 보존</b>)!</p><div class='formula-box'><div class='cond-tag'>에너지 보존 &amp; 에너지 효율 계산 (같은 단위 J 또는 kJ 비교)</div>$$\\text{입력 에너지} = \\text{유용한 출력 에너지} + \\text{주위로 전달된 에너지}$$$$\\text{에너지 효율}(\\%) = \\frac{\\text{유용한 출력 에너지}}{\\text{입력 에너지}} \\times 100$$</div><p>그런데 에너지 총량이 항상 보존된다면 왜 에너지를 절약하고 효율이 높은 기기를 써야 할까요? 전환 과정에서 <b>주위로 퍼져 나간 열에너지</b>는 다시 모아 유용한 에너지로 되돌리기 매우 어렵기 때문입니다! 따라서 백열전구 대신 <b>LED 조명</b>을 쓰거나, 에너지 소비 효율 1등급 가전제품·하이브리드 자동차처럼 <b>같은 입력 에너지로 더 많은 유용한 출력을 내는 고효율 기술</b>을 활용하는 것이 지속 가능한 사회의 핵심입니다.</p>",
+      "figure_title": "같은 입력 에너지(100 J)에서 백열전구 vs LED 전구의 에너지 효율 비교",
+      "svg": "<svg role=\"img\" aria-label=\"입력 에너지 100줄에 대해 백열전구는 빛 5줄과 주위 열 95줄, LED 전구는 빛 40줄과 주위 열 60줄로 전환되는 에너지 효율 비교 막대 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"36\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">입력 에너지 100 J 기준: 유용한 출력(빛) vs 주위로 전달된 열에너지 (단위: J)</text>\n\n  <!-- Row 1: Incandescent Bulb -->\n  <text x=\"34\" y=\"72\" font-size=\"12\" font-weight=\"800\" fill=\"#b91c1c\">① 백열전구 (효율 5%)</text>\n  <rect x=\"34\" y=\"82\" width=\"120\" height=\"36\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"94\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">입력: 전기 100 J</text>\n  <text x=\"168\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#475569\">→</text>\n  <!-- 5% light = 21px, 95% heat = 399px (total 420px) -->\n  <rect x=\"184\" y=\"82\" width=\"26\" height=\"36\" rx=\"4\" fill=\"#22c55e\" stroke=\"#15803d\" stroke-width=\"1.3\"/>\n  <text x=\"197\" y=\"104\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">5 J</text>\n  <rect x=\"212\" y=\"82\" width=\"392\" height=\"36\" rx=\"4\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"408\" y=\"104\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#991b1b\">주위로 전달된 열에너지: 95 J (95%)</text>\n\n  <!-- Row 2: LED Bulb -->\n  <text x=\"34\" y=\"146\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">② LED 전구 (효율 40%)</text>\n  <rect x=\"34\" y=\"156\" width=\"120\" height=\"36\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"94\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">입력: 전기 100 J</text>\n  <text x=\"168\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#475569\">→</text>\n  <!-- 40% light = 168px, 60% heat = 252px -->\n  <rect x=\"184\" y=\"156\" width=\"168\" height=\"36\" rx=\"4\" fill=\"#22c55e\" stroke=\"#15803d\" stroke-width=\"1.4\"/>\n  <text x=\"268\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">유용한 출력(빛): 40 J</text>\n  <rect x=\"354\" y=\"156\" width=\"250\" height=\"36\" rx=\"4\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"479\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#991b1b\">주위 전달 열: 60 J (60%)</text>\n\n  <!-- Legend -->\n  <rect x=\"128\" y=\"203\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22c55e\" stroke=\"#15803d\"/>\n  <text x=\"145\" y=\"213\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">유용한 출력(빛)</text>\n  <rect x=\"248\" y=\"203\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fecaca\" stroke=\"#dc2626\"/>\n  <text x=\"265\" y=\"213\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">주위로 전달된 열</text>\n  <text x=\"468\" y=\"213\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e3a8a\">총량 보존: 5+95 = 40+60 = 100 J!</text>\n</svg>",
+      "figure_caption": "같은 100 J의 전기 에너지를 입력하더라도 총량은 모두 100 J로 보존되지만, LED 전구는 유용한 빛에너지 비율(효율)이 훨씬 높고 주위로 버려지는 열이 적다.",
+      "worked_example": {
+        "title": "입력 · 유용한 출력 · 주위 전달 에너지 자료로 효율 비교하기",
+        "problem": "전동기 A는 전기 에너지 $500\\,\\mathrm{J}$을 공급받아 물체를 들어 올리는 데 $150\\,\\mathrm{J}$을 사용하고 나머지는 열과 소리로 주위에 전달했다. 전동기 B는 전기 에너지 $400\\,\\mathrm{J}$을 공급받아 $240\\,\\mathrm{J}$을 열과 소리로 주위에 전달하고 나머지를 물체를 들어 올리는 데 사용했다. A와 B의 에너지 효율을 각각 구하고 비교하시오.",
+        "idea": "같은 단위($\\mathrm{J}$)로 에너지 보존(입력 = 유용한 출력 + 주위 전달)을 적용해 각 장치의 유용한 출력 에너지를 먼저 확인한다!",
+        "steps": [
+          "전동기 A: 입력 $500\\,\\mathrm{J}$, 유용한 출력 $150\\,\\mathrm{J}$(주위 전달 $350\\,\\mathrm{J}$) → 효율 $= \\dfrac{150}{500} \\times 100 = 30\\%$.",
+          "전동기 B: 입력 $400\\,\\mathrm{J}$, 주위 전달 $240\\,\\mathrm{J}$이므로 유용한 출력 $= 400 - 240 = 160\\,\\mathrm{J}$ → 효율 $= \\dfrac{160}{400} \\times 100 = 40\\%$.",
+          "따라서 에너지 효율은 B($40\\%$)가 A($30\\%$)보다 높다."
+        ],
+        "why": "자료에서 주어진 수치가 ‘유용한 출력 에너지’인지 ‘주위로 전달된 에너지’인지 구별하고, 같은 단위($\\mathrm{J}$)로 비교하는 것이 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "‘에너지 총량은 보존되는데 왜 절약해야 하나요?’ — 서술형 1순위!",
+        "body": "답안의 핵심 키워드는 <b>‘주위로 퍼져 나간 열에너지의 재사용 어려움’</b>입니다. 에너지가 전환될 때마다 총량은 보존되지만, 일부가 주위로 <b>열에너지</b> 형태로 흩어지면 다시 모아 유용하게 쓰기 어렵기 때문에 에너지 효율을 높이고 절약해야 합니다."
+      },
+      "think_break": {
+        "question": "전기 에너지를 $200\\,\\mathrm{J}$ 공급했을 때 빛에너지 $70\\,\\mathrm{J}$과 주위로 전달된 열에너지 $130\\,\\mathrm{J}$을 내는 조명의 에너지 효율은 몇 %일까요?",
+        "hint": "조명의 ‘유용한 출력’은 열이 아니라 빛에너지입니다!",
+        "answer": "$35\\%$입니다!",
+        "explanation": "유용하게 전환된 빛에너지($70\\,\\mathrm{J}$)를 입력 에너지($200\\,\\mathrm{J}$)로 나누면 $\\dfrac{70}{200}\\times 100 = 35\\%$입니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "다양한 발전 방식과 신재생 에너지 — 화력 · 핵 · 수력 · 풍력 · 태양광 · 수소 연료전지",
+      "tldr": "화력·핵·수력·풍력 발전은 터빈과 전자기 유도를 쓰지만, 태양광 발전(태양 전지의 광기전 효과)과 수소 연료전지(화학 반응)는 전자기 유도 없이 바로 전기를 만든다!",
+      "concept_html": "<p>인류가 전기를 생산하는 방식은 크게 <b>화력·핵발전</b>과 <b>수력·풍력·태양광·수소 연료전지</b> 같은 신재생 에너지로 나뉩니다. 수능과 내신에서 가장 자주 묻는 비교 기준은 ① <b>전자기 유도(터빈 회전) 이용 여부</b>, ② <b>열원 및 에너지 전환 방식</b>, ③ <b>운전 중 직접 배출 vs 연료 생산 단계 배출</b>입니다!</p><table style=\"width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid #e4e4e7;\"><thead><tr><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">발전 방식</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">열원 · 핵심 에너지 전환</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">전자기 유도</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">장점 · 단점 및 배출 구분</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>화력 발전</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">화석 연료 연소 열원 → 증기 터빈 운동 E → 전기 E</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>O</b> (증기 터빈)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">안정적 대량 생산 / <b>$\\mathrm{CO_2}$·미세먼지 직접 배출</b>, 자원 고갈</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>핵발전(원자력)</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">우라늄 핵분열 열원 → 증기 터빈 운동 E → 전기 E</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>O</b> (증기 터빈)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">운전 중 $\\mathrm{CO_2}$ 거의 없음 / <b>방사성 폐기물·안전 문제</b></td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>수력 발전</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">물의 퍼텐셜 E → 운동 E → 전기 E</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>O</b> (수차·터빈)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">재생 가능·운전 중 $\\mathrm{CO_2}$ 없음 / 지형 제약·생태계 영향</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>풍력 발전</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">바람의 운동 E → 날개 회전 → 전기 E</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>O</b> (터빈 직결)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">재생 가능·운전 중 $\\mathrm{CO_2}$ 없음 / 바람 세기 변동·소음 문제</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>태양광 발전</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">태양 빛 E → 전기 E (<b>태양 전지의 광기전 효과</b>)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>X</b> (직접 전환)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">유지 쉬움·소음 없음 / 날씨·밤 영향(간헐성), 넓은 면적</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>수소 연료전지</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">수소·산소의 화학 E → 전기 E + 열 E</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>X</b> (산화·환원)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>운전 중 직접 배출은 물($\\mathrm{H_2O}$)뿐</b> / 단, <b>수소 생산 단계</b>(화석 연료 개질 vs 재생 에너지 수전해)에 따라 $\\mathrm{CO_2}$ 배출이 달라짐!</td></tr></tbody></table><div class='formula-box'><div class='cond-tag'>수소 연료전지 전체 반응식 (운전 중 직접 생성물 = 물)</div>$$2\\mathrm{H_2} + \\mathrm{O_2} \\;\\longrightarrow\\; 2\\mathrm{H_2O} + \\text{전기 에너지} + \\text{열에너지}$$</div>",
+      "figure_title": "전자기 유도 O(화력·핵·수력·풍력) vs 전자기 유도 X(태양광·수소 연료전지) 비교",
+      "svg": "<svg role=\"img\" aria-label=\"터빈과 전자기 유도를 이용하는 화력 핵 수력 풍력 발전과 전자기 유도 없이 직접 전기 에너지를 만드는 태양광 광기전 효과 및 수소 연료전지를 비교한 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: With Electromagnetic Induction -->\n  <rect x=\"28\" y=\"28\" width=\"286\" height=\"184\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"44\" y=\"40\" width=\"254\" height=\"24\" rx=\"6\" fill=\"#2563eb\"/>\n  <text x=\"171\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">전자기 유도 O (터빈 회전 필요)</text>\n\n  <rect x=\"44\" y=\"72\" width=\"254\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"56\" y=\"91\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a8a\">화력 발전</text>\n  <text x=\"122\" y=\"91\" font-size=\"10.5\" fill=\"#475569\">화석 연료 연소 열원 → 증기 터빈</text>\n\n  <rect x=\"44\" y=\"108\" width=\"254\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"56\" y=\"127\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a8a\">핵발전</text>\n  <text x=\"122\" y=\"127\" font-size=\"10.5\" fill=\"#475569\">우라늄 핵분열 열원 → 증기 터빈</text>\n\n  <rect x=\"44\" y=\"144\" width=\"254\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"56\" y=\"163\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a8a\">수력 발전</text>\n  <text x=\"122\" y=\"163\" font-size=\"10.5\" fill=\"#475569\">물의 퍼텐셜·운동 E → 수차·터빈</text>\n\n  <rect x=\"44\" y=\"180\" width=\"254\" height=\"26\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"56\" y=\"197\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a8a\">풍력 발전</text>\n  <text x=\"122\" y=\"197\" font-size=\"10.5\" fill=\"#475569\">바람의 운동 E → 날개·터빈 직결</text>\n\n  <!-- Right: Without Electromagnetic Induction -->\n  <rect x=\"328\" y=\"28\" width=\"284\" height=\"184\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <rect x=\"344\" y=\"40\" width=\"252\" height=\"24\" rx=\"6\" fill=\"#16a34a\"/>\n  <text x=\"470\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">전자기 유도 X (직접 전기 변환!)</text>\n\n  <rect x=\"344\" y=\"76\" width=\"252\" height=\"58\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"356\" y=\"96\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">태양광 발전 (태양 전지)</text>\n  <text x=\"356\" y=\"114\" font-size=\"11\" fill=\"#334155\">빛 E → 전기 E (태양 전지의 광기전 효과)</text>\n  <text x=\"356\" y=\"128\" font-size=\"10.5\" font-weight=\"700\" fill=\"#16a34a\">터빈 없음 · 소음 X · 직류(DC) 생산</text>\n\n  <rect x=\"344\" y=\"142\" width=\"252\" height=\"58\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"356\" y=\"162\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">수소 연료전지</text>\n  <text x=\"356\" y=\"180\" font-size=\"10.5\" fill=\"#334155\">운전 중 직접 배출: 물(H₂O)만 배출</text>\n  <text x=\"356\" y=\"194\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\">※ 수소 생산 단계의 CO₂ 배출 여부 별도 확인!</text>\n</svg>",
+      "figure_caption": "화력·핵발전은 열원(연소 vs 핵분열)으로 증기 터빈을, 수력·풍력은 물과 바람의 운동으로 터빈을 돌리며, 태양광(광기전 효과)과 수소 연료전지는 터빈 없이 직접 전기를 만든다.",
+      "worked_example": {
+        "title": "태양광 · 풍력 · 수소 연료전지의 전환 방식과 배출 특성 비교하기",
+        "problem": "태양광 발전, 풍력 발전, 수소 연료전지 3가지에 대해 (가) 전자기 유도 이용 여부와 전환 방식, (나) 운전 중 직접 $\\mathrm{CO_2}$ 배출과 연료 생산 단계 배출의 차이, (다) 날씨에 따른 발전량 변동성을 비교하시오.",
+        "idea": "터빈이 도는 것은 풍력뿐! 태양광은 태양 전지의 광기전 효과, 수소 연료전지는 운전 중 물만 배출하지만 수소 생산 방식에 따라 온실 기체 배출이 달라질 수 있다.",
+        "steps": [
+          "(가) 풍력 발전만 바람의 운동 에너지로 터빈을 돌려 전자기 유도를 이용한다. 태양광 발전은 태양 전지의 광기전 효과로, 수소 연료전지는 화학 반응으로 전자기 유도 없이 직접 전기를 만든다.",
+          "(나) 세 방식 모두 발전(운전) 중 직접적인 $\\mathrm{CO_2}$ 배출은 없다. 다만 수소 연료전지는 수소를 화석 연료 개질로 생산할 경우 연료 생산 단계에서 $\\mathrm{CO_2}$가 배출될 수 있으므로, 재생 에너지 수전해(그린 수소) 여부가 중요하다.",
+          "(다) 태양광·풍력은 햇빛·바람에 따라 발전량이 크게 변동하지만, 수소 연료전지는 수소와 산소만 공급되면 날씨와 무관하게 안정적으로 발전할 수 있다."
+        ],
+        "why": "발전 방식 비교에서는 터빈 유무뿐만 아니라 ‘운전 중 직접 배출’과 ‘연료 생산 단계 배출’을 구분하는 시각이 22개정 핵심 역량입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "‘태양광 발전’ vs ‘태양열 발전’ 이름 한 글자 차이를 조심하라!",
+        "body": "<b>태양광 발전</b>은 태양 전지의 <b>광기전 효과</b>로 빛을 바로 전기로 바꾸므로 <b>전자기 유도 X</b>입니다! 반면 <b>태양열 발전</b>은 거울로 햇빛을 모아 물을 끓여 증기 터빈을 돌리므로 <b>전자기 유도 O</b>예요. 글자 한 개 차이로 답이 갈리니 꼭 확인하세요."
+      },
+      "think_break": {
+        "question": "수소 연료전지의 (-)극에서는 수소가 전자를 잃고 $\\mathrm{H^+}$이 되며, (+)극에서는 산소가 전자와 $\\mathrm{H^+}$을 만나 물($\\mathrm{H_2O}$)이 됩니다. (-)극과 (+)극에서 일어나는 반응은 각각 산화와 환원 중 무엇일까요?",
+        "hint": "2단원에서 배웠죠! ‘전자 잃으면 산화, 전자 얻으면 환원’!",
+        "answer": "(-)극에서는 산화 반응, (+)극에서는 환원 반응이 일어납니다!",
+        "explanation": "수소 연료전지는 2단원의 산화·환원 반응과 4단원의 신재생 에너지가 융합된 대표 단골 문제입니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 일상 속 전자기 유도",
+    "title": "전선도 안 꽂았는데 스마트폰이 충전되고, 불꽃도 없는데 냄비가 끓는다?!",
+    "story": "<p>무선 충전 패드 위에 스마트폰을 톡 올려놓기만 해도 배터리가 차오르고, 인덕션 레인지는 상판이 뜨겁지도 않은데 냄비 속 물이 금방 팔팔 끓습니다. 도대체 선도 안 연결됐는데 어떻게 에너지가 건너가는 걸까요? 비밀은 바로 패러데이의 <b>전자기 유도</b>입니다!</p><p>무선 충전 패드 내부의 송신 코일에 교류 전류가 흐르면 주변 자기장이 쉴 새 없이 변하고, 스마트폰 뒷면의 수신 코일이 그 자기장 변화를 받아 <b>유도 전류</b>를 만들어 배터리를 충전합니다. 교통카드를 단말기에 ‘삑’ 대는 순간에도, 단말기가 만든 자기장 변화가 카드 속 얇은 구리 코일에 전류를 유도해 배터리 없이 칩이 작동하는 것이죠. 패러데이의 작은 코일 실험 하나가 오늘날 무선 문명 전체를 움직이고 있습니다!</p>",
+    "takeaway": "발전소 터빈부터 무선 충전기·인덕션·교통카드까지 — 현대 전기 문명의 심장은 모두 ‘변하는 자기장 → 유도 전류’다!"
+  },
+  "math_history": {
+    "era": "19세기 영국 (1831)",
+    "mathematician": "마이클 패러데이 (Michael Faraday, 1791~1867)",
+    "title": "제본소 견습생이 자석 하나로 인류의 전기 시대를 열기까지 — 전자기 유도의 발견",
+    "story": "<p>가난한 대장장이의 아들로 태어나 정규 교육을 받지 못한 <strong>마이클 패러데이</strong>는 책 제본소 견습생으로 일하며 틈틈이 과학 책을 읽고 독학으로 실험을 시작했다. 1820년 외르스테드가 ‘전류가 자기장을 만든다’는 사실을 발견하자, 패러데이는 반대로 <b>“자기장으로 전류를 만들 수 있지 않을까?”</b>라는 질문을 품고 무려 10년 동안 실험에 매달렸다.</p><p>처음에는 자석을 코일 옆에 가만히 두었을 때 아무 일도 일어나지 않아 번번이 실패했다. 그러다 1831년, 자석을 코일 속으로 <b>넣고 뺄 때만</b> 검류계 바늘이 펄쩍 움직인다는 결정적 사실을 포착했다! 자기장 자체가 아니라 <b>‘자기장의 변화’</b>가 전류를 만든다는 <b>전자기 유도</b>의 발견은 화력·수력·풍력 발전기의 원리가 되어 현대 전기 문명의 문을 활짝 열었다.</p>",
+    "legacy": "패러데이의 자석–코일 실험은 역학적 에너지를 전기 에너지로 전환하는 발전기의 원리를 확립해 인류 문명의 에너지 체계를 근본적으로 바꾸어 놓았다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "자석이 코일 안에 있기만 하면 유도 전류가 흐른다고 착각하기",
+      "wrong": "강한 자석을 코일 안쪽에 가만히 놓아두면 센 유도 전류가 계속 흐른다.",
+      "missing_condition": "유도 전류는 자기장 자체가 아니라 ‘시간에 따른 자기장의 변화(상대 운동)’가 있을 때만 발생한다!",
+      "right": "자석이 코일 안에서 정지해 있거나 자석과 코일이 같은 속도로 함께 움직이면 유도 전류는 0이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "주위로 전달된 에너지를 유용한 출력 에너지로 잘못 대입하기",
+      "wrong": "전기 $400\\,\\mathrm{J}$을 공급받아 열로 $240\\,\\mathrm{J}$을 방출한 전동기의 효율은 $\\frac{240}{400}=60\\%$이다.",
+      "missing_condition": "전동기의 유용한 출력은 주위로 버려진 열($240\\,\\mathrm{J}$)이 아니라 나머지 역학적 에너지($160\\,\\mathrm{J}$)이다!",
+      "right": "입력 = 유용한 출력 + 주위 전달 에너지를 확인한 뒤, 효율 $= \\frac{160}{400}\\times 100 = 40\\%$로 계산한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "태양광 발전과 수소 연료전지도 전자기 유도를 쓴다고 착각하기",
+      "wrong": "모든 발전소는 터빈을 돌려 전자기 유도로 전기를 생산한다.",
+      "missing_condition": "태양광은 태양 전지의 광기전 효과, 수소 연료전지는 화학(산화·환원) 반응으로 직접 전기를 만든다!",
+      "right": "화력·핵·수력·풍력은 전자기 유도 O, 태양광 발전과 수소 연료전지는 전자기 유도 X이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "수소 핵융합 반응",
+      "math": "수소 원자핵들 →(다단계)→ 헬륨 원자핵 + 에너지 ($E=\\Delta mc^2$)",
+      "condition": "태양 중심부(초고온·초고압), 줄어든 질량이 에너지로 전환",
+      "counterexample": "조력·지열·핵에너지는 태양 에너지가 근원이 아님"
+    },
+    {
+      "label": "전자기 유도 (검류계)",
+      "math": "자석–코일 상대 운동 → 자기장 변화 → 유도 전류",
+      "condition": "극·방향 반대 → 바늘 방향 반대 / 속력·감은 수↑ → 바늘 크기↑",
+      "counterexample": "자석 정지 또는 자석·코일이 같은 속도로 함께 이동 시 전류 = 0"
+    },
+    {
+      "label": "에너지 보존 & 효율",
+      "math": "입력 = 유용한 출력 + 주위 전달 / 효율 = (유용한 출력 ÷ 입력) × 100%",
+      "condition": "같은 단위(J 또는 kJ)로 비교, 기기 목적에 맞는 유용한 출력 확인",
+      "counterexample": "총량은 보존되지만 주위로 퍼진 열은 재사용이 어려워 절약 필수"
+    },
+    {
+      "label": "전자기 유도 O 발전",
+      "math": "화력(연소 열원) · 핵(핵분열 열원) · 수력(물) · 풍력(바람)",
+      "condition": "모두 터빈(수차·날개)을 회전시켜 발전기에서 전기 생산",
+      "counterexample": "태양열 발전은 증기 터빈 O, 태양광 발전은 터빈 X"
+    },
+    {
+      "label": "전자기 유도 X 발전",
+      "math": "태양광(태양 전지 광기전 효과) · 수소 연료전지(산화·환원)",
+      "condition": "수소 연료전지 운전 중 직접 배출은 물($\\mathrm{H_2O}$)뿐",
+      "counterexample": "수소 생산 단계(화석 연료 개질 등)의 $\\mathrm{CO_2}$ 배출은 별도 고려"
+    }
+  ]
+}

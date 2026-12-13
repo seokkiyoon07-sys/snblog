@@ -1,0 +1,245 @@
+{
+  "slug": "sci2-05-future-sci",
+  "subject": "통합과학",
+  "series": "통합과학2",
+  "unit_no": 5,
+  "unit_name": "과학과 미래 사회",
+  "subtitle": "감염병·기후 위기 해결부터 빅데이터·AI·첨단 생명공학, 그리고 과학 윤리(SSI)까지 — 22개정 신설 핵심 단원",
+  "tagline": "과학은 실험실 안에 머물지 않습니다. 데이터와 증거로 인류의 위기를 해결하고, 기술이 나아갈 윤리적 나침반까지 함께 설계하는 힘입니다!",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 핵심 ~ 수능형 데이터 해석·상관/인과 판별·SSI 추론",
+  "standards": [
+    "[10통과2-03-01]",
+    "[10통과2-03-02]",
+    "[10통과2-03-03]",
+    "[10통과2-03-04]"
+  ],
+  "sources": [
+    "22개정 통합과학2 교과서 (과학의 유용성과 빅데이터 · 과학기술의 발전과 쟁점 · 과학과 윤리)",
+    "SN 실전 사고력 구성 (감염병 진단·면역 · 상관관계 vs 인과관계 · AI 편향·생명윤리 SSI)"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "아이스크림이 많이 팔리는 달에는 익사 사고도 급증한다?! — 데이터에 속지 않는 과학적 눈!",
+    "body": "실제 통계를 그려 보면 여름철 아이스크림 판매량 그래프와 해수욕장 익사 사고 그래프는 놀라울 정도로 똑같이 움직입니다. 그렇다면 “아이스크림을 먹으면 물에 빠진다”거나 “익사 사고를 막으려고 아이스크림 판매를 금지하자”는 주장이 맞을까요? 당연히 아니죠! 두 현상 뒤에는 <b>‘여름철 기온 상승’이라는 숨은 공통 원인</b>이 있을 뿐, <b>상관관계가 곧 인과관계는 아니기 때문</b>입니다.<br/><br/>2022 개정 교육과정에서 새롭게 강조된 <b>‘과학과 미래 사회’</b> 단원은 바로 이런 과학적 문해력을 기르는 단원입니다! 감염병 팬데믹과 기후 위기 앞에서 과학이 어떻게 진단·백신·예측 모델로 인류를 지키는지, 빅데이터·AI·유전자 가위 같은 첨단 기술은 어떤 원리로 작동하는지, 그리고 기술의 빛과 그림자 앞에서 우리가 어떤 <b>과학 윤리</b>로 의사결정을 해야 하는지 함께 탐구해 봅시다!",
+    "figure_title": "미래 사회 문제를 해결하는 과학 · 빅데이터/AI · 윤리(SSI) 3축 프레임워크",
+    "svg": "<svg role=\"img\" aria-label=\"감염병과 기후 위기 같은 미래 난제를 과학적 탐구, 빅데이터와 인공지능 생명공학 기술, 그리고 과학 윤리 의사결정의 3축으로 해결하는 프레임워크\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">22개정 ‘과학과 미래 사회’ 핵심 3축 구조</text>\n\n  <!-- Pillar 1 -->\n  <rect x=\"28\" y=\"54\" width=\"184\" height=\"156\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"42\" y=\"66\" width=\"118\" height=\"22\" rx=\"6\" fill=\"#2563eb\"/>\n  <text x=\"101\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ffffff\">1. 미래 문제 해결</text>\n  <text x=\"42\" y=\"110\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a8a\">감염병 · 기후 위기</text>\n  <text x=\"42\" y=\"130\" font-size=\"11\" fill=\"#334155\">• 병원체 규명 · PCR 진단</text>\n  <text x=\"42\" y=\"148\" font-size=\"11\" fill=\"#334155\">• 백신(예방) vs 치료제</text>\n  <text x=\"42\" y=\"166\" font-size=\"11\" fill=\"#334155\">• 탄소 포집 · 기후 예측</text>\n  <text x=\"120\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">과학적 근거 기반 대응</text>\n\n  <!-- Pillar 2 -->\n  <rect x=\"228\" y=\"54\" width=\"184\" height=\"156\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <rect x=\"242\" y=\"66\" width=\"124\" height=\"22\" rx=\"6\" fill=\"#16a34a\"/>\n  <text x=\"304\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ffffff\">2. 첨단 과학기술</text>\n  <text x=\"242\" y=\"110\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">빅데이터 · AI · 바이오</text>\n  <text x=\"242\" y=\"130\" font-size=\"11\" fill=\"#334155\">• 데이터 수집·분석·시각화</text>\n  <text x=\"242\" y=\"148\" font-size=\"11\" fill=\"#334155\">• 상관관계 ≠ 인과관계!</text>\n  <text x=\"242\" y=\"166\" font-size=\"11\" fill=\"#334155\">• 머신러닝 · 유전자 가위</text>\n  <text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\">데이터 문해력 &amp; 융합</text>\n\n  <!-- Pillar 3 -->\n  <rect x=\"428\" y=\"54\" width=\"184\" height=\"156\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <rect x=\"442\" y=\"66\" width=\"118\" height=\"22\" rx=\"6\" fill=\"#d97706\"/>\n  <text x=\"501\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ffffff\">3. 과학 윤리 (SSI)</text>\n  <text x=\"442\" y=\"110\" font-size=\"11.5\" font-weight=\"800\" fill=\"#92400e\">책임 있는 의사결정</text>\n  <text x=\"442\" y=\"130\" font-size=\"11\" fill=\"#334155\">• AI 편향성 · 개인정보</text>\n  <text x=\"442\" y=\"148\" font-size=\"11\" fill=\"#334155\">• 생명윤리 · 연구 진실성</text>\n  <text x=\"442\" y=\"166\" font-size=\"11\" fill=\"#334155\">• 다양한 관점과 합리적 합의</text>\n  <text x=\"520\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">지속 가능한 미래 설계</text>\n</svg>",
+    "figure_caption": "과학기술이 강력해질수록 ‘어떻게 만들 것인가(기술)’만큼 ‘어떻게 쓸 것인가(데이터 해석과 윤리)’가 중요해진다.",
+    "roadmap": [
+      {
+        "step": "01. 감염병 · 기후 위기와 과학",
+        "desc": "병원체(세균 vs 바이러스), 진단·백신·치료제, 기후 위기 대응"
+      },
+      {
+        "step": "02. 빅데이터와 데이터 문해력",
+        "desc": "수집·분석·시각화 과정, 상관관계 vs 인과관계, 표본 편향"
+      },
+      {
+        "step": "03. AI · 로봇 · 첨단 생명공학",
+        "desc": "머신러닝 원리, 자율주행·로봇, 유전자 편집과 바이오 기술"
+      },
+      {
+        "step": "04. 과학 관련 사회적 쟁점(SSI)",
+        "desc": "연구 윤리, AI·생명윤리 쟁점과 합리적 의사결정"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "감염병과 기후 위기 — 인류 난제 해결에서 과학의 역할",
+      "tldr": "세균(세포 구조 O → 항생제)과 바이러스(세포 구조 X → 항바이러스제)는 다르다! 백신은 ‘예방(면역 기억)’, 치료제는 ‘감염 후 증식 억제’!",
+      "concept_html": "<p>인류를 위협하는 대표적 미래 난제인 <b>감염병</b>과 <b>기후 위기</b>를 해결하는 첫걸음은 과학적 원리를 정확히 파악하는 것입니다. 먼저 감염병을 일으키는 <b>병원체</b> 중 가장 자주 비교되는 <b>세균</b>과 <b>바이러스</b>의 차이를 확실히 구분해 두세요!</p><table style=\"width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid #e4e4e7;\"><thead><tr><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">구분</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">세균 (Bacteria)</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">바이러스 (Virus)</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>세포 구조</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>있음</b> (단세포 원핵생물, 스스로 물질대사 가능)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>없음</b> (단백질 껍질 + 핵산, 숙주 세포 내에서만 증식)</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>대표 질병</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">결핵, 식중독, 파상풍, 콜레라</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">코로나19, 독감(인플루엔자), 감기, 홍역, 에이즈</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>치료제</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>항생제</b> (세균의 세포벽 합성 등 방해)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>항바이러스제</b> (항생제는 바이러스에 효과 없음!)</td></tr></tbody></table><p>감염병 대응에서 과학은 4단계로 활약합니다: ① <b>진단</b>(PCR 유전자 증폭 검사·신속 항원 검사), ② <b>추적</b>(역학 조사·빅데이터 동선 분석), ③ <b>예방</b>(<b>백신</b>: 약화시킨 병원체나 항원 정보를 미리 넣어 우리 몸의 면역계가 <b>기억 세포와 항체</b>를 만들게 함), ④ <b>치료</b>(항생제·항바이러스제). 마찬가지로 <b>기후 위기</b> 대응에서도 인공위성 기상 관측, <b>이산화 탄소 포집·활용·저장(CCUS)</b> 기술, 친환경 소재와 재생 에너지 개발 등 과학적 근거에 기반한 해법이 핵심 역할을 합니다.</p>",
+      "figure_title": "감염병 대응 4단계 과학 타임라인 & 백신(예방) vs 치료제 비교",
+      "svg": "<svg role=\"img\" aria-label=\"감염병 발생 시 병원체 규명, PCR 및 신속 진단, 백신 예방과 치료제 개발, 방역 데이터 추적으로 이어지는 4단계 과학 대응 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s5f1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">감염병 팬데믹 대응을 위한 과학의 4단계 방어선</text>\n\n  <!-- 4 Steps -->\n  <rect x=\"28\" y=\"54\" width=\"130\" height=\"74\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"93\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1. 병원체 규명</text>\n  <text x=\"93\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e3a8a\">세균 vs 바이러스</text>\n  <text x=\"93\" y=\"112\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">유전체 염기서열 분석</text>\n\n  <line x1=\"162\" y1=\"91\" x2=\"176\" y2=\"91\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s5f1-arr)\"/>\n\n  <rect x=\"180\" y=\"54\" width=\"130\" height=\"74\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.3\"/>\n  <text x=\"245\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">2. 진단 · 추적</text>\n  <text x=\"245\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#166534\">PCR(유전자 증폭)</text>\n  <text x=\"245\" y=\"112\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">신속 항원 · 역학 추적</text>\n\n  <line x1=\"314\" y1=\"91\" x2=\"328\" y2=\"91\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s5f1-arr)\"/>\n\n  <rect x=\"332\" y=\"54\" width=\"130\" height=\"74\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <text x=\"397\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">3. 백신 (예방)</text>\n  <text x=\"397\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#92400e\">기억 세포 · 항체 형성</text>\n  <text x=\"397\" y=\"112\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">집단 면역 형성</text>\n\n  <line x1=\"466\" y1=\"91\" x2=\"480\" y2=\"91\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s5f1-arr)\"/>\n\n  <rect x=\"484\" y=\"54\" width=\"128\" height=\"74\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"548\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b91c1c\">4. 치료제 개발</text>\n  <text x=\"548\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#991b1b\">항생제(세균)</text>\n  <text x=\"548\" y=\"112\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#991b1b\">항바이러스제(바이러스)</text>\n\n  <!-- Bottom Comparison Strip -->\n  <rect x=\"28\" y=\"144\" width=\"584\" height=\"66\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">핵심 구별: 바이러스 감염병(독감·코로나19)에는 항생제가 듣지 않는다!</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">항생제는 세균의 세포벽 등을 공격하지만, 바이러스는 세포 구조가 없기 때문!</text>\n  <text x=\"320\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">PCR 검사: 민감도 높음(수 시간 소요) vs 신속 항원 검사: 빠름(15분 내외·초기 놓칠 수 있음)</text>\n</svg>",
+      "figure_caption": "감염병 대응은 단일 기술이 아니라 생물학(병원체·면역), 화학(치료제), 정보과학(역학 데이터 추적)이 융합된 과학적 문제 해결 과정이다.",
+      "worked_example": {
+        "title": "PCR 검사와 신속 항원 검사의 특성 비교 및 활용 판단하기",
+        "problem": "어느 감염병 진단 자료에 따르면, PCR 검사는 검출 대상이 ‘병원체 유전자(핵산 증폭)’, 소요 시간이 ‘수 시간’이며 증상 발현 전후 극소량도 검출 가능하다. 반면 신속 항원 검사는 검출 대상이 ‘병원체 특정 단백질(항원)’, 소요 시간이 ‘약 15분’이며 바이러스 양이 많은 증상 발현 직후에 주로 검출된다. 두 검사의 민감도와 활용 상황을 비교 설명하시오.",
+        "idea": "민감도(실제 감염자 중 양성으로 검출된 사람의 비율)와 소요 시간·채취 시점의 차이를 자료에서 직접 읽어 상호 보완 전략을 세운다.",
+        "steps": [
+          "PCR 검사: 유전자를 증폭해 검출하므로 민감도(실제 감염자 중 양성으로 검출된 사람의 비율)가 매우 높아 최종 확진 판정에 적합하지만, 전문 장비와 수 시간의 분석 시간이 필요하다.",
+          "신속 항원 검사: 약 15분 내외로 현장에서 결과를 얻을 수 있어 대규모 선별 검사에 유리하지만, 채취 시점이 너무 이르거나 바이러스 양이 적을 때는 음성으로 나올 수 있어 민감도가 상대적으로 낮다.",
+          "결론: 신속 항원 검사로 빠르게 의심자를 선별하고, PCR 검사로 최종 확진하는 보완적 전략이 과학적으로 합리적이다."
+        ],
+        "why": "‘민감도’는 전체 정확도가 아니라 ‘실제 감염자 중 양성으로 검출된 사람의 비율’을 뜻하며, 검출 대상·채취 시점·소요 시간을 함께 비교해 상황에 맞는 기술을 선택해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "‘백신’은 치료제가 아니라 ‘예방(면역 기억 훈련)’이다!",
+        "body": "이미 감염되어 중증이 된 환자에게 백신을 맞히는 게 아니라, 건강한 상태에서 미리 접종해 면역계가 병원체를 기억하게 만드는 것이 <b>백신</b>입니다. 감염 후 병원체 증식을 막는 약이 <b>치료제(항생제·항바이러스제)</b>임을 분명히 구분하세요!"
+      },
+      "think_break": {
+        "question": "독감(인플루엔자)에 걸렸을 때 세균을 죽이는 항생제를 먹으면 독감이 빨리 나을까요?",
+        "hint": "독감을 일으키는 병원체는 세균일까요, 바이러스일까요?",
+        "answer": "아니요! 독감은 바이러스성 질환이므로 세균을 공격하는 항생제는 효과가 없습니다!",
+        "explanation": "바이러스는 세포벽 등 세균의 구조를 갖고 있지 않아 항생제가 작용하지 못하며, 불필요한 항생제 남용은 오히려 항생제 내성 세균만 늘립니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "빅데이터 수집 · 분석 · 시각화와 함정 피하기 — 상관관계 vs 인과관계!",
+      "tldr": "빅데이터는 수집 → 정제·저장 → 분석 → 시각화 단계로 가치를 만든다! 단, ‘상관관계 ≠ 인과관계’와 ‘표본 편향’ 함정을 반드시 경계하라.",
+      "concept_html": "<p>스마트폰 위치 정보, 기상 위성 관측값, 병원 진료 기록처럼 기존 방식으로 처리하기 어려울 만큼 방대하고 빠르게 쌓이는 다양한 데이터를 <b>빅데이터(Big Data)</b>라고 합니다. 빅데이터는 보통 크기(Volume), 속도(Velocity), 다양성(Variety)의 <b>3V 특징</b>을 가지며, <b>수집 → 전처리(정제) → 분석 → 시각화</b>의 단계를 거쳐 의미 있는 통찰로 바뀝니다.</p><p>그런데 데이터를 해석할 때 과학적으로 반드시 경계해야 할 <b>3대 함정</b>이 있어요!</p><table style=\"width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid #e4e4e7;\"><thead><tr><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">데이터 해석 함정</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">무엇이 문제인가?</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">대표 예시</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>상관관계와 인과관계 혼동</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">두 변수가 함께 변한다고 해서 한쪽이 다른 쪽의 ‘원인’은 아님!</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">아이스크림 판매량 ↑ &amp; 익사 사고 ↑ (진짜 원인은 제3의 변수 ‘기온 상승’!)</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>표본 편향 (Sampling Bias)</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">전체 집단을 고르게 대표하지 못하는 치우친 표본만 수집함</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">특정 SNS 이용자만 설문해 ‘전 국민 의견’으로 일반화, 특정 인종·연령만 학습한 AI 오류</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>시각화 왜곡 (축 조작)</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">세로축의 시작점을 $0$이 아닌 값으로 잘라 작은 차이를 과장함</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">$98\\%$와 $99\\%$ 차이를 $y$축 $97\\sim 100$으로 확대해 2배 차이처럼 보이게 함</td></tr></tbody></table>",
+      "figure_title": "상관관계 vs 인과관계 함정 & 동일 데이터(98%→99%)의 세로축 시작값 비교",
+      "svg": "<svg role=\"img\" aria-label=\"숨은 공통 원인 때문에 아이스크림 판매량과 익사 사고가 함께 변하는 상관관계 대 인과관계 도식과 98퍼센트에서 99퍼센트 1퍼센트포인트 차이를 0퍼센트 시작 축과 97퍼센트 시작 축으로 비교한 그래프\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s5f2-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: Correlation vs Causation -->\n  <rect x=\"26\" y=\"26\" width=\"278\" height=\"188\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"165\" y=\"46\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b91c1c\">① 상관관계 ≠ 인과관계</text>\n\n  <rect x=\"75\" y=\"60\" width=\"180\" height=\"30\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"165\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#92400e\">숨은 공통 원인: 여름 기온 ↑</text>\n\n  <line x1=\"126\" y1=\"90\" x2=\"90\" y2=\"124\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s5f2-b)\"/>\n  <line x1=\"204\" y1=\"90\" x2=\"240\" y2=\"124\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s5f2-b)\"/>\n\n  <rect x=\"36\" y=\"128\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\"/>\n  <text x=\"92\" y=\"149\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e3a8a\">아이스크림 판매 ↑</text>\n\n  <rect x=\"182\" y=\"128\" width=\"112\" height=\"34\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\"/>\n  <text x=\"238\" y=\"149\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e3a8a\">물놀이 익사 ↑</text>\n\n  <line x1=\"150\" y1=\"145\" x2=\"180\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"92\" y=\"176\" width=\"146\" height=\"24\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n  <text x=\"165\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">직접 인과관계 아님! (X)</text>\n\n  <!-- Right: Same Data (98% -> 99%, +1%p) on 0% Axis vs 97% Axis -->\n  <rect x=\"316\" y=\"26\" width=\"298\" height=\"188\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"465\" y=\"46\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">② 같은 자료(98%→99%, 1%p 차이) 축 비교</text>\n\n  <!-- Subchart A: 0% start -->\n  <rect x=\"328\" y=\"56\" width=\"132\" height=\"122\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"394\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#15803d\">0% 시작 축 (정직)</text>\n  <line x1=\"354\" y1=\"158\" x2=\"446\" y2=\"158\" stroke=\"#52525b\" stroke-width=\"1.2\"/>\n  <line x1=\"354\" y1=\"158\" x2=\"354\" y2=\"80\" stroke=\"#52525b\" stroke-width=\"1.2\"/>\n  <text x=\"350\" y=\"161\" text-anchor=\"end\" font-size=\"9\" fill=\"#64748b\">0%</text>\n  <text x=\"350\" y=\"86\" text-anchor=\"end\" font-size=\"9\" fill=\"#64748b\">100%</text>\n  <!-- 98% -> height 72.5px (y=85.5), 99% -> height 73.3px (y=84.7) -->\n  <rect x=\"368\" y=\"86\" width=\"24\" height=\"72\" fill=\"#93c5fd\" stroke=\"#2563eb\"/>\n  <text x=\"380\" y=\"171\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">98%</text>\n  <rect x=\"406\" y=\"85\" width=\"24\" height=\"73\" fill=\"#2563eb\" stroke=\"#1e3a8a\"/>\n  <text x=\"418\" y=\"171\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">99%</text>\n\n  <!-- Subchart B: 97% start -->\n  <rect x=\"470\" y=\"56\" width=\"132\" height=\"122\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"536\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">97% 시작 축 (과장!)</text>\n  <line x1=\"498\" y1=\"158\" x2=\"590\" y2=\"158\" stroke=\"#52525b\" stroke-width=\"1.2\"/>\n  <line x1=\"498\" y1=\"158\" x2=\"498\" y2=\"80\" stroke=\"#52525b\" stroke-width=\"1.2\"/>\n  <text x=\"494\" y=\"161\" text-anchor=\"end\" font-size=\"9\" font-weight=\"800\" fill=\"#dc2626\">97%</text>\n  <text x=\"494\" y=\"86\" text-anchor=\"end\" font-size=\"9\" fill=\"#64748b\">100%</text>\n  <!-- On 97..100 scale (3%p = 72px): 98% = 24px (y=134), 99% = 48px (y=110) -->\n  <rect x=\"512\" y=\"134\" width=\"24\" height=\"24\" fill=\"#fca5a5\" stroke=\"#dc2626\"/>\n  <text x=\"524\" y=\"171\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#7f1d1d\">98%</text>\n  <rect x=\"550\" y=\"110\" width=\"24\" height=\"48\" fill=\"#dc2626\" stroke=\"#991b1b\"/>\n  <text x=\"562\" y=\"171\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#7f1d1d\">99%</text>\n\n  <text x=\"465\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1e3a8a\">실제 차이는 1%p뿐인데, 97%부터 자르면 막대가 2배로 보임!</text>\n</svg>",
+      "figure_caption": "같은 98%→99%(1%p 차이) 자료라도 세로축을 0%에서 시작하면 거의 비슷해 보이지만, 97%에서 잘라 그리면 막대 길이가 2배로 과장되므로 항상 세로축 시작값을 확인해야 한다.",
+      "worked_example": {
+        "title": "조사 거리·통행량 보정 자료를 활용한 빅데이터 표본 편향 분석하기",
+        "problem": "어느 시에서 운전 중 흔들림을 감지해 도로 구멍(포트홀)을 자동 신고하는 스마트폰 앱 데이터를 분석했더니, A 구역(도심)은 신고 $400$건(앱 이용 통행 $100,000$회, 조사 거리 $500\\,\\mathrm{km}$), B 구역(외곽)은 신고 $80$건(앱 이용 통행 $4,000$회, 조사 거리 $100\\,\\mathrm{km}$)으로 집계되었다. 신고 건수만 보고 A 구역 도로만 우선 보수해도 될까?",
+        "idea": "단순 신고 건수가 아니라 구역별 조사 거리($1\\,\\mathrm{km}$)당 신고 밀도와 앱 이용 표본 분포를 함께 비교해 표본 편향을 점검한다!",
+        "steps": [
+          "조사 거리 $1\\,\\mathrm{km}$당 신고 건수로 환산하면 A 구역은 $400\\text{건} / 500\\,\\mathrm{km} = 0.8\\text{건}/\\mathrm{km}$, B 구역도 $80\\text{건} / 100\\,\\mathrm{km} = 0.8\\text{건}/\\mathrm{km}$로 <b>두 구역의 거리당 밀도는 같다</b>.",
+          "단순 신고 건수가 $5$배 차이 난 것은 A 구역의 조사 거리가 B 구역의 $5$배($500\\,\\mathrm{km}$ vs $100\\,\\mathrm{km}$)이고, 앱 이용 통행량도 $25$배($100,000$회 vs $4,000$회)로 도심에 편중된 표본이기 때문이다(표본 편향).",
+          "따라서 단순 신고 건수만 보고 A 구역을 우선 정비해서는 안 되며, 조사 거리당 환산 지표와 공공 차량 센서 부착 등 전수 점검을 병행해야 한다."
+        ],
+        "why": "빅데이터는 양이 아무리 많아도 수집 과정에 표본 편향이 끼면 잘못된 정책 결정으로 이어지므로, 반드시 분모(조사 거리·통행 횟수)를 함께 확인해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁",
+        "title": "그래프 자료 해석 시 ‘세로축 시작값(0 여부)’과 ‘표본 크기’를 먼저 확인하라!",
+        "body": "빅데이터 시각화 문제에서는 ① 세로축이 0부터 시작하는지(차이 과장 여부), ② 상관관계만 보여 주는데 선지에서 ‘~가 원인이다’라고 인과관계를 단정하는지, ③ 표본이 특정 집단에 치우쳐 있지 않은지 3가지만 체크하면 오답을 바로 가려낼 수 있습니다."
+      },
+      "think_break": {
+        "question": "“출동한 소방차 대수가 많을수록 화재 피해액이 크다”는 통계가 나왔습니다. 그렇다면 피해액을 줄이기 위해 소방차 출동 대수를 줄여야 할까요?",
+        "hint": "소방차 출동과 화재 피해액 둘 다를 키우는 숨은 진짜 원인은 무엇일까요?",
+        "answer": "아니요! 둘 사이의 숨은 진짜 원인은 ‘화재의 규모’입니다!",
+        "explanation": "화재 규모가 크기 때문에 소방차도 많이 출동하고 피해액도 큰 것이지, 소방차가 피해액을 키운 인과관계가 아닙니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "인공지능 · 로봇 · 사물인터넷(IoT) · 첨단 생명공학의 유용성과 한계",
+      "tldr": "인공지능은 데이터 패턴을 학습하고, 로봇은 센서·제어·구동으로 움직이며, 사물인터넷(IoT)은 센서·통신망으로 사물을 연결하고, 유전자 가위(CRISPR)는 DNA를 정밀 교정한다!",
+      "concept_html": "<p>미래 사회를 이끄는 핵심 첨단 기술은 <b>인공지능(AI)</b>, <b>지능형 로봇</b>, <b>사물인터넷(IoT)</b>, 그리고 <b>첨단 생명공학</b>입니다. 각 기술이 어떤 과학적 원리로 작동하며 어떤 유용성과 한계를 갖는지 핵심만 깔끔하게 잡아 봅시다!</p><table style=\"width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid #e4e4e7;\"><thead><tr><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">첨단 기술</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">핵심 작동 원리</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">주요 활용 사례 및 한계</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>인공지능 (머신러닝)</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">사람이 일일이 규칙을 짜 주지 않아도, <b>방대한 학습 데이터에서 스스로 패턴·특징을 찾아</b> 새로운 입력을 예측·분류</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">의료 영상 보조 판독, 기상 예측, 신약 탐색 / 한계: 학습 데이터 편향, 판단 근거 불투명(블랙박스)</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>지능형 로봇 · 자율주행</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>센서(감지)</b>[카메라·라이다·초음파] → <b>프로세서(판단·제어)</b> → <b>액추에이터(구동)</b>의 3단계 피드백 루프</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">정밀 수술 로봇, 재난 구조 로봇, 자율주행차 / 한계: 돌발 상황·악천후 센서 오인식, 안전 책임 문제</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>사물인터넷 (IoT)</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">각종 <b>센서와 무선 통신망</b>으로 주변 사물들을 연결해 실시간 데이터를 수집·공유하고 원격·자동 제어</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">스마트 팜(온·습도 자동 조절), 스마트 홈, 재난 감지망 / 한계: 해킹·개인정보 유출, 통신 장애 취약성</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>첨단 생명공학</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>유전자 재조합</b> 및 <b>유전자 가위(CRISPR)</b>로 특정 DNA 염기서열을 정밀 교정, 줄기세포·mRNA 백신 기술</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">유전 질환 치료제, 기후 적응 작물 / 한계: 표적 외 변이 안전성, 생명윤리 쟁점</td></tr></tbody></table><p>특히 <b>인공지능의 성능은 학습 데이터의 질에 결정적으로 좌우</b>됩니다! 학습 데이터 자체가 편향되어 있거나 오류가 많으면 인공지능도 편향된 판단을 내리게 되죠(<i>Garbage In, Garbage Out</i>). 또한 <b>인공지능이</b> 내린 결론의 근거를 사람이 이해하기 어려운 <b>‘블랙박스 문제’</b> 때문에 의료·사법·자율주행 분야에서는 설명 가능성과 인간의 최종 검증이 필수적입니다.</p>",
+      "figure_title": "인공지능 · 로봇 · 사물인터넷(IoT) · 유전자 가위(CRISPR) 작동 원리",
+      "svg": "<svg role=\"img\" aria-label=\"인공지능 머신러닝, 센서와 제어 구동으로 작동하는 로봇, 센서와 통신망으로 연결되는 사물인터넷, 표적 DNA를 교정하는 유전자 가위 원리 개념도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s5f3-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"s5f3-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Row 1: AI Machine Learning -->\n  <rect x=\"28\" y=\"24\" width=\"584\" height=\"44\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"42\" y=\"50\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">인공지능(AI)</text>\n  <rect x=\"142\" y=\"32\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"204\" y=\"50\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">대규모 학습 데이터</text>\n  <line x1=\"270\" y1=\"46\" x2=\"294\" y2=\"46\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-b)\"/>\n  <rect x=\"298\" y=\"32\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/>\n  <text x=\"365\" y=\"50\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">신경망 패턴 학습</text>\n  <line x1=\"436\" y1=\"46\" x2=\"460\" y2=\"46\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-b)\"/>\n  <rect x=\"464\" y=\"32\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"531\" y=\"50\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">새로운 입력 예측·분류</text>\n\n  <!-- Row 2: Intelligent Robot -->\n  <rect x=\"28\" y=\"74\" width=\"584\" height=\"44\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"42\" y=\"100\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">로봇·자율주행</text>\n  <rect x=\"142\" y=\"82\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16a34a\"/>\n  <text x=\"204\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">센서 (라이다·카메라)</text>\n  <line x1=\"270\" y1=\"96\" x2=\"294\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-g)\"/>\n  <rect x=\"298\" y=\"82\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#16a34a\"/>\n  <text x=\"365\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">판단 · 경로 제어</text>\n  <line x1=\"436\" y1=\"96\" x2=\"460\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-g)\"/>\n  <rect x=\"464\" y=\"82\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16a34a\"/>\n  <text x=\"531\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\">구동 (모터·로봇 팔)</text>\n\n  <!-- Row 3: IoT -->\n  <rect x=\"28\" y=\"124\" width=\"584\" height=\"44\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"42\" y=\"150\" font-size=\"11.5\" font-weight=\"800\" fill=\"#6d28d9\">사물인터넷(IoT)</text>\n  <rect x=\"142\" y=\"132\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#7c3aed\"/>\n  <text x=\"204\" y=\"150\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#5b21b6\">환경 센서 (온·습도)</text>\n  <line x1=\"270\" y1=\"146\" x2=\"294\" y2=\"146\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-b)\"/>\n  <rect x=\"298\" y=\"132\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/>\n  <text x=\"365\" y=\"150\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">무선 통신 · 데이터 전송</text>\n  <line x1=\"436\" y1=\"146\" x2=\"460\" y2=\"146\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-b)\"/>\n  <rect x=\"464\" y=\"132\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#7c3aed\"/>\n  <text x=\"531\" y=\"150\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#6d28d9\">스마트 팜·홈 자동 제어</text>\n\n  <!-- Row 4: Biotechnology -->\n  <rect x=\"28\" y=\"174\" width=\"584\" height=\"44\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#fcd34d\"/>\n  <text x=\"42\" y=\"200\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">첨단 바이오</text>\n  <rect x=\"142\" y=\"182\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\"/>\n  <text x=\"204\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">표적 DNA 서열 탐색</text>\n  <line x1=\"270\" y1=\"196\" x2=\"294\" y2=\"196\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-b)\"/>\n  <rect x=\"298\" y=\"182\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#d97706\"/>\n  <text x=\"365\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">유전자 가위 정밀 절단</text>\n  <line x1=\"436\" y1=\"196\" x2=\"460\" y2=\"196\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s5f3-b)\"/>\n  <rect x=\"464\" y=\"182\" width=\"134\" height=\"28\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\"/>\n  <text x=\"531\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">유전 질환 치료·개량</text>\n</svg>",
+      "figure_caption": "현대 첨단 기술은 인공지능(예측) + 사물인터넷(실시간 센서·통신) + 로봇(자동 구동) + 생명공학(유전자 편집)이 융합하며 발전하므로 유용성과 한계를 함께 따져야 한다.",
+      "worked_example": {
+        "title": "관측 자료로 의료 인공지능과 사물인터넷(IoT)의 유용성과 한계 비교하기",
+        "problem": "어느 병원의 실증 자료에 따르면, 폐 X선 영상 보조 판독 인공지능은 판독 시간을 평균 $40\\%$ 단축하고 흔한 폐렴에서 $94\\%$의 민감도를 보였으나, 학습 자료가 적은 희귀 폐 질환에서는 민감도가 $62\\%$로 떨어졌다. 또한 IoT 스마트 병실 센서는 환자의 이상 맥박을 평균 $5$초 만에 간호사에게 알렸으나 무선 통신 장애 시 알림이 지연되었다. 두 기술의 유용성과 보완책을 서술하시오.",
+        "idea": "관측 수치에서 드러난 장점(속도·조기 감지)과 한계(희귀 질환 성능 저하·통신 장애 위험)를 각각 구체적으로 짚어 보완책을 제시한다.",
+        "steps": [
+          "유용성: 의료 인공지능은 대량 영상 판독 시간을 줄이고 흔한 질환을 높은 민감도로 보조 탐지하며, IoT 센서는 생체 신호 이상을 실시간으로 감지해 대응 시간을 단축한다.",
+          "한계: 인공지능은 학습 데이터가 부족한 희귀 질환에서 민감도가 크게 떨어질 수 있고, IoT는 네트워크 장애나 보안 침해 시 오작동·지연 위험이 있다.",
+          "보완책: 다양한 환자군 데이터 확보와 전문 의료인의 최종 판단을 결합하고, IoT 시스템에는 오프라인 경보·보안 암호화 등 이중 안전장치를 마련한다."
+        ],
+        "why": "첨단 기술 문항은 실제 관측 수치를 근거로 유용성과 한계, 그리고 보완책을 균형 있게 제시하는 것이 핵심 평가 요소입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "‘AI는 객관적이므로 편향이 없다’는 100% 오답 선지!",
+        "body": "AI는 사람이 만든 <b>학습 데이터</b>에서 패턴을 배웁니다. 과거 채용 데이터에 성별·연령 편향이 들어 있었거나, 얼굴 인식 데이터에 특정 피부색이 부족하면 <b>AI도 그 편향을 그대로 학습해 차별적 결과</b>를 냅니다. 따라서 데이터의 다양성과 공정성 검증이 필수입니다!"
+      },
+      "think_break": {
+        "question": "자율주행 자동차가 밤길이나 안개 낀 도로에서 장애물과의 거리를 정밀하게 측정하기 위해 카메라 외에 함께 사용하는 레이저 기반 센서는 무엇일까요?",
+        "hint": "빛(레이저)을 쏘아 반사되어 돌아오는 시간으로 3D 거리를 재는 센서로, ‘라○○’라고 부릅니다!",
+        "answer": "라이다(LiDAR) 센서입니다!",
+        "explanation": "자율주행차는 카메라(색·표지판 인식), 라이다(정밀 3D 거리), 레이더(악천후 속도 감지) 등 여러 센서를 융합해 안전성을 높입니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "과학 관련 사회적 쟁점(SSI)과 과학 윤리 — 합리적 의사결정",
+      "tldr": "과학기술은 정답이 하나로 떨어지지 않는 사회적 쟁점(SSI)을 동반한다! 과학적 사실 확인 + 윤리적 기준 + 다양한 이해관계자 소통으로 합리적 대안을 찾자.",
+      "concept_html": "<p>유전자 편집 기술로 난치병을 고치는 것은 환영할 일이지만, 만약 태어날 아기의 키나 외모, 지능을 부모가 원하는 대로 편집하는 <b>‘맞춤형 아기’</b>까지 허용하면 어떻게 될까요? 이처럼 과학기술의 발전이 사회·윤리·경제·법적 갈등을 불러일으켜 단일한 정답이 없는 문제를 <b>과학 관련 사회적 쟁점(SSI, Socio-Scientific Issues)</b>이라고 합니다!</p><p>22개정 통합과학2에서 강조하는 <b>과학 윤리</b>는 크게 두 영역으로 나뉘며, 국내 관련 법령으로도 보호 기준이 마련되어 있습니다:</p><ul><li><b>연구 윤리 (과학자 내부 규범)</b>: 실험 데이터 <b>위조</b>(없는 결과 지어냄), <b>변조</b>(데이터 임의 수정), <b>표절</b>(남의 연구 도용) 금지! 정직성과 재현 가능성 준수.</li><li><b>과학기술의 사회적 책임 및 국내 법 기준</b>: ① 생명윤리: <b>「생명윤리 및 안전에 관한 법률」(생명윤리법) 제47조(유전자치료)</b>은 배아·난자·정자·태아에 대한 <b>유전자치료 시행</b>을 금지하여, 당사자 질병 치료인 체세포 치료와 후대에 영향을 줄 수 있는 개입을 엄격히 구분합니다. ② 개인정보·인공지능: <b>「개인정보 보호법」 제37조의2</b>는 완전히 자동화된 시스템(인공지능 등)의 결정에 대해 정보주체가 <b>설명 요구권</b>을 가지며, 자신의 권리·의무에 중대한 영향을 미치는 경우(법정 예외 제외) <b>거부권</b>을 행사할 수 있도록 규정합니다.</li></ul><p>SSI 문제에 직면했을 때는 감정적으로 찬반만 외치는 것이 아니라, <b>① 과학적 사실과 증거 확인 → ② 이해관계자별 입장과 가치 분석 → ③ 윤리적·법적·사회적 영향 검토 → ④ 합리적 대안과 합의 도출</b>의 4단계를 거쳐 판단해야 합니다!</p>",
+      "figure_title": "과학 관련 사회적 쟁점(SSI)의 합리적 의사결정 4단계 & 과학 윤리 2대 축",
+      "svg": "<svg role=\"img\" aria-label=\"과학 관련 사회적 쟁점에 대해 과학적 사실 확인, 이해관계자 분석, 윤리적 검토, 합리적 대안 도출의 4단계 의사결정 흐름과 연구 윤리 대 사회적 책임 비교 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s5f4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Top: 4-Step SSI Decision -->\n  <text x=\"320\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">① SSI 합리적 의사결정 4단계</text>\n\n  <rect x=\"28\" y=\"48\" width=\"128\" height=\"46\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/>\n  <text x=\"92\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">STEP 1</text>\n  <text x=\"92\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e3a8a\">과학적 사실·증거 확인</text>\n  <line x1=\"160\" y1=\"71\" x2=\"174\" y2=\"71\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s5f4-arr)\"/>\n\n  <rect x=\"178\" y=\"48\" width=\"128\" height=\"46\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"242\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#15803d\">STEP 2</text>\n  <text x=\"242\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#166534\">이해관계자·가치 분석</text>\n  <line x1=\"310\" y1=\"71\" x2=\"324\" y2=\"71\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s5f4-arr)\"/>\n\n  <rect x=\"328\" y=\"48\" width=\"128\" height=\"46\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#d97706\"/>\n  <text x=\"392\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">STEP 3</text>\n  <text x=\"392\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#92400e\">윤리·안전·환경 검토</text>\n  <line x1=\"460\" y1=\"71\" x2=\"474\" y2=\"71\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s5f4-arr)\"/>\n\n  <rect x=\"478\" y=\"48\" width=\"134\" height=\"46\" rx=\"8\" fill=\"#1d4ed8\"/>\n  <text x=\"545\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">STEP 4</text>\n  <text x=\"545\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#dbeafe\">합리적 대안 · 합의</text>\n\n  <!-- Bottom: 2 Pillars of Ethics -->\n  <rect x=\"28\" y=\"110\" width=\"284\" height=\"100\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"/>\n  <text x=\"170\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b91c1c\">연구 윤리 (연구 과정의 진실성)</text>\n  <text x=\"44\" y=\"154\" font-size=\"11\" fill=\"#7f1d1d\">• 위조(없는 데이터 생성) · 변조(조작) 금지</text>\n  <text x=\"44\" y=\"172\" font-size=\"11\" fill=\"#7f1d1d\">• 표절(타인 아이디어·글 도용) 금지</text>\n  <text x=\"44\" y=\"190\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">• 실험 대상(인간·동물)의 생명 윤리 준수</text>\n\n  <rect x=\"328\" y=\"110\" width=\"284\" height=\"100\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n  <text x=\"470\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\">사회적 책임 (기술 활용의 공공성)</text>\n  <text x=\"344\" y=\"154\" font-size=\"11\" fill=\"#334155\">• 빅데이터 수집 시 개인정보 비식별화·동의</text>\n  <text x=\"344\" y=\"172\" font-size=\"11\" fill=\"#334155\">• AI 공정성·투명성 확보 및 오남용 방지</text>\n  <text x=\"344\" y=\"190\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">• 과학자와 시민 모두의 참여와 책임 공유</text>\n</svg>",
+      "figure_caption": "과학기술의 혜택과 위험을 균형 있게 평가하고 사회적 합의를 만들어 가는 과정에는 과학자뿐만 아니라 모든 시민의 참여가 필요하다.",
+      "worked_example": {
+        "title": "유전자 편집 기술(SSI)의 이해관계자 증거와 국내 법 조문으로 판단하기",
+        "problem": "유전자 가위(CRISPR)를 활용한 (가) 환자의 체세포 유전자 치료와 (나) 배아·생식세포 대상 유전자치료 시행에 대해 환자 단체는 ‘난치성 유전 질환 치료 기회 확대’를, 생명윤리 학계는 ‘표적 외 변이의 후대 영구 유전 위험과 유전적 불평등’을 근거로 제시하고 있다. 우리나라 <b>생명윤리법 제47조(유전자치료)</b>을 참고해 (가)와 (나)의 차이와 합리적 대안을 서술하시오.",
+        "idea": "체세포 치료(당사자 질병 치료·후대 미유전)와 배아·난자·정자·태아에 대한 유전자치료 시행 금지(생명윤리법 제47조(유전자치료))를 구분해 이해관계자의 근거를 종합한다!",
+        "steps": [
+          "(가) 체세포 유전자 치료: 환자 본인의 난치병 치료에 한정되고 다음 세대로 유전되지 않으므로, 안전성 검증과 환자 동의를 거쳐 의료적 활용 가치가 높다.",
+          "(나) 배아·생식세포 유전자치료 시행: 의도치 않은 변이가 후대에 영구히 전달될 위험과 사회적 불평등 우려가 크며, 국내 생명윤리법 제47조(유전자치료)에서도 배아·난자·정자·태아에 대한 유전자치료 시행을 금지하고 있다.",
+          "합리적 대안: 엄격한 안전 기준 하에 난치병 대상 체세포 치료 연구는 지원하되, 후대에 영향을 미치는 배아·생식세포 유전자치료 시행은 법적 규제와 사회적 합의를 준수한다."
+        ],
+        "why": "SSI 문제에서는 이해관계자별 근거(환자·학계·시민)와 국내 법 조문(생명윤리법 제47조(유전자치료), 자동화된 결정의 경우 개인정보 보호법 제37조의2)을 바탕으로 합리적 경계선을 제시해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "‘과학기술은 가치중립적이므로 윤리는 과학자만의 몫’은 오답!",
+        "body": "과학기술의 연구 방향과 활용은 사회 전체에 막대한 영향을 미치므로, <b>과학자만의 결정에 맡기거나 시민을 배제해서는 안 됩니다</b>. 과학자는 연구 진실성과 위험 고지의 책임을, 시민은 과학적 소양을 바탕으로 공론화에 참여할 책임을 함께 나누어야 합니다."
+      },
+      "think_break": {
+        "question": "실험 결과가 자신의 가설과 다르게 나오자, 가설에 맞지 않는 측정값 2개를 몰래 지우고 나머지만 평균을 내어 보고서를 작성했습니다. 이는 연구 부정행위 중 무엇에 해당할까요?",
+        "hint": "아예 없는 데이터를 새로 지어낸 것은 ‘위조’, 있던 데이터를 입맛대로 고치거나 지운 것은 무엇일까요?",
+        "answer": "변조(Falsification)에 해당합니다!",
+        "explanation": "실험 재료·과정·데이터를 임의로 조작하거나 불리한 데이터를 삭제해 결과를 왜곡하는 행위는 명백한 연구 윤리 위반(변조)입니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 데이터 탐정의 탄생",
+    "title": "1854년 런던 콜레라의 감염원을 밝혀낸 ‘지도 위의 점’과 식수 이용 조사!",
+    "story": "<p>1854년 런던 소호 거리에서 콜레라가 창궐해 수많은 사람이 목숨을 잃었습니다. 당시 의사들은 대부분 “나쁜 공기(독기) 때문에 병이 옮는다”고 믿었죠. 하지만 의사 <strong>존 스노(John Snow)</strong>는 달랐습니다. 그는 사망자가 발생한 집집마다 지도에 검은 막대를 표시하는 <b>데이터 시각화</b>와 함께, 주민들이 실제로 어느 식수를 마셨는지 꼼꼼히 조사했습니다!</p><p>분석 결과 사망자가 <b>브로드 스트리트(Broad Street)의 한 공동 식수 펌프</b> 주변에 몰려 있었고, 바로 옆 양조장 직원들은 그 펌프 물을 마시지 않아 환자가 나오지 않았음이 드러났습니다. 역사 기록에 따르면 <b>펌프 손잡이를 제거하기 전부터 이미 환자 발생은 줄어들고 있었습니다</b>. 하지만 존 스노가 <b>환자 분포 지도와 식수 이용 조사를 함께 분석해 오염된 물을 감염원으로 지목</b>한 일은, 세균의 존재조차 모르던 시대에 데이터로 질병의 원인을 규명한 현대 역학(Epidemiology)의 전설적인 출발점으로 남았습니다!</p>",
+    "takeaway": "환자 분포 지도와 현장 조사를 결합한 과학적 데이터 분석이 감염병의 원인을 밝히는 강력한 증거가 된다!"
+  },
+  "math_history": {
+    "era": "18~19세기 유럽 (1796 · 1885)",
+    "mathematician": "에드워드 제너(Jenner) · 루이 파스퇴르(Pasteur)",
+    "title": "우두 접종에서 광견병 백신까지 — 인류가 보이지 않는 적(병원체)과 싸워 이긴 법",
+    "story": "<p>18세기까지 천연두는 걸리면 세 명 중 한 명이 목숨을 잃는 공포의 병이었다. 영국의 시골 의사 <strong>에드워드 제너</strong>는 “소 젖을 짜다가 가벼운 우두(소 천연두)를 앓고 지나간 사람들은 지독한 천연두에 걸리지 않는다”는 소문을 과학적으로 검증해 1796년 인류 최초의 <b>종두법(백신)</b>을 성공시켰다. 백신(Vaccine)이라는 말 자체가 라틴어로 암소(Vacca)에서 유래한 것이다.</p><p>약 90년 뒤 프랑스의 <strong>루이 파스퇴르</strong>는 질병이 저절로 생기는 것이 아니라 눈에 보이지 않는 미생물(병원체) 때문임을 입증하고, 병원체의 독성을 인공적으로 약화시켜 주사하는 원리를 확립해 탄저병과 광견병 백신을 개발했다. 두 과학자의 관찰과 실험 정신 덕분에 오늘날 인류는 천연두를 지구상에서 완전히 박멸하고 수많은 감염병을 예방할 수 있게 되었다.</p>",
+    "legacy": "제너의 관찰과 파스퇴르의 병원체·약독화 백신 원리는 현대 면역학과 mRNA 백신 기술로 이어져 인류 수명을 획기적으로 늘렸다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "바이러스 감염병 치료에 항생제를 써야 한다고 착각하기",
+      "wrong": "독감이나 코로나19 같은 바이러스 질환에는 항생제를 복용해 바이러스를 죽인다.",
+      "missing_condition": "항생제는 세포 구조가 있는 ‘세균’ 전용 치료제이다!",
+      "right": "바이러스는 세포 구조가 없으므로 항바이러스제를 사용하며, 백신으로 사전 예방한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "높은 상관관계를 곧바로 인과관계로 단정하기",
+      "wrong": "두 데이터의 상관계수가 높게 나타났으므로 A가 B의 직접적인 원인이다.",
+      "missing_condition": "제3의 숨은 공통 원인(교란 변수)이나 우연의 일치일 수 있다!",
+      "right": "상관관계는 함께 변하는 경향일 뿐이며, 인과관계는 통제 실험과 과학적 메커니즘으로 검증해야 한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "AI 알고리즘은 기계이므로 항상 중립적이고 공정하다고 믿기",
+      "wrong": "인공지능은 감정이 없으므로 어떤 데이터를 학습하든 편향 없는 공정한 결론을 내린다.",
+      "missing_condition": "인공지능은 학습 데이터의 패턴을 그대로 모방하므로 데이터 편향이 곧 인공지능 편향이 된다!",
+      "right": "학습 데이터의 편향을 점검하고, 설명 가능성과 인간의 윤리적 검증을 병행해야 한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "세균 vs 바이러스",
+      "math": "세균: 세포 O → 항생제 / 바이러스: 세포 X → 항바이러스제",
+      "condition": "백신은 예방(기억 세포·항체), 치료제는 감염 후 증식 억제",
+      "counterexample": "독감·감기(바이러스)에 항생제는 효과 없음"
+    },
+    {
+      "label": "진단 검사 비교",
+      "math": "PCR(유전자 증폭·민감도↑) vs 신속 항원(단백질·15분 내외)",
+      "condition": "민감도 = 실제 감염자 중 양성 검출 비율; 검출 대상·채취 시점 비교",
+      "counterexample": "신속 항원 음성이라도 초기 감염일 수 있음"
+    },
+    {
+      "label": "빅데이터 해석 주의",
+      "math": "상관관계 ≠ 인과관계 / 표본 편향 · 세로축 시작값(0%) 점검",
+      "condition": "3V(크기·속도·다양성), 조사 거리·통행 횟수 등 분모 확인",
+      "counterexample": "98%→99%(1%p)를 97% 시작 축으로 그리면 2배 차이로 과장됨"
+    },
+    {
+      "label": "첨단 기술 핵심 원리",
+      "math": "인공지능(패턴) · 로봇(센서-제어-구동) · IoT(통신 연결) · 바이오(CRISPR)",
+      "condition": "관측 자료로 기술의 유용성과 한계(편향·통신 장애)를 함께 평가",
+      "counterexample": "편향된 데이터 학습 시 인공지능도 차별적 예측 발생"
+    },
+    {
+      "label": "과학 윤리 & 국내 법령",
+      "math": "생명윤리법 제47조(유전자치료) / 개인정보 보호법 제37조의2",
+      "condition": "배아·생식세포 유전자치료 시행 금지 / 자동화된 결정 설명 요구권·거부권 구분",
+      "counterexample": "가설에 안 맞는 데이터 삭제는 명백한 연구 부정행위(‘변조’)"
+    }
+  ]
+}

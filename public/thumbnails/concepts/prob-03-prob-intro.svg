@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="확률과 통계 03단원 확률의 뜻과 활용">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">확률과 통계 · 03단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 03</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">확률의 뜻과 활용</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">달랑베르도 속은 ‘같은 정도로 기대됨’의 비밀부터 덧셈정리·여사건까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 206" preserveAspectRatio="xMidYMid meet">
+  <rect x="14" y="12" width="352" height="182" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="190" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">동전 2개 표본공간 (4등분 격자)</text>
+  <text x="164" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6e6a62">동전 B: 앞(H)</text>
+  <text x="292" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6e6a62">동전 B: 뒤(T)</text>
+  <text x="62" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6e6a62">동전 A: 앞(H)</text>
+  <text x="62" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6e6a62">동전 A: 뒤(T)</text>
+
+  <rect x="108" y="68" width="112" height="50" rx="2" fill="#f5f3ed" stroke="#d6d2c9"/>
+  <text x="164" y="90" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">(H, H)</text>
+  <text x="164" y="108" text-anchor="middle" font-size="11" fill="#6e6a62">앞 · 앞 (25%)</text>
+
+  <rect x="236" y="68" width="112" height="50" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.8"/>
+  <text x="292" y="90" text-anchor="middle" font-size="13" font-weight="800" fill="#2b4560">(H, T)</text>
+  <text x="292" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">앞 · 뒤 (25%)</text>
+
+  <rect x="108" y="128" width="112" height="50" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.8"/>
+  <text x="164" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#2b4560">(T, H)</text>
+  <text x="164" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">뒤 · 앞 (25%)</text>
+
+  <rect x="236" y="128" width="112" height="50" rx="2" fill="#f5f3ed" stroke="#d6d2c9"/>
+  <text x="292" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">(T, T)</text>
+  <text x="292" y="168" text-anchor="middle" font-size="11" fill="#6e6a62">뒤 · 뒤 (25%)</text>
+
+  <rect x="382" y="12" width="244" height="84" rx="2" fill="#ffffff" stroke="#8c3b32" stroke-width="1.4"/>
+  <rect x="396" y="24" width="118" height="22" rx="2" fill="#f8f2f1"/>
+  <text x="455" y="39" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">달랑베르의 착각</text>
+  <text x="398" y="64" font-size="11.5" font-weight="700" fill="#1a1917">결과를 3가지로만 묶어 계산</text>
+  <text x="398" y="82" font-size="11" fill="#6e6a62">(H,T)와 (T,H)를 하나로 합친 오류</text>
+
+  <rect x="382" y="110" width="244" height="84" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/>
+  <rect x="396" y="122" width="136" height="22" rx="2" fill="#ffffff"/>
+  <text x="464" y="137" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">올바른 근원사건 (4칸)</text>
+  <text x="398" y="162" font-size="11.5" font-weight="800" fill="#1a1917">4칸 모두 동일한 기대 확률</text>
+  <text x="398" y="180" font-size="11" font-weight="700" fill="#2b4560">앞 1 · 뒤 1 = 파란 2칸 (50%)</text>
+</svg>
+  </g>
+</svg>

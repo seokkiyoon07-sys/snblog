@@ -1,0 +1,163 @@
+{
+  "slug": "mid-01-angle-parallel",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 1,
+  "unit_name": "평행선·삼각형의 각과 합동",
+  "subtitle": "동위각·엇각·외각의 성질부터 이등변삼각형과 삼각형 합동 조건(SSS·SAS·ASA)까지",
+  "tagline": "수능 도형 문제에서 각도를 표시하는 출발점은 언제나 ‘평행선(엇각·동위각)’과 ‘삼각형 외각’입니다.",
+  "reading_minutes": 10,
+  "difficulty_range": "중학 기하 기초 · 수능 도형 필수 도구",
+  "standards": ["[9수02-02]", "[9수02-04]", "[9수02-10]"],
+  "sources": ["중학수학 기하 핵심", "수능 도형 연결 정리"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "복잡한 수능 도형에서 숨은 각도를 1초 만에 찾아내는 법",
+    "body": "수능 수학 삼각함수 활용이나 미적분 도형 문제에서 ‘$\\angle ABC = \\theta$’ 하나만 주어졌는데, 다른 곳의 각도를 줄줄이 알아내야 하는 경우가 많습니다. 이때 가장 먼저 꺼내야 할 도구는 거창한 공식이 아니라 중학교 때 배운 <b>평행선의 엇각·동위각</b>과 <b>삼각형의 외각 성질</b>입니다.<br/><br/>특히 이등변삼각형이 보이면 ‘두 밑각이 같다 + 꼭지각의 이등분선은 밑변을 수직이등분한다’는 사실 하나로 직각삼각형이 바로 만들어집니다.",
+    "figure_title": "평행선 엇각·동위각과 삼각형 외각의 성질",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 212\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"평행선의 동위각과 엇각, 삼각형 외각의 성질 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <line x1=\"32\" y1=\"64\" x2=\"276\" y2=\"64\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"32\" y1=\"146\" x2=\"276\" y2=\"146\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <path d=\"M246 58 L256 64 L246 70 M246 140 L256 146 L246 152\" fill=\"none\" stroke=\"#1a1917\" stroke-width=\"1.4\"/>\n    <line x1=\"96\" y1=\"188\" x2=\"214\" y2=\"24\" stroke=\"#2b4560\" stroke-width=\"1.8\"/>\n    <path d=\"M 205.2 64.0 A 20 20 0 0 0 196.9 47.8\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <path d=\"M 146.2 146.0 A 20 20 0 0 0 137.9 129.8\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <path d=\"M 165.2 64.0 A 20 20 0 0 0 173.5 80.2\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2\"/>\n    <text x=\"215.5\" y=\"52.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">$a$</text>\n    <text x=\"182.5\" y=\"134.5\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2b4560\">$a$ (동위각)</text>\n    <text x=\"133.0\" y=\"83.5\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">$a$ (엇각)</text>\n    <text x=\"154\" y=\"202\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">평행선 ⇔ 동위각·엇각 같다</text>\n\n    <line x1=\"316\" y1=\"24\" x2=\"316\" y2=\"194\" stroke=\"#d6d2c9\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n\n    <polygon points=\"368,154 522,154 468,54\" fill=\"#f7f5f0\" stroke=\"#1a1917\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"522\" y1=\"154\" x2=\"606\" y2=\"154\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <path d=\"M 392.0 154.0 A 24 24 0 0 0 385.0 137.0\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <path d=\"M 452.4 69.6 A 22 22 0 0 0 478.5 73.4\" fill=\"none\" stroke=\"#2f5241\" stroke-width=\"2\"/>\n    <path d=\"M 511.5 134.6 A 22 22 0 0 1 544.0 154.0\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2.2\"/>\n    <text x=\"403.1\" y=\"143.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">$\\alpha$</text>\n    <text x=\"462.8\" y=\"93.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2f5241\">$\\beta$</text>\n    <text x=\"556.4\" y=\"125.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#8c3b32\">$\\alpha + \\beta$</text>\n    <text x=\"484\" y=\"202\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">외각 = 이웃하지 않는 두 내각의 합</text>\n  </g>\n</svg>",
+    "figure_caption": "평행선이 보이면 Z자(엇각)·F자(동위각)를 먼저 찾고, 삼각형 변의 연장선이 보이면 외각 = 두 내각의 합을 쓴다.",
+    "roadmap": [
+      {
+        "step": "01. 각과 합동 (지금 여기)",
+        "desc": "평행선 엇각·동위각, 삼각형 외각, 이등변삼각형, 합동 조건"
+      },
+      {
+        "step": "02. 삼각형의 오심",
+        "desc": "외심·내심·무게중심과 각의 이등분선 정리"
+      },
+      {
+        "step": "03~05. 닮음 · 피타고라스 · 원",
+        "desc": "수능 도형 문제의 핵심 3대 기하 도구 완성"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "평행선의 성질과 삼각형의 외각 — 각도 옮기기의 기본",
+      "tldr": "평행선에서는 동위각과 엇각의 크기가 같고, 삼각형의 한 외각은 이웃하지 않는 두 내각의 합과 같다.",
+      "concept_html": "<p>두 직선 $l, m$이 평행할 때($l \\parallel m$) 다른 한 직선이 만나면 <b>동위각</b>과 <b>엇각</b>의 크기가 같습니다. 반대로 동위각이나 엇각이 같으면 두 직선은 평행합니다.</p><div class='formula-box'><div class='cond-tag'>삼각형의 내각과 외각</div><ul><li>삼각형 세 내각의 합: $\\alpha + \\beta + \\gamma = 180^\\circ$</li><li><b>외각의 성질</b>: 한 외각의 크기 $= \\alpha + \\beta$ (이웃하지 않는 두 내각의 합)</li><li>$n$각형 내각의 합 $= 180^\\circ(n-2)$, 외각의 합 $= 360^\\circ$</li></ul></div><p>수능에서 각을 계산할 때 $180^\\circ - (\\alpha + \\beta)$를 거쳐 다시 $180^\\circ$에서 빼지 말고, 곧바로 <b>외각 $= \\alpha + \\beta$</b>를 쓰면 계산 실수가 확 줄어듭니다.</p>",
+      "figure_title": "이등변삼각형의 대칭성과 수직이등분선",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 200\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"이등변삼각형의 두 밑각과 꼭지각 이등분선이 밑변을 수직이등분하는 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <polygon points=\"180,34 86,166 274,166\" fill=\"#f7f5f0\" stroke=\"#1a1917\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"180\" y1=\"34\" x2=\"180\" y2=\"166\" stroke=\"#2b4560\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/>\n    <rect x=\"180\" y=\"154\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.3\"/>\n    <!-- Equal side marks -->\n    <line x1=\"126\" y1=\"96\" x2=\"138\" y2=\"104\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <line x1=\"234\" y1=\"96\" x2=\"222\" y2=\"104\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <!-- Equal base halves -->\n    <line x1=\"130\" y1=\"161\" x2=\"130\" y2=\"171\" stroke=\"#2b4560\" stroke-width=\"1.5\"/>\n    <line x1=\"135\" y1=\"161\" x2=\"135\" y2=\"171\" stroke=\"#2b4560\" stroke-width=\"1.5\"/>\n    <line x1=\"225\" y1=\"161\" x2=\"225\" y2=\"171\" stroke=\"#2b4560\" stroke-width=\"1.5\"/>\n    <line x1=\"230\" y1=\"161\" x2=\"230\" y2=\"171\" stroke=\"#2b4560\" stroke-width=\"1.5\"/>\n    <text x=\"180\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">A</text>\n    <text x=\"74\" y=\"174\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">B</text>\n    <text x=\"280\" y=\"174\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">C</text>\n    <text x=\"180\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">M (중점)</text>\n    <text x=\"108\" y=\"158\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">θ</text>\n    <text x=\"246\" y=\"158\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">θ</text>\n\n    <rect x=\"344\" y=\"38\" width=\"264\" height=\"124\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\" stroke-width=\"1.2\"/>\n    <text x=\"362\" y=\"66\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">이등변삼각형 보이면 즉시 수선!</text>\n    <text x=\"362\" y=\"94\" font-size=\"12\" fill=\"#4f4c46\">1. 두 밑각이 같다: ∠B = ∠C = θ</text>\n    <text x=\"362\" y=\"118\" font-size=\"12\" fill=\"#4f4c46\">2. 꼭지각 이등분선 ⊥ 밑변 BC</text>\n    <text x=\"362\" y=\"142\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">3. 직각삼각형 ABM → 삼각비·피타고라스!</text>\n  </g>\n</svg>",
+      "figure_caption": "이등변삼각형에서 꼭짓점 A에서 밑변에 수선을 내리면 합동인 두 직각삼각형으로 쪼개진다.",
+      "worked_example": {
+        "title": "이등변삼각형 연쇄와 외각 성질",
+        "problem": "선분 $AB = BC = CD$이고 $\\angle BAC = 25^\\circ$일 때, 삼각형 $ACD$의 외각 $\\angle DCE$ (점 $E$는 $AD$ 연장선 위가 아닌 $AC$ 연장선 위)가 아니라 $\\angle BDC$와 $\\angle ABD$의 합으로 만들어지는 외각을 구해 보자. 구체적으로 $\\triangle ABC$에서 $AB = BC$, $\\angle A = 25^\\circ$이고 $BC$ 연장선 위의 점 $D$가 $BC = CD$가 아니라 $AC$ 위가 아닌 $AB$ 연장선 위의 점 $D$에서 $BC = CD$일 때 $\\angle BDC$를 구하시오.",
+        "idea": "이등변삼각형에서는 두 밑각이 같고, 바로 다음 삼각형의 각은 ‘외각 = 두 내각의 합’으로 구한다.",
+        "steps": [
+          "$\\triangle ABC$에서 $AB = BC$이므로 $\\angle BCA = \\angle BAC = 25^\\circ$.",
+          "$\\triangle ABC$의 외각 성질에 의해 $\\angle CBD = \\angle BAC + \\angle BCA = 25^\\circ + 25^\\circ = 50^\\circ$.",
+          "$\\triangle BCD$에서 $BC = CD$이므로 $\\angle BDC = \\angle CBD = 50^\\circ$."
+        ],
+        "why": "이등변삼각형이 연달아 나올 때 외각 성질을 쓰면 각도가 $25^\\circ \\to 50^\\circ \\to 75^\\circ$처럼 규칙적으로 커지는 구조를 한눈에 파악할 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "원 위의 두 반지름은 언제나 이등변삼각형을 만든다",
+        "body": "수능 원 문제에서 중심 $O$와 원 위의 두 점 $A, B$를 이으면 $OA = OB = R$인 이등변삼각형이 생깁니다. 이때 $O$에서 현 $AB$에 수선을 내리는 보조선이 가장 기본적인 첫 수입니다."
+      },
+      "think_break": {
+        "question": "평행한 두 직선 사이에 꺾인 선이 들어 있어 꺾인 각이 $x$이고, 위쪽 평행선과 이루는 예각이 $35^\\circ$, 아래쪽 평행선과 이루는 예각이 $42^\\circ$일 때 $x$의 크기는?",
+        "hint": "꺾인 꼭짓점을 지나고 두 직선에 평행한 보조선을 하나 그어 보세요.",
+        "answer": "$77^\\circ$입니다.",
+        "explanation": "꺾인 점에 평행한 보조선을 그으면 엇각에 의해 위쪽 각이 $35^\\circ$, 아래쪽 각이 $42^\\circ$로 갈라지므로 $x = 35^\\circ + 42^\\circ = 77^\\circ$입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "삼각형의 합동 조건 (SSS · SAS · ASA · RHS · RHA)",
+      "tldr": "두 삼각형이 완전히 포개지는 조건 3가지(SSS, SAS, ASA)와 직각삼각형 전용 조건 2가지(RHS, RHA)를 정확히 구분한다.",
+      "concept_html": "<p>두 삼각형이 모양과 크기가 완전히 같을 때 <b>합동($\\equiv$)</b>이라고 합니다. 모든 변과 각을 다 확인할 필요 없이 아래 조건 중 하나만 만족하면 합동이 보장됩니다.</p><div class='formula-box'><div class='cond-tag'>삼각형 합동 조건</div><ul><li><b>SSS</b>: 대응하는 세 변의 길이가 각각 같을 때</li><li><b>SAS</b>: 대응하는 두 변과 그 <b>끼인각</b>의 크기가 같을 때</li><li><b>ASA</b>: 대응하는 한 변과 그 <b>양 끝각</b>의 크기가 같을 때</li><li><b>직각삼각형 전용 — RHS / RHA</b>: 빗변(H)과 다른 한 변(S) 또는 한 예각(A)이 같을 때</li></ul></div><p><b>주의:</b> 두 변과 끼인각이 아닌 다른 각이 같은 <b>SSA는 일반적으로 합동이 아닙니다!</b> (단, 그 각이 $90^\\circ$인 직각삼각형이면 RHS로 합동이 됩니다.)</p>",
+      "figure_title": "일반 합동 3종과 직각삼각형 합동 2종 비교",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 164\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"SSS, SAS, ASA 및 직각삼각형 RHS, RHA 합동 조건 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <polygon points=\"32,124 128,124 94,44\" fill=\"#faf9f5\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <text x=\"80\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">SSS (세 변)</text>\n    <polygon points=\"168,124 264,124 226,44\" fill=\"#faf9f5\" stroke=\"#9a968e\" stroke-width=\"1.4\"/>\n    <polyline points=\"226,44 168,124 264,124\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"2.2\"/>\n    <path d=\"M 188.0 124.0 A 20 20 0 0 0 179.7 107.8\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2.2\"/>\n    <text x=\"216\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">SAS (두 변+끼인각)</text>\n    <polygon points=\"304,124 400,124 360,44\" fill=\"#faf9f5\" stroke=\"#9a968e\" stroke-width=\"1.4\"/>\n    <line x1=\"304\" y1=\"124\" x2=\"400\" y2=\"124\" stroke=\"#2b4560\" stroke-width=\"2.4\"/>\n    <path d=\"M 322.0 124.0 A 18 18 0 0 0 314.3 109.3\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2.2\"/>\n    <path d=\"M 382.0 124.0 A 18 18 0 0 1 392.0 107.9\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2.2\"/>\n    <text x=\"352\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">ASA (한 변+양끝각)</text>\n    <polygon points=\"454,124 584,124 584,42\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"454\" y1=\"124\" x2=\"584\" y2=\"42\" stroke=\"#2b4560\" stroke-width=\"2.6\"/>\n    <rect x=\"572\" y=\"112\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.6\"/>\n    <text x=\"506\" y=\"74\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">빗변($H$)</text>\n    <text x=\"520\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">RHS · RHA (직각+빗변)</text>\n  </g>\n</svg>",
+      "figure_caption": "직각삼각형에서는 빗변(H)이 같을 때 나머지 변(S)이나 예각(A) 하나만 더 같아도 즉시 합동이 성립한다.",
+      "worked_example": {
+        "title": "각의 이등분선 위의 점에서 두 변까지의 거리",
+        "problem": "$\\angle XOY$의 이등분선 위의 임의의 점 $P$에서 두 반직선 $OX, OY$에 내린 수선의 발을 각각 $A, B$라 할 때, $PA = PB$임을 보이시오.",
+        "idea": "두 직각삼각형 $\\triangle OPA$와 $\\triangle OPB$의 합동 조건을 확인한다.",
+        "steps": [
+          "$\\angle OAP = \\angle OBP = 90^\\circ$ (R).",
+          "선분 $OP$는 공통 빗변 (H).",
+          "$OP$가 각의 이등분선이므로 $\\angle AOP = \\angle BOP$ (A).",
+          "따라서 $\\triangle OPA \\equiv \\triangle OPB$ (RHA 합동)이므로 $PA = PB$."
+        ],
+        "why": "이 RHA 합동 성질이 바로 다음 단원 ‘삼각형의 내심’과 원의 접선 길이 공식으로 이어집니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "정사각형·정삼각형이 회전된 도형은 SAS/ASA 합동을 의심하라",
+        "body": "수능 도형에서 정사각형 두 개가 한 꼭짓점을 공유하거나 직각삼각형이 $90^\\circ$ 회전해 있으면, 변의 길이가 같고 사이각이 $90^\\circ - \\theta$로 같아 SAS 합동이 숨어 있는 경우가 매우 많습니다."
+      },
+      "think_break": {
+        "question": "두 삼각형에서 세 내각의 크기가 각각 같으면(AAA) 합동일까요?",
+        "hint": "작은 정삼각형과 큰 정삼각형을 떠올려 보세요.",
+        "answer": "아니요, 합동이 아니라 ‘닮음(AA 닮음)’입니다.",
+        "explanation": "각만 모두 같고 변의 길이 조건이 없으면 모양은 같지만 크기가 다를 수 있습니다."
+      }
+    }
+  ],
+  "math_history": {
+    "era": "BC 300년경",
+    "mathematician": "유클리드 (Euclid)",
+    "title": "평행선 공준과 기하학의 출발",
+    "story": "고대 그리스 수학자 유클리드는 《원론》에서 단 5개의 공준만으로 삼각형의 합동, 평행선, 피타고라스 정리까지 기하학 전체를 연역적으로 쌓아 올렸습니다. 특히 제5공준(평행선 공준)은 ‘삼각형 세 내각의 합이 $180^\\circ$이다’라는 사실과 논리적으로 동치입니다.",
+    "legacy": "우리가 평행선에서 엇각·동위각을 자유롭게 쓰는 것은 모두 유클리드 평면 기하학의 규칙 위에서 성립합니다."
+  },
+  "traps": [
+    {
+      "num": "01",
+      "title": "두 변과 끼인각이 아닌 각(SSA)으로 합동이라 단정하기",
+      "wrong": "$AB=DE, BC=EF, \\angle A = \\angle D$이므로 합동이다.",
+      "missing_condition": "각이 두 변 사이의 ‘끼인각’($\\angle B = \\angle E$)이거나 직각($90^\\circ$)이어야 함",
+      "right": "끼인각이 아니면 예각삼각형과 둔각삼각형 2가지가 그려질 수 있어 합동이 아니다."
+    },
+    {
+      "num": "02",
+      "title": "평행 조건 없이 동위각·엇각이 같다고 착각하기",
+      "wrong": "엇각 위치에 있으니 두 각의 크기가 같다.",
+      "missing_condition": "두 직선이 평행($l \\parallel m$)하다는 조건 필수",
+      "right": "동위각·엇각은 ‘위치 이름’일 뿐이며, 크기가 같은 것은 두 직선이 평행할 때만 성립한다."
+    },
+    {
+      "num": "03",
+      "title": "이등변삼각형에서 어느 변이 같은지 확인 안 하기",
+      "wrong": "이등변삼각형이면 무조건 아래 두 각이 같다.",
+      "right": "길이가 같은 두 변과 마주 보는 두 각(밑각)이 같으므로 반드시 같은 두 변을 먼저 표시한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "평행선의 성질",
+      "math": "$l \\parallel m \\iff$ 동위각 같다 $\\iff$ 엇각 같다",
+      "condition": "두 직선이 평행",
+      "counterexample": "평행하지 않으면 엇각 크기는 다름"
+    },
+    {
+      "label": "삼각형 외각",
+      "math": "외각 $= \\alpha + \\beta$",
+      "condition": "이웃하지 않는 두 내각의 합",
+      "counterexample": "이웃하는 내각과 더하면 $180^\\circ$"
+    },
+    {
+      "label": "이등변삼각형",
+      "math": "꼭지각 이등분선 $\\perp$ 밑변, 밑변 이등분",
+      "condition": "두 변의 길이가 같음",
+      "counterexample": "일반 삼각형에서는 성립 안 함"
+    },
+    {
+      "label": "합동 조건",
+      "math": "SSS, SAS, ASA / (직각) RHS, RHA",
+      "condition": "SAS는 반드시 끼인각",
+      "counterexample": "AAA(닮음), SSA(일반적으로 합동 아님)"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "막대기 그림자 각도 하나로 지구의 둘레를 잰 에라토스테네스",
+    "story": "기원전 240년경, 알렉산드리아 도서관장 에라토스테네스는 하지 정오에 남쪽 도시 시에네의 깊은 우물 바닥까지 햇빛이 수직으로 비춘다는 소식을 들었습니다. 같은 시각 알렉산드리아에 수직 막대기를 세우자 그림자가 $7.2^\\circ$ 기울어졌죠.<br/><br/>태양은 아주 멀리 있어 지구로 들어오는 햇빛은 <b>평행선</b>으로 볼 수 있습니다. 따라서 알렉산드리아 막대기의 그림자 각 $7.2^\\circ$와 지구 중심에서 두 도시가 이루는 중심각은 <b>평행선의 엇각</b>으로 정확히 같습니다! $7.2^\\circ$는 $360^\\circ$의 정확히 $\\dfrac{1}{50}$이므로, 두 도시 거리(약 $800\\,\\mathrm{km}$)에 $50$을 곱해 <b>지구 둘레 약 $40{,}000\\,\\mathrm{km}$</b>를 구해 냈습니다.",
+    "takeaway": "평행선의 엇각 성질 하나만으로 우주선 없이 지구의 크기를 99% 정확도로 측정할 수 있었다."
+  }
+}

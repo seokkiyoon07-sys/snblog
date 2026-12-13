@@ -46,6 +46,11 @@ export const NAVIGATION_MENU: readonly NavigationItem[] = [
         description: 'AI 출제 노트 · 모의고사·수능 해설 · 자료실',
       },
       {
+        name: '개념서',
+        href: '/problems/concepts',
+        description: '수학 · 통합사회 · 통합과학 개념과 예제',
+      },
+      {
         name: '논술',
         href: '/nonsul',
         description: '대학별 논술 기출 · 해설 · SN 실전 모의',
@@ -96,6 +101,11 @@ export const ACADEMY_INFO_OPTIONS = [
 
 // Category configuration
 export const CATEGORY_CONFIG = {
+  'problem-download': {
+    route: '/problems',
+    emoji: '📄',
+    label: '기출 해설',
+  },
   columns: {
     route: '/columns',
     emoji: '📚',

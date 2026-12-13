@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="대수 07단원 삼각함수의 활용">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">대수 · 07단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 07</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">삼각함수의 활용</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">직각삼각형을 탈출하라 — 아무 삼각형이나 변·각·넓이를 꿰뚫는 3대 도구</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 210" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u07h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+
+  <!-- Left card: Broken piece -->
+  <rect x="14" y="14" width="276" height="182" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <text x="152" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">1. 깨진 접시 조각만 남았다!</text>
+  <!-- Dashed original circle -->
+  <circle cx="152" cy="116" r="64" fill="none" stroke="#a8bccf" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <!-- Highlighted remaining arc & piece -->
+  <path d="M 96 84 A 64 64 0 0 1 208 84 L 184 110 L 146 98 L 114 114 Z" fill="#f5f0e3" stroke="#7c5c2b" stroke-width="1.6"/>
+  <!-- Triangle ABC on the rim -->
+  <polygon points="152,52 96,84 208,84" fill="#f2f5f8" fill-opacity="0.7" stroke="#2b4560" stroke-width="1.8"/>
+  <circle cx="152" cy="52" r="4" fill="#243b53"/>
+  <circle cx="96" cy="84" r="4" fill="#243b53"/>
+  <circle cx="208" cy="84" r="4" fill="#243b53"/>
+  <text x="152" y="47" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">A</text>
+  <text x="84" y="88" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">B</text>
+  <text x="220" y="88" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">C</text>
+  <text x="152" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">사라진 원래 원의 중심 O?</text>
+  <text x="152" y="174" text-anchor="middle" font-size="11" fill="#6e6a62">각 A와 마주보는 변 BC만 재면 끝!</text>
+
+  <!-- Arrow -->
+  <line x1="298" y1="105" x2="342" y2="105" stroke="#2b4560" stroke-width="2" marker-end="url(#u07h-arr)"/>
+  <text x="320" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">복원</text>
+
+  <!-- Right card: Recovered circle -->
+  <rect x="350" y="14" width="276" height="182" rx="2" fill="#ffffff" stroke="#c5d3e0" stroke-width="1.5"/>
+  <text x="488" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">2. 삼각함수로 원래 크기 복원!</text>
+  <circle cx="456" cy="116" r="56" fill="#f2f5f8" fill-opacity="0.45" stroke="#2b4560" stroke-width="1.8"/>
+  <circle cx="456" cy="116" r="3.5" fill="#8c3b32"/>
+  <line x1="456" y1="116" x2="512" y2="116" stroke="#8c3b32" stroke-width="2"/>
+  <text x="456" y="108" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">중심 O</text>
+  <text x="484" y="132" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">반지름 R</text>
+
+  <!-- Summary badges on right -->
+  <rect x="524" y="62" width="90" height="36" rx="2" fill="#f2f6f4" stroke="#b2c7bc"/>
+  <text x="569" y="78" text-anchor="middle" font-size="11" font-weight="800" fill="#1f3b2e">사인법칙</text>
+  <text x="569" y="93" text-anchor="middle" font-size="11" fill="#4f4c46">외접원 지름</text>
+
+  <rect x="524" y="106" width="90" height="36" rx="2" fill="#f5f0e3" stroke="#d6c39c"/>
+  <text x="569" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#6e5024">코사인법칙</text>
+  <text x="569" y="137" text-anchor="middle" font-size="11" fill="#4f4c46">변과 각 연결</text>
+
+  <rect x="524" y="150" width="90" height="34" rx="2" fill="#f2f5f8" stroke="#a8bccf"/>
+  <text x="569" y="171" text-anchor="middle" font-size="11" font-weight="800" fill="#243b53">넓이 계산</text>
+</svg>
+  </g>
+</svg>

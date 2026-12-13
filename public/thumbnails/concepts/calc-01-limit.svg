@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="미적분Ⅰ 01단원 함수의 극한">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">미적분Ⅰ · 01단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 01</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">함수의 극한</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">극한은 ‘그 점의 값’이 아니다 — 그 점 근처에서 어디로 몰려가는지 보는 망원경</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 206" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u01h-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+    <marker id="u01h-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+    <clipPath id="u01h-clip"><rect x="46.0" y="26.0" width="310.0" height="146.0"/></clipPath>
+  </defs>
+
+  <rect x="14" y="10" width="364" height="186" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
+  <line x1="40.0" y1="172.0" x2="366.0" y2="172.0" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u01h-arr-g)"/>
+  <line x1="46.0" y1="178.0" x2="46.0" y2="18.0" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u01h-arr-g)"/>
+  <text x="368.0" y="176.0" font-size="11.5" font-weight="700" fill="#6e6a62">t</text>
+  <text x="52.0" y="24.0" font-size="11.5" font-weight="700" fill="#6e6a62">위치</text>
+
+  <line x1="167.6" y1="148.5" x2="167.6" y2="172.0" stroke="#2b4560" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <line x1="313.5" y1="58.0" x2="313.5" y2="172.0" stroke="#6e6a62" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="234.4" y1="115.4" x2="234.4" y2="172.0" stroke="#6e6a62" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <line x1="137.2" y1="167.3" x2="328.0" y2="49.0" stroke="#9a968e" stroke-width="1.4" stroke-dasharray="5 3" clip-path="url(#u01h-clip)"/>
+  <line x1="128.7" y1="167.7" x2="307.4" y2="79.4" stroke="#6e6a62" stroke-width="1.5" stroke-dasharray="4 3" clip-path="url(#u01h-clip)"/>
+  <line x1="112.9" y1="169.6" x2="331.7" y2="84.9" stroke="#2b4560" stroke-width="2.1" clip-path="url(#u01h-clip)"/>
+  <path d="M 46.0,172.0 L 49.7,172.0 L 53.4,171.9 L 57.2,171.8 L 60.9,171.6 L 64.6,171.4 L 68.3,171.2 L 72.1,170.9 L 75.8,170.6 L 79.5,170.2 L 83.2,169.8 L 87.0,169.3 L 90.7,168.8 L 94.4,168.3 L 98.1,167.7 L 101.8,167.0 L 105.6,166.3 L 109.3,165.6 L 113.0,164.8 L 116.7,164.0 L 120.5,163.2 L 124.2,162.3 L 127.9,161.3 L 131.6,160.3 L 135.4,159.3 L 139.1,158.2 L 142.8,157.1 L 146.5,155.9 L 150.2,154.7 L 154.0,153.4 L 157.7,152.1 L 161.4,150.8 L 165.1,149.4 L 168.9,147.9 L 172.6,146.5 L 176.3,144.9 L 180.0,143.4 L 183.8,141.8 L 187.5,140.1 L 191.2,138.4 L 194.9,136.7 L 198.6,134.9 L 202.4,133.0 L 206.1,131.2 L 209.8,129.2 L 213.5,127.3 L 217.3,125.3 L 221.0,123.2 L 224.7,121.1 L 228.4,119.0 L 232.2,116.8 L 235.9,114.6 L 239.6,112.3 L 243.3,110.0 L 247.0,107.6 L 250.8,105.2 L 254.5,102.7 L 258.2,100.2 L 261.9,97.7 L 265.7,95.1 L 269.4,92.5 L 273.1,89.8 L 276.8,87.1 L 280.6,84.3 L 284.3,81.5 L 288.0,78.7 L 291.7,75.8 L 295.4,72.9 L 299.2,69.9 L 302.9,66.8 L 306.6,63.8 L 310.3,60.7 L 314.1,57.5 L 317.8,54.3 L 321.5,51.1 L 325.2,47.8 L 329.0,44.4 L 332.7,41.1 L 336.4,37.6 L 340.1,34.2 L 343.8,30.7" fill="none" stroke="#1a1917" stroke-width="2.4" clip-path="url(#u01h-clip)"/>
+
+  <line x1="309.5" y1="161.0" x2="175.6" y2="161.0" stroke="#2b4560" stroke-width="1.6" marker-end="url(#u01h-arr-b)"/>
+  <text x="248.5" y="156.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">간격 축소</text>
+
+  <text x="167.6" y="187.0" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">1</text>
+  <text x="234.4" y="187.0" text-anchor="middle" font-size="11" fill="#6e6a62">1.5</text>
+  <text x="313.5" y="187.0" text-anchor="middle" font-size="11" fill="#6e6a62">2.2</text>
+
+  <circle cx="313.5" cy="58.0" r="3.8" fill="#6e6a62" stroke="#ffffff" stroke-width="1.4"/>
+  <circle cx="234.4" cy="115.4" r="3.8" fill="#6e6a62" stroke="#ffffff" stroke-width="1.4"/>
+  <circle cx="167.6" cy="148.5" r="4.8" fill="#2b4560" stroke="#ffffff" stroke-width="1.6"/>
+
+  <text x="257.5" y="54.0" font-size="11" font-weight="700" fill="#6e6a62">평균속도</text>
+  <text x="267.7" y="100.9" font-size="11.5" font-weight="800" fill="#2b4560">순간속도 접선</text>
+
+  <rect x="394" y="14" width="232" height="34" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.1"/>
+  <text x="408" y="35" font-size="11.5" font-weight="700" fill="#6e6a62">1초 ~ 2초</text>
+  <text x="612" y="35" text-anchor="end" font-size="12" font-weight="700" fill="#1a1917">평균 3.00 m/s</text>
+
+  <rect x="394" y="56" width="232" height="34" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.1"/>
+  <text x="408" y="77" font-size="11.5" font-weight="700" fill="#6e6a62">1초 ~ 1.1초</text>
+  <text x="612" y="77" text-anchor="end" font-size="12" font-weight="700" fill="#1a1917">평균 2.10 m/s</text>
+
+  <rect x="394" y="98" width="232" height="34" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.1"/>
+  <text x="408" y="119" font-size="11.5" font-weight="700" fill="#6e6a62">1초 ~ 1.01초</text>
+  <text x="612" y="119" text-anchor="end" font-size="12" font-weight="700" fill="#1a1917">평균 2.01 m/s</text>
+
+  <line x1="510" y1="136" x2="510" y2="152" stroke="#2b4560" stroke-width="1.8" marker-end="url(#u01h-arr-b)"/>
+
+  <rect x="394" y="156" width="232" height="38" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/>
+  <text x="408" y="179" font-size="11.5" font-weight="800" fill="#2b4560">극한 목표값</text>
+  <text x="612" y="179" text-anchor="end" font-size="12.5" font-weight="800" fill="#1a1917">순간 2 m/s</text>
+</svg>
+  </g>
+</svg>

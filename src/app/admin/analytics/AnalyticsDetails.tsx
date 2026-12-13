@@ -10,6 +10,7 @@ type Previous = {
   postClicks: number;
 } | null;
 const actions: Record<string, string> = {
+  free_kick_start: '프리킥 첫 슛',
   download: '자료 다운로드 클릭',
   snargen: 'SNargen 이동 클릭',
   'science:0': '통합과학 문제·해설 열람',
@@ -22,6 +23,8 @@ const actions: Record<string, string> = {
   'social:3': '통합사회 유사문제 열람',
 };
 const placements: Record<string, string> = {
+  home_experiment: '홈 대표 체험',
+  home_exam: '홈 수능 해설',
   home_featured: '홈 추천 게시물',
   featured_post: '추천 게시물',
   sidebar_popular: '사이드바 인기글(종료)',

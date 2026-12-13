@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학1 06단원 여러 가지 방정식">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학1 · 06단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 06</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">여러 가지 방정식</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">삼차·사차방정식의 ‘차수 낮추기’ 직관부터 허근 ω 시계, 연립이차방정식까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 206" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="c06h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Box net -->
+  <rect x="14" y="12" width="298" height="182" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <rect x="58" y="21" width="210" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="163" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">고차방정식 · 상자 부피 맞추기</text>
+
+  <text x="163" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">가로 10 cm</text>
+  <text x="46" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">세로</text>
+  <text x="46" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">8 cm</text>
+
+  <rect x="78" y="64" width="170" height="92" fill="#ffffff" stroke="#1a1917" stroke-width="1.5"/>
+  <!-- 4 corner cut-outs -->
+  <rect x="78" y="64" width="24" height="24" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <rect x="224" y="64" width="24" height="24" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <rect x="78" y="132" width="24" height="24" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <rect x="224" y="132" width="24" height="24" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="90" y="80" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">접기</text>
+
+  <!-- Inner base -->
+  <rect x="102" y="88" width="122" height="44" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="163" y="107" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">밑면 가로 × 세로</text>
+  <text x="163" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#1d3145">높이까지 곱하면 3차!</text>
+  <text x="163" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">목표 부피 48 → 삼차방정식</text>
+
+  <!-- Right panel: Circle & Line intersection -->
+  <rect x="328" y="12" width="298" height="182" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <rect x="372" y="21" width="210" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="477" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">연립이차방정식 · 교점 찾기</text>
+
+  <line x1="364" y1="112" x2="584" y2="112" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#c06h-arr)"/>
+  <line x1="466" y1="162" x2="466" y2="54" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#c06h-arr)"/>
+  <text x="592" y="116" font-size="11" font-weight="700" fill="#4f4c46">가로</text>
+  <text x="474" y="58" font-size="11" font-weight="700" fill="#4f4c46">세로</text>
+
+  <circle cx="466" cy="112" r="39" fill="none" stroke="#1a1917" stroke-width="2.1"/>
+  <line x1="448" y1="50" x2="544" y2="146" stroke="#2b4560" stroke-width="2.2"/>
+  <circle cx="475" cy="74" r="4.8" fill="#8c3b32" stroke="#ffffff" stroke-width="1.4"/>
+  <circle cx="504" cy="103" r="4.8" fill="#8c3b32" stroke="#ffffff" stroke-width="1.4"/>
+  <text x="506" y="72" font-size="11" font-weight="800" fill="#8c3b32">교점 1</text>
+  <text x="532" y="102" font-size="11" font-weight="800" fill="#8c3b32">교점 2</text>
+  <text x="477" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">두 도형이 동시에 만나는 점 = 실수 해</text>
+</svg>
+  </g>
+</svg>

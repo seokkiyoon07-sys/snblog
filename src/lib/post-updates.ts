@@ -1,9 +1,21 @@
 import type { Post } from '@/data/posts';
 import { loadPostContent } from '@/lib/post-content';
 
+// Posts whose body is a dated update timeline (content/{category}/{id}.html).
+// Keep in sync with TIMELINES in scripts/notify-posts.cjs.
+export const UPDATE_TIMELINE_IDS = [
+  'snargpt-development-2026',
+  'korean-generation-notes',
+  'math-generation-notes',
+];
+
+export function isUpdateTimeline(id: string): boolean {
+  return UPDATE_TIMELINE_IDS.includes(id);
+}
+
 // Read on the server so editing the timeline also updates cards during development.
 export function withLatestUpdate(post: Post): Post {
-  if (post.id !== 'snargpt-development-2026') return post;
+  if (!isUpdateTimeline(post.id)) return post;
   const content = loadPostContent(post.id, post.category);
   const entries = Array.from(
     content.matchAll(

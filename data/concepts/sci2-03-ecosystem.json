@@ -1,0 +1,240 @@
+{
+  "slug": "sci2-03-ecosystem",
+  "subject": "통합과학",
+  "series": "통합과학2",
+  "unit_no": 3,
+  "unit_name": "생태계와 지구 환경 변화",
+  "subtitle": "먹이 그물의 평형 회복부터 지구 복사 평형 · 엘니뇨 · 사막화까지 — 살아 숨 쉬는 지구 시스템",
+  "tagline": "생태계는 생물과 환경이 주고받는 거대한 그물이고, 지구의 기후는 태양·대기·바다가 에너지를 나누어 갖는 정교한 순환 시스템입니다!",
+  "reading_minutes": 17,
+  "difficulty_range": "교과서 핵심 ~ 수능형 생태 피라미드·복사 평형·엘니뇨 자료 해석",
+  "standards": ["[10통과2-02-01]", "[10통과2-02-02]", "[10통과2-02-03]"],
+  "sources": [
+    "22개정 통합과학2 교과서 (생태계 구성 요소와 환경 · 생태계 평형 · 지구 환경 변화와 인간 생활)",
+    "SN 실전 사고력 구성 (작용/반작용 판별 · 피라미드 평형 회복 · 복사 평형 및 엘니뇨/라니냐 비교)"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "태평양 적도의 바람이 살짝 약해졌을 뿐인데, 지구 반대편에 가뭄과 홍수가 온다고요?",
+    "body": "페루 앞바다의 멸치 어획량이 뚝 떨어지던 해, 멀리 떨어진 인도네시아와 호주에는 극심한 가뭄과 산불이, 남아메리카 서쪽 해안에는 폭우와 홍수가 쏟아졌습니다. 바로 <b>엘니뇨(El Niño)</b> 현상 때문이에요! 적도 부근의 <b>무역풍</b> 하나가 약해졌을 뿐인데, 따뜻한 바닷물의 위치가 바뀌고 대기 순환이 흔들리며 전 지구의 생태계와 인간 생활이 연쇄적으로 영향을 받은 것이죠.<br/><br/>숲속 작은 먹이 사슬에서부터 지구 전체의 온실 효과와 대기 대순환까지, 자연은 모든 요소가 촘촘히 연결된 하나의 <b>시스템</b>입니다. 이번 단원에서는 생태계의 구성과 평형 회복 원리를 익힌 뒤, 지구 온난화(복사 평형)와 대기 대순환·해류·엘니뇨·사막화의 인과관계를 한 장의 지도로 완성해 봅시다!",
+    "figure_title": "생태계(생물 ↔ 환경)와 지구 기후 시스템(태양 · 대기 · 해양) 연결 개요도",
+    "svg": "<svg role=\"img\" aria-label=\"생태계의 생물적 요인과 비생물적 요인의 상호작용, 그리고 태양 에너지로 구동되는 지구 대기 대순환과 해류 기후 시스템 개요도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: Ecosystem -->\n  <rect x=\"28\" y=\"28\" width=\"276\" height=\"184\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"166\" y=\"50\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">생태계 시스템 (미시 ~ 지역)</text>\n\n  <rect x=\"44\" y=\"64\" width=\"112\" height=\"62\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"100\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">비생물적 요인</text>\n  <text x=\"100\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">빛 · 온도 · 물</text>\n  <text x=\"100\" y=\"116\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">토양 · 공기</text>\n\n  <rect x=\"176\" y=\"64\" width=\"112\" height=\"62\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"232\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">생물적 요인</text>\n  <text x=\"232\" y=\"102\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">생산자 · 소비자</text>\n  <text x=\"232\" y=\"116\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#475569\">분해자</text>\n\n  <text x=\"166\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#16a34a\">⇄</text>\n  <rect x=\"44\" y=\"138\" width=\"244\" height=\"58\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bbf7d0\"/>\n  <text x=\"166\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">먹이 그물 &amp; 생태 피라미드</text>\n  <text x=\"166\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">복잡할수록 일시적 변동에도 평형 회복↑</text>\n\n  <!-- Center Connector -->\n  <line x1=\"308\" y1=\"120\" x2=\"332\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s3h-arr)\" marker-start=\"url(#s3h-arr)\"/>\n\n  <!-- Right: Global Climate -->\n  <rect x=\"336\" y=\"28\" width=\"276\" height=\"184\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"474\" y=\"50\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">지구 기후 시스템 (전 지구)</text>\n\n  <rect x=\"352\" y=\"64\" width=\"244\" height=\"62\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"474\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a8a\">복사 평형 &amp; 온실 효과</text>\n  <text x=\"474\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">태양 복사 흡수 = 지구 복사 방출</text>\n  <text x=\"474\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">온실 기체 증가 → 지구 온난화</text>\n\n  <rect x=\"352\" y=\"138\" width=\"244\" height=\"58\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"474\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">대기 대순환 · 해류 · 엘니뇨</text>\n  <text x=\"474\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">저위도 남는 열 → 고위도로 수송!</text>\n</svg>",
+    "figure_caption": "생태계의 평형과 지구 기후의 평형은 모두 ‘에너지의 유입과 순환, 그리고 상호작용’이라는 하나의 원리로 연결된다.",
+    "roadmap": [
+      {
+        "step": "01. 생태계 구성과 상호작용",
+        "desc": "생산자·소비자·분해자와 작용·반작용·상호작용 구분"
+      },
+      {
+        "step": "02. 생태 피라미드와 평형",
+        "desc": "먹이 그물 안정성과 개체 수 변동 시 평형 회복 원리"
+      },
+      {
+        "step": "03. 복사 평형과 지구 온난화",
+        "desc": "온실 효과 메커니즘, 지구 온난화 영향과 탄소 중립"
+      },
+      {
+        "step": "04. 대기 대순환 · 엘니뇨 · 사막화",
+        "desc": "3개 순환 세포, 표층 해류, 엘니뇨/라니냐 비교"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "생태계 구성 요소와 상호작용 — 작용 vs 반작용 완벽 구별!",
+      "tldr": "비생물 → 생물이 ‘작용’, 생물 → 비생물이 ‘반작용’, 생물 ↔ 생물이 ‘상호작용’! 화살표의 출발점과 도착점만 보면 바로 풀린다.",
+      "concept_html": "<p>생태계는 살아 있는 <b>생물적 요인</b>과 생물을 둘러싼 <b>비생물적 요인</b>(빛·온도·물·토양·공기)으로 이루어집니다. 생물적 요인은 에너지와 물질을 다루는 역할에 따라 세 그룹으로 나뉘죠:</p><ul><li><b>생산자</b>: 빛에너지를 이용해 광합성으로 무기물에서 유기물을 합성 (식물, 식물성 플랑크톤)</li><li><b>소비자</b>: 다른 생물을 먹어 유기물을 얻음 (초식동물, 육식동물)</li><li><b>분해자</b>: 생물의 사체나 배설물 속 유기물을 무기물로 분해해 환경으로 돌려보냄 (세균, 버섯·곰팡이)</li></ul><p>시험에 가장 자주 나오는 부분은 <b>비생물적 요인과 생물적 요인 사이의 관계 3가지</b>를 사례로 구별하는 문제입니다!</p><table style=\"width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid #e4e4e7;\"><thead><tr><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">관계 이름</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">화살표 방향</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">대표 기출 사례</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>작용</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">비생물 → 생물</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">빛의 세기에 따른 <b>양엽(두꺼움) vs 음엽(얇고 넓음)</b>, 빛의 파장에 따른 해조류 분포(깊은 바다: 청·녹색광을 흡수하는 색소를 지닌 홍조류), 추운 지방 여우의 <b>큰 몸집과 작은 귀·말단부(열 손실 감소)</b>, 선인장 가시, 가을철 단풍</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>반작용</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">생물 → 비생물</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>지렁이</b>가 토양 통기성을 높임, <b>식물 광합성</b>으로 대기 산소 증가, 낙엽이 썩어 토양이 비옥해짐, 숲이 주변 기온을 낮춤</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>상호작용</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">생물 ↔ 생물</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">포식과 피식(스라소니와 눈신토끼), 경쟁, 공생(흰동가리와 말미잘), 기생</td></tr></tbody></table>",
+      "figure_title": "생태계 구성 요소 간의 작용 · 반작용 · 상호작용 구조도",
+      "svg": "<svg role=\"img\" aria-label=\"비생물적 요인과 생물적 요인 사이의 작용, 반작용, 그리고 생산자 소비자 분해자 사이의 상호작용을 나타낸 생태계 모식도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3f1-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"s3f1-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n    <marker id=\"s3f1-o\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#d97706\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: Abiotic Box -->\n  <rect x=\"30\" y=\"54\" width=\"166\" height=\"132\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"113\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">비생물적 요인</text>\n  <text x=\"113\" y=\"106\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e3a8a\">빛 · 온도 · 물</text>\n  <text x=\"113\" y=\"126\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#1e3a8a\">토양 · 공기</text>\n  <rect x=\"46\" y=\"142\" width=\"134\" height=\"30\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"113\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">환경 조건 제공</text>\n\n  <!-- Action / Reaction Arrows -->\n  <line x1=\"200\" y1=\"92\" x2=\"292\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#s3f1-b)\"/>\n  <rect x=\"210\" y=\"64\" width=\"72\" height=\"22\" rx=\"8\" fill=\"#2563eb\"/>\n  <text x=\"246\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">작용 (㉠)</text>\n\n  <line x1=\"296\" y1=\"148\" x2=\"204\" y2=\"148\" stroke=\"#16a34a\" stroke-width=\"2.2\" marker-end=\"url(#s3f1-g)\"/>\n  <rect x=\"206\" y=\"156\" width=\"80\" height=\"22\" rx=\"8\" fill=\"#16a34a\"/>\n  <text x=\"246\" y=\"171\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">반작용 (㉡)</text>\n\n  <!-- Right: Biotic Box -->\n  <rect x=\"298\" y=\"32\" width=\"312\" height=\"176\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"454\" y=\"54\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#15803d\">생물적 요인 (생물 군집)</text>\n\n  <!-- Producer, Consumer, Decomposer Triangle -->\n  <rect x=\"394\" y=\"66\" width=\"120\" height=\"36\" rx=\"9\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.3\"/>\n  <text x=\"454\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">생산자 (식물)</text>\n\n  <rect x=\"316\" y=\"148\" width=\"124\" height=\"36\" rx=\"9\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <text x=\"378\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">소비자 (동물)</text>\n\n  <rect x=\"470\" y=\"148\" width=\"124\" height=\"36\" rx=\"9\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.3\"/>\n  <text x=\"532\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#6d28d9\">분해자 (세균·균류)</text>\n\n  <!-- Arrows inside biotic -->\n  <line x1=\"422\" y1=\"104\" x2=\"390\" y2=\"144\" stroke=\"#d97706\" stroke-width=\"1.8\" marker-end=\"url(#s3f1-o)\"/>\n  <line x1=\"486\" y1=\"104\" x2=\"518\" y2=\"144\" stroke=\"#d97706\" stroke-width=\"1.8\" marker-end=\"url(#s3f1-o)\"/>\n  <line x1=\"442\" y1=\"166\" x2=\"466\" y2=\"166\" stroke=\"#d97706\" stroke-width=\"1.8\" marker-end=\"url(#s3f1-o)\"/>\n  <text x=\"454\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">상호작용 (㉢)</text>\n</svg>",
+      "figure_caption": "지렁이가 흙을 기름지게 하는 것은 ‘생물 → 비생물’이므로 반작용(㉡), 추운 북극여우가 귀가 작은 것은 ‘비생물(온도) → 생물’이므로 작용(㉠)이다.",
+      "worked_example": {
+        "title": "특정 해역의 수심별 빛과 해조류 관측 자료 해석하기",
+        "problem": "어느 해역에서 수심에 따른 빛의 상대 세기와 우점 해조류를 관측한 결과, 수심 $5\\,\\mathrm{m}$에서는 적색광($45\\%$)·청색광($80\\%$)이 모두 도달하고 녹조류(파래)가 우세했고, 수심 $20\\,\\mathrm{m}$에서는 적색광($2\\%$)이 거의 사라지고 청색광($35\\%$)이 주로 도달하며 홍조류(김)가 우세했다. 이 관측 자료에서 알 수 있는 생태계 관계와 비생물적 요인을 설명하시오.",
+        "idea": "관측 자료에서 수심에 따라 투과되는 빛의 파장 비율(적색광 vs 청색광)이 달라지고, 그에 맞춰 우점 해조류 종류가 달라짐을 읽는다!",
+        "steps": [
+          "원인(출발점)은 수심에 따라 투과 깊이가 달라지는 비생물적 요인 ‘빛의 파장’이고, 결과(도착점)는 생물적 요인인 ‘수심별 우점 해조류 분포’이다.",
+          "따라서 비생물적 요인이 생물적 요인에 영향을 미치는 ‘작용’에 해당한다.",
+          "수심 $20\\,\\mathrm{m}$까지 도달하는 청색광을 효율적으로 흡수하는 색소를 가진 홍조류가 깊은 수심에서 우세하게 분포한다."
+        ],
+        "why": "‘빛의 세기(양엽/음엽)’, ‘빛의 파장(해조류 수심 분포)’, ‘일조 시간(개화 시기·철새 이동)’을 세트로 구분해 두면 완벽합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁",
+        "title": "‘양엽 vs 음엽’ 두께 비교는 빛의 세기(작용) 단골 문제!",
+        "body": "같은 나무에서도 햇빛을 강하게 받는 바깥쪽 잎(<b>양엽</b>)은 울타리 조직이 발달해 <b>두껍고 좁으며</b>, 그늘진 안쪽 잎(<b>음엽</b>)은 적은 빛을 최대한 받으려고 <b>얇고 넓습니다</b>. ‘빛이 강할수록 잎이 두껍다’를 꼭 기억하세요!"
+      },
+      "think_break": {
+        "question": "“가을에 낙엽이 떨어져 분해자에 의해 분해되면 토양 속 무기 양분이 풍부해진다.” 이것은 작용, 반작용, 상호작용 중 무엇일까요?",
+        "hint": "낙엽·분해자(생물적 요인)가 토양(비생물적 요인)의 성질을 바꾸고 있네요!",
+        "answer": "반작용입니다!",
+        "explanation": "생물적 요인(식물과 분해자)이 비생물적 요인(토양)에 영향을 미쳤으므로 반작용에 해당합니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "먹이 그물 · 생태 피라미드와 생태계 평형 회복 원리",
+      "tldr": "같은 면적·기간 기준의 ‘에너지 피라미드’는 위로 갈수록 항상 작아지지만, 개체 수·생물량 피라미드는 생태계에 따라 역전될 수 있다! 먹이 그물이 복잡할수록 평형이 잘 유지된다.",
+      "concept_html": "<p>생태계에서 에너지는 태양으로부터 생산자로 들어온 뒤, 먹이 사슬을 따라 1차 소비자 → 2차 소비자 → 3차 소비자로 이동합니다. 그런데 각 단계의 생물이 살아가면서 <b>세포 호흡으로 대부분의 에너지를 열에너지로 방출</b>해 버리기 때문에, 같은 면적·같은 기간 기준($\\mathrm{kJ\\cdot m^{-2}\\cdot yr^{-1}}$)으로 측정한 <b>에너지 피라미드</b>는 상위 영양 단계로 갈수록 <b>항상 작아집니다</b>! 반면 <b>개체 수 피라미드</b>(예: 큰 나무 1그루에 수많은 곤충이 서식)나 <b>생물량 피라미드</b>(예: 번식 속도가 매우 빠른 해양 식물성 플랑크톤과 동물성 플랑크톤)는 생태계 특성에 따라 <b>위쪽이 더 넓은 역피라미드 형태</b>가 나타날 수도 있습니다.</p><div class='formula-box'><div class='cond-tag'>에너지 효율 (상위 영양 단계로 전달되는 비율)</div>$$\\text{에너지 효율}(\\%) = \\frac{\\text{현 영양 단계의 에너지양}}{\\text{전 영양 단계의 에너지양}} \\times 100$$<p style='margin:6px 0 0;font-size:12.5px;color:#475569;'>※ 주의: 상위 단계로 갈수록 <b>에너지양($\\mathrm{kJ\\cdot m^{-2}\\cdot yr^{-1}}$) 자체는 항상 감소</b>하지만, <b>에너지 효율(%)</b>은 오히려 증가할 수도 있다!</p></div><p><b>생태계 평형이 깨졌을 때 회복되는 원리</b>를 따라가 봅시다! 만약 안정된 생태계에서 <b>1차 소비자가 일시적으로 증가</b>하면 어떻게 될까요?</p><ol><li>1차 소비자가 많아지면 먹이인 <b>생산자는 감소</b>하고, 1차 소비자를 잡아먹는 <b>2차 소비자는 증가</b>합니다.</li><li>먹이(생산자)는 줄고 천적(2차 소비자)은 늘었으니, 이제 <b>1차 소비자가 다시 감소</b>합니다!</li><li>1차 소비자가 줄어들면 생산자는 다시 증가하고 2차 소비자는 감소하여 <b>원래의 평형 상태로 회복</b>됩니다!</li></ol><p>이때 종 다양성이 높고 <b>먹이 그물이 복잡할수록</b> 어떤 한 종이 사라져도 대체 먹이가 있어 생태계 평형이 훨씬 잘 유지됩니다.</p>",
+      "figure_title": "에너지 피라미드(kJ·m⁻²·yr⁻¹) & 1차 소비자 일시 증가 시 평형 회복 과정",
+      "svg": "<svg role=\"img\" aria-label=\"같은 면적과 기간 기준 에너지 피라미드에서 상위 단계로 갈수록 에너지가 줄어드는 모습과 1차 소비자 일시 증가 후 평형을 회복하는 4단계 흐름도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3f2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: Ecological Pyramid -->\n  <text x=\"150\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">① 에너지 피라미드 (단위: kJ·m⁻²·yr⁻¹)</text>\n  <polygon points=\"150,48 114,84 186,84\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"150\" y=\"76\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#991b1b\">3차 (10)</text>\n\n  <polygon points=\"114,86 84,120 216,120\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"1.3\"/>\n  <text x=\"150\" y=\"109\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#9a3412\">2차 소비자 (100)</text>\n\n  <polygon points=\"84,122 56,156 244,156\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/>\n  <text x=\"150\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#854d0e\">1차 소비자 (1,000)</text>\n\n  <polygon points=\"56,158 30,192 270,192\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"150\" y=\"180\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">생산자 (10,000)</text>\n  <text x=\"150\" y=\"210\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">※ 에너지는 항상 감소 / 개체 수·생물량은 역전 가능</text>\n\n  <!-- Right: Equilibrium Recovery Flow -->\n  <rect x=\"290\" y=\"28\" width=\"322\" height=\"184\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"451\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 1차 소비자 일시적 증가 → 평형 회복</text>\n\n  <rect x=\"304\" y=\"64\" width=\"136\" height=\"44\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"372\" y=\"83\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b91c1c\">1단계: 교란 발생</text>\n  <text x=\"372\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">1차 소비자 일시 증가 ↑</text>\n\n  <line x1=\"444\" y1=\"86\" x2=\"462\" y2=\"86\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s3f2-arr)\"/>\n\n  <rect x=\"466\" y=\"64\" width=\"134\" height=\"44\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#fcd34d\"/>\n  <text x=\"533\" y=\"83\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">2단계: 연쇄 변화</text>\n  <text x=\"533\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">생산자 ↓ · 2차 소비자 ↑</text>\n\n  <line x1=\"533\" y1=\"112\" x2=\"533\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s3f2-arr)\"/>\n\n  <rect x=\"466\" y=\"138\" width=\"134\" height=\"54\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"533\" y=\"157\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">3단계: 되돌림</text>\n  <text x=\"533\" y=\"173\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e3a8a\">먹이↓·천적↑로 인해</text>\n  <text x=\"533\" y=\"187\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">1차 소비자 다시 ↓</text>\n\n  <line x1=\"462\" y1=\"165\" x2=\"444\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s3f2-arr)\"/>\n\n  <rect x=\"304\" y=\"138\" width=\"136\" height=\"54\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"372\" y=\"157\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">4단계: 평형 회복!</text>\n  <text x=\"372\" y=\"173\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#166534\">생산자 ↑ · 2차 소비자 ↓</text>\n  <text x=\"372\" y=\"187\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\">원래 피라미드 복귀</text>\n</svg>",
+      "figure_caption": "같은 면적·기간(kJ·m⁻²·yr⁻¹) 기준의 에너지 피라미드는 항상 위로 갈수록 좁아지며 에너지는 한 방향으로 흐르지만, 개체 수·생물량 피라미드는 생태계에 따라 역전될 수 있다.",
+      "worked_example": {
+        "title": "생태 피라미드 에너지 효율 계산하기",
+        "problem": "어느 생태계에서 같은 면적·기간 기준으로 측정한 영양 단계별 에너지양이 생산자 $1000\\,\\mathrm{kJ\\cdot m^{-2}\\cdot yr^{-1}}$, 1차 소비자 $150\\,\\mathrm{kJ\\cdot m^{-2}\\cdot yr^{-1}}$, 2차 소비자 $30\\,\\mathrm{kJ\\cdot m^{-2}\\cdot yr^{-1}}$일 때, 1차 소비자와 2차 소비자의 에너지 효율을 각각 구하고 비교하시오.",
+        "idea": "에너지 효율 $= \\dfrac{\\text{현 단계 에너지}}{\\text{바로 아래 단계 에너지}} \\times 100$ 공식에 그대로 대입한다.",
+        "steps": [
+          "1차 소비자의 에너지 효율 $= \\dfrac{150}{1000} \\times 100 = 15\\%$.",
+          "2차 소비자의 에너지 효율 $= \\dfrac{30}{150} \\times 100 = 20\\%$.",
+          "따라서 상위 영양 단계(2차 소비자)로 갈수록 에너지양($150 \\rightarrow 30$)은 감소했지만, 에너지 효율($15\\% \\rightarrow 20\\%$)은 오히려 증가했다!"
+        ],
+        "why": "수능에서 “상위 영양 단계로 갈수록 에너지 효율은 항상 감소한다”는 선지가 매우 자주 오답으로 나옵니다. 에너지양이 줄어들지, 효율이 줄어드는 게 아니에요!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "‘에너지는 흐름(비순환), 물질은 순환’을 구분하라!",
+        "body": "탄소나 질소 같은 <b>물질</b>은 생산자 → 소비자 → 분해자 → 비생물적 환경으로 <b>순환</b>합니다. 하지만 <b>에너지</b>는 호흡을 통해 열에너지로 방출되어 다시 생산자로 돌아가지 못하므로 <b>순환하지 않고 한 방향으로 흐르며</b>, 태양으로부터 끊임없이 공급받아야 합니다."
+      },
+      "think_break": {
+        "question": "미국 카이바브 고원에서 사슴을 보호하려고 천적인 늑대와 퓨마를 모두 사냥했더니, 처음에는 사슴이 폭증하다가 나중에는 오히려 사슴 개체 수가 급감했습니다. 왜 그랬을까요?",
+        "hint": "포식자가 사라져 1차 소비자(사슴)가 너무 많아지면, 그 아래 단계인 생산자(초원)는 어떻게 될까요?",
+        "answer": "사슴이 과도하게 늘어나 초원(생산자)이 황폐화되면서 먹이 부족과 질병으로 사슴이 대량 아사했기 때문입니다!",
+        "explanation": "생태계의 회복 한계를 넘어서는 인위적 개입(천적 제거)은 오히려 생태계 평형을 무너뜨립니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "복사 평형 · 온실 효과와 지구 온난화 — 지구가 따뜻한 이유!",
+      "tldr": "지구는 흡수하는 태양 복사 에너지와 방출하는 지구 복사 에너지가 같아 복사 평형을 이룬다. 온실 기체가 늘어나면 대기 재복사가 증가해 지구 온난화가 심화된다.",
+      "concept_html": "<p>지구에 대기가 없다고 가정했을 때 계산되는 <b>지구의 유효 복사 온도</b>는 약 $-18^{\\circ}\\mathrm{C}$이지만, 실제 <b>지구의 지표 평균 기온</b>은 생명이 살기 알맞은 약 $15^{\\circ}\\mathrm{C}$입니다. 이 약 $33^{\\circ}\\mathrm{C}$의 보온 효과를 만들어 주는 것이 바로 지구의 <b>대기와 온실 효과</b>예요!</p><p>태양에서 오는 에너지(주로 가시광선)를 $100$이라고 할 때, 지구는 $30$을 우주 공간으로 반사하고 나머지 <b>$70$을 흡수</b>합니다. 지구가 계속 뜨거워지지 않고 일정한 평균 기온을 유지하려면 우주 공간으로 똑같이 <b>$70$의 지구 복사 에너지(적외선)를 방출</b>해야 하죠. 이것이 바로 <b>복사 평형</b>입니다!</p><div class='formula-box'><div class='cond-tag'>지구 복사 평형 조건 (에너지 수지 = 0)</div>$$\\text{지구가 흡수하는 태양 복사 에너지} = \\text{지구가 우주로 방출하는 지구 복사 에너지} \\;(= 70)$$</div><p>이때 대기 중의 <b>온실 기체($\\mathrm{H_2O}, \\mathrm{CO_2}, \\mathrm{CH_4}$ 등)</b>는 지표가 방출하는 적외선을 흡수했다가 다시 지표로 <b>재복사</b>하여 지구를 보온합니다(<b>온실 효과</b>). 화석 연료 사용 증가로 대기 중 $\\mathrm{CO_2}$ 농도가 급격히 높아지면, <b>온실 기체 증가 직후</b>에는 우주로 빠져나가는 지구 복사 에너지가 일시적으로 $70$보다 줄어들어 지구에 에너지가 쌓이고 기온이 상승합니다. 이후 더 높아진 기온에서 우주로 방출되는 에너지가 다시 $70$이 되면서 <b>새로운 복사 평형</b>에 도달합니다! 또한 온난화가 진행되면 북극해의 <b>해빙(바다 얼음) 감소</b>는 <b>지표 반사율 감소</b> → 태양 복사 흡수 증가의 양의 되먹임을 일으키고, 그린란드·남극 등 <b>육상 빙하(대륙 빙하) 감소</b>와 해수 열팽창은 <b>해수면 상승</b>을 일으키므로 <b>탄소 중립(Net-Zero)</b> 실천이 필수적입니다.</p>",
+      "figure_title": "지구의 복사 수지: 온실 기체 증가 직후(불균형) vs 새로운 복사 평형 비교",
+      "svg": "<svg role=\"img\" aria-label=\"태양 복사 70 흡수에 대해 온실 기체 증가 직후 우주 방출이 70 미만으로 줄어 기온이 오르고, 이후 높아진 기온에서 우주 방출이 다시 70이 되어 새로운 복사 평형에 도달하는 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3f3-y\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#d97706\"></path>\n    </marker>\n    <marker id=\"s3f3-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"></path>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"></rect>\n\n  <!-- Left: Right after GHG increase (Imbalance) -->\n  <rect x=\"26\" y=\"24\" width=\"286\" height=\"192\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"></rect>\n  <text x=\"169\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b91c1c\">① 온실 기체 증가 직후 (불균형)</text>\n\n  <rect x=\"38\" y=\"84\" width=\"262\" height=\"54\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-dasharray=\"4 3\"></rect>\n  <text x=\"48\" y=\"102\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">대기 (CO₂ 증가 → 적외선 흡수↑)</text>\n\n  <rect x=\"38\" y=\"144\" width=\"262\" height=\"36\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#f59e0b\"></rect>\n  <text x=\"169\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#92400e\">지표면 (에너지 축적 → 기온 상승 중!)</text>\n\n  <line x1=\"94\" y1=\"54\" x2=\"94\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"2.6\" marker-end=\"url(#s3f3-y)\"></line>\n  <text x=\"94\" y=\"70\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">흡수 70</text>\n\n  <line x1=\"184\" y1=\"142\" x2=\"184\" y2=\"56\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4 2\" marker-end=\"url(#s3f3-r)\"></line>\n  <rect x=\"142\" y=\"54\" width=\"86\" height=\"20\" rx=\"5\" fill=\"#ffffff\" stroke=\"#dc2626\"></rect>\n  <text x=\"185\" y=\"68\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">방출 &lt; 70</text>\n\n  <path d=\"M 206 140 C 232 114 264 114 274 140\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#s3f3-r)\"></path>\n  <text x=\"248\" y=\"128\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#b91c1c\">재복사↑</text>\n  <text x=\"169\" y=\"202\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#991b1b\">흡수(70) &gt; 방출(&lt;70) → 지표 온도 상승</text>\n\n  <!-- Right: New Radiative Equilibrium -->\n  <rect x=\"328\" y=\"24\" width=\"286\" height=\"192\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect>\n  <text x=\"471\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">② 새로운 복사 평형 도달 (기온 더 높음)</text>\n\n  <rect x=\"340\" y=\"84\" width=\"262\" height=\"54\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-dasharray=\"4 3\"></rect>\n  <text x=\"350\" y=\"102\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">대기 (강해진 온실 효과 유지)</text>\n\n  <rect x=\"340\" y=\"144\" width=\"262\" height=\"36\" rx=\"6\" fill=\"#fde68a\" stroke=\"#d97706\"></rect>\n  <text x=\"471\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#92400e\">지표면 (더 높아진 평균 기온 유지)</text>\n\n  <line x1=\"396\" y1=\"54\" x2=\"396\" y2=\"140\" stroke=\"#d97706\" stroke-width=\"2.6\" marker-end=\"url(#s3f3-y)\"></line>\n  <text x=\"396\" y=\"70\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">흡수 70</text>\n\n  <line x1=\"486\" y1=\"142\" x2=\"486\" y2=\"56\" stroke=\"#16a34a\" stroke-width=\"2.6\" marker-end=\"url(#s3f3-r)\"></line>\n  <rect x=\"444\" y=\"54\" width=\"88\" height=\"20\" rx=\"5\" fill=\"#ffffff\" stroke=\"#16a34a\"></rect>\n  <text x=\"488\" y=\"68\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">방출 = 70</text>\n\n  <path d=\"M 508 140 C 534 114 566 114 576 140\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#s3f3-r)\"></path>\n  <text x=\"550\" y=\"128\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#b91c1c\">재복사 더↑</text>\n  <text x=\"471\" y=\"202\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#14532d\">흡수(70) = 방출(70) 회복 · 지표 기온↑</text>\n</svg>",
+      "figure_caption": "온실 기체가 늘어난 직후에는 우주 방출량이 일시적으로 70보다 작아져 기온이 오르며, 높아진 기온에서 우주 방출이 다시 70이 될 때 새로운 복사 평형에 도달한다(반사율 일정 가정).",
+      "worked_example": {
+        "title": "북극해 해빙 감소와 지표 반사율(알베도)의 양의 되먹임 분석하기",
+        "problem": "지구 온난화로 북극해의 해빙(바다 얼음) 면적이 줄어들면 지구의 평균 기온 상승이 더욱 빨라진다. 그 이유를 ‘지표 반사율’과 ‘태양 복사 에너지 흡수량’을 이용해 설명하고, 해수면 상승의 주된 원인(육상 빙하 감소·해수 열팽창)과 구분하시오.",
+        "idea": "하얀 해빙은 태양 빛을 잘 반사하지만, 해빙이 녹아 드러난 어두운 바다는 태양 빛을 훨씬 많이 흡수한다! 반면 해수면을 직접 높이는 것은 육상 빙하(대륙 빙하) 융해와 해수 열팽창이다.",
+        "steps": [
+          "북극해 해빙 면적이 감소하면 태양 복사 에너지를 반사하는 비율(지표 반사율)이 낮아진다.",
+          "반사량이 줄어든 만큼 바다가 흡수하는 태양 복사 에너지양이 증가해 기온이 더 오르고, 해빙이 더 녹는 양의 되먹임이 일어난다.",
+          "한편 바다에 떠 있는 해빙이 녹는 것 자체는 해수면을 거의 높이지 않으며, 해수면 상승은 그린란드·남극의 육상 빙하 융해와 해수의 열팽창이 주된 원인이다."
+        ],
+        "why": "해빙 감소(반사율 감소)와 육상 빙하 감소(해수면 상승)의 역할을 정확히 구분하는 것이 기후 변화 자료 해석의 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트",
+        "title": "온실 효과가 강해져도 ‘우주로 방출하는 총에너지(70)’는 같다!",
+        "body": "기출에서 “온실 기체가 증가해 새로운 복사 평형에 도달하면 우주로 방출되는 지구 복사 에너지는 증가한다”는 함정 선지가 자주 나옵니다. 반사율이 변하지 않는 한 태양에서 흡수하는 양이 $70$이므로 <b>우주로 나가는 총량도 여전히 $70$</b>이고, 대신 <b>대기와 지표 사이를 오가는 재복사량과 지표 평균 기온이 높아집니다</b>!"
+      },
+      "think_break": {
+        "question": "지구 온난화로 해수면이 상승하는 대표적인 원인 두 가지는 무엇일까요?",
+        "hint": "하나는 육지 위 얼음이 녹는 것, 다른 하나는 바닷물 자체의 부피가 온도에 따라 변하는 현상입니다!",
+        "answer": "① 대륙 빙하(그린란드·남극 등)의 융해, ② 해수 수온 상승에 따른 해수의 열팽창입니다!",
+        "explanation": "바다 위에 떠 있는 해빙(북극해 빙하)이 녹는 것은 해수면 상승에 거의 영향을 주지 않지만, 육지 위의 대륙 빙하 융해와 해수의 열팽창이 해수면을 끌어올립니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "대기 대순환 · 해류와 엘니뇨/라니냐 · 사막화",
+      "tldr": "위도별 에너지 불균형 때문에 대기 대순환과 해류가 저위도의 남는 열을 고위도로 옮긴다! 무역풍이 약해지면 엘니뇨, 강해지면 라니냐!",
+      "concept_html": "<p>지구는 둥글기 때문에 적도(저위도)는 태양 에너지를 과잉 흡수하고, 극지방(고위도)은 에너지가 부족합니다. 이 에너지 불균형을 해소하려고 공기와 바닷물이 끊임없이 움직이는데, 이것이 <b>대기 대순환</b>과 <b>표층 해류</b>입니다!</p><p>지구가 자전하기 때문에 북반구와 남반구에는 각각 <b>3개의 대기 대순환 세포</b>(해들리·페렐·극순환)가 생기며, 지표면에는 위도 $0^{\\circ}\\sim 30^{\\circ}$의 <b>무역풍</b>, $30^{\\circ}\\sim 60^{\\circ}$의 <b>편서풍</b>, $60^{\\circ}\\sim 90^{\\circ}$의 <b>극동풍</b>이 붑니다. 이 바람이 바닷물을 밀어 <b>표층 해류</b>(북적도 해류·쿠로시오 해류·북태평양 해류 등)를 일으키며, 대기 대순환과 표층 해류가 함께 <b>저위도의 남는 열에너지를 고위도로 수송</b>합니다. 특히 위도 $30^{\\circ}$ 부근은 하강 기류로 고압대가 형성되어 비가 적게 오므로 세계의 주요 <b>사막</b>(사하라·호주 등)이 집중되어 있고, 가뭄과 과도한 방목·벌채가 겹치면 <b>사막화</b>가 심화되므로 조림 사업·지속 가능한 방목 관리·사막화 방지 협약 같은 대응이 필요합니다.</p><table style=\"width:100%;border-collapse:collapse;font-size:13px;margin:14px 0;border:1px solid #e4e4e7;\"><thead><tr><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">구분</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">무역풍 세기</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">동태평양(페루 연안)</th><th style=\"background:#eff4ff;color:#1e3a8a;padding:8px 10px;text-align:left;border:1px solid #dbeafe;font-weight:700;\">서태평양(인도네시아)</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>평상시</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">보통 (동 → 서)</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">용승 활발 → 찬 해수·건조·좋은 어장</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">따뜻한 해수 축적 → 상승 기류·비 많음</td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>엘니뇨</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>약화 ↓</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">용승 약화 → <b>수온 ↑</b> · 상승 기류 · <b>폭우/홍수</b> · 어획량 ↓</td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">수온 ↓ · 하강 기류 · <b>가뭄/산불</b></td></tr><tr><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>라니냐</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\"><b>강화 ↑</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">용승 강화 → <b>수온 더 ↓</b> · 극심한 <b>가뭄</b></td><td style=\"padding:8px 10px;border:1px solid #e4e4e7;vertical-align:top;\">수온 더 ↑ · <b>폭우/홍수</b></td></tr></tbody></table>",
+      "figure_title": "평상시 vs 엘니뇨 시기 적도 태평양의 무역풍 · 용승 · 강수대 비교",
+      "svg": "<svg role=\"img\" aria-label=\"평상시와 엘니뇨 시기의 태평양 적도 부근 무역풍 세기, 따뜻한 표층 해수 이동, 동태평양 용승 및 강수대 변화 비교 단면도\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3f4-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"></path>\n    </marker>\n    <marker id=\"s3f4-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"></path>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"612\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"></rect>\n\n  <!-- Left: Normal -->\n  <rect x=\"26\" y=\"26\" width=\"286\" height=\"188\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"></rect>\n  <text x=\"169\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">평상시 (무역풍 정상: 동 → 서)</text>\n\n  <!-- Ocean & Thermocline -->\n  <rect x=\"38\" y=\"114\" width=\"262\" height=\"72\" rx=\"6\" fill=\"#dbeafe\"></rect>\n  <polygon points=\"38,114 300,114 300,126 38,162\" fill=\"#fed7aa\" opacity=\"0.85\"></polygon>\n  <line x1=\"38\" y1=\"162\" x2=\"300\" y2=\"126\" stroke=\"#ea580c\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"></line>\n\n  <!-- Trade wind arrow -->\n  <line x1=\"274\" y1=\"94\" x2=\"88\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"2.6\" marker-end=\"url(#s3f4-b)\"></line>\n  <text x=\"180\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">강한 무역풍 ←</text>\n\n  <!-- Upwelling at East -->\n  <line x1=\"278\" y1=\"176\" x2=\"278\" y2=\"132\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s3f4-b)\"></line>\n  <text x=\"242\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">찬 해수 용승</text>\n\n  <!-- Rain cloud at West -->\n  <rect x=\"44\" y=\"58\" width=\"96\" height=\"24\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"></rect>\n  <text x=\"92\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\">서: 비 많음(상승)</text>\n  <text x=\"252\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748b\">동: 건조(하강)</text>\n  <text x=\"64\" y=\"204\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">서태평양</text>\n  <text x=\"236\" y=\"204\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">동태평양</text>\n\n  <!-- Right: El Nino -->\n  <rect x=\"328\" y=\"26\" width=\"286\" height=\"188\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.4\"></rect>\n  <text x=\"471\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b91c1c\">엘니뇨 시기 (무역풍 약화!)</text>\n\n  <!-- Ocean & Flat Thermocline -->\n  <rect x=\"340\" y=\"114\" width=\"262\" height=\"72\" rx=\"6\" fill=\"#dbeafe\"></rect>\n  <polygon points=\"340,114 602,114 602,150 340,140\" fill=\"#fca5a5\" opacity=\"0.8\"></polygon>\n  <line x1=\"340\" y1=\"140\" x2=\"602\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"></line>\n\n  <!-- Weak wind -->\n  <line x1=\"540\" y1=\"94\" x2=\"430\" y2=\"94\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"4 2\" marker-end=\"url(#s3f4-b)\"></line>\n  <text x=\"485\" y=\"99.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">무역풍 약화 → 따뜻한 물 동쪽 이동!</text>\n\n  <!-- Warm water flow East -->\n  <line x1=\"380\" y1=\"128\" x2=\"560\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#s3f4-r)\"></line>\n  <text x=\"530\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">용승 약화 · 수온 ↑</text>\n\n  <!-- Rain shifted East -->\n  <text x=\"386\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b45309\">서: 가뭄·산불</text>\n  <rect x=\"488\" y=\"58\" width=\"108\" height=\"24\" rx=\"8\" fill=\"#ffffff\" stroke=\"#dc2626\"></rect>\n  <text x=\"542\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#b91c1c\">동: 폭우·홍수!</text>\n  <text x=\"366\" y=\"204\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">서태평양</text>\n  <text x=\"538\" y=\"204\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">동태평양</text>\n</svg>",
+      "figure_caption": "엘니뇨가 발생하면 동태평양의 따뜻한 해수층이 두꺼워져 용승이 약화되고, 강수대가 동쪽으로 이동해 서태평양에 가뭄·동태평양에 홍수가 발생한다.",
+      "worked_example": {
+        "title": "여러 달의 적도 중·동태평양 수온 편차와 무역풍 자료로 엘니뇨·라니냐 판별하기",
+        "problem": "적도 중·동태평양 해역에서 6개월간 연속 관측한 표층 수온 편차(관측 수온 $-$ 평년 수온)와 무역풍 세기가 시기 A에서는 각각 $+1.4^{\\circ}\\mathrm{C}\\sim +2.2^{\\circ}\\mathrm{C}$(무역풍 평년보다 약함), 시기 B에서는 $-1.1^{\\circ}\\mathrm{C}\\sim -1.8^{\\circ}\\mathrm{C}$(무역풍 평년보다 강함)로 나타났다. A와 B 중 엘니뇨 시기를 고르고, 서태평양(인도네시아)의 강수량 변화를 비교하시오.",
+        "idea": "적도 중·동태평양 수온 편차가 여러 달 지속해 양수(+)이고 무역풍이 약하면 엘니뇨, 음수(-)이고 무역풍이 강하면 라니냐!",
+        "steps": [
+          "시기 A는 적도 중·동태평양 수온이 여러 달 동안 평년보다 높게 유지되고 무역풍이 약화되었으므로 엘니뇨 시기이다.",
+          "시기 B는 수온이 평년보다 낮게 유지되고 무역풍이 강화되었으므로 라니냐 시기이다.",
+          "따라서 서태평양(인도네시아)의 강수량은 A(엘니뇨) 시기에 평년보다 감소(가뭄), B(라니냐) 시기에 평년보다 증가(홍수)한다."
+        ],
+        "why": "실제 ENSO 판별은 하루 기온이 아니라 여러 달 지속되는 적도 중·동태평양 수온 편차와 무역풍 세기를 함께 보며 판단합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁",
+        "title": "엘니뇨는 ‘무역풍 약화’ 단 4글자에서 모든 걸 연역하라!",
+        "body": "표의 모든 칸을 달달 외우지 마세요! <b>‘엘니뇨 = 무역풍 약화’</b> 하나만 기억하면 됩니다: 동→서 바람이 약해지니 → 따뜻한 물이 서쪽으로 못 가고 동쪽에 쌓임 → 동태평양 수온↑·용승↓·상승기류·폭우, 서태평양은 반대로 수온↓·가뭄! 라니냐는 정확히 반대입니다."
+      },
+      "think_break": {
+        "question": "엘니뇨 시기에 동태평양(페루 연안)의 어획량이 평년보다 크게 감소하는 까닭은 무엇일까요?",
+        "hint": "바다 깊은 곳의 차가운 물이 올라오는 ‘용승’이 약해지면 물속 영양 염류 공급이 어떻게 될까요?",
+        "answer": "무역풍 약화로 찬 심층수의 용승이 줄어들어 영양 염류와 플랑크톤이 감소하기 때문입니다!",
+        "explanation": "평상시에는 강한 용승 덕분에 풍부한 영양 염류가 올라와 황금 어장이 형성되지만, 엘니뇨 때는 용승이 약화되어 어획량이 급감합니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 생태계 복원 탐구",
+    "title": "늑대 재도입과 강변 식생 회복 — 옐로스톤에서 관찰된 영양 단계 연쇄 효과",
+    "story": "<p>미국 옐로스톤 국립공원에서 사냥으로 늑대가 사라진 지 약 70년 만인 1995년, 생태계 복원 사업으로 늑대가 다시 도입되었습니다. 그 뒤 수십 년간 생태학자들이 관찰한 결과, 포식자가 돌아오면서 엘크(사슴류)의 개체 수와 서식 행동이 변했고 일부 계곡과 강변에서 어린 버드나무와 사시나무가 다시 자라는 <b>식생 회복</b>과의 관련성이 보고되었습니다.</p><p>물론 옐로스톤의 생태계 변화는 늑대 한 가지 요인만으로 설명되는 단순한 사건은 아닙니다. 인간 사냥·곰과 퓨마 같은 다른 포식자·기후와 강수량 변동·비버의 활동 등 여러 요인이 함께 얽혀 작용했죠. 하지만 최상위 포식자의 복원이 초식동물과 생산자(식물)에 연쇄적인 영향을 미친다는 <b>영양 단계 연쇄 효과</b>는 생태계가 얼마나 정교하게 연결되어 있는지 보여 주는 대표적인 사례입니다.</p>",
+    "takeaway": "생태계는 여러 생물과 환경 요인이 복합적으로 얽힌 그물이며, 최상위 포식자의 변화는 먹이 그물 전체에 연쇄적인 영향을 미친다!"
+  },
+  "math_history": {
+    "era": "19~20세기 (1896 · 1958)",
+    "mathematician": "스반테 아레니우스(Arrhenius) · 찰스 데이비드 킬링(Keeling)",
+    "title": "하와이 마우나로아 산꼭대기에서 인류가 처음 목격한 ‘지구의 숨결’ — 킬링 곡선",
+    "story": "<p>스웨덴의 화학자 <strong>스반테 아레니우스</strong>는 이미 1896년에 “석탄을 태워 대기 중 이산화 탄소가 두 배가 되면 지구 기온이 몇 도나 오를까?”를 손으로 계산해 온실 효과의 수식을 세웠다. 하지만 당시엔 실제로 지구의 $\\mathrm{CO_2}$ 농도가 변하고 있는지 아무도 측정하지 못했다.</p><p>1958년 미국의 젊은 과학자 <strong>찰스 킬링</strong>은 오염원이 적은 하와이 마우나로아 화산 정상에 정밀 측정기를 설치하고 매일 대기 중 $\\mathrm{CO_2}$ 농도를 기록하기 시작했다. 그 결과 나타난 <strong>킬링 곡선(Keeling Curve)</strong>은 전 세계에 충격을 주었다. 북반구 식물이 광합성하는 여름엔 살짝 내려가고 겨울엔 올라가는 톱니바퀴 모양을 그리면서도, 전체 그래프가 $315\\,\\mathrm{ppm}$에서 오늘날 $420\\,\\mathrm{ppm}$을 넘어 가파르게 치솟고 있었던 것이다.</p>",
+    "legacy": "킬링 곡선은 지구 온난화가 추측이 아닌 명백한 과학적 관측 사실임을 입증하여 국제 기후 협약과 탄소 중립 정책의 출발점이 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "생태계에서 에너지도 물질처럼 순환한다고 착각하기",
+      "wrong": "생산자 → 소비자 → 분해자를 거치며 물질과 에너지가 모두 순환한다.",
+      "missing_condition": "에너지는 호흡으로 열에너지 형태로 방출되어 다시 생산자로 돌아오지 못한다!",
+      "right": "물질(탄소 등)은 순환하지만, 에너지는 한 방향으로 흐르며 외부(태양)에서 계속 공급되어야 한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "상위 영양 단계로 갈수록 에너지 효율이 항상 감소한다고 쓰기",
+      "wrong": "생태 피라미드에서 위로 갈수록 에너지양과 에너지 효율이 모두 감소한다.",
+      "missing_condition": "감소하는 것은 ‘에너지양’이지, ‘에너지 효율(%)’이 아니다!",
+      "right": "상위 영양 단계로 갈수록 에너지양은 반드시 감소하지만, 에너지 효율은 증가할 수도 있다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "엘니뇨 시기에 무역풍이 강해진다고 반대로 외우기",
+      "wrong": "엘니뇨는 무역풍이 평소보다 강해져 동태평양 수온이 높아지는 현상이다.",
+      "missing_condition": "무역풍은 동→서로 불며, 약해져야 따뜻한 물이 동쪽에 남는다!",
+      "right": "엘니뇨는 무역풍 약화(동태평양 수온 ↑), 라니냐는 무역풍 강화(동태평양 수온 ↓)이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "작용 vs 반작용",
+      "math": "작용: 비생물 → 생물 / 반작용: 생물 → 비생물",
+      "condition": "생물 ↔ 생물은 상호작용(포식·경쟁·공생)",
+      "counterexample": "지렁이→토양 비옥화(반작용), 빛→양엽/음엽(작용)"
+    },
+    {
+      "label": "에너지 효율",
+      "math": "$\\text{효율}(\\%) = \\dfrac{\\text{현 단계 에너지}}{\\text{전 단계 에너지}} \\times 100$",
+      "condition": "에너지양은 상위 단계로 갈수록 반드시 감소",
+      "counterexample": "에너지 효율(%)은 상위 단계에서 더 커질 수도 있음"
+    },
+    {
+      "label": "지구 복사 평형",
+      "math": "태양 복사 흡수($70$) = 지구 복사 방출($70$)",
+      "condition": "유효 복사 온도 약 $-18^{\\circ}\\mathrm{C}$ → 온실 효과로 지표 평균 약 $15^{\\circ}\\mathrm{C}$",
+      "counterexample": "해빙 감소→반사율↓(기온↑) / 육상 빙하 감소·열팽창→해수면↑"
+    },
+    {
+      "label": "대기 대순환과 사막",
+      "math": "무역풍($0\\sim30^{\\circ}$), 편서풍($30\\sim60^{\\circ}$), 극동풍($60\\sim90^{\\circ}$)",
+      "condition": "위도 $30^{\\circ}$ 하강 기류(고압대) → 주요 사막 분포",
+      "counterexample": "대기 대순환과 해류는 저위도→고위도로 열에너지 수송"
+    },
+    {
+      "label": "엘니뇨 vs 라니냐",
+      "math": "엘니뇨: 무역풍↓·동수온↑ / 라니냐: 무역풍↑·동수온↓",
+      "condition": "동태평양 용승과 강수대 이동 방향 연동",
+      "counterexample": "엘니뇨 때 서태평양은 가뭄·산불, 동태평양은 폭우·홍수"
+    }
+  ]
+}

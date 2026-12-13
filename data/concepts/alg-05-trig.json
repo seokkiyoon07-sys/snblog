@@ -1,0 +1,263 @@
+{
+  "slug": "alg-05-trig",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 5,
+  "unit_name": "삼각함수",
+  "subtitle": "직각삼각형을 벗어나 원 위로! — 단위원의 좌표 $(\\cos\\theta,\\; \\sin\\theta)$로 모든 각도를 정복한다",
+  "tagline": "중학교 삼각비는 90° 안에서만 살았지만, 고등학교 삼각함수는 반지름 1짜리 원 위의 좌표 (x, y)로 360° 넘어 무한히 뻗어 나갑니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·사고력 확장",
+  "standards": ["[12대수02-01]", "[12대수02-02]"],
+  "sources": [
+    "22개정 대수 교과서 (01. 일반각과 호도법 · 02. 삼각함수의 뜻)",
+    "SN 실전 핵심 정리 · 삼각함수의 뜻과 성질 · 하나만 알면 나머지 결정"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "시계 바늘을 4시에서 5시로(시계 방향) 돌릴 때, ‘−30°’와 ‘+330°’는 왜 같은 자리일까?",
+    "body": "삼각함수 단원 첫 도입은 우리에게 아주 익숙한 <b>시계 바늘</b>로 문을 엽니다. 지금까지 우리는 $0^\\circ$부터 $360^\\circ$ 사이의 양수 각도만 썼지만, 바퀴가 두 바퀴 돌거나($720^\\circ$) 반대로 거꾸로 돌면($-30^\\circ$) 어떻게 표현할까요?<br/><br/>그래서 수학에서는 출발선(<b>시초선</b>)에서 움직이는 바늘(<b>동경</b>)이 <b>반시계 방향이면 양수($+$), 시계 방향이면 음수($-$)</b>로 각을 확장합니다! 그리고 한 걸음 더 나아가, 반지름이 $1$인 원(단위원) 위를 빙글빙글 도는 점의 <b>가로 좌표($x$)를 $\\cos\\theta$, 세로 좌표($y$)를 $\\sin\\theta$</b>라고 새로 정의하죠. 이 순간 직각삼각형에 갇혀 있던 삼각비가 어떤 각도든 다 받아들이는 진짜 <b>‘삼각함수’</b>로 다시 태어납니다!",
+    "figure_title": "도입 탐구 — 회전 방향($+$/$-$)과 같은 동경을 공유하는 일반각",
+    "svg": "<svg role=\"img\" aria-label=\"일반각의 개념 도식: 고정된 시초선 OX에서 반시계 방향이 양의 방향(+), 시계 방향이 음의 방향(-)이며, 같은 동경 OP는 360도 곱하기 n만큼 여러 바퀴 회전한 모든 각을 대표함\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u5h-arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u5h-arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"636\" height=\"202\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: Rotation directions -->\n  <text x=\"165\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 회전 방향의 약속 (시계 생각 열기)</text>\n  <circle cx=\"135\" cy=\"116\" r=\"62\" fill=\"#f8f9fb\" stroke=\"#e4e4e7\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <!-- Initial ray OX -->\n  <line x1=\"135\" y1=\"116\" x2=\"232\" y2=\"116\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <circle cx=\"135\" cy=\"116\" r=\"3.8\" fill=\"#111318\"/>\n  <text x=\"122\" y=\"121\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">O</text>\n  <text x=\"238\" y=\"120\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">시초선 X</text>\n  <!-- Positive ray OP (+50 deg) -->\n  <line x1=\"135\" y1=\"116\" x2=\"188\" y2=\"62\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"194\" y=\"58\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">동경 P</text>\n  <!-- Positive arc (CCW) -->\n  <path d=\"M 182 116 A 47 47 0 0 0 168 83\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u5h-arr-b)\"/>\n  <text x=\"206\" y=\"95\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">반시계 (+)</text>\n  <!-- Negative arc (CW) -->\n  <path d=\"M 182 116 A 47 47 0 0 1 168 149\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#u5h-arr-r)\"/>\n  <text x=\"206\" y=\"146\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">시계 (−)</text>\n\n  <!-- Divider -->\n  <line x1=\"322\" y1=\"22\" x2=\"322\" y2=\"186\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Right: Same ray, different laps -->\n  <text x=\"480\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 같은 동경 = 바퀴 수만 다른 일반각!</text>\n  <rect x=\"352\" y=\"48\" width=\"256\" height=\"36\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"480\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">30° (제자리에서 반시계 30°)</text>\n\n  <rect x=\"352\" y=\"96\" width=\"256\" height=\"36\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"480\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">390° (한 바퀴 돌고 +30°)</text>\n\n  <rect x=\"352\" y=\"144\" width=\"256\" height=\"36\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"480\" y=\"167\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">−330° (시계로 330° = 같은 자리!)</text>\n</svg>",
+    "figure_caption": "동경 $OP$가 나타내는 일반각은 $360^\\circ \\times n + \\alpha\\;(n \\in \\mathbb{Z})$ : $30^\\circ,\\; 390^\\circ,\\; -330^\\circ$는 바퀴 수만 다를 뿐 완벽히 같은 동경!",
+    "roadmap": [
+      {
+        "step": "중3 삼각비 (배경지식)",
+        "desc": "$0^\\circ \\lt \\theta \\lt 90^\\circ$ 예각 직각삼각형에서의 변의 비율"
+      },
+      {
+        "step": "05. 삼각함수 (지금 여기)",
+        "desc": "일반각 · 호도법($\\pi = 180^\\circ$) · 단위원 좌표와 얼싸탄코 · 항등식"
+      },
+      {
+        "step": "06. 삼각함수의 그래프 (다음 단원)",
+        "desc": "단위원 회전을 파형으로 펼친 그래프 · 각 변환 · 삼각방정식·부등식"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "일반각과 두 동경의 위치 관계 — 회전의 역사를 담는 식",
+      "tldr": "같은 동경은 $360^\\circ n + \\alpha$로 쓴다! 두 동경이 일치·반대면 ‘차’, 축에 대칭이면 ‘합’이 $360^\\circ n$의 꼴로 깔끔하게 떨어진다.",
+      "concept_html": "<p>자, $30^\\circ$와 $390^\\circ$와 $-330^\\circ$는 좌표평면에 그리면 모두 똑같은 제$1$사분면 화살표를 가리킵니다. 그래서 동경 $OP$가 나타내는 모든 각을 한 번에 쓸 때는 정수 $n$을 빌려 <b>$360^\\circ \\times n + \\alpha$</b>라고 적어요.</p><p><b>잠깐, 시험에 단골로 나오는 ‘두 동경의 위치 관계’ 공식 4개를 생짜로 외우고 있나요?</b> 절대 외울 필요 없습니다! 딱 한 가지만 기억하세요: <b>동경이 같은 방향/반대 방향이면 ‘차($\\beta - \\alpha$)’, $x$축·$y$축 대칭이면 ‘합($\\alpha + \\beta$)’</b>을 구하면 꼬투리 각 $\\alpha$가 싹 사라지고 $360^\\circ n$ 또는 $360^\\circ n + 180^\\circ$만 남습니다!</p><div class='formula-box'><div class='cond-tag'>두 동경 $\\alpha, \\beta$의 위치 관계 · $n$은 정수 ($360^\\circ = 2\\pi$)</div>$$\\begin{aligned}\\text{① 일치: } &\\beta - \\alpha = 360^\\circ n &\\qquad \\text{② 일직선 반대: } &\\beta - \\alpha = 360^\\circ n + 180^\\circ \\\\\\text{③ } x\\text{축 대칭: } &\\alpha + \\beta = 360^\\circ n &\\qquad \\text{④ } y\\text{축 대칭: } &\\alpha + \\beta = 360^\\circ n + 180^\\circ\\end{aligned}$$</div><p>직접 확인해 볼까요? 제$1$사분면 $30^\\circ$와 $x$축 대칭인 동경은 $-30^\\circ$이죠. 둘을 <b>더하면</b> $30^\\circ + (-30^\\circ) = 0^\\circ$ (즉 $360^\\circ n$)! $y$축 대칭인 동경은 $150^\\circ$이죠. 둘을 <b>더하면</b> $30^\\circ + 150^\\circ = 180^\\circ$ (즉 $360^\\circ n + 180^\\circ$)! 숫자로 2초면 바로 검산됩니다.</p>",
+      "figure_title": "두 동경의 위치 관계 4대 패턴 — 일치·반대는 ‘차’, 축 대칭은 ‘합’!",
+      "svg": "<svg role=\"img\" aria-label=\"두 동경의 위치 관계 4가지 패턴: 일치하면 차가 360도 배수, 일직선 반대면 차가 360도 배수 더하기 180도, x축 대칭이면 합이 360도 배수, y축 대칭이면 합이 360도 배수 더하기 180도\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Card 1: Coincide -->\n  <rect x=\"8\" y=\"10\" width=\"150\" height=\"178\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"83\" y=\"32\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">① 두 동경 일치</text>\n  <circle cx=\"83\" cy=\"96\" r=\"42\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <line x1=\"38\" y1=\"96\" x2=\"128\" y2=\"96\" stroke=\"#a1a1aa\" stroke-width=\"1\"/>\n  <line x1=\"83\" y1=\"50\" x2=\"83\" y2=\"142\" stroke=\"#a1a1aa\" stroke-width=\"1\"/>\n  <line x1=\"83\" y1=\"96\" x2=\"116\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <line x1=\"83\" y1=\"96\" x2=\"112\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"20\" y=\"150\" width=\"126\" height=\"26\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"83\" y=\"167\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">차 = 360° × n</text>\n\n  <!-- Card 2: Opposite -->\n  <rect x=\"166\" y=\"10\" width=\"150\" height=\"178\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"241\" y=\"32\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">② 일직선 반대</text>\n  <circle cx=\"241\" cy=\"96\" r=\"42\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <line x1=\"196\" y1=\"96\" x2=\"286\" y2=\"96\" stroke=\"#a1a1aa\" stroke-width=\"1\"/>\n  <line x1=\"241\" y1=\"50\" x2=\"241\" y2=\"142\" stroke=\"#a1a1aa\" stroke-width=\"1\"/>\n  <line x1=\"241\" y1=\"96\" x2=\"274\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"241\" y1=\"96\" x2=\"208\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n  <rect x=\"178\" y=\"150\" width=\"126\" height=\"26\" rx=\"7\" fill=\"#fef2f2\"/>\n  <text x=\"241\" y=\"167\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">차 = 360°n + 180°</text>\n\n  <!-- Card 3: x-axis symmetric -->\n  <rect x=\"324\" y=\"10\" width=\"150\" height=\"178\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"399\" y=\"32\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">③ x축 대칭</text>\n  <circle cx=\"399\" cy=\"96\" r=\"42\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <line x1=\"354\" y1=\"96\" x2=\"444\" y2=\"96\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"399\" y1=\"50\" x2=\"399\" y2=\"142\" stroke=\"#a1a1aa\" stroke-width=\"1\"/>\n  <line x1=\"399\" y1=\"96\" x2=\"432\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"399\" y1=\"96\" x2=\"432\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n  <rect x=\"336\" y=\"150\" width=\"126\" height=\"26\" rx=\"7\" fill=\"#f0fdf4\"/>\n  <text x=\"399\" y=\"167\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">합 = 360° × n</text>\n\n  <!-- Card 4: y-axis symmetric -->\n  <rect x=\"482\" y=\"10\" width=\"150\" height=\"178\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"557\" y=\"32\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">④ y축 대칭</text>\n  <circle cx=\"557\" cy=\"96\" r=\"42\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <line x1=\"512\" y1=\"96\" x2=\"602\" y2=\"96\" stroke=\"#a1a1aa\" stroke-width=\"1\"/>\n  <line x1=\"557\" y1=\"50\" x2=\"557\" y2=\"142\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"557\" y1=\"96\" x2=\"590\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"557\" y1=\"96\" x2=\"524\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n  <rect x=\"494\" y=\"150\" width=\"126\" height=\"26\" rx=\"7\" fill=\"#fef3c7\"/>\n  <text x=\"557\" y=\"167\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">합 = 360°n + 180°</text>\n</svg>",
+      "figure_caption": "직선 $y = x$ 대칭은 $30^\\circ$와 $60^\\circ$를 떠올려 보면 바로 $\\alpha + \\beta = 360^\\circ n + 90^\\circ$임을 1초 만에 유도할 수 있다!",
+      "worked_example": {
+        "title": "두 동경이 $x$축에 대하여 대칭일 때 각 $\\theta$ 구하기",
+        "problem": "$0 \\lt \\theta \\lt \\pi$일 때, 각 $\\theta$를 나타내는 동경과 각 $5\\theta$를 나타내는 동경이 $x$축에 대하여 대칭이 되도록 하는 모든 $\\theta$의 합을 구하시오.",
+        "idea": "$x$축 대칭이면 두 동경의 <b>합</b>이 $2n\\pi$! 정수 $n$에 $0, 1, 2, \\dots$를 차례로 넣어 $0 \\lt \\theta \\lt \\pi$ 안에 들어오는 것만 고른다.",
+        "steps": [
+          "$x$축 대칭 조건: $\\theta + 5\\theta = 2n\\pi \\implies 6\\theta = 2n\\pi \\implies \\theta = \\dfrac{n\\pi}{3}$ ($n$은 정수).",
+          "$0 \\lt \\dfrac{n\\pi}{3} \\lt \\pi \\implies 0 \\lt n \\lt 3$이므로 가능한 정수는 $n = 1, 2$.",
+          "따라서 $\\theta = \\dfrac{\\pi}{3},\\; \\dfrac{2\\pi}{3}$이고, 합은 $\\dfrac{\\pi}{3} + \\dfrac{2\\pi}{3} = \\pi$."
+        ],
+        "why": "두 동경 문제에서 $2n\\pi$의 정수 $n$을 빼먹고 $6\\theta = 2\\pi$ 하나만 풀면 $\\theta = \\dfrac{2\\pi}{3}$을 놓칩니다. 항상 정수 $n$을 포함한 일반각으로 세우세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 분수각 $\\frac{\\theta}{2}$의 사분면 찾기",
+        "title": "$\\theta$가 제$2$사분면 각이면 $\\theta = 360^\\circ n + \\alpha\\;(90^\\circ \\lt \\alpha \\lt 180^\\circ)$로 놓고 $n = 0, 1$을 대입하라",
+        "body": "‘$\\theta$가 제$2$사분면 각일 때 $\\dfrac{\\theta}{2}$는 몇 사분면인가?’라는 문제에서 $90^\\circ \\lt \\theta \\lt 180^\\circ$만 나누면 제$1$사분면 하나만 나와 틀립니다! 일반각 $360^\\circ n + 90^\\circ \\lt \\theta \\lt 360^\\circ n + 180^\\circ$를 $2$로 나누어 <b>$n = 0$(제$1$사분면)과 $n = 1$(제$3$사분면)</b>을 모두 챙겨야 정답입니다."
+      },
+      "think_break": {
+        "question": "각 $\\theta$와 각 $4\\theta$의 동경이 서로 <b>일직선 위에 있고 방향이 반대</b>일 때, $4\\theta$와 $\\theta$의 식은 어떻게 세워야 할까요?",
+        "hint": "일직선 반대 방향이면 두 동경의 ‘차’가 $180^\\circ$ (또는 $\\pi$)에 바퀴 수 $360^\\circ n$을 더한 값입니다!",
+        "answer": "$4\\theta - \\theta = 360^\\circ n + 180^\\circ$ (호도법으로는 $3\\theta = 2n\\pi + \\pi$)입니다!",
+        "explanation": "반대 방향은 합이 아니라 <b>차</b>가 $180^\\circ$($\\pi$)입니다. 헷갈리면 $30^\\circ$와 $210^\\circ$의 차가 $180^\\circ$임을 떠올려 보세요."
+      },
+      "linked_items": {
+        "range": "#1 ~ #30",
+        "label": "일반각 · 사분면 판별 · 분수각 · 두 동경의 위치 관계"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "호도법과 부채꼴 — 각도를 실수($\\pi = 180^\\circ$)로 번역하기",
+      "tldr": "반지름 $r$과 호의 길이 $r$이 같아지는 중심각이 $1$라디안! $\\pi = 180^\\circ$를 기준 삼아 부채꼴 $l = r\\theta,\\; S = \\frac{1}{2}r^2\\theta = \\frac{1}{2}rl$을 쓴다.",
+      "concept_html": "<p>잠깐, $30^\\circ, 60^\\circ, 90^\\circ$처럼 예쁜 도($^\\circ$)를 놔두고 왜 갑자기 $\\dfrac{\\pi}{6},\\; \\dfrac{\\pi}{3},\\; \\dfrac{\\pi}{2}$ 같은 <b>호도법(라디안)</b>을 새로 배울까요? 함수의 가로축($x$축)은 <b>실수($1, 2, 3, \\dots$)</b>의 세계이기 때문입니다! $x$축에 ‘$30^\\circ$’를 찍는 대신, 원의 반지름 대비 호의 길이 비율이라는 <b>순수한 실수</b>로 각을 번역한 거예요.</p><p>반지름이 $r$인 원에서 반원($180^\\circ$)의 호의 길이는 $\\pi r$이죠? 호의 길이가 $r$일 때가 $1$라디안이니까, 호의 길이가 $\\pi r$인 반원($180^\\circ$)은 정확히 <b>$\\pi$ 라디안</b>이 됩니다! 이 단 하나의 번역 키 <b>$\\pi = 180^\\circ$</b>만 있으면 특수각은 모두 암산이에요.</p><div class='formula-box'><div class='cond-tag'>호도법 변환과 부채꼴 공식 · 중심각 $\\theta$는 반드시 라디안($\\theta \\gt 0$)</div>$$\\pi = 180^\\circ \\implies \\frac{\\pi}{6} = 30^\\circ,\\quad \\frac{\\pi}{4} = 45^\\circ,\\quad \\frac{\\pi}{3} = 60^\\circ,\\quad \\frac{\\pi}{2} = 90^\\circ$$$$\\text{호의 길이 } l = r\\theta,\\qquad \\text{부채꼴의 넓이 } S = \\frac{1}{2}r^2\\theta = \\frac{1}{2}rl$$</div><p>부채꼴 넓이 $S = \\dfrac{1}{2}rl$은 외우기 정말 쉽죠? 부채꼴을 아주 얇은 피자 조각으로 잘라 펼치면 <b>밑변이 호의 길이 $l$, 높이가 반지름 $r$인 삼각형</b>과 넓이가 똑같거든요!</p>",
+      "figure_title": "1 라디안의 직관(반지름 = 호의 길이)과 호도법 부채꼴 공식",
+      "svg": "<svg role=\"img\" aria-label=\"호도법 1라디안의 정의와 부채꼴 도식: 반지름 r과 호의 길이 r이 같아질 때의 중심각이 1라디안(약 57.3도)이며, 반원 180도는 파이 라디안과 같음\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"2\" y=\"2\" width=\"636\" height=\"202\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: 1 Radian sector -->\n  <text x=\"164\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1 라디안의 진짜 뜻 (반지름 = 호!)</text>\n  <!-- Sector centered at (110, 152), radius 96, angle 0 to 57.3 deg -->\n  <path d=\"M 110 152 L 206 152 A 96 96 0 0 0 162 71 Z\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <path d=\"M 206 152 A 96 96 0 0 0 162 71\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n  <path d=\"M 142 152 A 32 32 0 0 0 127 125\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"158\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">반지름 r</text>\n  <text x=\"218\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">호의 길이 = r</text>\n  <text x=\"156\" y=\"138\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">1 rad</text>\n  <text x=\"164\" y=\"191\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">약 57.3° → 반원 180° = π (약 3.14 rad!)</text>\n\n  <!-- Divider -->\n  <line x1=\"322\" y1=\"22\" x2=\"322\" y2=\"186\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Right: Sector length & area visual -->\n  <text x=\"480\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">호도법이라서 깔끔해지는 부채꼴 공식</text>\n  <rect x=\"352\" y=\"48\" width=\"256\" height=\"58\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"480\" y=\"72\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">호의 길이 = 반지름 × 중심각(rad)</text>\n  <text x=\"480\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">1 rad마다 r씩 늘어나니 θ rad면 r × θ!</text>\n\n  <rect x=\"352\" y=\"120\" width=\"256\" height=\"62\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"480\" y=\"144\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">부채꼴 넓이 = 삼각형처럼 생각!</text>\n  <text x=\"480\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e40af\">(밑변 = 호의 길이, 높이 = 반지름) ÷ 2</text>\n</svg>",
+      "figure_caption": "$1\\,\\text{rad} = \\dfrac{180^\\circ}{\\pi} \\approx 57.3^\\circ$ &nbsp;·&nbsp; 호의 길이 $l = r\\theta$와 넓이 $S = \\dfrac{1}{2}r^2\\theta = \\dfrac{1}{2}rl$은 중심각이 <b>라디안</b>일 때만 성립!",
+      "worked_example": {
+        "title": "둘레의 길이가 일정한 부채꼴의 최대 넓이",
+        "problem": "둘레의 길이가 $20$인 부채꼴 중에서 넓이가 최대인 것의 반지름 $r$, 호의 길이 $l$, 중심각 $\\theta$를 각각 구하시오.",
+        "idea": "부채꼴의 둘레는 <b>반지름 2개 + 호 1개($2r + l = 20$)</b>다! $l = 20 - 2r$을 $S = \\dfrac{1}{2}rl$에 대입하면 $r$에 대한 이차함수가 된다.",
+        "steps": [
+          "둘레 조건: $2r + l = 20 \\implies l = 20 - 2r$. 부채꼴의 호의 길이는 $0 \\lt l \\lt 2\\pi r$이므로 $0 \\lt 20 - 2r \\lt 2\\pi r \\implies \\dfrac{10}{1+\\pi} \\lt r \\lt 10$.",
+          "넓이 $S = \\dfrac{1}{2}rl = \\dfrac{1}{2}r(20 - 2r) = -r^2 + 10r = -(r - 5)^2 + 25$.",
+          "$r = 5$일 때 최댓값 $S = 25$를 가지며, 이때 $l = 20 - 2(5) = 10$.",
+          "따라서 중심각은 $\\theta = \\dfrac{l}{r} = \\dfrac{10}{5} = 2\\,(\\text{rad})$!"
+        ],
+        "why": "놀라운 불변의 법칙! 둘레가 $20$이든 $100$이든 <b>둘레가 일정한 부채꼴의 넓이가 최대일 때 중심각은 항상 $\\theta = 2$ 라디안</b>(약 $114.6^\\circ$)입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 둘레 일정 최대 넓이 공식",
+        "title": "부채꼴 둘레가 $L$로 일정할 때, $2r = l = \\dfrac{L}{2}$ (즉 $\\theta = 2$ 라디안)에서 넓이 최대!",
+        "body": "산술·기하 평균으로도 한 줄에 보입니다! $2r + l = L$일 때 $S = \\dfrac{1}{4}(2r)\\cdot l \\le \\dfrac{1}{4}\\left(\\dfrac{2r+l}{2}\\right)^2 = \\dfrac{L^2}{16}$. 등호는 $2r = l$, 즉 $\\theta = \\dfrac{l}{r} = 2$일 때 성립합니다. 검산용으로 꼭 기억해 두세요!"
+      },
+      "think_break": {
+        "question": "반지름이 $4$, 중심각이 $60^\\circ$인 부채꼴의 호의 길이를 구할 때 $l = 4 \\times 60 = 240$이라고 쓰면 왜 틀릴까요? 진짜 정답은?",
+        "hint": "공식 $l = r\\theta$의 $\\theta$는 육십분법($^\\circ$)이 아니라 호도법(라디안)이어야 합니다! $60^\\circ = \\dfrac{\\pi}{3}$!",
+        "answer": "$60^\\circ$를 라디안 $\\dfrac{\\pi}{3}$로 바꿔야 하므로 정답은 $l = 4 \\times \\dfrac{\\pi}{3} = \\dfrac{4\\pi}{3}$입니다!",
+        "explanation": "육십분법 숫자를 그대로 넣으면 단위 체계가 깨집니다. 부채꼴 공식을 쓰기 전에는 항상 각을 라디안으로 먼저 번역하세요."
+      },
+      "linked_items": {
+        "range": "#31 ~ #70",
+        "label": "호도법 변환 · 부채꼴 호의 길이와 넓이 · 최대 넓이 문제"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "삼각함수의 정의와 사분면 부호 — 단위원 위의 점 $(\\cos\\theta,\\; \\sin\\theta)$",
+      "tldr": "반지름 $r$인 원 위의 점 $P(x, y)$에서 $\\cos\\theta = \\frac{x}{r},\\; \\sin\\theta = \\frac{y}{r},\\; \\tan\\theta = \\frac{y}{x}$! 특히 단위원($r=1$)에서는 좌표 자체가 $(\\cos\\theta, \\sin\\theta)$다.",
+      "concept_html": "<p>도입 활동에서 반지름이 $5$인 원 위의 점 $(3, 4)$와 반지름이 $10$인 원 위의 점 $(6, 8)$을 비교합니다. $\\dfrac{4}{5} = \\dfrac{8}{10}$으로 닮음 때문에 원의 크기($r$)는 약분되어 사라지죠! 그래서 아예 <b>반지름이 $r = 1$인 원(단위원)</b>을 잡으면 분모 $r$이 $1$로 사라져 <b>가장 아름다운 정의</b>가 나옵니다.</p><div class='formula-box'><div class='cond-tag'>삼각함수의 정의 · 동경과 반지름 $r = \\sqrt{x^2 + y^2}$인 원의 교점 $P(x, y)$</div>$$\\sin\\theta = \\frac{y}{r},\\qquad \\cos\\theta = \\frac{x}{r},\\qquad \\tan\\theta = \\frac{y}{x} \\;(x \\neq 0)$$$$\\text{특히 단위원 } (r = 1)\\text{ 위의 점 } P\\text{의 좌표: } P(\\cos\\theta,\\; \\sin\\theta),\\qquad \\text{직선 } OP\\text{의 기울기} = \\tan\\theta$$</div><p><b>아하! 그럼 각 사분면에서의 부호(얼·싸·탄·코)도 외울 필요가 전혀 없겠네요!</b> 반지름 $r$은 항상 양수이므로 <b>$\\cos\\theta$의 부호는 $x$좌표, $\\sin\\theta$의 부호는 $y$좌표, $\\tan\\theta$의 부호는 기울기($y/x$)</b>를 그대로 따라갑니다!</p><ul><li><b>제$1$사분면 $(+, +)$:</b> 모두 양수 (<b>얼</b>, All)</li><li><b>제$2$사분면 $(-, +)$:</b> $y$좌표인 <b>$\\sin$만 양수</b> (<b>싸</b>)</li><li><b>제$3$사분면 $(-, -)$:</b> 기울기($-/ - = +$)인 <b>$\\tan$만 양수</b> (<b>탄</b>)</li><li><b>제$4$사분면 $(+, -)$:</b> $x$좌표인 <b>$\\cos$만 양수</b> (<b>코</b>)</li></ul>",
+      "figure_title": "단위원 위의 좌표 $(\\cos\\theta,\\; \\sin\\theta)$와 사분면 부호 지도 (얼·싸·탄·코)",
+      "svg": "<svg role=\"img\" aria-label=\"단위원에서의 삼각함수 정의와 얼싸탄코 사분면 부호 지도: 반지름 1인 원 위의 점 P의 x좌표가 코사인, y좌표가 사인이며 1사분면 전체 양수, 2사분면 사인, 3사분면 탄젠트, 4사분면 코사인만 양수임\" viewBox=\"0 0 640 216\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"2\" y=\"2\" width=\"636\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Left: Unit circle -->\n  <text x=\"166\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 단위원 (반지름 1) 위의 좌표</text>\n  <circle cx=\"152\" cy=\"118\" r=\"68\" fill=\"#f8f9fb\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"68\" y1=\"118\" x2=\"240\" y2=\"118\" stroke=\"#71717a\" stroke-width=\"1.2\"/>\n  <line x1=\"152\" y1=\"38\" x2=\"152\" y2=\"198\" stroke=\"#71717a\" stroke-width=\"1.2\"/>\n  <!-- Point P at 42 deg: cos=0.743, sin=0.669 -> (152+50.5, 118-45.5) = (202.5, 72.5) -->\n  <line x1=\"152\" y1=\"118\" x2=\"202.5\" y2=\"72.5\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <!-- Horizontal cos segment -->\n  <line x1=\"152\" y1=\"118\" x2=\"202.5\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n  <!-- Vertical sin segment -->\n  <line x1=\"202.5\" y1=\"118\" x2=\"202.5\" y2=\"72.5\" stroke=\"#dc2626\" stroke-width=\"3.2\"/>\n  <circle cx=\"202.5\" cy=\"72.5\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"208\" y=\"66\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">P (가로, 세로)</text>\n  <text x=\"177\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">코사인</text>\n  <text x=\"212\" y=\"100\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">사인</text>\n  <text x=\"142\" y=\"132\" text-anchor=\"end\" font-size=\"11\" fill=\"#71717a\">O</text>\n  <text x=\"226\" y=\"132\" font-size=\"11\" fill=\"#52525b\">1</text>\n\n  <!-- Divider -->\n  <line x1=\"316\" y1=\"20\" x2=\"316\" y2=\"196\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Right: ASTC Quadrant Sign Map -->\n  <text x=\"478\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 사분면 부호 지도 (얼·싸·탄·코)</text>\n  <!-- 4 Quadrant boxes -->\n  <rect x=\"342\" y=\"42\" width=\"132\" height=\"72\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"408\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">제2사분면 (−, +)</text>\n  <text x=\"408\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\">싸 (사인만 +)</text>\n  <text x=\"408\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">y좌표가 양수!</text>\n\n  <rect x=\"482\" y=\"42\" width=\"132\" height=\"72\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"548\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">제1사분면 (+, +)</text>\n  <text x=\"548\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">얼 (모두 +)</text>\n  <text x=\"548\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e40af\">x, y 모두 양수!</text>\n\n  <rect x=\"342\" y=\"122\" width=\"132\" height=\"72\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"408\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">제3사분면 (−, −)</text>\n  <text x=\"408\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14532d\">탄 (탄젠트만 +)</text>\n  <text x=\"408\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">기울기(−÷−) 양수!</text>\n\n  <rect x=\"482\" y=\"122\" width=\"132\" height=\"72\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"548\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">제4사분면 (+, −)</text>\n  <text x=\"548\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">코 (코사인만 +)</text>\n  <text x=\"548\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">x좌표가 양수!</text>\n</svg>",
+      "figure_caption": "코사인은 가로($x$), 사인은 세로($y$), 탄젠트는 기울기($y/x$)! 점 $P$가 몇 사분면에 있는지만 보면 부호가 즉시 결정된다.",
+      "worked_example": {
+        "title": "동경 위의 점 $P(-3, -4)$에서 삼각함수 값 구하기",
+        "problem": "원점 $O$와 점 $P(-3, -4)$를 지나는 동경 $OP$가 나타내는 각의 크기를 $\\theta$라 할 때, $\\sin\\theta + \\cos\\theta + \\tan\\theta$의 값을 구하시오.",
+        "idea": "반지름 $r = \\sqrt{x^2 + y^2}$을 먼저 구한 뒤, 정의 $\\sin\\theta = \\dfrac{y}{r},\\; \\cos\\theta = \\dfrac{x}{r},\\; \\tan\\theta = \\dfrac{y}{x}$에 그대로 대입한다!",
+        "steps": [
+          "원점에서 점 $P(-3, -4)$까지의 거리 $r = \\sqrt{(-3)^2 + (-4)^2} = \\sqrt{25} = 5$.",
+          "$\\sin\\theta = \\dfrac{y}{r} = -\\dfrac{4}{5}$, $\\; \\cos\\theta = \\dfrac{x}{r} = -\\dfrac{3}{5}$, $\\; \\tan\\theta = \\dfrac{y}{x} = \\dfrac{-4}{-3} = \\dfrac{4}{3}$.",
+          "제$3$사분면이므로 $\\tan$만 양수인 것까지 검산 완료!",
+          "따라서 합은 $-\\dfrac{4}{5} - \\dfrac{3}{5} + \\dfrac{4}{3} = -\\dfrac{7}{5} + \\dfrac{4}{3} = -\\dfrac{1}{15}$."
+        ],
+        "why": "점 $P$의 좌표를 줄 때는 $r$은 항상 양수이고, $x, y$의 부호를 그대로 분자에 넣기만 하면 사분면 부호까지 자동으로 맞습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 제곱근 부호 조건과 사분면 판별",
+        "title": "$\\sin\\theta \\cos\\theta \\lt 0$ 같은 곱의 부호 조건은 ‘얼·싸·탄·코’ 표로 2초 컷!",
+        "body": "$\\sin\\theta \\cos\\theta \\lt 0$이고 $\\cos\\theta \\tan\\theta \\gt 0$일 때 $\\theta$가 몇 사분면인지 묻는 단골 유형에서는 <b>$\\cos\\theta \\tan\\theta = \\cos\\theta \\cdot \\dfrac{\\sin\\theta}{\\cos\\theta} = \\sin\\theta \\gt 0$</b>으로 약분해 보세요! $\\sin\\theta \\gt 0$이면서 $\\sin\\theta \\cos\\theta \\lt 0$이므로 $\\cos\\theta \\lt 0$, 즉 즉시 <b>제$2$사분면</b>이 나옵니다."
+      },
+      "think_break": {
+        "question": "$\\theta$가 제$3$사분면의 각일 때, $\\sqrt{\\sin^2\\theta} + |\\tan\\theta|$를 간단히 하면 무엇일까요?",
+        "hint": "$\\sqrt{A^2} = |A|$입니다! 제$3$사분면에서 $\\sin\\theta$는 음수, $\\tan\\theta$는 양수죠?",
+        "answer": "$-\\sin\\theta + \\tan\\theta$입니다!",
+        "explanation": "제$3$사분면에서 $\\sin\\theta \\lt 0$이므로 $\\sqrt{\\sin^2\\theta} = |\\sin\\theta| = -\\sin\\theta$, $\\tan\\theta \\gt 0$이므로 $|\\tan\\theta| = \\tan\\theta$입니다."
+      },
+      "linked_items": {
+        "range": "#71 ~ #90",
+        "label": "동경 위의 점과 삼각함수 값 · 사분면 부호 · 제곱근 식 정리"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "삼각함수 사이의 관계 — 단 2개의 항등식으로 모든 식을 푼다",
+      "tldr": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$와 $\\sin^2\\theta + \\cos^2\\theta = 1$ 딱 2개! 특히 $(\\sin\\theta \\pm \\cos\\theta)^2 = 1 \\pm 2\\sin\\theta\\cos\\theta$가 수능 단골이다.",
+      "concept_html": "<p>단위원 $x^2 + y^2 = 1$ 위의 점이 바로 $(\\cos\\theta, \\sin\\theta)$라고 했죠? 그 좌표를 원의 방정식 $x^2 + y^2 = 1$에 그대로 집어넣으면 <b>삼각함수에서 가장 강력한 항등식</b>이 당연하게 튀어나옵니다!</p><div class='formula-box'><div class='cond-tag'>삼각함수 사이의 2대 기본 항등식</div>$$\\text{① } \\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} \\;(\\cos\\theta \\neq 0),\\qquad \\text{② } \\sin^2\\theta + \\cos^2\\theta = 1$$$$\\text{필수 파생: } (\\sin\\theta + \\cos\\theta)^2 = 1 + 2\\sin\\theta\\cos\\theta,\\qquad (\\sin\\theta - \\cos\\theta)^2 = 1 - 2\\sin\\theta\\cos\\theta$$</div><p><b>실전 문제 풀이를 관통하는 핵심 통찰!</b> $\\sin\\theta, \\cos\\theta, \\tan\\theta$ 셋 중 <b>단 하나의 값과 사분면</b>만 알면, 나머지 둘은 식을 복잡하게 연립하지 않아도 <b>① 직각삼각형 피타고라스로 절댓값 비율을 구하고 → ② 사분면 부호를 붙이는 2단계</b>로 단번에 구할 수 있습니다! 또한 $\\sin\\theta + \\cos\\theta$의 값이 주어지면 양변을 <b>제곱</b>하는 순간 $\\sin^2\\theta + \\cos^2\\theta = 1$로 사라지면서 $\\sin\\theta\\cos\\theta$가 곧바로 튀어나옵니다!</p>",
+      "figure_title": "실전 핵심 — 삼각함수 하나만 알면 ‘직각삼각형 + 사분면 부호’로 나머지 둘 즉시 완성!",
+      "svg": "<svg role=\"img\" aria-label=\"삼각함수 하나를 알 때 나머지 구하기 2단계 도식: 1단계 직각삼각형 피타고라스로 절댓값 비율(3 대 4 대 5)을 구하고, 2단계 사분면 부호를 붙여 코사인과 탄젠트를 완성함\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u5s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"636\" height=\"194\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Step 1: Given -->\n  <rect x=\"16\" y=\"34\" width=\"164\" height=\"130\" rx=\"12\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <text x=\"98\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#71717a\">주어진 조건</text>\n  <text x=\"98\" y=\"92\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">제2사분면 각</text>\n  <text x=\"98\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">사인 값 = 3 / 5</text>\n  <text x=\"98\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">나머지 둘은?</text>\n\n  <line x1=\"184\" y1=\"99\" x2=\"210\" y2=\"99\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u5s4-arr)\"/>\n\n  <!-- Step 2: Right triangle -->\n  <rect x=\"216\" y=\"22\" width=\"194\" height=\"154\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"313\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">① 직각삼각형 (절댓값)</text>\n  <polygon points=\"250,144 374,144 374,76\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <rect x=\"362\" y=\"132\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"304\" y=\"102\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">5</text>\n  <text x=\"386\" y=\"114\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">3</text>\n  <text x=\"312\" y=\"162\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">밑변 = 4</text>\n\n  <line x1=\"414\" y1=\"99\" x2=\"440\" y2=\"99\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u5s4-arr)\"/>\n\n  <!-- Step 3: Sign -->\n  <rect x=\"446\" y=\"22\" width=\"178\" height=\"154\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"535\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">② 제2사분면 부호 붙이기</text>\n  <text x=\"535\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">제2사분면은 사인만 (+)!</text>\n  <rect x=\"462\" y=\"86\" width=\"146\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"535\" y=\"107\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">코사인 = − 4 / 5</text>\n  <rect x=\"462\" y=\"128\" width=\"146\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"535\" y=\"149\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">탄젠트 = − 3 / 4</text>\n</svg>",
+      "figure_caption": "제$2$사분면에서 $\\sin\\theta = \\dfrac{3}{5}$이면 $3\\text{-}4\\text{-}5$ 직각삼각형으로 절댓값을 읽고, 제$2$사분면 부호($-$)를 붙여 $\\cos\\theta = -\\dfrac{4}{5},\\; \\tan\\theta = -\\dfrac{3}{4}$!",
+      "worked_example": {
+        "title": "실전 핵심 예제 — $\\sin\\theta + \\cos\\theta$에서 곱셈공식 변형",
+        "problem": "$\\sin\\theta + \\cos\\theta = \\dfrac{1}{2}$일 때, $\\sin^3\\theta + \\cos^3\\theta$의 값을 구하시오.",
+        "idea": "편의상 $S = \\sin\\theta,\\; C = \\cos\\theta$라 두자. $S + C = \\dfrac{1}{2}$을 제곱하면 $S^2 + C^2 = 1$ 덕분에 $SC$가 즉시 나온다!",
+        "steps": [
+          "양변을 제곱하면 $(S + C)^2 = S^2 + C^2 + 2SC = 1 + 2SC = \\dfrac{1}{4}$.",
+          "정리하면 $2SC = -\\dfrac{3}{4} \\implies SC = -\\dfrac{3}{8}$.",
+          "세제곱 곱셈공식 변형: $S^3 + C^3 = (S + C)^3 - 3SC(S + C)$.",
+          "대입하면 $\\left(\\dfrac{1}{2}\\right)^3 - 3\\left(-\\dfrac{3}{8}\\right)\\left(\\dfrac{1}{2}\\right) = \\dfrac{1}{8} + \\dfrac{9}{16} = \\dfrac{11}{16}$."
+        ],
+        "why": "복잡한 삼각함수 식은 $S = \\sin\\theta,\\; C = \\cos\\theta$로 줄여 쓰면 고1 다항식 곱셈공식 문제로 1초 만에 바뀝니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · $\\tan\\theta + \\frac{1}{\\tan\\theta}$의 정체",
+        "title": "$\\tan\\theta + \\dfrac{1}{\\tan\\theta}$가 보이면 $\\dfrac{S}{C} + \\dfrac{C}{S} = \\dfrac{1}{SC}$로 즉시 통분하라!",
+        "body": "실전 문제 풀이에서 자주 쓰이는 대표 변형입니다. $\\tan\\theta + \\dfrac{1}{\\tan\\theta} = \\dfrac{\\sin\\theta}{\\cos\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = \\dfrac{\\sin^2\\theta + \\cos^2\\theta}{\\sin\\theta\\cos\\theta} = \\dfrac{1}{\\sin\\theta\\cos\\theta}$! 탄젠트와 그 역수의 합은 사실 <b>$\\sin\\theta\\cos\\theta$의 역수</b>라는 걸 눈에 익혀 두세요."
+      },
+      "think_break": {
+        "question": "$\\theta$가 제$4$사분면의 각이고 $\\cos\\theta = \\dfrac{5}{13}$일 때, $\\sin\\theta$와 $\\tan\\theta$의 값을 암산해 볼까요?",
+        "hint": "피타고라스 수 $5\\text{-}12\\text{-}13$ 직각삼각형을 떠올리고, 제$4$사분면에서는 코사인만 양수임을 기억하세요!",
+        "answer": "$\\sin\\theta = -\\dfrac{12}{13}$, $\\; \\tan\\theta = -\\dfrac{12}{5}$입니다!",
+        "explanation": "절댓값은 $\\dfrac{12}{13},\\; \\dfrac{12}{5}$이고 제$4$사분면은 코사인만 양수이므로 사인과 탄젠트에 모두 마이너스를 붙입니다."
+      },
+      "linked_items": {
+        "range": "#91 ~ #150",
+        "label": "삼각함수 사이의 관계 · 곱셈공식 변형 · 이차방정식 결합 · 시계/와이퍼 실생활"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "분수각 사분면 문제에서 바퀴 수 $360^\\circ n$ 빼먹기",
+      "wrong": "$\\theta$가 제$2$사분면 각이므로 $90^\\circ \\lt \\theta \\lt 180^\\circ$로만 두고 나눠서 $\\dfrac{\\theta}{2}$는 제$1$사분면 각뿐이라고 판단한다.",
+      "missing_condition": "일반각 $360^\\circ n$을 포함해 $n = 0, 1$을 모두 대입해야 함",
+      "right": "일반각 $360^\\circ n + 90^\\circ \\lt \\theta \\lt 360^\\circ n + 180^\\circ$ ($n$은 정수)에서 출발하면 $180^\\circ n + 45^\\circ \\lt \\dfrac{\\theta}{2} \\lt 180^\\circ n + 90^\\circ$이므로 제$1$사분면과 제$3$사분면 모두 가능하다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "부채꼴 공식 $l = r\\theta$에 육십분법($^\\circ$) 대입하기",
+      "wrong": "반지름 $3$, 중심각 $60^\\circ$인 부채꼴의 호의 길이는 $3 \\times 60 = 180$이다.",
+      "missing_condition": "호도법 공식의 $\\theta$는 반드시 라디안 단위여야 함",
+      "right": "$60^\\circ = \\dfrac{\\pi}{3}$이므로 $l = 3 \\times \\dfrac{\\pi}{3} = \\pi$이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "제곱근 $\\sqrt{\\sin^2\\theta}$을 사분면 확인 없이 $+\\sin\\theta$로 꺼내기",
+      "wrong": "$\\sqrt{\\sin^2\\theta} = \\sin\\theta$",
+      "missing_condition": "$\\sqrt{A^2} = |A|$이므로 사분면 부호 판정 필수!",
+      "right": "제$3, 4$사분면에서는 $\\sin\\theta \\lt 0$이므로 $\\sqrt{\\sin^2\\theta} = -\\sin\\theta$로 꺼내야 한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "두 동경의 위치 관계",
+      "math": "일치/반대: 차($\\beta-\\alpha$), 축 대칭: 합($\\alpha+\\beta$)",
+      "condition": "항상 $360^\\circ n$ ($2n\\pi$, $n \\in \\mathbb{Z}$) 포함",
+      "counterexample": "$n$을 빠뜨리고 1개만 구하면 오답"
+    },
+    {
+      "label": "호도법과 부채꼴",
+      "math": "$\\pi = 180^\\circ$, $\\; l = r\\theta$, $\\; S = \\dfrac{1}{2}r^2\\theta = \\dfrac{1}{2}rl$",
+      "condition": "중심각 $\\theta$는 반드시 라디안 ($\\theta \\gt 0$)",
+      "counterexample": "둘레 일정 부채꼴 최대 넓이는 항상 $\\theta = 2\\,\\text{rad}$"
+    },
+    {
+      "label": "단위원 정의 & 얼·싸·탄·코",
+      "math": "$P(\\cos\\theta, \\sin\\theta)$, 기울기 $= \\tan\\theta$",
+      "condition": "1(모두+), 2(사인+), 3(탄젠트+), 4(코사인+)",
+      "counterexample": "$\\cos\\theta = 0$일 때 $\\tan\\theta$는 정의 불가"
+    },
+    {
+      "label": "2대 기본 항등식",
+      "math": "$\\tan\\theta = \\dfrac{\\sin\\theta}{\\cos\\theta}$, $\\; \\sin^2\\theta + \\cos^2\\theta = 1$",
+      "condition": "$\\tan$ 포함 시 $\\cos\\theta \\neq 0$",
+      "counterexample": "$\\tan\\theta + \\dfrac{1}{\\tan\\theta} = \\dfrac{1}{\\sin\\theta\\cos\\theta}$"
+    },
+    {
+      "label": "합·차 제곱 변형",
+      "math": "$(\\sin\\theta \\pm \\cos\\theta)^2 = 1 \\pm 2\\sin\\theta\\cos\\theta$",
+      "condition": "합 또는 차가 주어지면 양변 제곱!",
+      "counterexample": "부호 판정 시 사분면에서 $\\sin\\theta, \\cos\\theta$ 대소 확인"
+    },
+    {
+      "label": "하나 알면 나머지 둘 완성",
+      "math": "① 직각삼각형 절댓값 → ② 사분면 부호 붙이기",
+      "condition": "주어진 사분면의 얼·싸·탄·코 확인",
+      "counterexample": "제$2$사분면 $\\sin = 3/5 \\implies \\cos = -4/5$"
+    }
+  ],
+  "linked_basic_set_id": "e1a49439-5a3d-4250-a79a-dfc884742dd8",
+  "linked_basic_set_title": "대수 SN기초훈련 05단원 — 삼각함수 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 음향 공학",
+    "title": "노이즈 캔슬링 이어폰이 소음을 지우는 마법: $-\\sin\\theta$",
+    "story": "<p>지하철 굉음 속에서 이어폰의 노이즈 캔슬링(ANC) 버튼을 누르는 순간, 세상이 거짓말처럼 고요해진다. 두꺼운 솜으로 귀를 막은 것도 아닌데 어떻게 소리가 사라질까? 비밀은 <b>푸리에 변환</b>과 삼각함수의 <b>위상 반전</b>에 있다. 프랑스의 수학자 푸리에는 세상의 어떤 복잡한 소리라도 여러 개의 사인파 $A\\sin(\\omega t + \\phi)$의 합으로 분해할 수 있음을 증명했다.</p><p>노이즈 캔슬링 이어폰 바깥쪽의 초소형 마이크는 지금 귀로 들어오는 소음 파동 $y = \\sin\\theta$를 실시간으로 측정한 뒤, 스피커로 위상을 정확히 $\\pi$만큼 뒤집은 반대 파동 $\\sin(\\theta + \\pi) = -\\sin\\theta$를 동시에 쏘아 보낸다. 한 주파수 성분에서 진폭이 같고 위상차가 $\\pi$인 두 파동이 만나면 $\\sin\\theta + (-\\sin\\theta) = 0$으로 상쇄 간섭이 일어나 소음이 줄어든다. 우리가 매일 듣는 MP3 압축 음악과 조용한 이어폰 속에는 삼각함수의 각 변환 공식이 쉴 새 없이 뛰고 있다.</p>",
+    "takeaway": "소음을 없애는 가장 똑똑한 방법은 벽을 세우는 것이 아니라, 반대 위상 $-\\sin\\theta$를 더해 $0$으로 만드는 것이다."
+  },
+  "math_history": {
+    "era": "기원전 2세기~12세기",
+    "mathematician": "히파르코스 · 아리아바타 · 체스터의 로버트",
+    "title": "별의 각도를 재던 ‘활시위’가 라틴어 오역으로 ‘가슴(sine)’이 된 사연",
+    "story": "<p>삼각함수는 원래 직각삼각형 숙제를 내기 위해 만든 개념이 아니라, <b>밤하늘 별의 위치와 일식 시각을 예측하려는 고대 천문학자들의 절박함</b>에서 태어났다. 기원전 2세기 그리스의 천문학자 <b>히파르코스(Hipparchus)</b>는 천구 위 두 별 사이의 각도에서 거리를 계산하기 위해 원의 중심각에 대한 <b>현(Chord)의 길이 표</b>를 최초로 작성했다. 하지만 현의 길이는 계산이 꽤 복잡했고, 서기 500년경 인도의 천문학자 <b>아리아바타(Aryabhata)</b>는 현을 절반으로 쪼갠 <b>반현(오늘날의 사인!)</b>을 쓰면 계산이 훨씬 단순해진다는 사실을 깨달았다.</p><p>흥미진진한 반전은 이름의 번역 과정에서 벌어졌다. 아리아바타는 활 모양의 호와 팽팽한 현을 비유해 반현을 산스크리트어로 ‘활시위의 절반’이라는 뜻의 <b>아르다-지야(ardha-jya)</b>, 줄여서 <b>지야(jya)</b>라 불렀다. 이 말이 아랍으로 건너가 발음대로 <b>지바(jiba)</b>로 옮겨졌는데, 아랍어는 모음을 생략해 자음만 ‘jb’로 적는 관습이 있었다. 12세기 유럽의 번역가 <b>체스터의 로버트</b>는 이 외래어 ‘jb’를 같은 자음을 쓰는 아랍어 단어 <b>자이브(jaib, 만·품·가슴)</b>로 착각해 라틴어 <b>시누스(sinus)</b>로 번역해 버렸다. 오늘날 우리가 쓰는 ‘사인(sine)’이라는 이름에는 고대 인도·아랍·유럽을 건넌 유쾌한 오역의 역사가 담겨 있다.</p>",
+    "legacy": "천문학의 현표에서 반현으로 진화한 사인($\\sin$)은 인류 문명의 지식 교류사를 품은 채 현대 수학과 물리학의 핵심 함수가 되었다."
+  }
+}

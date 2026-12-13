@@ -1,0 +1,345 @@
+{
+  "slug": "prob-07-estimation",
+  "subject": "수학",
+  "series": "확통",
+  "unit_no": 7,
+  "unit_name": "통계적 추정",
+  "subtitle": "전 국민 4,000만 명을 다 묻지 않고도 1,000명으로 맞히는 비밀 — 표본평균 $\\bar{X}$와 신뢰구간",
+  "tagline": "신뢰구간 공식을 외우기 전에 딱 하나만 구분하세요: 모집단 평균 $m$은 고정된 상수이고, 표본평균 $\\bar{X}$와 신뢰구간 그물이 움직입니다!",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3·4점 핵심",
+  "standards": ["[12확통03-05]", "[12확통03-06]", "[12확통03-07]"],
+  "sources": [
+    "22개정 교육과정 확률과 통계 (모집단과 표본 · 모평균과 모비율의 추정)",
+    "SN 1:1 과외 사고력 · 원리 중심 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "선거 여론조사는 왜 유권자 4,000만 명이 아니라 겨우 1,000명만 물어보고도 결과를 맞힐까?",
+    "body": "어린이 보호구역을 $10$분간 지나간 자동차 $20$대의 속도를 재어 평균 $26\\,\\text{km/h}$를 구하면 전체 차량의 평균 속도(<b>모평균 $m$</b>)를 짐작할 수 있습니다. 선거 여론조사도 마찬가지죠! 유권자 $4{,}000$만 명을 다 조사할 수는 없으니 임의로 $1{,}000$명만 뽑아 지지율을 묻습니다. 만약 $1{,}000$명 중 $520$명이 지지했다면 표본비율 $\\hat{p} = 0.52$($52\\%$)이고, $95\\%$ 근사 신뢰구간은 <b>약 $48.9\\% \\sim 55.1\\%$</b>가 됩니다!<br/><br/><b>잠깐, 겨우 $1{,}000$명만 뽑았는데 어떻게 전체를 믿을 수 있을까요?</b> 표본크기 $n$이 커질수록 표본평균 $\\bar{X}$의 분산 $\\dfrac{\\sigma^2}{n}$과 표본비율 $\\hat{p}$의 분산 $\\dfrac{pq}{n}$이 모두 $n$에 반비례해 팍 줄어들어 실제 모평균 $m$과 모비율 $p$ 주위에 촘촘하게 모이기 때문입니다! <b>통계적 추정은 표본평균 $\\bar{X}$와 표본비율 $\\hat{p}$을 중심으로 그물을 쳐서, 숨어 있는 모평균 $m$과 모비율 $p$를 포착하는 단원입니다!</b>",
+    "figure_title": "통계적 추정의 3단계 흐름 — 거대한 모집단 $\\to$ 랜덤 표본 $\\to$ 95% 신뢰구간 포착",
+    "svg": "<svg role=\"img\" aria-label=\"4천만 모집단에서 1천명 랜덤 표본을 추출하여 모평균 신뢰구간을 추정하는 3단계 흐름 도표\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p7h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"16\" width=\"166\" height=\"172\" rx=\"12\" fill=\"#fafafa\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <text x=\"97\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">거대한 모집단</text>\n  <text x=\"97\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">전체 4,000만 명</text>\n  <circle cx=\"44\" cy=\"68\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"64\" cy=\"68\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"84\" cy=\"68\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"104\" cy=\"68\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"124\" cy=\"68\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"144\" cy=\"68\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"44\" cy=\"86\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"64\" cy=\"86\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"84\" cy=\"86\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"104\" cy=\"86\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"124\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"144\" cy=\"86\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"44\" cy=\"104\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"64\" cy=\"104\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"84\" cy=\"104\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"104\" cy=\"104\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"124\" cy=\"104\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"144\" cy=\"104\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"44\" cy=\"122\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"64\" cy=\"122\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"84\" cy=\"122\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"104\" cy=\"122\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"124\" cy=\"122\" r=\"4\" fill=\"#a1a1aa\"/><circle cx=\"144\" cy=\"122\" r=\"4\" fill=\"#a1a1aa\"/>\n  <rect x=\"28\" y=\"148\" width=\"138\" height=\"28\" rx=\"7\" fill=\"#ffffff\" stroke=\"#e4e4e7\"/>\n  <text x=\"97\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">미지의 모평균 m</text>\n\n  <line x1=\"186\" y1=\"102\" x2=\"226\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#p7h-arr)\"/>\n  <text x=\"206\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">임의</text>\n  <text x=\"206\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">추출</text>\n\n  <rect x=\"234\" y=\"16\" width=\"150\" height=\"172\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"309\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">랜덤 표본</text>\n  <text x=\"309\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">1,000명 조사</text>\n  <circle cx=\"282\" cy=\"86\" r=\"7\" fill=\"#2563eb\"/>\n  <circle cx=\"336\" cy=\"86\" r=\"7\" fill=\"#2563eb\"/>\n  <circle cx=\"282\" cy=\"118\" r=\"7\" fill=\"#2563eb\"/>\n  <circle cx=\"336\" cy=\"118\" r=\"7\" fill=\"#2563eb\"/>\n  <circle cx=\"309\" cy=\"102\" r=\"7\" fill=\"#1d4ed8\"/>\n  <rect x=\"248\" y=\"148\" width=\"122\" height=\"28\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"309\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본평균 계산</text>\n\n  <line x1=\"390\" y1=\"102\" x2=\"430\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#p7h-arr)\"/>\n  <text x=\"410\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">구간</text>\n  <text x=\"410\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">추정</text>\n\n  <rect x=\"438\" y=\"16\" width=\"188\" height=\"172\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"532\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">95% 신뢰구간</text>\n  <text x=\"532\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">모평균 m 포착 범위</text>\n  <line x1=\"454\" y1=\"106\" x2=\"610\" y2=\"106\" stroke=\"#d4d4d8\" stroke-width=\"1.6\"/>\n  <line x1=\"474\" y1=\"106\" x2=\"590\" y2=\"106\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"474\" y1=\"96\" x2=\"474\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"590\" y1=\"96\" x2=\"590\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <circle cx=\"532\" cy=\"106\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"532\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본평균 중심</text>\n  <line x1=\"552\" y1=\"92\" x2=\"552\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/>\n  <text x=\"552\" y=\"141\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">실제 모평균 m</text>\n  <rect x=\"454\" y=\"152\" width=\"156\" height=\"24\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"532\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">표본 커질수록 구간 정밀</text>\n</svg>",
+    "figure_caption": "모집단에서 임의추출한 표본의 평균 $\\bar{x}$를 중심으로 $\\bar{x} \\pm z\\dfrac{\\sigma}{\\sqrt{n}}$ 구간을 만들어 모평균 $m$을 추정한다!",
+    "roadmap": [
+      {
+        "step": "06. 정규분포 (지난 단원)",
+        "desc": "표준화 $Z = \\dfrac{X-m}{\\sigma}$와 표준정규분포표 활용"
+      },
+      {
+        "step": "07. 통계적 추정 (지금 여기)",
+        "desc": "표본평균 $\\bar{X}$·모평균 추정 & 표본비율 $\\hat{p}$·모비율 추정"
+      },
+      {
+        "step": "확통 전 단원 완주!",
+        "desc": "경우의 수 $\\to$ 확률 $\\to$ 통계까지 수능 확통 전체 지도 완성"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "모집단과 표본평균 $\\bar{X}$ — 표본평균도 뽑을 때마다 변하는 ‘확률변수’다!",
+      "tldr": "모평균 $m$은 고정된 상수이지만, 표본평균 $\\bar{X}$는 뽑을 때마다 달라지는 확률변수다! $E(\\bar{X}) = m$, $V(\\bar{X}) = \\dfrac{\\sigma^2}{n}$, $\\sigma(\\bar{X}) = \\dfrac{\\sigma}{\\sqrt{n}}$!",
+      "concept_html": "<p>모집단 $\\{1, 2, 3\\}$(모평균 $m = 2$)에서 복원추출로 $2$개를 뽑아 평균을 내 볼까요? 운 좋게 $(1, 2)$가 뽑히면 평균은 $1.5$, $(2, 3)$이 뽑히면 $2.5$, $(1, 3)$이 뽑히면 $2.0$이 됩니다. <b>아하! 표본을 새로 뽑을 때마다 표본평균 값도 달라지므로, 표본평균 $\\bar{X}$ 자체가 하나의 ‘확률변수’입니다!</b></p><p>그럼 이 표본평균 $\\bar{X}$들을 전부 모아 평균과 분산을 구하면 어떻게 될까요? 평균은 치우침 없이 <b>모평균 $m$ 그대로</b>이고, 분산은 여러 개를 평균 내면서 큰 값과 작은 값이 서로 상쇄되므로 <b>정확히 $\\dfrac{1}{n}$배로 팍 줄어듭니다!</b></p><div class='formula-box'><div class='cond-tag'>표본평균 $\\bar{X}$의 평균·분산·표준편차 · 모평균 $m$, 모분산 $\\sigma^2$, 크기 $n$ 임의추출</div>$$E(\\bar{X}) = m, \\qquad V(\\bar{X}) = \\dfrac{\\sigma^2}{n}, \\qquad \\sigma(\\bar{X}) = \\dfrac{\\sigma}{\\sqrt{n}}$$</div><ul><li><b>분모에 루트($\\sqrt{n}$) 주의!</b> 분산은 $n$으로 나누고, 표준편차(표준오차)는 <b>$\\sqrt{n}$</b>으로 나눕니다!</li></ul>",
+      "figure_title": "표본을 뽑을 때마다 변하는 표본평균 $\\bar{X}$ — 평균은 $m$ 유지, 분산은 $\\dfrac{1}{n}$로 축소!",
+      "svg": "<svg role=\"img\" aria-label=\"모집단에서 크기 2인 표본을 반복 추출할 때 표본평균이 확률변수가 되며 평균은 m 그대로이고 분산은 1/n로 줄어드는 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p7s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"176\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <text x=\"102\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">모집단 {1, 2, 3}</text>\n  <text x=\"102\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">모평균 m = 2 (고정!)</text>\n  <circle cx=\"62\" cy=\"100\" r=\"18\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"62\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">1</text>\n  <circle cx=\"102\" cy=\"100\" r=\"18\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"102\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <circle cx=\"142\" cy=\"100\" r=\"18\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"142\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">3</text>\n  <text x=\"102\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">복원추출로 n=2개</text>\n  <text x=\"102\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">반복해서 뽑기!</text>\n\n  <line x1=\"196\" y1=\"62\" x2=\"246\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#p7s1-arr)\"/>\n  <line x1=\"196\" y1=\"102\" x2=\"246\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#p7s1-arr)\"/>\n  <line x1=\"196\" y1=\"142\" x2=\"246\" y2=\"150\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#p7s1-arr)\"/>\n\n  <!-- Sample draws -->\n  <rect x=\"254\" y=\"32\" width=\"160\" height=\"40\" rx=\"9\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <text x=\"334\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">1회차 (1, 2) 뽑힘</text>\n  <text x=\"334\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본평균 = 1.5</text>\n\n  <rect x=\"254\" y=\"82\" width=\"160\" height=\"40\" rx=\"9\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <text x=\"334\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">2회차 (2, 3) 뽑힘</text>\n  <text x=\"334\" y=\"115\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본평균 = 2.5</text>\n\n  <rect x=\"254\" y=\"132\" width=\"160\" height=\"40\" rx=\"9\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <text x=\"334\" y=\"150\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">3회차 (1, 3) 뽑힘</text>\n  <text x=\"334\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본평균 = 2.0</text>\n\n  <!-- Right summary -->\n  <rect x=\"432\" y=\"14\" width=\"194\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"529\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">표본평균의 평균 &amp; 분산</text>\n  <rect x=\"448\" y=\"56\" width=\"162\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"529\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">평균은 모평균 m 그대로!</text>\n  <text x=\"529\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">치우침 없음 (불편성)</text>\n  <rect x=\"448\" y=\"114\" width=\"162\" height=\"58\" rx=\"9\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"529\" y=\"134\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">분산은 1/n로 팍 줄어듦!</text>\n  <text x=\"529\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">여러 개 평균 낼수록</text>\n  <text x=\"529\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">극단값이 서로 상쇄!</text>\n</svg>",
+      "figure_caption": "모집단의 분산이 $\\sigma^2$이면 크기 $n$인 표본평균의 분산은 $\\dfrac{\\sigma^2}{n}$, 표준편차는 $\\dfrac{\\sigma}{\\sqrt{n}}$!",
+      "worked_example": {
+        "title": "표본평균의 기댓값·분산과 선형변환",
+        "problem": "모평균이 $20$, 모표준편차가 $6$인 모집단에서 크기가 $9$인 표본을 임의추출할 때, 표본평균 $\\bar{X}$에 대하여 $E(2\\bar{X}+3)$과 $V(2\\bar{X}+3)$을 구하시오.",
+        "idea": "먼저 $E(\\bar{X})$와 $V(\\bar{X}) = \\dfrac{\\sigma^2}{n}$을 구한 뒤, 05단원의 선형변환 공식을 그대로 적용한다!",
+        "steps": [
+          "$E(\\bar{X}) = m = 20$, $\\; V(\\bar{X}) = \\dfrac{\\sigma^2}{n} = \\dfrac{6^2}{9} = 4$.",
+          "$E(2\\bar{X}+3) = 2E(\\bar{X}) + 3 = 2(20) + 3 = 43$.",
+          "$V(2\\bar{X}+3) = 2^2 V(\\bar{X}) = 4 \\times 4 = 16$."
+        ],
+        "why": "표본평균 $\\bar{X}$도 일반 확률변수 $X$와 똑같이 선형변환 규칙($a^2 V$)을 따릅니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 표본합 $S_n = n\\bar{X}$",
+        "title": "표본 $n$개의 총합($X_1 + \\cdots + X_n$)을 물으면 $n\\bar{X}$로 바꿔 풀어라!",
+        "body": "예를 들어 $1$개 무게 평균 $50\\text{g}$, 표준편차 $4\\text{g}$인 사과 $16$개 한 상자의 총무게 $T$는 $T = 16\\bar{X}$입니다! 평균 $16\\times 50 = 800$, 표준편차 $16\\times\\dfrac{4}{\\sqrt{16}} = 16$으로 즉시 끝납니다."
+      },
+      "think_break": {
+        "question": "모분산이 $36$인 모집단에서 크기 $n$인 표본을 뽑았더니 표본평균의 표준편차가 $1.5$였다. 표본크기 $n$은?",
+        "hint": "$\\sigma(\\bar{X}) = \\dfrac{\\sigma}{\\sqrt{n}} = \\dfrac{6}{\\sqrt{n}} = 1.5$를 풀어 보세요!",
+        "answer": "정답은 $n = 16$입니다!",
+        "explanation": "$\\sqrt{n} = \\dfrac{6}{1.5} = 4$이므로 $n = 16$입니다."
+      },
+      "linked_items": {
+        "range": "1~35번",
+        "label": "표본평균의 기댓값·분산·표준편차·선형변환"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "표본평균 $\\bar{X}$의 정규분포 — 표본크기 $n$이 커질수록 $m$ 주위로 뾰족하게!",
+      "tldr": "모집단이 $N(m, \\sigma^2)$이거나 $n$이 충분히 크면 $\\bar{X} \\sim N\\left(m, \\dfrac{\\sigma^2}{n}\\right)$을 따른다! 표준화 분모가 $\\sigma$가 아니라 $\\dfrac{\\sigma}{\\sqrt{n}}$임에 집중!",
+      "concept_html": "<p>모집단이 정규분포 $N(m, \\sigma^2)$을 따를 때, 크기 $n$인 표본평균 $\\bar{X}$는 놀랍게도 $n$이 아무리 작아도 정확히 <b>정규분포 $N\\left(m, \\dfrac{\\sigma^2}{n}\\right)$</b>을 따릅니다! 심지어 모집단이 정규분포가 아니더라도, 표본크기 $n$이 충분히 크면(보통 $n \\ge 30$) $\\bar{X}$는 근사적으로 $N\\left(m, \\dfrac{\\sigma^2}{n}\\right)$을 따릅니다(중심극한정리).</p><p>그림을 보세요! $n=1$일 때는 넓게 퍼져 있던 곡선이 $n=4$가 되면 폭이 절반으로, $n=16$이 되면 폭이 $\\dfrac{1}{4}$로 줄면서 <b>모평균 $m$ 주위로 뾰족하게 솟아오릅니다!</b> 표본을 많이 뽑을수록 표본평균이 실제 모평균 근처에 떨어질 확률이 훨씬 높아지는 이유죠.</p><div class='formula-box'><div class='cond-tag'>표본평균 $\\bar{X}$의 분포와 표준화 · $\\bar{X} \\sim N\\left(m,\\; \\left(\\dfrac{\\sigma}{\\sqrt{n}}\\right)^2\\right)$</div>$$Z = \\dfrac{\\bar{X} - m}{\\sigma / \\sqrt{n}} \\sim N(0, 1)$$</div>",
+      "figure_title": "표본크기 $n$의 효과 — $n=1 \\to 4 \\to 16$으로 커질수록 $\\bar{X}$ 분포가 $m$ 주위로 뾰족하게 집중!",
+      "svg": "<svg role=\"img\" aria-label=\"표본크기 n이 1, 4, 16으로 커질수록 표본평균의 정규분포가 모평균 m 주위로 뾰족하게 집중되는 비교 그래프\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">표본크기 n이 커질수록 표본평균은 모평균 m 주위로 뾰족하게 모인다!</text>\n  <line x1=\"60\" y1=\"152.0\" x2=\"580\" y2=\"152.0\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <path d=\"M 90.0 151.9 L 95.8 151.8 L 101.5 151.8 L 107.2 151.7 L 113.0 151.6 L 118.8 151.5 L 124.5 151.4 L 130.2 151.3 L 136.0 151.1 L 141.8 150.9 L 147.5 150.6 L 153.2 150.4 L 159.0 150.0 L 164.8 149.7 L 170.5 149.2 L 176.2 148.7 L 182.0 148.2 L 187.8 147.6 L 193.5 146.9 L 199.2 146.1 L 205.0 145.3 L 210.8 144.4 L 216.5 143.5 L 222.2 142.5 L 228.0 141.4 L 233.8 140.3 L 239.5 139.2 L 245.2 138.0 L 251.0 136.8 L 256.8 135.7 L 262.5 134.6 L 268.2 133.5 L 274.0 132.4 L 279.8 131.5 L 285.5 130.6 L 291.2 129.8 L 297.0 129.2 L 302.8 128.7 L 308.5 128.3 L 314.2 128.1 L 320.0 128.0 L 325.8 128.1 L 331.5 128.3 L 337.2 128.7 L 343.0 129.2 L 348.8 129.8 L 354.5 130.6 L 360.2 131.5 L 366.0 132.4 L 371.8 133.5 L 377.5 134.6 L 383.2 135.7 L 389.0 136.8 L 394.8 138.0 L 400.5 139.2 L 406.2 140.3 L 412.0 141.4 L 417.8 142.5 L 423.5 143.5 L 429.2 144.4 L 435.0 145.3 L 440.8 146.1 L 446.5 146.9 L 452.2 147.6 L 458.0 148.2 L 463.8 148.7 L 469.5 149.2 L 475.2 149.7 L 481.0 150.0 L 486.8 150.4 L 492.5 150.6 L 498.2 150.9 L 504.0 151.1 L 509.8 151.3 L 515.5 151.4 L 521.2 151.5 L 527.0 151.6 L 532.8 151.7 L 538.5 151.8 L 544.2 151.8 L 550.0 151.9\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <path d=\"M 200.0 151.8 L 203.0 151.8 L 206.0 151.7 L 209.0 151.6 L 212.0 151.5 L 215.0 151.3 L 218.0 151.1 L 221.0 150.9 L 224.0 150.6 L 227.0 150.3 L 230.0 149.9 L 233.0 149.4 L 236.0 148.8 L 239.0 148.2 L 242.0 147.4 L 245.0 146.5 L 248.0 145.5 L 251.0 144.4 L 254.0 143.1 L 257.0 141.6 L 260.0 140.0 L 263.0 138.3 L 266.0 136.4 L 269.0 134.4 L 272.0 132.3 L 275.0 130.0 L 278.0 127.7 L 281.0 125.3 L 284.0 122.9 L 287.0 120.5 L 290.0 118.1 L 293.0 115.8 L 296.0 113.6 L 299.0 111.5 L 302.0 109.6 L 305.0 108.0 L 308.0 106.6 L 311.0 105.5 L 314.0 104.7 L 317.0 104.2 L 320.0 104.0 L 323.0 104.2 L 326.0 104.7 L 329.0 105.5 L 332.0 106.6 L 335.0 108.0 L 338.0 109.6 L 341.0 111.5 L 344.0 113.6 L 347.0 115.8 L 350.0 118.1 L 353.0 120.5 L 356.0 122.9 L 359.0 125.3 L 362.0 127.7 L 365.0 130.0 L 368.0 132.3 L 371.0 134.4 L 374.0 136.4 L 377.0 138.3 L 380.0 140.0 L 383.0 141.6 L 386.0 143.1 L 389.0 144.4 L 392.0 145.5 L 395.0 146.5 L 398.0 147.4 L 401.0 148.2 L 404.0 148.8 L 407.0 149.4 L 410.0 149.9 L 413.0 150.3 L 416.0 150.6 L 419.0 150.9 L 422.0 151.1 L 425.0 151.3 L 428.0 151.5 L 431.0 151.6 L 434.0 151.7 L 437.0 151.8 L 440.0 151.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <path d=\"M 258.0 151.7 L 259.6 151.7 L 261.1 151.5 L 262.6 151.4 L 264.2 151.2 L 265.8 151.0 L 267.3 150.7 L 268.9 150.3 L 270.4 149.8 L 271.9 149.3 L 273.5 148.6 L 275.1 147.8 L 276.6 146.8 L 278.1 145.6 L 279.7 144.2 L 281.2 142.5 L 282.8 140.7 L 284.4 138.5 L 285.9 136.0 L 287.4 133.3 L 289.0 130.2 L 290.6 126.8 L 292.1 123.1 L 293.6 119.1 L 295.2 114.8 L 296.8 110.3 L 298.3 105.6 L 299.9 100.7 L 301.4 95.7 L 302.9 90.7 L 304.5 85.7 L 306.1 80.9 L 307.6 76.3 L 309.1 71.9 L 310.7 68.0 L 312.2 64.5 L 313.8 61.5 L 315.4 59.2 L 316.9 57.4 L 318.4 56.4 L 320.0 56.0 L 321.6 56.4 L 323.1 57.4 L 324.6 59.2 L 326.2 61.5 L 327.8 64.5 L 329.3 68.0 L 330.9 71.9 L 332.4 76.3 L 333.9 80.9 L 335.5 85.7 L 337.1 90.7 L 338.6 95.7 L 340.1 100.7 L 341.7 105.6 L 343.2 110.3 L 344.8 114.8 L 346.4 119.1 L 347.9 123.1 L 349.4 126.8 L 351.0 130.2 L 352.6 133.3 L 354.1 136.0 L 355.6 138.5 L 357.2 140.7 L 358.8 142.5 L 360.3 144.2 L 361.9 145.6 L 363.4 146.8 L 364.9 147.8 L 366.5 148.6 L 368.1 149.3 L 369.6 149.8 L 371.1 150.3 L 372.7 150.7 L 374.2 151.0 L 375.8 151.2 L 377.4 151.4 L 378.9 151.5 L 380.4 151.7 L 382.0 151.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <line x1=\"320.0\" y1=\"48\" x2=\"320.0\" y2=\"152.0\" stroke=\"#111318\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <text x=\"320.0\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">모평균 m</text>\n  <rect x=\"44\" y=\"54\" width=\"154\" height=\"24\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"121\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">모집단 (n=1): 표준편차 σ</text>\n  <rect x=\"44\" y=\"84\" width=\"154\" height=\"24\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"121\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">n=4: 표준편차 σ/2 (절반)</text>\n  <rect x=\"442\" y=\"54\" width=\"166\" height=\"26\" rx=\"7\" fill=\"#fef2f2\" stroke=\"#dc2626\"/>\n  <text x=\"525\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">n=16: 표준편차 σ/4 (1/4배!)</text>\n  <text x=\"320\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">전체 넓이는 모두 1로 같고, n이 4배·16배 될수록 높이는 2배·4배로 집중!</text>\n</svg>",
+      "figure_caption": "표본크기가 $4$배 늘면 표준오차 $\\dfrac{\\sigma}{\\sqrt{n}}$은 절반, $16$배 늘면 $\\dfrac{1}{4}$로 줄어 정밀도가 급상승한다!",
+      "worked_example": {
+        "title": "표본평균 $\\bar{X}$의 표준화로 확률 계산하기",
+        "problem": "정규분포 $N(100, 12^2)$을 따르는 모집단에서 크기가 $16$인 표본을 임의추출할 때, $P(97 \\le \\bar{X} \\le 106)$을 구하시오. (단, $P(0\\le Z\\le 1)=0.3413,\\; P(0\\le Z\\le 2)=0.4772$)",
+        "idea": "$\\bar{X}$의 표준편차는 $12$가 아니라 $\\dfrac{12}{\\sqrt{16}} = 3$이다! 분모에 $3$을 넣어 표준화하자.",
+        "steps": [
+          "$\\bar{X} \\sim N\\left(100,\\; \\left(\\dfrac{12}{\\sqrt{16}}\\right)^2\\right) = N(100, 3^2)$.",
+          "표준화: $97 \\to \\dfrac{97-100}{3} = -1$, $\\; 106 \\to \\dfrac{106-100}{3} = +2$.",
+          "$P(-1 \\le Z \\le 2) = 0.3413 + 0.4772 = 0.8185$."
+        ],
+        "why": "06단원 정규분포와 완벽히 똑같은 풀이입니다! 딱 하나, 분모에 $\\sigma$ 대신 $\\dfrac{\\sigma}{\\sqrt{n}}$만 넣는 습관을 들이세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · $X$와 $\\bar{X}$ 구별 스위치",
+        "title": "문제가 ‘$1$개를 뽑았을 때’인지 ‘$n$개의 평균이’인지 형광펜으로 표시하라",
+        "body": "‘임의로 택한 $1$개의 무게 $X$’면 분모가 $\\sigma$, ‘임의로 추출한 $n$개의 평균 무게 $\\bar{X}$’면 분모가 $\\dfrac{\\sigma}{\\sqrt{n}}$입니다. 이 한 글자 차이로 수능 $3$점짜리를 놓치는 경우가 가장 많습니다!"
+      },
+      "think_break": {
+        "question": "모집단 $N(50, 10^2)$에서 크기 $n = 25$인 표본을 뽑을 때, $P(\\bar{X} \\ge 54)$의 값은? (단, $P(0 \\le Z \\le 2) = 0.4772$)",
+        "hint": "$\\sigma(\\bar{X}) = \\dfrac{10}{\\sqrt{25}} = 2$입니다. $54$를 표준화해 오른쪽 꼬리를 구해 보세요!",
+        "answer": "정답은 $0.0228$입니다!",
+        "explanation": "$Z = \\dfrac{54 - 50}{2} = 2$이므로 $P(Z \\ge 2) = 0.5 - 0.4772 = 0.0228$입니다."
+      },
+      "linked_items": {
+        "range": "36~85번",
+        "label": "표본평균 표준화·대칭구간·표본합·표본크기 비교"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "모평균 $m$의 신뢰구간 — ‘신뢰도 95%’의 진짜 뜻을 오해하지 마라!",
+      "tldr": "모평균 $m$은 고정된 상수이고 움직이는 것은 표본마다 만들어지는 ‘신뢰구간 그물’이다! 100번 구간을 만들면 약 95개가 $m$을 품는다.",
+      "concept_html": "<p>표본평균 $\\bar{X}$가 $N\\left(m, \\dfrac{\\sigma^2}{n}\\right)$을 따르므로, $P\\left(-1.96 \\le \\dfrac{\\bar{X} - m}{\\sigma / \\sqrt{n}} \\le 1.96\\right) = 0.95$가 성립합니다. 이 부등식을 <b>$m$을 가운데 두고 정리</b>하기만 하면 바로 $95\\%$ 신뢰구간 공식이 탄생합니다!</p><div class='formula-box'><div class='cond-tag'>모평균 $m$의 신뢰구간 · 표본평균 관측값 $\\bar{x}$, 모표준편차 $\\sigma$ (모표준편차를 모르고 $n$이 충분히 크면 표본표준편차 $s$로 근사 가능)</div>$$\\begin{aligned}95\\%\\text{ 신뢰구간:} &\\quad \\bar{x} - 1.96\\dfrac{\\sigma}{\\sqrt{n}} \\le m \\le \\bar{x} + 1.96\\dfrac{\\sigma}{\\sqrt{n}} \\\\99\\%\\text{ 신뢰구간:} &\\quad \\bar{x} - 2.58\\dfrac{\\sigma}{\\sqrt{n}} \\le m \\le \\bar{x} + 2.58\\dfrac{\\sigma}{\\sqrt{n}}\\end{aligned}$$</div><p><b>여기서 잠깐! “모평균 $m$이 방금 구한 구간 $[24, 28]$ 안에 있을 확률이 $95\\%$다”라고 말하면 맞을까요?</b> 정확히는 <b>모평균 $m$은 이미 정해진 고정 상수</b>라서 들어 있거나($1$) 없거나($0$) 둘 중 하나입니다! 신뢰도 $95\\%$의 진짜 의미는 <b>“표본을 $100$번 새로 뽑아 신뢰구간 그물을 $100$개 던지면, 그중 약 $95$개의 그물이 고정된 $m$을 잡아낸다”</b>는 뜻이에요!</p>",
+      "figure_title": "신뢰도 95%의 정확한 의미 — 고정된 모평균 $m$ 위로 표본마다 신뢰구간 그물이 던져진다!",
+      "svg": "<svg role=\"img\" aria-label=\"고정된 실제 모평균 m을 중심으로 여러 표본에서 만든 신뢰구간들이 대부분 m을 포함하고 일부는 빗나가는 95% 신뢰도 개념 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">신뢰도 95%의 정체: 모평균 m은 고정, 신뢰구간 ‘그물’이 움직인다!</text>\n  <!-- Fixed true mean m line -->\n  <line x1=\"320\" y1=\"44\" x2=\"320\" y2=\"170\" stroke=\"#14532d\" stroke-width=\"2.2\" stroke-dasharray=\"4 3\"/>\n  <rect x=\"24\" y=\"50\" width=\"136\" height=\"62\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"92\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">실제 모평균 m</text>\n  <text x=\"92\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">딱 1개로 고정된 상수!</text>\n  <text x=\"92\" y=\"103\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">(움직이는 건 구간!)</text>\n  <line x1=\"224\" y1=\"58\" x2=\"372\" y2=\"58\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"372\" y1=\"52\" x2=\"372\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"298\" cy=\"58\" r=\"4\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"516\" y=\"62\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본 1 (포함 O)</text><line x1=\"268\" y1=\"88\" x2=\"416\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"268\" y1=\"82\" x2=\"268\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"416\" y1=\"82\" x2=\"416\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"342\" cy=\"88\" r=\"4\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"516\" y=\"92\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본 2 (포함 O)</text><line x1=\"178\" y1=\"118\" x2=\"326\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"178\" y1=\"112\" x2=\"178\" y2=\"124\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"326\" y1=\"112\" x2=\"326\" y2=\"124\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"252\" cy=\"118\" r=\"4\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"516\" y=\"122\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">표본 3 (포함 O)</text><line x1=\"344\" y1=\"148\" x2=\"492\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"344\" y1=\"142\" x2=\"344\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"492\" y1=\"142\" x2=\"492\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"418\" cy=\"148\" r=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"516\" y=\"152\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">표본 4 (빗나감 X)</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">100번 반복해서 구간을 만들면 그중 약 95개의 구간이 m을 품는다!</text>\n</svg>",
+      "figure_caption": "신뢰구간 $[a, b]$의 정중앙 $\\dfrac{a+b}{2}$이 바로 표본평균 관측값 $\\bar{x}$이다!",
+      "worked_example": {
+        "title": "모평균의 95% 신뢰구간 구하기",
+        "problem": "모표준편차가 $10$인 정규분포 모집단에서 크기 $100$인 표본을 추출했더니 표본평균이 $75$였다. 모평균 $m$에 대한 $95\\%$ 신뢰구간을 구하시오. (단, $P(|Z|\\le 1.96) = 0.95$)",
+        "idea": "$\\bar{x} = 75,\\; \\sigma = 10,\\; n = 100,\\; z = 1.96$을 공식 $\\bar{x} \\pm z\\dfrac{\\sigma}{\\sqrt{n}}$에 그대로 대입한다!",
+        "steps": [
+          "오차의 한계: $1.96 \\times \\dfrac{10}{\\sqrt{100}} = 1.96 \\times 1 = 1.96$.",
+          "하한: $75 - 1.96 = 73.04$, 상한: $75 + 1.96 = 76.96$.",
+          "따라서 $95\\%$ 신뢰구간은 $73.04 \\le m \\le 76.96$."
+        ],
+        "why": "반대로 신뢰구간 $[73.04, 76.96]$이 먼저 주어지면, 양 끝의 평균 $\\dfrac{73.04+76.96}{2} = 75$로 표본평균 $\\bar{x}$를 즉시 복원할 수 있습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 문제 제공 $z$값 확인 필수!",
+        "title": "$1.96$과 $2.58$을 기계적으로 쓰지 말고 문제 괄호 안의 $z$값을 반드시 확인하라!",
+        "body": "수능과 평가원에서는 계산을 깔끔하게 하려고 <b>$P(|Z|\\le 2) = 0.95$</b>처럼 $1.96$ 대신 $2$나 $2.5$를 주는 경우가 아주 많습니다. 문제 끝의 `(단, ...)` 조건을 꼭 먼저 확인하세요!"
+      },
+      "think_break": {
+        "question": "모평균 $m$에 대한 표본평균을 중심으로 한 양측 신뢰구간이 $62.4 \\le m \\le 67.6$으로 주어졌을 때, 이 표본의 표본평균 $\\bar{x}$는 얼마일까요?",
+        "hint": "신뢰구간은 항상 표본평균 $\\bar{x}$를 정중앙으로 좌우 대칭입니다!",
+        "answer": "정답은 $\\bar{x} = 65$입니다!",
+        "explanation": "$\\bar{x} = \\dfrac{62.4 + 67.6}{2} = 65$입니다."
+      },
+      "linked_items": {
+        "range": "86~100번, 136~150번",
+        "label": "95%·99% 신뢰구간·표본평균 역산·신뢰도 비교"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "신뢰구간의 길이 $2z\\dfrac{\\sigma}{\\sqrt{n}}$ — 길이를 절반으로 줄이려면 표본은 $4$배!",
+      "tldr": "신뢰구간 길이 $b - a = 2z\\dfrac{\\sigma}{\\sqrt{n}}$에는 표본평균 $\\bar{x}$가 사라진다! 신뢰도가 커지면 길어지고, 표본크기 $n$을 $k^2$배 늘려야 길이가 $\\dfrac{1}{k}$로 줄어든다.",
+      "concept_html": "<p>신뢰구간 $[\\bar{x} - z\\frac{\\sigma}{\\sqrt{n}},\\; \\bar{x} + z\\frac{\\sigma}{\\sqrt{n}}]$에서 큰 값에서 작은 값을 빼면(<b>신뢰구간의 길이 $L$</b>) 어떻게 될까요? 표본평균 $\\bar{x}$는 싹 사라지고 <b>$L = 2z\\dfrac{\\sigma}{\\sqrt{n}}$</b>만 남습니다! 또 표본평균과 모평균의 차 $|\\bar{x} - m|$의 최댓값인 <b>오차의 한계</b>는 길이의 딱 절반인 $z\\dfrac{\\sigma}{\\sqrt{n}}$이죠.</p><div class='formula-box'><div class='cond-tag'>신뢰구간의 길이 $L$과 오차의 한계 · 신뢰계수 $z$</div>$$L = b - a = 2z\\dfrac{\\sigma}{\\sqrt{n}}, \\qquad |\\bar{x} - m| \\le z\\dfrac{\\sigma}{\\sqrt{n}} = \\dfrac{L}{2}$$</div><p><b>수능 최빈출 2가지 레버!</b></p><ul><li><b>레버 ① 신뢰도 ($95\\% \\to 99\\%$)</b>: 더 확실히 잡으려면 그물을 넓혀야 하므로 $z$가 커지고 <b>길이는 길어진다!</b></li><li><b>레버 ② 표본크기 ($n \\to 4n$)</b>: 분모가 $\\sqrt{n}$이므로 길이를 절반($\\frac{1}{2}$)으로 줄이려면 $n$은 $2$배가 아니라 <b>$2^2 = 4$배</b>가 필요하다!</li></ul>",
+      "figure_title": "신뢰구간 길이 조절 2개 레버 — 신뢰도 ↑ $\\implies$ 길이 ↑ · 표본크기 $4$배 $\\implies$ 길이 절반!",
+      "svg": "<svg role=\"img\" aria-label=\"신뢰도를 95%에서 99%로 높이면 신뢰구간이 길어지고 표본크기를 4배로 늘리면 신뢰구간 길이가 절반으로 줄어드는 비교 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Confidence Level 95% vs 99% -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 신뢰도를 높이면 (95% → 99%)</text>\n  <text x=\"163\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">확실히 잡으려면 그물을 더 넓혀야 한다!</text>\n  <!-- 95% bar -->\n  <line x1=\"94\" y1=\"90\" x2=\"232\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"163\" cy=\"90\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"163\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">95% (z = 1.96)</text>\n  <!-- 99% bar -->\n  <line x1=\"72.2\" y1=\"132\" x2=\"253.8\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"163\" cy=\"132\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"163\" y=\"120\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">99% (z = 2.58 · 더 길어짐!)</text>\n  <text x=\"163\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">신뢰도 ↑ ⟹ 신뢰구간 길이 ↑</text>\n\n  <!-- Right: Sample size n x 4 -> Length / 2 -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 표본크기를 4배 늘리면 (n → 4n)</text>\n  <text x=\"477\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">분모 √n이 2배가 되어 구간 길이는 딱 절반!</text>\n  <!-- n bar -->\n  <line x1=\"368\" y1=\"90\" x2=\"586\" y2=\"90\" stroke=\"#71717a\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"477\" cy=\"90\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#71717a\" stroke-width=\"2\"/>\n  <text x=\"477\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">표본크기 n (길이 L)</text>\n  <!-- 4n bar -->\n  <line x1=\"422.5\" y1=\"132\" x2=\"531.5\" y2=\"132\" stroke=\"#14532d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"477\" cy=\"132\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#14532d\" stroke-width=\"2\"/>\n  <text x=\"477\" y=\"120\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">표본크기 4n (길이 L/2 · 절반!)</text>\n  <text x=\"477\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">길이를 1/k배로 줄이려면 n은 k·k배 필요!</text>\n</svg>",
+      "figure_caption": "$L = 2z\\dfrac{\\sigma}{\\sqrt{n}}$ : 길이를 $\\dfrac{1}{k}$배로 줄이려면 표본크기 $n$을 $k^2$배로 늘려야 한다!",
+      "worked_example": {
+        "title": "신뢰구간 길이 조건에서 최소 표본크기 $n$ 역산",
+        "problem": "모표준편차가 $5$인 정규분포 모집단에서 크기가 $n$인 표본을 독립적으로 임의추출하여 모평균 $m$의 $95\\%$ 신뢰구간을 구할 때, 신뢰구간의 길이가 $2$ 이하가 되도록 하는 최소 표본크기 $n$을 구하시오. (단, $P(|Z| \\le 1.96) = 0.95$)",
+        "idea": "길이 공식 $2z\\dfrac{\\sigma}{\\sqrt{n}} \\le 2$에 $z = 1.96,\\; \\sigma = 5$를 대입해 $\\sqrt{n}$을 정리한 뒤 양변을 제곱한다!",
+        "steps": [
+          "$z = 1.96,\\; \\sigma = 5$를 길이 조건에 대입: $2 \\times 1.96 \\times \\dfrac{5}{\\sqrt{n}} \\le 2$.",
+          "양변을 $2$로 나누면 $\\dfrac{9.8}{\\sqrt{n}} \\le 1 \\implies \\sqrt{n} \\ge 9.8$.",
+          "양변을 제곱하면 $n \\ge 9.8^2 = 96.04$. $n$은 자연수이므로 최소 표본크기는 $97$이다."
+        ],
+        "why": "만약 ‘오차의 한계(반폭)가 $2$ 이하’였다면 앞의 $2$가 빠진 $z\\dfrac{\\sigma}{\\sqrt{n}} \\le 2$로 식을 세워야 합니다! ‘신뢰구간의 길이’인지 ‘오차의 한계’인지 꼭 구별하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 두 신뢰구간 길이 비교 비율",
+        "title": "같은 모집단에서 표본크기나 신뢰도만 바꿨다면 비율 $\\dfrac{L_2}{L_1} = \\dfrac{z_2}{z_1}\\sqrt{\\dfrac{n_1}{n_2}}$로 바로 약분하라!",
+        "body": "모표준편차 $\\sigma$를 안 알려 줘도 당황하지 마세요! 두 신뢰구간 길이의 비를 세우면 $2$와 $\\sigma$가 통째로 약분되어 $z$와 $\\sqrt{n}$의 비만 남습니다."
+      },
+      "think_break": {
+        "question": "같은 신뢰도에서 모평균의 신뢰구간 길이를 지금의 $\\dfrac{1}{3}$로 줄이려면, 표본크기 $n$을 몇 배로 늘려야 할까요?",
+        "hint": "길이는 $\\dfrac{1}{\\sqrt{n}}$에 비례합니다! $\\sqrt{n}$이 $3$배가 되려면 $n$은 몇 배일까요?",
+        "answer": "정답은 $9$배입니다!",
+        "explanation": "$\\sqrt{9n} = 3\\sqrt{n}$이므로 표본크기를 $3^2 = 9$배로 늘려야 길이가 $\\dfrac{1}{3}$배가 됩니다."
+      },
+      "linked_items": {
+        "range": "101~135번",
+        "label": "신뢰구간 길이·오차의 한계·최소 표본크기 n 역산"
+      }
+    },
+    {
+      "id": "sec-5",
+      "num": "05",
+      "title": "표본비율 $\\hat{p}$의 분포 — $n$이 충분히 크면 $\\hat{p} \\sim N\\!\\left(p, \\dfrac{pq}{n}\\right)$!",
+      "tldr": "크기 $n$인 표본에서 특정 성질을 가진 대상이 $X$개일 때 표본비율 $\\hat{p} = \\dfrac{X}{n}$! 평균은 $p$, 분산은 $\\dfrac{pq}{n}$이며 $n$이 충분히 크면 정규분포에 가까워진다.",
+      "concept_html": "<p>22개정 교육과정 <b>[12확통03-06]</b>에서 새롭게 필수로 들어온 핵심 개념이 바로 <b>표본비율 $\\hat{p}$</b>입니다! 선거 지지율이나 제품의 불량률처럼 ‘예/아니오’ 비율을 알고 싶을 때, 모집단 전체의 비율을 <b>모비율 $p$</b>라 합니다. 모집단에서 크기가 $n$인 표본을 복원추출(또는 충분히 큰 모집단에서 독립 임의추출)했을 때, 해당 성질을 가진 대상의 개수를 $X$라 하면 $X \\sim B(n, p)$이고, 표본에서의 비율 <b>$\\hat{p} = \\dfrac{X}{n}$</b>을 <b>표본비율</b>이라 부릅니다.</p><p>$X \\sim B(n, p)$의 평균이 $np$, 분산이 $npq$($q = 1 - p$)이므로, $X$를 $n$으로 나눈 $\\hat{p} = \\dfrac{1}{n}X$의 평균과 분산은 바로 계산됩니다!</p><div class='formula-box'><div class='cond-tag'>표본비율 $\\hat{p} = \\dfrac{X}{n}$의 평균·분산과 정규근사 · $q = 1 - p$</div>$$E(\\hat{p}) = p, \\qquad V(\\hat{p}) = \\frac{pq}{n}, \\qquad \\sigma(\\hat{p}) = \\sqrt{\\frac{pq}{n}}$$<p style='margin:8px 0 0;'>표본크기 $n$이 충분히 크면 표본비율 $\\hat{p}$은 근사적으로 정규분포 $N\\!\\left(p,\\; \\dfrac{pq}{n}\\right)$을 따르므로, $Z = \\dfrac{\\hat{p} - p}{\\sqrt{pq/n}}$으로 표준화한다.</p></div>",
+      "svg": "<svg role=\"img\" aria-label=\"표본크기 n이 충분히 클 때 표본비율 p-hat이 모비율 p를 중심으로 정규분포 N(p, pq/n)을 근사적으로 따르는 그래프\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">표본비율 p̂ = X/n 의 정규근사: N(p, pq/n)</text>\n  <path d=\"M 444.0 148.0 L 444.0 136.6 L 447.2 137.7 L 450.3 138.8 L 453.5 139.7 L 456.7 140.6 L 459.8 141.4 L 463.0 142.1 L 466.2 142.8 L 469.3 143.4 L 472.5 143.9 L 475.7 144.4 L 478.8 144.8 L 482.0 145.2 L 485.2 145.6 L 488.3 145.9 L 491.5 146.2 L 494.7 146.4 L 497.8 146.6 L 501.0 146.8 L 504.2 147.0 L 507.3 147.1 L 510.5 147.3 L 513.7 147.4 L 516.8 147.5 L 520.0 147.5 L 520.0 148.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"none\"/>\n  <line x1=\"60\" y1=\"148.0\" x2=\"580\" y2=\"148.0\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <path d=\"M 120.0 147.5 L 125.0 147.4 L 130.0 147.2 L 135.0 147.0 L 140.0 146.8 L 145.0 146.4 L 150.0 146.0 L 155.0 145.6 L 160.0 145.0 L 165.0 144.3 L 170.0 143.5 L 175.0 142.5 L 180.0 141.4 L 185.0 140.2 L 190.0 138.7 L 195.0 137.0 L 200.0 135.1 L 205.0 133.0 L 210.0 130.6 L 215.0 128.0 L 220.0 125.1 L 225.0 122.0 L 230.0 118.7 L 235.0 115.2 L 240.0 111.5 L 245.0 107.6 L 250.0 103.6 L 255.0 99.5 L 260.0 95.4 L 265.0 91.3 L 270.0 87.3 L 275.0 83.5 L 280.0 79.8 L 285.0 76.4 L 290.0 73.3 L 295.0 70.6 L 300.0 68.3 L 305.0 66.4 L 310.0 65.1 L 315.0 64.3 L 320.0 64.0 L 325.0 64.3 L 330.0 65.1 L 335.0 66.4 L 340.0 68.3 L 345.0 70.6 L 350.0 73.3 L 355.0 76.4 L 360.0 79.8 L 365.0 83.5 L 370.0 87.3 L 375.0 91.3 L 380.0 95.4 L 385.0 99.5 L 390.0 103.6 L 395.0 107.6 L 400.0 111.5 L 405.0 115.2 L 410.0 118.7 L 415.0 122.0 L 420.0 125.1 L 425.0 128.0 L 430.0 130.6 L 435.0 133.0 L 440.0 135.1 L 445.0 137.0 L 450.0 138.7 L 455.0 140.2 L 460.0 141.4 L 465.0 142.5 L 470.0 143.5 L 475.0 144.3 L 480.0 145.0 L 485.0 145.6 L 490.0 146.0 L 495.0 146.4 L 500.0 146.8 L 505.0 147.0 L 510.0 147.2 L 515.0 147.4 L 520.0 147.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"320\" y1=\"54\" x2=\"320\" y2=\"148\" stroke=\"#111318\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">E(p̂) = p (0.50)</text>\n  <line x1=\"444\" y1=\"128\" x2=\"444\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n  <text x=\"444\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">0.60 (+2σ)</text>\n  <text x=\"498\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">≈ 0.0228</text>\n  <rect x=\"40\" y=\"54\" width=\"176\" height=\"44\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"128\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">표준편차 σ(p̂) = √(pq/n)</text>\n  <text x=\"128\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#3f3f46\">n=100, p=0.5 → σ(p̂) = 0.05</text>\n</svg>",
+      "figure_title": "표본비율 $\\hat{p}$의 정규근사 — 중심은 모비율 $p$, 표준편차는 $\\sqrt{\\dfrac{pq}{n}}$",
+      "figure_caption": "표본크기 $n$이 $4$배 늘면 표본비율의 표준편차 $\\sqrt{\\dfrac{pq}{n}}$도 절반으로 줄어든다!",
+      "worked_example": {
+        "title": "표본비율 $\\hat{p}$의 표준화로 확률 구하기",
+        "problem": "어느 지역 유권자의 특정 정책 찬성률(모비율)이 $p = 0.5$이다. 이 지역에서 $100$명을 임의추출할 때, 표본비율 $\\hat{p}$가 $0.6$ 이상일 확률을 구하시오. (단, $P(0 \\le Z \\le 2) = 0.4772$)",
+        "idea": "표본크기 $n = 100$이 충분히 크므로 $\\hat{p} \\sim N\\!\\left(p, \\dfrac{pq}{n}\\right)$으로 근사한 뒤 표준화한다!",
+        "steps": [
+          "$E(\\hat{p}) = 0.5$, $\\; \\sigma(\\hat{p}) = \\sqrt{\\dfrac{0.5 \\times 0.5}{100}} = \\dfrac{0.5}{10} = 0.05$.",
+          "$\\hat{p} = 0.6$을 표준화하면 $Z = \\dfrac{0.6 - 0.5}{0.05} = 2$.",
+          "$P(\\hat{p} \\ge 0.6) \\approx P(Z \\ge 2) = 0.5 - 0.4772 = 0.0228$."
+        ],
+        "why": "표본평균 $\\bar{X}$에서 분모가 $\\dfrac{\\sigma}{\\sqrt{n}}$이었던 것처럼, 표본비율 $\\hat{p}$에서는 분모가 $\\sqrt{\\dfrac{pq}{n}}$입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 모비율 $p$와 표본비율 $\\hat{p}$ 구별",
+        "title": "표본비율 $\\hat{p}$의 분산 분모에는 $n$이 들어가고, 표준편차에는 $\\sqrt{n}$이 들어간다",
+        "body": "$V(X) = npq$에서 $X$를 $n$으로 나누면 분산은 $\\dfrac{1}{n^2}$배가 되어 $V(\\hat{p}) = \\dfrac{pq}{n}$이 됩니다. $p$가 $0.5$일 때 $pq = 0.25$로 가장 크고, $n$이 커질수록 표준편차는 $\\dfrac{1}{\\sqrt{n}}$에 비례해 작아집니다."
+      },
+      "think_break": {
+        "question": "모비율이 $p = 0.2$인 모집단에서 크기 $n = 400$인 표본을 임의추출할 때, 표본비율 $\\hat{p}$의 평균과 표준편차는?",
+        "hint": "$q = 1 - 0.2 = 0.8$입니다. $\\sqrt{\\dfrac{0.2 \\times 0.8}{400}}$을 계산해 보세요!",
+        "answer": "평균 $0.2$, 표준편차 $0.02$입니다!",
+        "explanation": "$E(\\hat{p}) = 0.2$, $\\sigma(\\hat{p}) = \\sqrt{\\dfrac{0.16}{400}} = \\dfrac{0.4}{20} = 0.02$입니다."
+      },
+      "linked_items": {
+        "range": "136~150번",
+        "label": "표본비율의 평균·표준편차·정규근사 확률"
+      }
+    },
+    {
+      "id": "sec-6",
+      "num": "06",
+      "title": "모비율 $p$의 신뢰구간과 공학 도구 활용 — 여론조사 오차범위의 비밀!",
+      "tldr": "표본크기 $n$이 충분히 크면 모비율 $p$의 신뢰구간은 $\\hat{p} - z\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}} \\le p \\le \\hat{p} + z\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}}$! 스프레드시트 등 공학 도구로 바로 계산·해석할 수 있다.",
+      "concept_html": "<p>실제 여론조사에서는 진짜 모비율 $p$를 모르기 때문에 표준편차 $\\sqrt{\\dfrac{pq}{n}}$도 바로 알 수 없습니다. 하지만 <b>표본크기 $n$이 충분히 클 때</b>는 $p$ 대신 관측된 표본비율 $\\hat{p}$(과 $\\hat{q} = 1 - \\hat{p}$)을 대입해도 정확하게 근사할 수 있습니다!</p><div class='formula-box'><div class='cond-tag'>모비율 $p$의 신뢰구간 · 표본크기 $n$이 충분히 클 때 ($\\hat{q} = 1 - \\hat{p}$)</div>$$\\hat{p} - z\\sqrt{\\frac{\\hat{p}\\hat{q}}{n}} \\le p \\le \\hat{p} + z\\sqrt{\\frac{\\hat{p}\\hat{q}}{n}}$$<p style='margin:8px 0 0;'><b>[공학 도구 활용 · 22개정 [12확통03-07]]</b> 스프레드시트에 <code>표본비율 = 520/1000</code>, <code>오차한계 = 1.96*SQRT(0.52*0.48/1000)</code>을 입력하면 $95\\%$ 신뢰구간 $[0.489,\\; 0.551]$을 즉시 계산하고, 표본크기 $n$을 바꿀 때 구간이 좁아지는 현상을 직접 탐구할 수 있습니다.</p></div>",
+      "svg": "<svg role=\"img\" aria-label=\"1000명 중 520명 지지 조사에서 표본비율 52%와 95% 신뢰구간 48.9%에서 55.1%를 나타낸 수직선 도식\" viewBox=\"0 0 640 194\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">여론조사 1,000명 중 520명 지지 → 모비율 p의 95% 신뢰구간</text>\n  <line x1=\"64\" y1=\"106\" x2=\"576\" y2=\"106\" stroke=\"#a1a1aa\" stroke-width=\"1.5\"/>\n  <!-- 95% interval bar -->\n  <line x1=\"176\" y1=\"106\" x2=\"464\" y2=\"106\" stroke=\"#2563eb\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <line x1=\"176\" y1=\"92\" x2=\"176\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <line x1=\"464\" y1=\"92\" x2=\"464\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <circle cx=\"320\" cy=\"106\" r=\"6\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  <text x=\"320\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">표본비율 p̂ = 0.52 (52.0%)</text>\n  <text x=\"176\" y=\"138\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">48.9% (0.489)</text>\n  <text x=\"464\" y=\"138\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">55.1% (0.551)</text>\n  <text x=\"248\" y=\"96\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">-3.1%p</text>\n  <text x=\"392\" y=\"96\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">+3.1%p</text>\n  <text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">표본오차(95% 신뢰수준) = ±1.96 × √(0.52×0.48/1000) ≈ ±0.031 (±3.1%p)</text>\n</svg>",
+      "figure_title": "1,000명 여론조사($\\hat{p} = 0.52$)의 모비율 $95\\%$ 신뢰구간 $[48.9\\%,\\; 55.1\\%]$",
+      "figure_caption": "뉴스에서 말하는 ‘$95\\%$ 신뢰수준에 표본오차 $\\pm 3.1\\%$p’가 바로 $1.96\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}}$이다!",
+      "worked_example": {
+        "title": "여론조사 결과로 모비율의 95% 신뢰구간 구하기",
+        "problem": "어느 선거에서 유권자 $1{,}000$명을 임의추출하여 조사했더니 $520$명이 후보 A를 지지했다. 전체 유권자의 후보 A 지지율(모비율 $p$)에 대한 $95\\%$ 신뢰구간을 소수 셋째 자리까지 구하시오. (단, $P(|Z| \\le 1.96) = 0.95$, $\\sqrt{0.0002496} \\approx 0.0158$)",
+        "idea": "표본비율 $\\hat{p} = \\dfrac{520}{1000} = 0.52$, $\\hat{q} = 0.48$을 모비율 신뢰구간 공식에 그대로 대입한다!",
+        "steps": [
+          "표본비율: $\\hat{p} = \\dfrac{520}{1000} = 0.52$, $\\; \\hat{q} = 1 - 0.52 = 0.48$.",
+          "표준오차 근삿값: $\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}} = \\sqrt{\\dfrac{0.52 \\times 0.48}{1000}} = \\sqrt{0.0002496} \\approx 0.0158$.",
+          "오차의 한계: $1.96 \\times 0.0158 \\approx 0.031$.",
+          "따라서 $95\\%$ 신뢰구간은 $0.52 - 0.031 \\le p \\le 0.52 + 0.031$, 즉 $0.489 \\le p \\le 0.551$ ($48.9\\% \\sim 55.1\\%$)."
+        ],
+        "why": "지지율 표본값이 $52\\%$로 과반을 넘겼더라도 신뢰구간에 $50\\%$($0.50$)가 포함되어 있으므로, 표본오차 범위 안의 접전으로 해석해야 합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 모비율 신뢰구간의 길이",
+        "title": "모비율 신뢰구간 길이도 $L = 2z\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}}$으로 $\\dfrac{1}{\\sqrt{n}}$에 비례한다!",
+        "body": "모평균 신뢰구간과 구조가 완전히 같습니다! 신뢰구간 양 끝의 중점은 항상 표본비율 $\\hat{p}$이고, 같은 $\\hat{p}$에서 구간 길이를 절반으로 줄이려면 표본크기 $n$을 $4$배로 늘려야 합니다."
+      },
+      "think_break": {
+        "question": "모비율 $p$에 대한 어떤 양측 신뢰구간이 $0.36 \\le p \\le 0.44$로 주어졌을 때, 이 표본의 표본비율 $\\hat{p}$은 얼마일까요?",
+        "hint": "모비율 신뢰구간도 표본비율 $\\hat{p}$을 정중앙으로 좌우 대칭입니다!",
+        "answer": "정답은 $\\hat{p} = 0.40$ ($40\\%$)입니다!",
+        "explanation": "$\\hat{p} = \\dfrac{0.36 + 0.44}{2} = 0.40$입니다."
+      },
+      "linked_items": {
+        "range": "136~150번",
+        "label": "모비율의 95%·99% 신뢰구간·신뢰구간 길이·해석"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "표본평균 표준화에서 분모 $\\sqrt{n}$ 빼먹기",
+      "wrong": "$X \\sim N(50, 10^2)$에서 $n=25$일 때 $\\bar{X}$의 표준화는 $Z = \\dfrac{\\bar{X}-50}{10}$이다.",
+      "missing_condition": "표본평균의 표준편차는 $\\sigma$가 아니라 $\\dfrac{\\sigma}{\\sqrt{n}}$!",
+      "right": "$\\sigma(\\bar{X}) = \\dfrac{10}{\\sqrt{25}} = 2$이므로 $Z = \\dfrac{\\bar{X}-50}{2}$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "‘신뢰구간의 길이’와 ‘오차의 한계’ $2$배 혼동",
+      "wrong": "신뢰구간의 길이는 $z\\dfrac{\\sigma}{\\sqrt{n}}$이다.",
+      "missing_condition": "오차의 한계(반폭)는 $z\\dfrac{\\sigma}{\\sqrt{n}}$, 전체 길이($b-a$)는 그 $2$배!",
+      "right": "신뢰구간의 길이 $L = 2z\\dfrac{\\sigma}{\\sqrt{n}}$, 오차의 한계 $|\\bar{x}-m| \\le z\\dfrac{\\sigma}{\\sqrt{n}}$이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "길이를 절반으로 줄일 때 표본크기를 $2$배로 착각",
+      "wrong": "표본크기 $n$을 $2$배로 늘리면 신뢰구간의 길이가 절반이 된다.",
+      "missing_condition": "분모가 $n$이 아니라 $\\sqrt{n}$!",
+      "right": "길이를 $\\dfrac{1}{2}$배로 줄이려면 표본크기 $n$을 $2^2 = 4$배로 늘려야 한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "표본평균 성질",
+      "math": "$E(\\bar{X})=m,\\; V(\\bar{X})=\\dfrac{\\sigma^2}{n},\\; \\sigma(\\bar{X})=\\dfrac{\\sigma}{\\sqrt{n}}$",
+      "condition": "크기 $n$ 복원추출(또는 충분히 큰 모집단에서 독립 임의추출)",
+      "counterexample": "표준편차 분모에 루트($\\sqrt{n}$) 필수!"
+    },
+    {
+      "label": "표본평균 표준화",
+      "math": "$Z = \\dfrac{\\bar{X}-m}{\\sigma/\\sqrt{n}} \\sim N(0, 1)$",
+      "condition": "모집단 정규 또는 $n$ 충분",
+      "counterexample": "$1$개 추출($X$)과 $n$개 평균($\\bar{X}$) 구별"
+    },
+    {
+      "label": "표본합 $T=n\\bar{X}$",
+      "math": "$E(T)=nm,\\; \\sigma(T)=\\sqrt{n}\\,\\sigma$",
+      "condition": "$T = X_1 + \\cdots + X_n$",
+      "counterexample": "$V(T) = n\\sigma^2$ ($n^2\\sigma^2$ 아님!)"
+    },
+    {
+      "label": "모평균 신뢰구간",
+      "math": "$\\bar{x} - z\\dfrac{\\sigma}{\\sqrt{n}} \\le m \\le \\bar{x} + z\\dfrac{\\sigma}{\\sqrt{n}}$",
+      "condition": "$95\\%: 1.96,\\; 99\\%: 2.58$ (단, 문제 조건 우선)",
+      "counterexample": "양 끝 중점 $\\dfrac{a+b}{2} = \\bar{x}$"
+    },
+    {
+      "label": "신뢰구간 길이",
+      "math": "$L = 2z\\dfrac{\\sigma}{\\sqrt{n}}$, 오차 한계 $= \\dfrac{L}{2}$",
+      "condition": "표본평균 $\\bar{x}$와 무관",
+      "counterexample": "길이는 반폭의 $2$배!"
+    },
+    {
+      "label": "표본크기 배수 법칙",
+      "math": "길이 $\\dfrac{1}{k}$배 $\\iff$ 표본크기 $k^2$배",
+      "condition": "동일 모집단·동일 신뢰도",
+      "counterexample": "신뢰도 ↑ $\\implies$ 길이 ↑"
+    },
+    {
+      "label": "표본비율 성질·분포",
+      "math": "$E(\\hat{p})=p,\\; V(\\hat{p})=\\dfrac{pq}{n},\\; \\sigma(\\hat{p})=\\sqrt{\\dfrac{pq}{n}}$",
+      "condition": "$q=1-p$, $n$이 충분히 클 때 $\\hat{p} \\sim N\\!\\left(p, \\dfrac{pq}{n}\\right)$ 근사",
+      "counterexample": "표준편차에 근호($\\sqrt{pq/n}$) 필수!"
+    },
+    {
+      "label": "모비율 신뢰구간",
+      "math": "$\\hat{p} - z\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}} \\le p \\le \\hat{p} + z\\sqrt{\\dfrac{\\hat{p}\\hat{q}}{n}}$",
+      "condition": "표본크기 $n$이 충분히 크고 $\\hat{q} = 1 - \\hat{p}$",
+      "counterexample": "양 끝 중점 $\\dfrac{a+b}{2} = \\hat{p}$, 길이는 $\\dfrac{1}{\\sqrt{n}}$에 비례"
+    }
+  ],
+  "linked_basic_set_id": "f23b13fa-7810-4bec-835f-31fcc1e10855",
+  "linked_basic_set_title": "확통 SN기초훈련 07단원 — 통계적 추정 (150제)",
+  "creative_spark": {
+    "badge": "GERMAN TANK PROBLEM · 첩보원을 이긴 통계학자들",
+    "title": "포획한 탱크 일련번호 몇 개만으로 적군의 전체 생산량을 맞힌 실화",
+    "story": "<p>제2차 세계대전 당시 연합군은 독일이 판터(Panther) 전차를 매달 몇 대나 생산하는지 알아내기 위해 총력을 기울였습니다. 첩보원들이 목숨을 걸고 수집한 정보 분석 결과는 ‘월 약 $1{,}400$대’라는 어마어마한 수치였죠. 하지만 연합군 통계학자들은 전장에서 포획하거나 파괴한 독일 판터 전차의 바퀴 고무 금형 표식과 부품 <b>일련번호($1, 2, \\dots, N$)</b>에 주목했습니다. (연속 일련번호에서 $k$개를 균등 비복원추출하는 모형)</p><p>포획한 $k$대의 일련번호 중 최댓값을 $m$이라 할 때, 일련번호들이 $1$부터 $N$까지 고르게 퍼져 있다면 최댓값 $m$ 위쪽에도 표본 사이의 평균 간격($\\dfrac{m}{k} - 1$)만큼 탱크가 더 남아 있을 것이라 추정할 수 있습니다. 통계학자들이 $\\hat{N} = m + \\dfrac{m}{k} - 1$이라는 추정량으로 계산한 월간 생산량은 약 <b>$270$대</b>였고, 종전 후 독일 군수성 기록을 확인해 보니 실제 생산량은 놀랍게도 <b>$276$대</b>였습니다. 잘 설계된 작은 표본 하나가 방대한 첩보망보다 진실에 훨씬 가까이 다가간 통계적 추정의 전설입니다.</p>",
+    "takeaway": "모집단 전체를 다 셀 수 없을 때도, 표본의 구조와 분포를 정확히 읽으면 전체의 크기와 모평균을 놀라운 정밀도로 추정할 수 있다."
+  },
+  "math_history": {
+    "era": "1908년 · 1937년",
+    "mathematician": "윌리엄 실리 고셋(‘Student’) & 예지 네이만",
+    "title": "기네스 맥주 양조장에서 탄생한 표본 통계와 신뢰구간의 실화",
+    "story": "<p>20세기 초 아일랜드 더블린의 <b>기네스(Guinness) 맥주 양조장</b>에서 일하던 화학자 <b>윌리엄 실리 고셋(William Sealy Gosset)</b>은 매일 현실적인 고민에 빠졌습니다. 보리와 효모의 품질을 일정하게 유지하려면 맥주를 검사해야 했지만, 검사할 때마다 수많은 맥주를 버릴 수는 없었기에 고작 $3\\sim 5$개의 아주 작은 표본만으로 거대한 양조 탱크 전체의 평균 품질을 판정해야 했던 것입니다. 기존의 대표본 정규근사가 소표본에서는 어긋난다는 사실을 간파한 고셋은 모표준편차를 표본표준편차로 추정해 표준화한 통계량의 분포($t$-분포)를 연구해 발표했으나, 회사의 영업 비밀 보호 규정 때문에 본명을 쓰지 못하고 1908년 <b>‘스튜던트(Student)’</b>라는 겸손한 필명으로 논문을 발표했습니다.</p><p>표본으로부터 모평균 $m$을 구간으로 추정하는 논리를 최종적으로 완성한 인물은 폴란드 출신 수학자 <b>예지 네이만(Jerzy Neyman)</b>이었습니다. 네이만은 1937년 발표한 논문에서 <b>신뢰구간(Confidence Interval)</b> 개념을 엄밀하게 정립하며, “$95\\%$ 신뢰구간이란 모평균 $m$이 움직일 확률이 아니라, 표본을 뽑아 구간을 만드는 절차를 반복할 때 $95\\%$의 비율로 참값 $m$을 포착한다는 뜻”임을 명확히 밝혔습니다.</p>",
+    "legacy": "맥주 한 잔의 품질을 지키려던 소표본 연구와 네이만의 신뢰구간 이론이 만나, 오늘날 여론조사·신약 임상시험·품질관리의 표준 통계 추정이 완성되었다."
+  }
+}

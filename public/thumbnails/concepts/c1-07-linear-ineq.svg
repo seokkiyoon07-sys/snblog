@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학1 07단원 일차부등식">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학1 · 07단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 07</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">일차부등식</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">음수 반전 직관부터 2층 수직선 연립, 절댓값의 ‘거리’와 ‘밥그릇 그래프’까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 198" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="c07h-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a1917"/>
+    </marker>
+    <marker id="c07h-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+
+  <!-- Acceptance band -->
+  <rect x="176" y="78" width="288" height="38" rx="2" fill="#f2f5f8" stroke="#c5d3e0" stroke-width="1.3"/>
+  <text x="320" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">합격 구간 (기준과의 거리 0.2 이하)</text>
+
+  <text x="98" y="101" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8c3b32">불합격 (너무 짧음)</text>
+  <text x="542" y="101" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8c3b32">불합격 (너무 김)</text>
+
+  <!-- Distance guides -->
+  <line x1="320" y1="40" x2="320" y2="116" stroke="#9a968e" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <line x1="176" y1="46" x2="176" y2="116" stroke="#2b4560" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <line x1="464" y1="46" x2="464" y2="116" stroke="#2b4560" stroke-width="1.1" stroke-dasharray="3 3"/>
+
+  <line x1="312" y1="54" x2="184" y2="54" stroke="#2b4560" stroke-width="1.6" marker-start="url(#c07h-b)" marker-end="url(#c07h-b)"/>
+  <rect x="214" y="22" width="68" height="22" rx="2" fill="#ffffff" stroke="#c5d3e0"/>
+  <text x="248" y="37" text-anchor="middle" font-size="11" font-weight="700" fill="#243b53">왼쪽 0.2</text>
+
+  <line x1="328" y1="54" x2="456" y2="54" stroke="#2b4560" stroke-width="1.6" marker-start="url(#c07h-b)" marker-end="url(#c07h-b)"/>
+  <rect x="358" y="22" width="68" height="22" rx="2" fill="#ffffff" stroke="#c5d3e0"/>
+  <text x="392" y="37" text-anchor="middle" font-size="11" font-weight="700" fill="#243b53">오른쪽 0.2</text>
+
+  <!-- Number line -->
+  <line x1="32" y1="116" x2="604" y2="116" stroke="#1a1917" stroke-width="1.8" marker-end="url(#c07h-k)"/>
+  <line x1="176" y1="116" x2="464" y2="116" stroke="#2b4560" stroke-width="5"/>
+  <circle cx="176" cy="116" r="5.5" fill="#2b4560" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="464" cy="116" r="5.5" fill="#2b4560" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="320" cy="116" r="5" fill="#1a1917" stroke="#ffffff" stroke-width="1.4"/>
+
+  <text x="176" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#243b53">9.8 mm</text>
+  <text x="176" y="164" text-anchor="middle" font-size="11" fill="#6e6a62">(최소 허용)</text>
+
+  <text x="320" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">10.0 mm</text>
+  <text x="320" y="164" text-anchor="middle" font-size="11" fill="#6e6a62">(설계 기준점)</text>
+
+  <text x="464" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#243b53">10.2 mm</text>
+  <text x="464" y="164" text-anchor="middle" font-size="11" fill="#6e6a62">(최대 허용)</text>
+</svg>
+  </g>
+</svg>

@@ -1,0 +1,257 @@
+{
+  "slug": "c1-04-quad-eq",
+  "subject": "수학",
+  "series": "공통수학1",
+  "unit_no": 4,
+  "unit_name": "이차방정식",
+  "subtitle": "복소수까지 확장된 해의 세계 — 절댓값 풀이 · 판별식 D · 근과 계수의 관계 · 켤레근",
+  "tagline": "이차방정식의 진짜 힘은 ‘근을 직접 안 구하고도’ 계수만으로 근의 개수, 합, 곱, 부호를 모두 읽어 내는 데 있습니다!",
+  "reading_minutes": 16,
+  "difficulty_range": "교과서 핵심 ~ 내신·수능 대수 추론 필수",
+  "standards": ["[10공수1-02-02]", "[10공수1-02-03]"],
+  "sources": [
+    "22개정 공통수학1 교과서 (02. 이차방정식의 판별식 · 03. 근과 계수의 관계)",
+    "SN 실전 사고력 구성 (판별식 실계수 조건 · 차수 낮추기 · 켤레근 조건)"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "중학교 땐 “해가 없다”던 $x^2 + 2x + 2 = 0$, 고등학교에선 해가 2개라고?",
+    "body": "교과서 도입 탐구를 보면 두 방정식 $x^2 + 2x + 1 = 0$과 $x^2 + 2x + 2 = 0$을 나란히 놓고 묻습니다. 중학교 땐 뒤의 방정식을 보고 ‘실수 해가 없다’며 덮어 버렸죠. 하지만 3단원에서 복소수를 배운 우리는 이제 $x = -1 \\pm i$라는 <b>서로 다른 두 허근</b>을 당당히 구할 수 있습니다!<br/><br/>더 멋진 건, 근의 공식 전체를 다 계산하지 않고도 <b>근호 안의 식 $D = b^2 - 4ac$의 부호 하나만 보면</b> 이 방정식이 실근 2개인지, 중근인지, 허근 2개인지 신호등처럼 즉시 판독할 수 있다는 점입니다.",
+    "figure_title": "판별식 $D$ 3갈래 신호등 — 근을 안 구해도 계수만으로 근의 종류 판별",
+    "svg": "<svg role=\"img\" aria-label=\"실계수 이차방정식의 계수로부터 판별식 D의 부호를 계산해 서로 다른 두 실근, 중근, 서로 다른 두 허근으로 분류하는 3갈래 신호등 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u4h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n  <rect x=\"18\" y=\"54\" width=\"146\" height=\"94\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"91\" y=\"80\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">계수 a, b, c</text>\n  <text x=\"91\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">실수 계수 · a ≠ 0</text>\n  <rect x=\"34\" y=\"114\" width=\"114\" height=\"22\" rx=\"6\" fill=\"#eff4ff\"/>\n  <text x=\"91\" y=\"129\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">근을 안 구해도 OK</text>\n\n  <line x1=\"164\" y1=\"101\" x2=\"198\" y2=\"101\" stroke=\"#71717a\" stroke-width=\"1.5\" marker-end=\"url(#u4h-arr)\"/>\n  <rect x=\"204\" y=\"61\" width=\"90\" height=\"80\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"249\" y=\"85\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">판별식</text>\n  <text x=\"249\" y=\"115\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" font-style=\"italic\" fill=\"#1d4ed8\">D</text>\n\n  <path d=\"M 294 87 C 324 87, 324 42, 354 42\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#u4h-arr)\"/>\n  <path d=\"M 294 101 L 354 101\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.6\" marker-end=\"url(#u4h-arr)\"/>\n  <path d=\"M 294 115 C 324 115, 324 160, 354 160\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" marker-end=\"url(#u4h-arr)\"/>\n\n  <rect x=\"360\" y=\"18\" width=\"262\" height=\"48\" rx=\"11\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <circle cx=\"384\" cy=\"42\" r=\"9\" fill=\"#2563eb\"/>\n  <text x=\"406\" y=\"40\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">D &gt; 0</text>\n  <text x=\"462\" y=\"40\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">서로 다른 두 실근</text>\n  <text x=\"406\" y=\"57\" font-size=\"11\" fill=\"#52525b\">실근 2개 · 근호 안이 양수</text>\n\n  <rect x=\"360\" y=\"77\" width=\"262\" height=\"48\" rx=\"11\" fill=\"#fffbeb\" stroke=\"#f59e0b\" stroke-width=\"1.4\"/>\n  <circle cx=\"384\" cy=\"101\" r=\"9\" fill=\"#f59e0b\"/>\n  <text x=\"406\" y=\"99\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">D = 0</text>\n  <text x=\"462\" y=\"99\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">중근 (서로 같은 두 실근)</text>\n  <text x=\"406\" y=\"116\" font-size=\"11\" fill=\"#52525b\">실근 1개 · 완전제곱식 형태</text>\n\n  <rect x=\"360\" y=\"136\" width=\"262\" height=\"48\" rx=\"11\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <circle cx=\"384\" cy=\"160\" r=\"9\" fill=\"#dc2626\"/>\n  <text x=\"406\" y=\"158\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">D &lt; 0</text>\n  <text x=\"462\" y=\"158\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">서로 다른 두 허근</text>\n  <text x=\"406\" y=\"175\" font-size=\"11\" fill=\"#52525b\">실근 0개 · 켤레 복소수 근 2개</text>\n</svg>",
+    "figure_caption": "실계수 이차방정식 $ax^2+bx+c=0$ ($a\\neq 0$)에서 $D = b^2 - 4ac$의 부호만으로 실근·중근·허근이 즉시 갈린다.",
+    "roadmap": [
+      {
+        "step": "03. 복소수 (지난 단원)",
+        "desc": "허수단위 $i$와 켤레복소수로 수의 범위 완성"
+      },
+      {
+        "step": "04. 이차방정식 (지금 여기)",
+        "desc": "절댓값 풀이 · 판별식 · 근과 계수의 관계 · 켤레근"
+      },
+      {
+        "step": "05. 이차방정식과 이차함수",
+        "desc": "이차방정식의 실근을 포물선 그래프의 교점으로 시각화"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "이차방정식의 풀이와 절댓값 방정식 — 구간 나누고 ‘검문소’ 통과!",
+      "tldr": "복소수 범위에서 모든 이차방정식은 근의 공식으로 풀린다. 절댓값이 있으면 기준점으로 구간을 나누고, 나온 해가 구간 안에 있는지 꼭 검산하자!",
+      "concept_html": "<p>이차방정식 $ax^2 + bx + c = 0$ ($a \\neq 0$)을 풀 때는 먼저 인수분해가 되는지 보고, 안 되면 <b>근의 공식</b>을 씁니다. 특히 일차항 계수가 짝수($b = 2b'$)이면 <b>짝수 근의 공식</b>을 쓰는 습관을 들이세요. 약분 실수가 확 줄어듭니다!</p><div class='formula-box'><div class='cond-tag'>이차방정식의 근의 공식 · $a \\neq 0$</div>$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}, \\qquad (b = 2b'\\text{일 때})\\; x = \\frac{-b' \\pm \\sqrt{{b'}^2 - ac}}{a}$$</div><p><b>잠깐, $x^2 - 2|x - 1| - 4 = 0$처럼 절댓값 기호가 들어 있으면 어떻게 풀까요?</b> 절댓값은 안이 양수면 그대로, 음수면 마이너스를 붙여 벗기죠! 그래서 <b>절댓값 안이 $0$이 되는 값($x = 1$)을 기준점으로 구간을 둘로 나누어 풀고, 마지막에 ‘구한 해가 그 구간 안에 들어 있는가?’ 검문소를 꼭 통과</b>시켜야 합니다!</p>",
+      "figure_title": "절댓값 이차방정식의 구간 분기 & 검문소 통과 도식",
+      "svg": "<svg role=\"img\" aria-label=\"절댓값 이차방정식을 기준점 x=1의 왼쪽과 오른쪽 두 구간으로 나누어 풀고 구간 조건에 맞는 해만 통과시키는 검문소 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u4s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Top number line -->\n  <line x1=\"60\" y1=\"42\" x2=\"580\" y2=\"42\" stroke=\"#111318\" stroke-width=\"1.8\"/>\n  <circle cx=\"320\" cy=\"42\" r=\"6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">기준점 (절댓값 안 = 0)</text>\n  <text x=\"180\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">구간 1: 음수 영역 (부호 반전 −)</text>\n  <text x=\"460\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">구간 2: 0 이상 영역 (그대로 +)</text>\n\n  <!-- Two branch boxes -->\n  <rect x=\"24\" y=\"64\" width=\"276\" height=\"118\" rx=\"13\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"/>\n  <text x=\"162\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">CASE 1 · 기준점보다 작을 때</text>\n  <text x=\"162\" y=\"112\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#111318\">절댓값 앞에 ‘−’ 붙이고 이차방정식 풀이</text>\n  <rect x=\"48\" y=\"128\" width=\"228\" height=\"38\" rx=\"9\" fill=\"#ffffff\" stroke=\"#dc2626\"/>\n  <text x=\"162\" y=\"152\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">검문소: 구간 밖 해는 탈락!</text>\n\n  <rect x=\"340\" y=\"64\" width=\"276\" height=\"118\" rx=\"13\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.3\"/>\n  <text x=\"478\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">CASE 2 · 기준점 이상일 때</text>\n  <text x=\"478\" y=\"112\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#111318\">절댓값 그대로 벗기고 이차방정식 풀이</text>\n  <rect x=\"364\" y=\"128\" width=\"228\" height=\"38\" rx=\"9\" fill=\"#ffffff\" stroke=\"#16a34a\"/>\n  <text x=\"478\" y=\"152\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">검문소: 구간 안 해만 최종 합격!</text>\n</svg>",
+      "figure_caption": "구간을 나누어 구한 해라도 원래 가정한 구간($x \\lt 1$ 또는 $x \\ge 1$)을 벗어나면 반드시 버려야 한다!",
+      "worked_example": {
+        "title": "절댓값 기호를 포함한 이차방정식 풀기",
+        "problem": "방정식 $x^2 - 2|x - 1| - 4 = 0$의 모든 실근을 구하시오.",
+        "idea": "절댓값 안 $x - 1 = 0$이 되는 $x = 1$을 기준으로 $x \\lt 1$과 $x \\ge 1$ 두 구간으로 나누어 풀고 검문소를 거친다.",
+        "steps": [
+          "<b>Case 1 ($x \\lt 1$)</b>: $|x-1| = -(x-1)$이므로 $x^2 + 2(x - 1) - 4 = 0 \\implies x^2 + 2x - 6 = 0$. 근의 공식으로 $x = -1 \\pm \\sqrt{7}$. 이 중 $x \\lt 1$을 만족하는 것은 $x = -1 - \\sqrt{7}$뿐! ($-1 + \\sqrt{7} \\approx 1.65$라 탈락)",
+          "<b>Case 2 ($x \\ge 1$)</b>: $|x-1| = x-1$이므로 $x^2 - 2(x - 1) - 4 = 0 \\implies x^2 - 2x - 2 = 0$. 근의 공식으로 $x = 1 \\pm \\sqrt{3}$. 이 중 $x \\ge 1$을 만족하는 것은 $x = 1 + \\sqrt{3}$뿐!",
+          "따라서 모든 실근은 $x = -1 - \\sqrt{7}$ 또는 $x = 1 + \\sqrt{3}$."
+        ],
+        "why": "$-1 + \\sqrt{7}$처럼 구간 조건($x \\lt 1$)에 위배되는 가짜 근(무연근)을 걸러 내는 것이 절댓값 방정식의 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · $|x|$만 있을 땐 $x^2 = |x|^2$ 치환",
+        "title": "$x^2 - 3|x| - 4 = 0$처럼 $|x|$만 있으면 $|x| = t$ ($t \\ge 0$)로 치환하라",
+        "body": "실수 $x$에 대해 $x^2 = |x|^2$이 항상 성립합니다! 따라서 $t^2 - 3t - 4 = (t - 4)(t + 1) = 0$에서 $t \\ge 0$이므로 $t = |x| = 4 \\implies x = \\pm 4$로 구간을 안 나누고도 바로 풀립니다."
+      },
+      "think_break": {
+        "question": "방정식 $(m - 2)x^2 - 4x + 1 = 0$이 ‘$x$에 대한 이차방정식’이 되기 위한 필수 조건은?",
+        "hint": "이차항이 사라지면 일차방정식이 되어 버립니다!",
+        "answer": "$m \\neq 2$입니다!",
+        "explanation": "최고차항 계수 $m - 2 = 0$이면 일차방정식 $-4x+1=0$이 되므로, 이차방정식 문제에서는 습관적으로 $m \\neq 2$를 맨 앞에 적어야 합니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #35",
+        "label": "인수분해·근의 공식 (실근·허근) · 한 근 대입 · 절댓값 이차방정식"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "판별식 $D$와 근의 판별 — ‘실계수 조건’이 없으면 절대 못 쓴다!",
+      "tldr": "판별식 $D = b^2 - 4ac$는 근의 공식의 $\\pm\\sqrt{D}$ 부분이다! 단, $D \\gt 0 / D \\lt 0$ 판별은 계수가 모두 실수일 때만 성립한다.",
+      "concept_html": "<p>왜 $D = b^2 - 4ac$의 부호만으로 근의 종류가 갈릴까요? 근의 공식 $x = \\dfrac{-b \\pm \\sqrt{D}}{2a}$를 쳐다보면 바로 납득됩니다. 계수 $a, b, c$가 모두 <b>실수</b>라면 $-b$와 $2a$는 이미 실수이므로, 근이 실수인지 허수인지, 1개인지 2개인지는 오직 <b>$\\pm\\sqrt{D}$</b> 하나가 결정하거든요!</p><div class='formula-box'><div class='cond-tag'>판별식 · $a, b, c \\in \\mathbb{R},\\; a \\neq 0$ (실계수 필수!)</div>$$D = b^2 - 4ac \\quad (\\text{짝수 } D/4 = {b'}^2 - ac)$$<ul><li>$D \\gt 0 \\iff$ 서로 다른 두 실근 &nbsp; / &nbsp; <b>$D \\ge 0 \\iff$ 실근을 가진다!</b></li><li>$D = 0 \\iff$ 중근 (서로 같은 두 실근) $\\iff$ 좌변이 <b>$a(x - p)^2$ 꼴($a \\neq 0$)</b></li><li>$D \\lt 0 \\iff$ 서로 다른 두 허근</li></ul></div><p><b>잠깐, 만약 계수에 허수 $i$가 섞인 $x^2 + ix + 1 = 0$이라면?</b> 판별식 $D = i^2 - 4 = -5 \\lt 0$이지만, 허수는 크기 비교 자체가 안 되고 $-b = -i$가 이미 허수이므로 $D \\gt 0, D \\lt 0$ 판별을 쓸 수 없습니다! (단, $D = 0 \\iff$ 중근은 복소계수에서도 성립합니다.)</p>",
+      "figure_title": "근의 공식 속 판별식 $D$ 확대경 & 실계수 조건 필수 경고",
+      "svg": "<svg role=\"img\" aria-label=\"근의 공식에서 근호 안의 식 D가 양수, 0, 음수일 때 근의 개수가 결정되는 원리와 실계수 조건 필수 경고\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Top spotlight -->\n  <rect x=\"16\" y=\"14\" width=\"608\" height=\"62\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">왜 판별식 D만으로 근의 개수를 알 수 있을까?</text>\n  <text x=\"320\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">근의 공식의 ‘± √D’ 부분이 실수인지, 0인지, 허수인지만 갈리기 때문!</text>\n\n  <!-- 3 boxes -->\n  <rect x=\"16\" y=\"88\" width=\"194\" height=\"58\" rx=\"11\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"113\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">D &gt; 0 → ±양수</text>\n  <text x=\"113\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">서로 다른 두 실근</text>\n\n  <rect x=\"223\" y=\"88\" width=\"194\" height=\"58\" rx=\"11\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">D = 0 → ±0 (사라짐!)</text>\n  <text x=\"320\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">중근 (완전제곱식)</text>\n\n  <rect x=\"430\" y=\"88\" width=\"194\" height=\"58\" rx=\"11\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"527\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">D &lt; 0 → ±허수(i)</text>\n  <text x=\"527\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">서로 다른 두 허근</text>\n\n  <!-- Bottom warning -->\n  <rect x=\"16\" y=\"156\" width=\"608\" height=\"32\" rx=\"9\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"177\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">필수 체크: 계수 a, b, c에 허수 i가 섞여 있으면 D &gt; 0 / D &lt; 0 판별식 사용 절대 금지!</text>\n</svg>",
+      "figure_caption": "문제에서 “실근을 가질 때”라고 하면 중근($D=0$)도 실근이므로 반드시 <b>$D \\ge 0$</b>(등호 포함!)으로 세워야 한다.",
+      "worked_example": {
+        "title": "$k$의 값에 관계없이 항상 중근을 가질 조건",
+        "problem": "$x$에 대한 이차방정식 $x^2 - 2(k + a)x + k^2 + 6k + b = 0$이 실수 $k$의 값에 관계없이 항상 중근을 가질 때, 실수 $a, b$의 값을 구하시오.",
+        "idea": "‘항상 중근’ $\\to$ 먼저 판별식 $D/4 = 0$을 세우고, 그 식이 ‘$k$의 값에 관계없이’ 성립하므로 $k$에 대한 항등식으로 푼다!",
+        "steps": [
+          "짝수 판별식 $D/4 = (k + a)^2 - (k^2 + 6k + b) = 0$.",
+          "전개해서 $k$로 정리하면 $(2a - 6)k + (a^2 - b) = 0$.",
+          "$k$에 대한 항등식이므로 $2a - 6 = 0$이고 $a^2 - b = 0$.",
+          "따라서 $a = 3$, $\\; b = 9$."
+        ],
+        "why": "순서가 매우 중요합니다! 먼저 ‘중근($D=0$)’을 적용한 뒤, 나온 식에 ‘$k$에 대한 항등식’을 적용해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 완전제곱식 조건 = $D = 0$",
+        "title": "“이차식 $ax^2 + bx + c$가 완전제곱식이다”는 “$D = 0$”과 똑같은 말이다",
+        "body": "방정식이 아니라 다항식 $x^2 + (2k-1)x + k^2 + 2$가 완전제곱식이 될 조건을 물어도 당황하지 마세요. 완전제곱식은 $= 0$을 붙였을 때 중근을 갖는 것과 완전히 동치이므로 바로 $D = 0$을 세우면 끝입니다!"
+      },
+      "think_break": {
+        "question": "이차방정식 $kx^2 - 4x + 2 = 0$이 ‘서로 다른 두 실근’을 갖도록 하는 실수 $k$의 범위는?",
+        "hint": "판별식 $D/4 \\gt 0$만 풀면 함정에 빠집니다! 문제 맨 앞의 ‘이차방정식’이라는 단어를 다시 보세요!",
+        "answer": "$k \\lt 2$이고 $k \\neq 0$입니다!",
+        "explanation": "$D/4 = 4 - 2k \\gt 0 \\implies k \\lt 2$. 여기에 이차방정식이 되기 위한 조건 $k \\neq 0$을 반드시 빼 주어야 합니다!"
+      },
+      "linked_items": {
+        "range": "#36 ~ #65",
+        "label": "판별식 (실근·중근·허근) · 완전제곱식 조건 · k에 관계없이 중근"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "근과 계수의 관계와 차수 낮추기 — 근을 구하지 않고도 다 푼다!",
+      "tldr": "두 근 $\\alpha, \\beta$의 합은 $-\\frac{b}{a}$, 곱은 $\\frac{c}{a}$! 그리고 한 근을 대입한 $a\\alpha^2 + b\\alpha + c = 0$은 고차식의 차수를 낮추는 마법 도구다.",
+      "concept_html": "<p>잠깐, $x^2 - 3x + 5 = 0$의 두 근을 $\\alpha, \\beta$라 할 때 $\\alpha^3 + \\beta^3$을 구하라고 합니다. 근의 공식을 쓰면 $\\dfrac{3 \\pm \\sqrt{11}\\,i}{2}$… 이걸 세제곱할 건가요? 절대 안 되죠!</p><p>이차방정식 $ax^2 + bx + c = 0$의 두 근이 $\\alpha, \\beta$이면 $a(x - \\alpha)(x - \\beta) = ax^2 - a(\\alpha + \\beta)x + a\\alpha\\beta = 0$이므로, 양변 계수만 비교하면 <b>근을 몰라도 합과 곱이 계수에서 바로 튀어나옵니다!</b></p><div class='formula-box'><div class='cond-tag'>근과 계수의 관계 · $a \\neq 0$ (실근·허근 모두 성립!)</div>$$\\alpha + \\beta = -\\frac{b}{a}, \\qquad \\alpha\\beta = \\frac{c}{a}, \\qquad |\\alpha - \\beta| = \\frac{\\sqrt{b^2 - 4ac}}{|a|} \\;\\;(\\text{실근일 때})$$</div><p><b>꿀팁 하나 더! ‘차수 낮추기’</b>: $\\alpha$가 $x^2 - 3x + 5 = 0$의 근이라면 <b>$\\alpha^2 - 3\\alpha + 5 = 0 \\implies \\alpha^2 = 3\\alpha - 5$</b>가 성립합니다! 이 식을 대입하면 복잡한 이차·삼차식이 일차식으로 뚝 떨어져 계산이 엄청 쉬워집니다.</p>",
+      "figure_title": "근을 직접 구하는 험난한 길 vs 근과 계수의 관계 직통 다리",
+      "svg": "<svg role=\"img\" aria-label=\"복잡한 무리근이나 허근을 직접 구해 대입하는 대신 계수에서 합과 곱을 바로 꺼내 대칭식 값을 구하는 근과 계수의 관계 직통 다리 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u4s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Top detour (bad) -->\n  <rect x=\"16\" y=\"16\" width=\"608\" height=\"62\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.2\"/>\n  <text x=\"34\" y=\"40\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">돌아가는 길 (비추천)</text>\n  <text x=\"34\" y=\"62\" font-size=\"11.5\" fill=\"#7f1d1d\">근의 공식으로 복잡한 무리근·허근 구하기 → 일일이 세제곱·통분하다 계산 실수!</text>\n\n  <!-- Bottom shortcut (good) -->\n  <rect x=\"16\" y=\"92\" width=\"608\" height=\"92\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"34\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">직통 다리 (근과 계수의 관계)</text>\n\n  <rect x=\"34\" y=\"124\" width=\"144\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"106\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">계수 a, b, c 읽기</text>\n  <text x=\"106\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">근은 몰라도 OK!</text>\n\n  <line x1=\"184\" y1=\"147\" x2=\"218\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u4s3-arr)\"/>\n\n  <rect x=\"224\" y=\"124\" width=\"168\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"308\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">합(α+β) · 곱(αβ)</text>\n  <text x=\"308\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">부호: 합은 −, 곱은 +</text>\n\n  <line x1=\"398\" y1=\"147\" x2=\"432\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u4s3-arr)\"/>\n\n  <rect x=\"438\" y=\"124\" width=\"168\" height=\"46\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"522\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">대칭식 · 차수 낮추기</text>\n  <text x=\"522\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">제곱·세제곱 바로 해결!</text>\n</svg>",
+      "figure_caption": "합 $\\alpha+\\beta = -\\frac{b}{a}$의 마이너스 부호에 주의! 두 근이 허근일 때도 근과 계수의 관계는 그대로 성립한다.",
+      "worked_example": {
+        "title": "근과 계수의 관계 + 차수 낮추기 콤보",
+        "problem": "이차방정식 $x^2 - 4x + 2 = 0$의 두 근을 $\\alpha, \\beta$라 할 때, $(\\alpha^2 - 3\\alpha + 2)(\\beta^2 - 3\\beta + 2)$의 값을 구하시오.",
+        "idea": "괄호 안을 다 전개하지 말고! $\\alpha, \\beta$가 근이므로 $\\alpha^2 - 4\\alpha + 2 = 0$을 이용해 괄호 안의 차수를 $1$차로 확 낮춘다!",
+        "steps": [
+          "$\\alpha$가 근이므로 $\\alpha^2 - 4\\alpha + 2 = 0 \\implies \\alpha^2 - 3\\alpha + 2 = (\\alpha^2 - 4\\alpha + 2) + \\alpha = \\alpha$!",
+          "똑같이 $\\beta^2 - 3\\beta + 2 = \\beta$!",
+          "따라서 구하는 식은 놀랍게도 그냥 $\\alpha\\beta$와 같다!",
+          "근과 계수의 관계에 의해 $\\alpha\\beta = \\dfrac{2}{1} = 2$."
+        ],
+        "why": "전개하면 $9$개 항이 나오지만, 방정식의 근 대입($\\alpha^2 - 4\\alpha + 2 = 0$)으로 차수를 낮추면 단 한 줄로 끝납니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 두 근의 비·차 조건 설정법",
+        "title": "‘두 근의 비가 $2:3$’이면 $2k, 3k$로, ‘차가 $4$’이면 $\\alpha, \\alpha + 4$로 둬라",
+        "body": "미지수를 $\\alpha, \\beta$ 두 개로 두지 말고 조건을 반영해 문자 하나로 줄이세요! 두 근이 연속된 정수면 $\\alpha, \\alpha+1$, 한 근이 다른 근의 $3$배면 $\\alpha, 3\\alpha$로 놓고 합과 곱을 세우면 연립이 훨씬 간단해집니다."
+      },
+      "think_break": {
+        "question": "이차방정식 $2x^2 + 6x - 5 = 0$의 두 근을 $\\alpha, \\beta$라 할 때, $\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta}$의 값은?",
+        "hint": "통분하면 $\\dfrac{\\alpha + \\beta}{\\alpha\\beta}$입니다! 합과 곱을 계수에서 바로 읽어 보세요.",
+        "answer": "$\\dfrac{6}{5}$입니다!",
+        "explanation": "$\\alpha + \\beta = -\\dfrac{6}{2} = -3$, $\\; \\alpha\\beta = -\\dfrac{5}{2}$이므로 $\\dfrac{\\alpha + \\beta}{\\alpha\\beta} = \\dfrac{-3}{-5/2} = \\dfrac{6}{5}$입니다."
+      },
+      "linked_items": {
+        "range": "#66 ~ #110",
+        "label": "근과 계수의 관계 · 대칭식 · 차수 낮추기 · 두 근의 비와 차"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "이차방정식의 작성, 복소수 인수분해, 켤레근 — 계수 조건을 꼭 확인하자!",
+      "tldr": "합 $S$와 곱 $P$로 방정식 $x^2 - Sx + P = 0$을 세운다! 켤레근 성질은 유리계수(무리근)·실계수(허근) 조건이 있을 때만 쓸 수 있다.",
+      "concept_html": "<p>앞 절에서는 방정식에서 합과 곱을 뽑았죠? 이제 거꾸로 <b>두 수 $\\alpha, \\beta$를 근으로 하는 이차방정식</b>을 만들어 봅시다! $(x - \\alpha)(x - \\beta) = 0$을 전개하면 <b>$x^2 - (\\text{합})x + (\\text{곱}) = 0$</b>! 일차항 앞의 마이너스 부호만 조심하면 됩니다.</p><p>또한 유리수 범위에서 안 되던 $x^2 + 2x + 5$ 같은 이차식도, 방정식 $x^2 + 2x + 5 = 0$의 두 허근 $-1 \\pm 2i$를 구해 $a(x - \\alpha)(x - \\beta)$ 꼴로 쓰면 <b>복소수 범위에서 언제나 인수분해</b>할 수 있습니다!</p><div class='formula-box'><div class='cond-tag'>이차방정식의 켤레근 성질 · 계수 조건 필수!</div><ul><li><b>계수가 모두 유리수</b>일 때: 한 근이 $p + q\\sqrt{m}$ ($p, q \\in \\mathbb{Q},\\; q \\neq 0,\\; \\sqrt{m} \\notin \\mathbb{Q}$) $\\implies$ 다른 한 근은 <b>$p - q\\sqrt{m}$</b>.</li><li><b>계수가 모두 실수</b>일 때: 한 근이 $p + qi$ ($p, q \\in \\mathbb{R},\\; q \\neq 0$) $\\implies$ 다른 한 근은 <b>$p - qi$</b>.</li></ul></div><p><b>주의!</b> 계수가 유리수/실수라는 조건이 없으면 켤레근을 절대 쓰면 안 됩니다. 예를 들어 $x^2 - (1+i)x + i = (x-1)(x-i) = 0$은 한 근이 $i$이지만 다른 근은 $-i$가 아니라 $1$이죠!</p>",
+      "figure_title": "켤레근 성질 계수 조건 필터 — 유리수 계수 vs 실수 계수",
+      "svg": "<svg role=\"img\" aria-label=\"유리수 계수일 때 무리수 켤레근이, 실수 계수일 때 복소수 켤레근이 짝을 이루어 성립하는 계수 조건 필터 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Rational coeff -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <rect x=\"30\" y=\"26\" width=\"136\" height=\"24\" rx=\"7\" fill=\"#f0fdf4\"/>\n  <text x=\"98\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">조건: 계수가 유리수</text>\n  <text x=\"163\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">한 근이 p + q√m 이면</text>\n  <text x=\"163\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">짝꿍 근은 p − q√m !</text>\n  <rect x=\"30\" y=\"126\" width=\"266\" height=\"44\" rx=\"9\" fill=\"#fef2f2\"/>\n  <text x=\"163\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">주의: 계수에 √2가 섞여 있으면</text>\n  <text x=\"163\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">유리수 계수가 아니므로 켤레근 불가!</text>\n\n  <!-- Right: Real coeff -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <rect x=\"344\" y=\"26\" width=\"136\" height=\"24\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"412\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">조건: 계수가 실수</text>\n  <text x=\"477\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">한 근이 p + qi 이면</text>\n  <text x=\"477\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">짝꿍 근은 p − qi !</text>\n  <rect x=\"344\" y=\"126\" width=\"266\" height=\"44\" rx=\"9\" fill=\"#fef2f2\"/>\n  <text x=\"477\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">주의: 계수에 허수 i가 섞여 있으면</text>\n  <text x=\"477\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">실수 계수가 아니므로 켤레근 불가!</text>\n</svg>",
+      "figure_caption": "켤레근을 쓰기 전에 문제 지문에서 ‘유리수 $a, b$’ 또는 ‘실수 $a, b$’ 조건에 밑줄 긋는 습관을 들이자!",
+      "worked_example": {
+        "title": "실계수 이차방정식의 켤레근과 근과 계수의 관계",
+        "problem": "실수 $a, b$에 대하여 이차방정식 $x^2 + ax + b = 0$의 한 근이 $2 - 3i$일 때, $a + b$의 값을 구하시오.",
+        "idea": "계수 $1, a, b$가 모두 <b>실수</b>이므로 켤레복소수 $2 + 3i$도 반드시 근이다! 두 근의 합과 곱으로 $a, b$를 바로 구한다.",
+        "steps": [
+          "실수 계수 조건이 있으므로 다른 한 근은 $\\overline{2 - 3i} = 2 + 3i$이다.",
+          "두 근의 합: $(2 - 3i) + (2 + 3i) = 4 = -a \\implies a = -4$.",
+          "두 근의 곱: $(2 - 3i)(2 + 3i) = 4 + 9 = 13 = b \\implies b = 13$.",
+          "따라서 $a + b = -4 + 13 = 9$."
+        ],
+        "why": "켤레근의 합($4$)과 곱($13$)은 항상 실수로 깔끔하게 떨어지므로 근과 계수의 관계와 최고의 궁합을 이룹니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · $f(2x - 1) = 0$의 두 근",
+        "title": "$f(x) = 0$의 두 근이 $\\alpha, \\beta$이면 $f(2x - 1) = 0$은 ‘괄호 안 $= \\alpha, \\beta$’로 풀어라",
+        "body": "$f(x) = 0$의 두 근이 $\\alpha, \\beta$일 때 $f(2x - 1) = 0$의 두 근을 구하려면 식 $f(x)$를 새로 세울 필요가 없습니다! 괄호 안이 $\\alpha$ 또는 $\\beta$가 되어야 $0$이므로 <b>$2x - 1 = \\alpha,\\; 2x - 1 = \\beta$</b>에서 바로 $x = \\dfrac{\\alpha+1}{2},\\; \\dfrac{\\beta+1}{2}$을 뽑아내세요!"
+      },
+      "think_break": {
+        "question": "이차식 $x^2 - 2x + 5$를 복소수 범위에서 인수분해하면 어떻게 될까요?",
+        "hint": "먼저 방정식 $x^2 - 2x + 5 = 0$의 두 허근을 짝수 근의 공식으로 구해 보세요!",
+        "answer": "$(x - 1 - 2i)(x - 1 + 2i)$입니다!",
+        "explanation": "짝수 근의 공식으로 두 근은 $x = 1 \\pm \\sqrt{1 - 5} = 1 \\pm 2i$. 따라서 $(x - (1 + 2i))(x - (1 - 2i)) = (x - 1 - 2i)(x - 1 + 2i)$입니다."
+      },
+      "linked_items": {
+        "range": "#111 ~ #150",
+        "label": "이차방정식 작성 · f(ax+b)=0 · 복소수 인수분해 · 켤레근 성질"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "‘이차방정식’에서 최고차항 계수 $\\neq 0$ 빼먹기",
+      "wrong": "이차방정식 $kx^2 - 4x + 2 = 0$이 실근을 가질 조건은 $D/4 \\ge 0$이므로 $k \\le 2$이다.",
+      "missing_condition": "이차방정식이 되려면 $k \\neq 0$이 필수!",
+      "right": "$k \\le 2$이고 $k \\neq 0$이어야 정확하다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "계수가 허수인데 판별식 $D \\gt 0, D \\lt 0$ 사용하기",
+      "wrong": "$x^2 + ix + 1 = 0$은 $D = -5 \\lt 0$이므로 두 허근을 갖는다.",
+      "missing_condition": "판별식의 부호 판정은 실수 계수에서만 유효!",
+      "right": "계수에 $i$가 있으면 판별식 부호 대신 직접 근의 공식이나 복소수 상등으로 풀어야 한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "계수 조건 확인 없이 켤레근 성질 쓰기",
+      "wrong": "이차방정식 $x^2 + ax + b = 0$의 한 근이 $1 + \\sqrt{2}$이면 다른 한 근은 언제나 $1 - \\sqrt{2}$이다.",
+      "missing_condition": "무리수 켤레근은 ‘유리수 계수’, 복소수 켤레근은 ‘실수 계수’ 조건 필수!",
+      "right": "$a, b$가 유리수일 때만 $1 - \\sqrt{2}$가 켤레근으로 보장된다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "근의 공식 (짝수)",
+      "math": "$x = \\dfrac{-b' \\pm \\sqrt{{b'}^2 - ac}}{a}$ ($b = 2b'$)",
+      "condition": "$a \\neq 0$",
+      "counterexample": "절댓값 방정식은 구간 밖 해(무연근) 제거 필수"
+    },
+    {
+      "label": "판별식 $D = b^2 - 4ac$",
+      "math": "$D \\gt 0$(두 실근), $D=0$(중근), $D \\lt 0$(두 허근)",
+      "condition": "$a, b, c \\in \\mathbb{R},\\; a \\neq 0$",
+      "counterexample": "실근을 가질 조건은 $D \\ge 0$ (등호 포함!)"
+    },
+    {
+      "label": "근과 계수의 관계",
+      "math": "$\\alpha + \\beta = -\\dfrac{b}{a}$, $\\; \\alpha\\beta = \\dfrac{c}{a}$",
+      "condition": "$a \\neq 0$ (허근도 성립)",
+      "counterexample": "합의 부호 ‘$-$’ 누락 주의"
+    },
+    {
+      "label": "이차방정식 작성",
+      "math": "$a(x - \\alpha)(x - \\beta) = a\\{x^2 - (\\alpha+\\beta)x + \\alpha\\beta\\} = 0$",
+      "condition": "최고차항 계수 $a \\neq 0$",
+      "counterexample": "복소수 범위 인수분해 시 최고차항 계수 $a$ 빠뜨림 주의"
+    },
+    {
+      "label": "켤레근 성질",
+      "math": "$p+q\\sqrt{m} \\leftrightarrow p-q\\sqrt{m}$ · $p+qi \\leftrightarrow p-qi$",
+      "condition": "유리계수(무리근) / 실계수(허근)",
+      "counterexample": "$(x-1)(x-i)=0$은 실계수가 아니라 $-i$가 근이 아님"
+    }
+  ],
+  "linked_basic_set_id": "1d25efd4-cd9e-45a3-a517-e67e7c48aaac",
+  "linked_basic_set_title": "공통수학1 SN기초훈련 04단원 — 이차방정식 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 황금비 & 대수학사",
+    "title": "신용카드 속 황금비 $x^2 - x - 1 = 0$, 그리고 근의 공식이 멈춘 드라마",
+    "story": "<p>지갑 속 신용카드나 교통카드(국제 규격 $85.6\\,\\text{mm} \\times 53.98\\,\\text{mm}$)의 가로와 세로 비율은 $85.6 : 53.98 \\approx 1.586$으로, 황금비 $1.618$에 꽤 가깝습니다. 긴 변과 짧은 변의 비가 전체와 긴 변의 비와 같아지는 가장 안정적인 비율, 즉 $\\dfrac{x}{1} = \\dfrac{x+1}{x}$을 정리하면 바로 이차방정식 $x^2 - x - 1 = 0$이 나옵니다! 여기에 근의 공식을 넣으면 양의 해 $x = \\dfrac{1+\\sqrt{5}}{2} \\approx 1.618$, 그 유명한 <b>황금비($\\varphi$)</b>가 탄생하죠.</p><p>이처럼 어떤 계수가 오든 한 방에 해를 뽑아내는 ‘근의 공식’은 수학자들을 열광시켰습니다. 16세기에 3차·4차 방정식의 근의 공식까지 정복하자 모두가 5차 공식에 도전했지만, 19세기 초 스물몇 살의 천재 <b>아벨(Abel)</b>과 결투 전날 밤 유서를 남긴 스무 살의 천재 <b>갈루아(Galois)</b>가 “5차 이상에서는 사칙연산과 거듭제곱근만으로 이루어진 일반 근의 공식이 존재하지 않는다”는 충격적인 사실을 증명하며 현대 추상대수학의 문을 열었습니다.</p>",
+    "takeaway": "이차방정식의 근의 공식은 황금비를 낳은 걸작이자, 인류가 ‘풀 수 있는 식과 풀 수 없는 식’을 가른 위대한 출발점이다!"
+  },
+  "math_history": {
+    "era": "기원전 2000년 바빌로니아 · 9세기 바그다드",
+    "mathematician": "고대 바빌로니아 서기관 · 무함마드 알콰리즈미(Al-Khwarizmi)",
+    "title": "세금과 밭 넓이를 재던 점토판에서 ‘대수학(Algebra)’과 ‘알고리즘’이 태어나다",
+    "story": "<p>이차방정식은 책상 위에서 심심해서 만든 문제가 아니라 고대 국가의 세금과 토지 측량에서 태어났다. 기원전 2000년경 바빌로니아의 점토판(BM 13901)에는 ‘정사각형 밭의 넓이와 한 변의 길이를 더했더니 $\\frac{3}{4}$이 되었다’는 문제, 즉 $x^2 + x = \\frac{3}{4}$을 푸는 절차가 쐐기문자로 생생히 남아 있다. 당시 서기관들은 변의 반을 떼어 붙여 큰 정사각형을 만드는 기하학적 ‘완전제곱법’으로 정확히 해를 구했다.</p><p>이 전통을 체계적인 학문으로 끌어올린 인물이 9세기 바그다드 ‘지혜의 집’에서 활동한 <strong>알콰리즈미</strong>다. 그가 820년경 쓴 《복원과 상쇄의 계산(Al-Jabr wal-Muqabala)》의 제목 속 ‘알자브르(Al-Jabr)’에서 오늘날 ‘대수학(Algebra)’이라는 단어가 유래했고, 그의 이름 라틴어 표기 ‘Algoritmi’에서 컴퓨터의 핵심 용어 ‘알고리즘(Algorithm)’이 탄생했다. 그는 음수 개념이 없던 시절 이차방정식을 6가지 표준형으로 분류해 각각의 해법을 누구나 따라 할 수 있는 절차로 정리했다.</p>",
+    "legacy": "토지 넓이 계산에서 출발한 완전제곱법은 근의 공식과 판별식으로 일반화되었고, 그 이름 자체가 오늘날 대수학과 알고리즘의 뿌리가 되었다."
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "sci1-02-universe",
+  "subject": "통합과학",
+  "series": "통합과학1",
+  "unit_no": 2,
+  "unit_name": "물질의 규칙성과 우주",
+  "subtitle": "우리 몸의 탄소와 철은 어디서 왔을까? — 빅뱅 우주론 · 스펙트럼 · 별의 진화와 무거운 원소 · 태양계 형성",
+  "tagline": "수소와 헬륨은 빅뱅이, 탄소·산소·철은 별의 핵융합이, 금과 우라늄 등 철보다 무거운 원소는 초신성 폭발과 중성자별 합병이 빚어냈습니다. 우리는 모두 ‘별의 먼지’입니다!",
+  "reading_minutes": 17,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능형 스펙트럼·별의 진화 자료 해석",
+  "standards": ["[10통과1-02-01]", "[10통과1-02-02]"],
+  "sources": [
+    "2022 개정 교육과정 통합과학1 교과서 (비상·미래엔·천재·동아)",
+    "SN 통합과학 실전 사고력 · 수능형 실험·자료 분석 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "여러분의 왼손 철 원자와 오른손 탄소 원자는 서로 다른 죽은 별에서 왔습니다!",
+    "body": "잠깐 여러분의 손등을 보세요. 피를 붉게 만드는 <b>철($\\mathrm{Fe}$)</b>, DNA와 근육을 이루는 <b>탄소($\\mathrm{C}$)와 산소($\\mathrm{O}$)</b>, 그리고 몸의 $70\\%$인 물 속의 <b>수소($\\mathrm{H}$)</b>까지—이 원소들은 대체 어디서 만들어졌을까요?<br/><br/>약 $138$억 년 전 빅뱅 직후 우주에는 오직 가장 가벼운 <b>수소와 헬륨</b>(및 극미량의 리튬)만 존재했습니다. 그 뒤 수많은 별들이 태어나 중심에서 핵융합으로 탄소·산소·철을 빚어내고, <b>초신성 폭발과 중성자별 합병</b> 같은 극적인 천체 현상으로 금과 우라늄 등 철보다 무거운 원소까지 우주에 흩뿌렸습니다. 그 잔해가 다시 뭉쳐 태양과 지구가 되었고, 결국 여러분이 태어난 것이죠! 이 단원은 <b>우주 탄생부터 지구 형성까지 ‘원소의 족보’를 추적하는 장대한 탐정 이야기</b>입니다.",
+    "figure_title": "원소의 탄생 지도 — 빅뱅(H·He) → 별 내부(C~Fe) → 초신성 폭발(Fe보다 무거운 원소)",
+    "svg": "<svg role=\"img\" aria-label=\"빅뱅에서 수소와 헬륨, 별 내부 핵융합에서 탄소부터 철까지, 초신성 폭발에서 철보다 무거운 원소가 생성되는 3단계 흐름도\" viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s2h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">우주 원소 생성의 3대 공장</text>\n\n  <!-- Stage 1 -->\n  <rect x=\"24\" y=\"54\" width=\"178\" height=\"154\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"113\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">1단계 · 빅뱅 (약 3분)</text>\n  <circle cx=\"88\" cy=\"112\" r=\"16\" fill=\"#2563eb\"/>\n  <text x=\"88\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">H</text>\n  <circle cx=\"138\" cy=\"112\" r=\"20\" fill=\"#1d4ed8\"/>\n  <text x=\"138\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">He</text>\n  <text x=\"113\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">수소(H) · 헬륨(He)</text>\n  <text x=\"113\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">질량비 약 3 : 1</text>\n  <text x=\"113\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">우주 초기 팽창·냉각</text>\n\n  <line x1=\"206\" y1=\"131\" x2=\"226\" y2=\"131\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s2h-arr)\"/>\n\n  <!-- Stage 2 -->\n  <rect x=\"231\" y=\"54\" width=\"178\" height=\"154\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"320\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">2단계 · 별 내부 핵융합</text>\n  <circle cx=\"320\" cy=\"114\" r=\"26\" fill=\"#f59e0b\" opacity=\"0.25\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <circle cx=\"320\" cy=\"114\" r=\"14\" fill=\"#d97706\"/>\n  <text x=\"320\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">Fe</text>\n  <text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">탄소(C) ~ 철(Fe)</text>\n  <text x=\"320\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">질량 큰 별 중심부</text>\n  <text x=\"320\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">철까지 양파 껍질 구조</text>\n\n  <line x1=\"413\" y1=\"131\" x2=\"433\" y2=\"131\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#s2h-arr)\"/>\n\n  <!-- Stage 3 -->\n  <rect x=\"438\" y=\"54\" width=\"178\" height=\"154\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"527\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">3단계 · 초신성 폭발</text>\n  <polygon points=\"527,86 534,104 553,104 538,115 544,133 527,122 510,133 516,115 501,104 520,104\" fill=\"#dc2626\" opacity=\"0.85\"/>\n  <text x=\"527\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">금(Au) · 우라늄(U)</text>\n  <text x=\"527\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">철보다 무거운 원소</text>\n  <text x=\"527\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">성운으로 우주에 방출</text>\n</svg>",
+    "figure_caption": "핵융합으로는 철($\\mathrm{Fe}$)까지만 생성되며, 금($\\mathrm{Au}$)·우라늄($\\mathrm{U}$)처럼 철보다 무거운 원소는 초신성 폭발이나 중성자별 합병 같은 극한 환경에서 탄생한다.",
+    "roadmap": [
+      {
+        "step": "01. 빅뱅 우주론과 우주배경복사",
+        "desc": "쿼크→양성자·중성자(7:1)→수소:헬륨(3:1)과 38만 년 빛의 분리"
+      },
+      {
+        "step": "02. 별의 스펙트럼 분석",
+        "desc": "연속·방출·흡수 스펙트럼으로 별의 구성 원소와 질량비 판독"
+      },
+      {
+        "step": "03. 별의 진화와 무거운 원소",
+        "desc": "태양 질량 별(탄소·산소) vs 무거운 별(철·초신성 폭발)"
+      },
+      {
+        "step": "04. 태양계와 지구의 형성",
+        "desc": "태양계 성운 회전·수축, 지구형/목성형 행성, 마그마 바다와 층상 구조"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "빅뱅 우주론과 3 : 1의 비밀 — 그리고 38만 년의 우주배경복사",
+      "tldr": "빅뱅 직후 팽창·냉각하며 핵합성 시작 무렵 양성자 : 중성자 개수비가 약 7 : 1이 되었고, 그 결과 수소 : 헬륨 질량비 약 3 : 1이 탄생했다! 약 38만 년 뒤 원자가 형성되며 우주배경복사가 방출되었다.",
+      "concept_html": "<p>빅뱅(대폭발) 우주론은 약 $138$억 년 전 초고온·초고밀도의 한 점에서 우주가 시작되어 지금까지 <b>계속 팽창하며 식고 있다</b>는 이론입니다. 이때 우주의 온도는 계속 <b>하강</b>하고 밀도도 <b>감소</b>하지만, 우주의 총질량은 일정하죠.</p><p><b>시험에 백발백중 나오는 ‘질량비 $3:1$’ 유도 과정을 눈으로 따라가 볼까요?</b></p><div class='formula-box'><div class='cond-tag'>빅뱅 핵합성(약 3분) · 양성자:중성자 개수비 약 7:1 → 수소:헬륨 질량비 약 3:1</div><ol><li>빅뱅 직후 기본 입자(쿼크·전자) 생성 $\\to$ 쿼크 $3$개가 결합해 <b>양성자($p$)와 중성자($n$)</b> 생성 (초기 개수비 약 $1:1$).</li><li>우주가 식으면서 무거운 중성자가 양성자로 변하는 반응이 우세해져, <b>핵합성 시작 무렵 양성자 : 중성자 개수비 $\\approx 7 : 1$</b> ($= 14 : 2$)이 된다!</li><li>양성자 $2$개 $+$ 중성자 $2$개가 합쳐져 <b>헬륨 원자핵($\\mathrm{He}$) $1$개</b>(질량 $4$)가 되고, 남은 양성자 $12$개는 그대로 <b>수소 원자핵($\\mathrm{H}$) $12$개</b>(질량 $12$)가 된다!</li><li>따라서 핵합성 결과 <b>개수비 $\\mathrm{H} : \\mathrm{He} \\approx 12 : 1$</b>, <b>질량비 $\\mathrm{H} : \\mathrm{He} \\approx 12 : 4 = 3 : 1$</b>!</li></ol></div><p>그리고 빅뱅 후 <b>약 $38$만 년</b>(우주 온도 약 $3,000\\text{ K}$)! 드디어 전자가 원자핵에 붙잡혀 <b>중성 원자</b>가 만들어졌습니다. 그때까지 전자들에 부딪혀 갇혀 있던 빛이 사방으로 자유롭게 퍼져 나갔는데, 우주가 팽창하면서 파장이 길어져 오늘날 약 <b>$2.7\\text{ K}$ 마이크로파</b>로 관측되는 것이 바로 빅뱅의 결정적 증거 <b>우주배경복사(CMB)</b>입니다!</p>",
+      "figure_title": "양성자 : 중성자 = 14 : 2 에서 수소 : 헬륨 질량비 3 : 1 이 나오는 그림",
+      "svg": "<svg role=\"img\" aria-label=\"양성자 14개와 중성자 2개에서 헬륨 원자핵 1개와 수소 원자핵 12개가 만들어져 질량비 3대 1이 되는 도식\" viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s2s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"206\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left box: 14p + 2n -->\n  <rect x=\"24\" y=\"28\" width=\"236\" height=\"174\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.3\"/>\n  <text x=\"142\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">빅뱅 약 3분 직전 (7 : 1)</text>\n  <text x=\"142\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">양성자(p) 14개 + 중성자(n) 2개</text>\n  <!-- 12 protons in 2 rows of 6 -->\n  <circle cx=\"52\" cy=\"96\" r=\"10\" fill=\"#2563eb\"/><text x=\"52\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"80\" cy=\"96\" r=\"10\" fill=\"#2563eb\"/><text x=\"80\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"108\" cy=\"96\" r=\"10\" fill=\"#2563eb\"/><text x=\"108\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"136\" cy=\"96\" r=\"10\" fill=\"#2563eb\"/><text x=\"136\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"164\" cy=\"96\" r=\"10\" fill=\"#2563eb\"/><text x=\"164\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"192\" cy=\"96\" r=\"10\" fill=\"#2563eb\"/><text x=\"192\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n\n  <circle cx=\"52\" cy=\"124\" r=\"10\" fill=\"#2563eb\"/><text x=\"52\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"80\" cy=\"124\" r=\"10\" fill=\"#2563eb\"/><text x=\"80\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"108\" cy=\"124\" r=\"10\" fill=\"#2563eb\"/><text x=\"108\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"136\" cy=\"124\" r=\"10\" fill=\"#2563eb\"/><text x=\"136\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"164\" cy=\"124\" r=\"10\" fill=\"#2563eb\"/><text x=\"164\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"192\" cy=\"124\" r=\"10\" fill=\"#2563eb\"/><text x=\"192\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n\n  <!-- 2p + 2n highlighted for He -->\n  <rect x=\"40\" y=\"148\" width=\"176\" height=\"40\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-dasharray=\"4 2\"/>\n  <circle cx=\"68\" cy=\"168\" r=\"10\" fill=\"#2563eb\"/><text x=\"68\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"96\" cy=\"168\" r=\"10\" fill=\"#2563eb\"/><text x=\"96\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">p</text>\n  <circle cx=\"128\" cy=\"168\" r=\"10\" fill=\"#71717a\"/><text x=\"128\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">n</text>\n  <circle cx=\"156\" cy=\"168\" r=\"10\" fill=\"#71717a\"/><text x=\"156\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">n</text>\n  <text x=\"190\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">합체!</text>\n\n  <!-- Arrow -->\n  <line x1=\"268\" y1=\"115\" x2=\"314\" y2=\"115\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#s2s1-arr)\"/>\n  <text x=\"291\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">핵합성</text>\n\n  <!-- Right box: Result -->\n  <rect x=\"322\" y=\"28\" width=\"292\" height=\"174\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"468\" y=\"52\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">빅뱅 약 3분 후 결과</text>\n  <rect x=\"340\" y=\"66\" width=\"256\" height=\"52\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"468\" y=\"87\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">수소 원자핵(H) 12개 → 질량 12</text>\n  <text x=\"468\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">헬륨 원자핵(He) 1개 → 질량 4</text>\n\n  <rect x=\"340\" y=\"130\" width=\"256\" height=\"56\" rx=\"9\" fill=\"#1d4ed8\"/>\n  <text x=\"468\" y=\"153\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#ffffff\">개수비 H : He = 12 : 1</text>\n  <text x=\"468\" y=\"174\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#fef08a\">질량비 H : He = 12 : 4 = 3 : 1</text>\n</svg>",
+      "figure_caption": "양성자와 중성자의 개수비가 $7:1$ ($=14:2$)일 때 헬륨 원자핵 $1$개가 만들어지면서 개수비는 $12:1$, 질량비는 정확히 $3:1$이 된다.",
+      "worked_example": {
+        "title": "빅뱅 우주론의 사건 순서와 우주배경복사 해석",
+        "problem": "다음 빅뱅 이후 일어난 사건들을 시간순으로 나열하고, (가) 시점과 현재의 우주배경복사 파장·온도를 비교하시오.<br/>(가) 전자가 원자핵에 결합하여 중성 원자가 생성되고 우주가 투명해짐<br/>(나) 쿼크와 전자 등 기본 입자 생성<br/>(다) 헬륨 원자핵 생성 (수소 : 헬륨 질량비 $= 3 : 1$)",
+        "idea": "온도가 높을수록 작은 입자가 쪼개져 있고, 식을수록 결합한다! 기본 입자 → 원자핵(3분) → 원자(38만 년).",
+        "steps": [
+          "시간순: <b>(나) 기본 입자 생성 → (다) 헬륨 원자핵 생성(약 3분) → (가) 중성 원자 형성·우주 투명(약 38만 년)</b>.",
+          "(가) 시점에 방출된 우주배경복사의 온도는 약 $3,000\\text{ K}$이었으나, 우주가 팽창하면서 빛의 파장이 길어져 현재는 약 $2.7\\text{ K}$의 마이크로파로 관측된다."
+        ],
+        "why": "‘원자핵 생성(3분)’과 ‘원자 생성(38만 년)’을 뒤바꾸는 함정이 매우 자주 출제됩니다. 전자가 붙잡히는 시점이 훨씬 나중입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · 빅뱅의 2대 관측 증거",
+        "title": "빅뱅 우주론을 증명한 2가지 결정적 증거를 세트 암기하라!",
+        "body": "① <b>우주배경복사</b>(펜지어스·윌슨이 1964년 모든 방향에서 균일한 약 $2.7\\text{ K}$ 전파 관측), ② <b>우주의 수소와 헬륨 질량비 $3:1$</b>(스펙트럼 관측값이 빅뱅 이론 예측값과 일치). 이 두 가지가 나오면 빅뱅 우주론의 증거입니다!"
+      },
+      "think_break": {
+        "question": "만약 빅뱅 약 3분 시점에 양성자 : 중성자의 개수비가 $7:1$이 아니라 $5:1$($=10:2$)이었다면, 수소 : 헬륨의 질량비는 얼마가 되었을까요?",
+        "hint": "양성자 10개와 중성자 2개 중 헬륨 원자핵 1개($2p+2n$, 질량 4)를 만들고 남은 양성자 개수를 세어 보세요!",
+        "answer": "수소 : 헬륨 질량비는 $8 : 4 = 2 : 1$이 됩니다!",
+        "explanation": "양성자 $2$개와 중성자 $2$개가 헬륨 원자핵 $1$개(질량 $4$)가 되고, 남은 양성자 $8$개가 수소 원자핵(질량 $8$)이 되므로 질량비는 $8 : 4 = 2 : 1$입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "별의 스펙트럼 — 수천 광년 떨어진 별의 성분을 알아내는 ‘빛의 지문’",
+      "tldr": "원소마다 고유한 위치에 선 스펙트럼(방출·흡수선)이 나타나므로, 별빛의 흡수 스펙트럼을 분석하면 별 대기의 원소 종류(선 위치)와 질량비(선 폭·세기)를 알 수 있다!",
+      "concept_html": "<p>우리는 아직 태양계 밖 별에 가 본 적이 없는데, 어떻게 저 먼 별에 수소와 헬륨이 $3:1$로 들어 있는지 알까요? 비밀은 바로 별빛을 프리즘(분광기)에 통과시켜 얻는 <b>스펙트럼</b>에 있습니다!</p><table><thead><tr><th>스펙트럼 종류</th><th>생성 조건</th><th>관측 모습</th></tr></thead><tbody><tr><td><b>연속 스펙트럼</b></td><td>고온의 고체·액체·고밀도 기체 (백열등, 별의 표면)</td><td>무지개처럼 모든 파장의 빛이 연속으로 나타남</td></tr><tr><td><b>방출 스펙트럼</b> (선)</td><td>고온의 기체가 에너지를 방출할 때</td><td>검은 바탕에 원소 고유 위치의 <b>밝은 선</b></td></tr><tr><td><b>흡수 스펙트럼</b> (선)</td><td>연속광이 <b>저온의 기체(별의 대기)</b>를 통과할 때</td><td>연속 무지개 바탕에 원소 고유 위치의 <b>검은 선</b></td></tr></tbody></table><p>같은 원소라면 방출선의 위치와 흡수선의 위치는 <b>정확히 똑같습니다</b>! 마치 사람마다 지문이 다르듯 원소마다 선의 위치가 고유하기 때문이죠. 별빛은 별의 표면(고온)에서 나온 연속광이 별의 대기(상대적 저온)를 통과해 오므로 <b>흡수 스펙트럼</b>으로 관측됩니다.</p>",
+      "figure_title": "공통 파장축(400~700 nm, 가상 파장 자료)으로 비교하는 원소 A·B와 별 X의 스펙트럼",
+      "svg": "<svg role=\"img\" aria-label=\"400에서 700 나노미터 공통 파장축 위에 가상 파장 자료인 원소 A 410, 486, 656 nm, 원소 B 455, 589 nm, 별 X 410, 455, 486, 656 nm 스펙트럼을 수직 정렬한 도식\" viewBox=\"0 0 640 264\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <linearGradient id=\"s2s2-rb\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#6d28d9\"></stop>\n      <stop offset=\"22%\" stop-color=\"#2563eb\"></stop>\n      <stop offset=\"45%\" stop-color=\"#10b981\"></stop>\n      <stop offset=\"65%\" stop-color=\"#eab308\"></stop>\n      <stop offset=\"85%\" stop-color=\"#f97316\"></stop>\n      <stop offset=\"100%\" stop-color=\"#dc2626\"></stop>\n    </linearGradient>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"240\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"></rect>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">스펙트럼 공통 파장축 비교 (가상 파장 자료: 400 ~ 700 nm)</text>\n\n  <!-- Wavelength axis: x = 150 + (lambda - 400) * 1.5  (400->150, 700->600) -->\n  <!-- 410->165, 455->232.5, 486->279, 589->433.5, 656->534 -->\n\n  <!-- 1. Continuous -->\n  <text x=\"24\" y=\"64\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">연속 스펙트럼</text>\n  <rect x=\"150\" y=\"48\" width=\"450\" height=\"22\" rx=\"4\" fill=\"url(#s2s2-rb)\"></rect>\n\n  <!-- 2. Element A emission: 410, 486, 656 nm -->\n  <text x=\"24\" y=\"102\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">원소 A (방출)</text>\n  <rect x=\"150\" y=\"86\" width=\"450\" height=\"22\" rx=\"4\" fill=\"#18181b\"></rect>\n  <line x1=\"165\" y1=\"86\" x2=\"165\" y2=\"108\" stroke=\"#a78bfa\" stroke-width=\"3\"></line>\n  <line x1=\"279\" y1=\"86\" x2=\"279\" y2=\"108\" stroke=\"#38bdf8\" stroke-width=\"3\"></line>\n  <line x1=\"534\" y1=\"86\" x2=\"534\" y2=\"108\" stroke=\"#f87171\" stroke-width=\"3\"></line>\n  <text x=\"165\" y=\"83\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">410</text>\n  <text x=\"279\" y=\"83\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">486</text>\n  <text x=\"534\" y=\"83\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">656</text>\n\n  <!-- 3. Element B emission: 455, 589 nm -->\n  <text x=\"24\" y=\"140\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\">원소 B (방출)</text>\n  <rect x=\"150\" y=\"124\" width=\"450\" height=\"22\" rx=\"4\" fill=\"#18181b\"></rect>\n  <line x1=\"232.5\" y1=\"124\" x2=\"232.5\" y2=\"146\" stroke=\"#60a5fa\" stroke-width=\"3\"></line>\n  <line x1=\"433.5\" y1=\"124\" x2=\"433.5\" y2=\"146\" stroke=\"#facc15\" stroke-width=\"3\"></line>\n  <text x=\"232.5\" y=\"121\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">455</text>\n  <text x=\"433.5\" y=\"121\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">589</text>\n\n  <!-- 4. Star X absorption: 410, 455, 486, 656 nm -->\n  <text x=\"24\" y=\"178\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">별 X (흡수)</text>\n  <rect x=\"150\" y=\"162\" width=\"450\" height=\"22\" rx=\"4\" fill=\"url(#s2s2-rb)\"></rect>\n  <line x1=\"165\" y1=\"162\" x2=\"165\" y2=\"184\" stroke=\"#111318\" stroke-width=\"3.2\"></line>\n  <line x1=\"232.5\" y1=\"162\" x2=\"232.5\" y2=\"184\" stroke=\"#111318\" stroke-width=\"3.2\"></line>\n  <line x1=\"279\" y1=\"162\" x2=\"279\" y2=\"184\" stroke=\"#111318\" stroke-width=\"3.2\"></line>\n  <line x1=\"534\" y1=\"162\" x2=\"534\" y2=\"184\" stroke=\"#111318\" stroke-width=\"3.2\"></line>\n\n  <!-- Alignment guides -->\n  <line x1=\"165\" y1=\"108\" x2=\"165\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></line>\n  <line x1=\"279\" y1=\"108\" x2=\"279\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></line>\n  <line x1=\"534\" y1=\"108\" x2=\"534\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></line>\n  <line x1=\"232.5\" y1=\"146\" x2=\"232.5\" y2=\"162\" stroke=\"#d97706\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></line>\n  <line x1=\"433.5\" y1=\"146\" x2=\"433.5\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"2 2\"></line>\n  <text x=\"433.5\" y=\"158\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">미일치</text>\n\n  <!-- Common wavelength scale axis -->\n  <line x1=\"150\" y1=\"196\" x2=\"600\" y2=\"196\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <line x1=\"150\" y1=\"192\" x2=\"150\" y2=\"200\" stroke=\"#52525b\"></line>\n  <line x1=\"225\" y1=\"192\" x2=\"225\" y2=\"200\" stroke=\"#52525b\"></line>\n  <line x1=\"300\" y1=\"192\" x2=\"300\" y2=\"200\" stroke=\"#52525b\"></line>\n  <line x1=\"375\" y1=\"192\" x2=\"375\" y2=\"200\" stroke=\"#52525b\"></line>\n  <line x1=\"450\" y1=\"192\" x2=\"450\" y2=\"200\" stroke=\"#52525b\"></line>\n  <line x1=\"525\" y1=\"192\" x2=\"525\" y2=\"200\" stroke=\"#52525b\"></line>\n  <line x1=\"600\" y1=\"192\" x2=\"600\" y2=\"200\" stroke=\"#52525b\"></line>\n  <text x=\"150\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">400</text>\n  <text x=\"225\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">450</text>\n  <text x=\"300\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">500</text>\n  <text x=\"375\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">550</text>\n  <text x=\"450\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">600</text>\n  <text x=\"525\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">650</text>\n  <text x=\"600\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">700 nm</text>\n\n  <text x=\"320\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">판독: A(410·486·656) 모두 일치 → A 포함 / B(455·589)는 589 누락 → 검출 확정 불가!</text>\n</svg>",
+      "figure_caption": "가상 파장 자료($400\\sim 700\\text{ nm}$)에서 별 X에 특정 원소가 포함되어 있다고 확정하려면, 그 원소의 대표 스펙트럼 선이 빠짐없이 별 X의 흡수선과 일치해야 한다.",
+      "worked_example": {
+        "title": "가상 파장 자료 기반 별빛 흡수 스펙트럼 판독",
+        "problem": "위의 스펙트럼 도식(가상 파장 자료)에서 관찰된 대표 선의 파장은 다음과 같다.<br/>• 원소 A (방출선): $410, 486, 656\\text{ nm}$<br/>• 원소 B (방출선): $455, 589\\text{ nm}$<br/>• 별 X (흡수선): $410, 455, 486, 656\\text{ nm}$<br/>별 X의 대기에서 원소 A와 원소 B의 검출 여부를 판정하고 그 이유를 설명하시오.",
+        "idea": "한 원소의 대표 선 중 ‘일부’만 일치하면 검출을 확정할 수 없다! 대표 선이 모두 일치하는지 공통 파장축에서 대조한다.",
+        "steps": [
+          "원소 A의 대표선 $410, 486, 656\\text{ nm}$는 별 X의 흡수선과 모두 일치한다 $\\implies$ <b>A의 대표선은 일치하므로 원소 A 포함 확인!</b>",
+          "원소 B의 대표선 $589\\text{ nm}$ 흡수선이 별 X에 없으므로 <b>B가 포함되었다고 판단할 수 없다(근거 없음)</b>.",
+          "별 X의 $455\\text{ nm}$ 흡수선은 원소 B가 아니라 다른 미지 원소에 의한 흡수선일 수 있다. (대표선 전체 일치 = 대기에 존재, 불일치 = 근거 없음)"
+        ],
+        "why": "선 몇 개가 우연히 겹쳤다고 바로 검출로 단정 짓는 실수가 가장 많습니다. 공통 파장축에서 대표선 전체 일치 여부를 확인하세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁 · 선의 위치 vs 선의 세기(폭)",
+        "title": "선의 위치 = 원소의 종류, 선의 세기(폭) = 원소의 밀도(질량비)!",
+        "body": "스펙트럼으로 알 수 있는 정보 두 가지를 짝지어 기억하세요. <b>흡수선의 위치(파장)</b>를 보면 어떤 원소가 있는지(종류)를 알고, <b>흡수선의 폭과 어두운 정도(세기)</b>를 분석하면 그 원소가 얼마나 많이 있는지(질량비, $\\mathrm{H}:\\mathrm{He} = 3:1$)를 알아냅니다."
+      },
+      "think_break": {
+        "question": "백열전구 빛이 차가운 수소 기체관을 통과한 뒤 분광기로 관찰하면 어떤 스펙트럼이 보일까요?",
+        "hint": "고온의 연속광이 저온의 기체를 통과할 때 기체는 자신의 고유 파장 빛을 흡수합니다!",
+        "answer": "연속 무지개 바탕에 수소의 고유 파장 위치만 검게 비어 있는 ‘수소의 흡수 스펙트럼’이 보입니다.",
+        "explanation": "저온의 수소 기체가 연속광 중 자신의 고유 에너지에 해당하는 빛만 선택적으로 흡수하기 때문입니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "별의 진화와 무거운 원소의 탄생 — 왜 핵융합은 철(Fe)에서 멈출까?",
+      "tldr": "별은 질량에 따라 진화 경로가 갈린다! 태양 정도 별은 탄소·산소까지, 태양보다 훨씬 무거운 별은 철족 중심핵까지 핵융합한 뒤 초신성 폭발(및 중성자별 합병)로 철보다 무거운 원소를 만든다.",
+      "concept_html": "<p>빅뱅이 만든 건 수소와 헬륨뿐이었습니다. 그럼 탄소($\\mathrm{C}$), 산소($\\mathrm{O}$), 규소($\\mathrm{Si}$), 철($\\mathrm{Fe}$)은 어디서 왔을까요? 바로 <b>별의 중심부에서 일어나는 핵융합 반응</b>입니다!</p><p>성운이 중력으로 수축해 중심 온도가 약 $1,000\\text{만 K}$에 도달하면 <b>수소 핵융합($4\\,\\mathrm{H} \\to 1\\,\\mathrm{He} + \\text{에너지}$)</b>이 시작되며 <b>주계열성</b>이 됩니다. 중심의 수소를 다 쓰면 별은 질량에 따라 완전히 다른 운명을 맞습니다!</p><table><thead><tr><th>구분</th><th>질량이 태양과 비슷한 별</th><th>태양보다 훨씬 무거운 별의 대표적 진화 경로</th></tr></thead><tbody><tr><td><b>진화 경로</b></td><td>주계열성 $\\to$ <b>적색 거성</b> $\\to$ 행성상 성운 $+$ <b>백색 왜성</b></td><td>주계열성 $\\to$ <b>초거성</b> $\\to$ <b>초신성 폭발</b> $\\to$ 중성자별 또는 블랙홀</td></tr><tr><td><b>내부 핵융합 한계</b></td><td>헬륨 핵융합 $\\to$ <b>탄소($\\mathrm{C}$), 산소($\\mathrm{O}$)</b>까지</td><td>탄소·산소·규소 연속 핵융합 $\\to$ <b>철($\\mathrm{Fe}$) 중심핵</b>까지!</td></tr><tr><td><b>철 이후 원소</b></td><td>생성 불가</td><td><b>초신성 폭발과 중성자별 합병</b> 등에서 금($\\mathrm{Au}$), 우라늄($\\mathrm{U}$) 생성</td></tr></tbody></table><p><b>잠깐, 왜 별 내부 핵융합은 철족 중심핵($\\mathrm{Fe}$)에서 멈출까요?</b> 철족 원소 원자핵은 매우 안정해서 <b>핵융합으로 에너지를 더 얻기 어렵기 때문</b>입니다! 결국 내부 압력이 급감해 중심핵이 중력을 이기지 못하고 붕괴하면서 <b>초신성 폭발</b>이 일어나고, 초신성 폭발과 <b>중성자별 합병</b> 같은 극한 환경에서 철보다 무거운 원소들이 생성되어 우주 공간으로 퍼져 나갑니다.</p>",
+      "figure_title": "별의 질량에 따른 진화 경로와 초거성의 양파 껍질 내부 구조",
+      "svg": "<svg role=\"img\" aria-label=\"태양 질량 별의 적색거성-백색왜성 경로와 질량이 큰 별의 초거성 양파껍질 철 중심핵 및 초신성 폭발 경로 비교 도식\" viewBox=\"0 0 640 238\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s2s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#52525b\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"214\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Top path: Sun-like -->\n  <text x=\"26\" y=\"38\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 태양 정도 질량의 별</text>\n  <rect x=\"26\" y=\"48\" width=\"106\" height=\"44\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"79\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">주계열성</text>\n  <text x=\"79\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e3a8a\">H → He</text>\n  <line x1=\"136\" y1=\"70\" x2=\"162\" y2=\"70\" stroke=\"#52525b\" stroke-width=\"1.6\" marker-end=\"url(#s2s3-arr)\"/>\n\n  <rect x=\"166\" y=\"48\" width=\"122\" height=\"44\" rx=\"9\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"227\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">적색 거성</text>\n  <text x=\"227\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#92400e\">He → C, O까지</text>\n  <line x1=\"292\" y1=\"70\" x2=\"318\" y2=\"70\" stroke=\"#52525b\" stroke-width=\"1.6\" marker-end=\"url(#s2s3-arr)\"/>\n\n  <rect x=\"322\" y=\"48\" width=\"150\" height=\"44\" rx=\"9\" fill=\"#f4f4f5\" stroke=\"#a1a1aa\"/>\n  <text x=\"397\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">행성상 성운 + 백색 왜성</text>\n  <text x=\"397\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">초신성 폭발 없음!</text>\n\n  <!-- Bottom path: Massive star -->\n  <text x=\"26\" y=\"126\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">② 태양보다 훨씬 무거운 별</text>\n  <rect x=\"26\" y=\"138\" width=\"106\" height=\"62\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"79\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">주계열성</text>\n  <text x=\"79\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e3a8a\">수명이 짧음</text>\n  <line x1=\"136\" y1=\"169\" x2=\"162\" y2=\"169\" stroke=\"#52525b\" stroke-width=\"1.6\" marker-end=\"url(#s2s3-arr)\"/>\n\n  <rect x=\"166\" y=\"138\" width=\"122\" height=\"62\" rx=\"9\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"227\" y=\"162\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">초거성</text>\n  <text x=\"227\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#991b1b\">중심에 철(Fe) 생성</text>\n  <line x1=\"292\" y1=\"169\" x2=\"318\" y2=\"169\" stroke=\"#52525b\" stroke-width=\"1.6\" marker-end=\"url(#s2s3-arr)\"/>\n\n  <rect x=\"322\" y=\"138\" width=\"150\" height=\"62\" rx=\"9\" fill=\"#dc2626\"/>\n  <text x=\"397\" y=\"162\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">초신성 폭발</text>\n  <text x=\"397\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#fef08a\">금·우라늄 생성 &amp; 방출</text>\n\n  <!-- Right: Onion shell of supergiant -->\n  <text x=\"554\" y=\"42\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">초거성 내부 구조</text>\n  <circle cx=\"554\" cy=\"126\" r=\"64\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.3\"/>\n  <circle cx=\"554\" cy=\"126\" r=\"50\" fill=\"#dbeafe\" stroke=\"#60a5fa\" stroke-width=\"1.2\"/>\n  <circle cx=\"554\" cy=\"126\" r=\"36\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.2\"/>\n  <circle cx=\"554\" cy=\"126\" r=\"22\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"1.2\"/>\n  <circle cx=\"554\" cy=\"126\" r=\"11\" fill=\"#dc2626\"/>\n  <text x=\"554\" y=\"75\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">H</text>\n  <text x=\"554\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e40af\">He</text>\n  <text x=\"554\" y=\"103\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">C, O</text>\n  <text x=\"554\" y=\"115\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9a3412\">Si</text>\n  <text x=\"554\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">Fe</text>\n  <text x=\"554\" y=\"208\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">안쪽일수록 무겁고 고온!</text>\n</svg>",
+      "figure_caption": "초거성의 내부는 바깥쪽의 수소(H)부터 중심부의 철(Fe)까지 양파 껍질처럼 층을 이루며, 안쪽으로 갈수록 온도가 높고 무거운 원소가 핵융합된다.",
+      "worked_example": {
+        "title": "초거성 내부 구조와 주계열성 정역학 평형 분석",
+        "problem": "주계열성의 크기가 오랫동안 일정하게 유지되는 이유를 ‘두 힘의 평형’으로 설명하고, 초거성 중심부에서 철($\\mathrm{Fe}$)이 생성된 직후 핵융합이 멈추는 이유를 서술하시오.",
+        "idea": "별을 안으로 누르는 중력과 밖으로 미는 내부 기체 압력(핵융합 에너지)이 균형을 이룬다.",
+        "steps": [
+          "주계열성에서는 중심으로 끌어당기는 <b>중력</b>과, 중심부 수소 핵융합으로 발생하는 바깥 방향의 <b>내부 압력</b>이 평형을 이루어 크기가 일정하게 유지된다.",
+          "초거성 중심에 철($\\mathrm{Fe}$)이 쌓이면 철 원자핵은 매우 안정하여 더 이상 에너지를 방출하는 핵융합을 할 수 없다.",
+          "결국 내부 압력이 급감하고 중력을 이기지 못해 중심핵이 급격히 수축한 뒤 반동으로 <b>초신성 폭발</b>이 일어난다."
+        ],
+        "why": "‘주계열성 = 중력과 내부 압력의 평형’, ‘철 핵융합 불가 → 초신성 폭발’은 통합과학 우주 단원의 최빈출 논리 연결입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · 원소 생성 장소 3분류",
+        "title": "원소 이름만 보고도 생성 장소를 바로 찍어라!",
+        "body": "선지에 원소가 나오면 딱 3칸으로 분류하세요: ① <b>수소·헬륨</b> → 빅뱅(약 3분), ② <b>탄소·산소·규소·철</b> → 별 내부 핵융합(단, 태양 정도 별은 탄소·산소까지만!), ③ <b>금·납·우라늄</b>(철보다 무거운 원소) → 초신성 폭발 및 중성자별 합병!"
+      },
+      "think_break": {
+        "question": "태양은 미래에 진화의 마지막 단계에서 초신성 폭발을 일으켜 철과 우라늄을 만들어 낼까요?",
+        "hint": "태양의 질량은 초신성 폭발을 일으킬 만큼 크지 않습니다.",
+        "answer": "아니요! 태양은 적색 거성을 거쳐 행성상 성운과 백색 왜성으로 진화를 마치며, 탄소와 산소까지만 생성합니다.",
+        "explanation": "철 중심핵 형성과 초신성 폭발은 태양보다 훨씬 무거운 별의 대표적 진화 경로에서 일어납니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "태양계·지구의 형성과 우주·지구·생명체의 원소 질량비 비교",
+      "tldr": "태양계 성운 원반에서 안쪽은 암석질 지구형 행성, 바깥쪽은 얼음 응축 후 기체 포획으로 목성형 행성이 탄생했다. 우주(H·He), 지구 전체(Fe·O), 지각(O·Si), 인체(O·C·H)의 구성 원소 질량비 차이를 꼭 비교하자!",
+      "concept_html": "<p>우리 태양계는 약 $46$억 년 전, 초신성 폭발 등의 잔해(무거운 원소들!)가 섞인 거대한 <b>태양계 성운</b>이 중력으로 수축하면서 시작되었습니다. 성운이 수축하면 회전 속도가 빨라지며 납작한 원반 모양이 되고, 중심에는 원시 태양이, 원반에서는 미행성체가 충돌·병합하여 원시 행성들이 태어났습니다.</p><table><thead><tr><th>구분</th><th>지구형 행성 (수·금·지·화)</th><th>목성형 행성 (목·토·천·해)</th></tr></thead><tbody><tr><td><b>형성 위치 온도</b></td><td>태양 근처 → <b>고온</b> (녹는점 높은 금속·암석만 응축)</td><td>태양에서 먼 곳 → <b>저온</b> (<b>얼음 응축</b>으로 큰 핵 형성 후, 강한 중력으로 주변 <b>수소·헬륨 기체 포획</b>!)</td></tr><tr><td><b>주성분</b></td><td>철, 니켈, 규산염 암석 (무거운 물질)</td><td>수소, 헬륨 등 가벼운 기체와 얼음</td></tr><tr><td><b>반지름 · 질량</b></td><td>작다</td><td>매우 크다</td></tr><tr><td><b>평균 밀도</b></td><td><b>크다</b> (단단한 암석·금속!)</td><td><b>작다</b> (가벼운 기체!)</td></tr></tbody></table><p><b>원시 지구의 진화</b>: ① 미행성체 충돌 열로 <b>마그마 바다</b> 형성 $\\to$ ② 밀도가 큰 철·니켈은 중심으로 가라앉아 <b>핵</b>, 가벼운 규산염 물질은 떠올라 <b>맨틀</b>로 분리 $\\to$ ③ 표면이 식어 <b>원시 지각</b> 형성 $\\to$ ④ 대기 수증기가 응결해 비가 내려 <b>원시 바다</b>가 형성되었다. (이후 원시 바다와 같은 수중 환경에서 최초의 생명체가 출현했다는 여러 생명 기원 가설이 연구되고 있다.)</p><p><b>핵심 비교! 우주·지구 전체·지각·인체의 원소 질량비</b>: 우주는 빅뱅이 만든 <b>수소·헬륨</b>이 대부분이지만, 지구는 무거운 원소가 모여 <b>지구 전체는 철(약 $35\\%$)·산소(약 $30\\%$)</b>, <b>지각은 산소(약 $46\\%$)·규소(약 $28\\%$)</b>, <b>인체는 산소(약 $65\\%$)·탄소(약 $18\\%$)·수소(약 $10\\%$)</b>가 가장 큰 비중을 차지한다!</p>",
+      "figure_title": "우주 · 지구 전체 · 지각 · 인체의 구성 원소 질량비(%) 띠그래프 비교",
+      "svg": "<svg role=\"img\" aria-label=\"우주, 지구 전체, 지각, 인체의 주요 구성 원소 질량비 백분율을 띠그래프로 비교하는 도식\" viewBox=\"0 0 640 244\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"220\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">우주 · 지구 전체 · 지각 · 인체의 원소 질량비(%) 비교</text>\n\n  <!-- Bar width = 460px (1% = 4.6px), x=140..600 -->\n  <!-- 1. 우주: H 74%, He 24%, 기타 2% -->\n  <text x=\"130\" y=\"68\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">우주</text>\n  <rect x=\"140\" y=\"50\" width=\"340\" height=\"26\" fill=\"#2563eb\"/><text x=\"310\" y=\"67\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">수소(H) 약 74%</text>\n  <rect x=\"480\" y=\"50\" width=\"110\" height=\"26\" fill=\"#60a5fa\"/><text x=\"535\" y=\"67\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1e3a8a\">He 약 24%</text>\n  <rect x=\"590\" y=\"50\" width=\"10\" height=\"26\" fill=\"#cbd5e1\"/>\n\n  <!-- 2. 지구 전체: Fe 35%, O 30%, Si 15%, Mg 13%, 기타 7% -->\n  <text x=\"130\" y=\"110\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">지구 전체</text>\n  <rect x=\"140\" y=\"92\" width=\"161\" height=\"26\" fill=\"#dc2626\"/><text x=\"220\" y=\"109\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">철(Fe) 35%</text>\n  <rect x=\"301\" y=\"92\" width=\"138\" height=\"26\" fill=\"#0891b2\"/><text x=\"370\" y=\"109\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">산소(O) 30%</text>\n  <rect x=\"439\" y=\"92\" width=\"69\" height=\"26\" fill=\"#d97706\"/><text x=\"473\" y=\"109\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">Si 15%</text>\n  <rect x=\"508\" y=\"92\" width=\"60\" height=\"26\" fill=\"#16a34a\"/><text x=\"538\" y=\"109\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">Mg 13%</text>\n  <rect x=\"568\" y=\"92\" width=\"32\" height=\"26\" fill=\"#cbd5e1\"/>\n\n  <!-- 3. 지각: O 46%, Si 28%, Al 8%, Fe 5%, 기타 13% -->\n  <text x=\"130\" y=\"152\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0e7490\">지각</text>\n  <rect x=\"140\" y=\"134\" width=\"212\" height=\"26\" fill=\"#0891b2\"/><text x=\"246\" y=\"151\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">산소(O) 약 46%</text>\n  <rect x=\"352\" y=\"134\" width=\"129\" height=\"26\" fill=\"#d97706\"/><text x=\"416\" y=\"151\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">규소(Si) 28%</text>\n  <rect x=\"481\" y=\"134\" width=\"37\" height=\"26\" fill=\"#64748b\"/><text x=\"499\" y=\"151\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">Al</text>\n  <rect x=\"518\" y=\"134\" width=\"23\" height=\"26\" fill=\"#dc2626\"/>\n  <rect x=\"541\" y=\"134\" width=\"59\" height=\"26\" fill=\"#cbd5e1\"/><text x=\"570\" y=\"151\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#3f3f46\">기타</text>\n\n  <!-- 4. 인체(생명체): O 65%, C 18%, H 10%, N 3%, 기타 4% -->\n  <text x=\"130\" y=\"194\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">인체</text>\n  <rect x=\"140\" y=\"176\" width=\"299\" height=\"26\" fill=\"#0891b2\"/><text x=\"289\" y=\"193\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\">산소(O) 약 65% (물+유기물)</text>\n  <rect x=\"439\" y=\"176\" width=\"83\" height=\"26\" fill=\"#14532d\"/><text x=\"480\" y=\"193\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#fff\">탄소 18%</text>\n  <rect x=\"522\" y=\"176\" width=\"46\" height=\"26\" fill=\"#2563eb\"/><text x=\"545\" y=\"193\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#fff\">H 10%</text>\n  <rect x=\"568\" y=\"176\" width=\"32\" height=\"26\" fill=\"#cbd5e1\"/>\n\n  <text x=\"320\" y=\"222\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#52525b\">※ 지구 전체 1위는 철(핵 집중!), 지각 1·2위는 산소·규소(규산염), 인체 1·2위는 산소·탄소(물·탄소화합물)!</text>\n</svg>",
+      "figure_caption": "지구 전체에서는 핵에 가라앉은 철($\\mathrm{Fe}$)이 가장 많지만, 지각에서는 산소($\\mathrm{O}$)와 규소($\\mathrm{Si}$), 인체에서는 산소($\\mathrm{O}$)와 탄소($\\mathrm{C}$)의 질량비가 가장 크다.",
+      "worked_example": {
+        "title": "지구형 행성 vs 목성형 행성 물리량 그래프 분석",
+        "problem": "태양계 행성을 물리량에 따라 A 그룹(평균 밀도 $3.9\\sim 5.5\\text{ g/cm}^3$, 반지름 작음)과 B 그룹(평균 밀도 $0.7\\sim 1.6\\text{ g/cm}^3$, 반지름 큼)으로 나누었다. A, B는 각각 어떤 행성 그룹이며, 왜 A의 평균 밀도가 더 큰지 형성 당시 온도와 연결해 설명하시오.",
+        "idea": "반지름과 질량은 목성형이 압도적으로 크지만, ‘평균 밀도’는 금속·암석으로 이루어진 지구형이 훨씬 크다!",
+        "steps": [
+          "A는 <b>지구형 행성</b>(수·금·지·화), B는 <b>목성형 행성</b>(목·토·천·해)이다.",
+          "태양에 가까운 영역(A)은 온도가 높아 수소·헬륨 같은 가벼운 기체는 날아가고 녹는점이 높고 무거운 철·니켈·규산염 암석만 남아 뭉쳤으므로 평균 밀도가 크다.",
+          "태양에서 먼 영역(B)은 온도가 낮아 얼음과 가벼운 기체(수소·헬륨)를 대량으로 끌어모았으므로 크기는 크지만 평균 밀도는 작다."
+        ],
+        "why": "‘질량이 크면 밀도도 크다’고 착각하기 쉽습니다! 목성형 행성은 질량은 크지만 부피가 훨씬 더 커서 평균 밀도는 지구형보다 작습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 태양계 성운의 회전 방향",
+        "title": "모든 행성이 같은 방향(서→동)으로 공전하는 증거 = 하나의 회전 원반!",
+        "body": "태양계의 모든 행성이 거의 같은 평면(황도면) 위에서 같은 방향(서→동)으로 공전하는 이유는, <b>하나의 태양계 성운이 회전하며 수축해 납작한 원반을 만든 뒤</b> 그 원반 속에서 행성들이 태어났기 때문입니다."
+      },
+      "think_break": {
+        "question": "원시 지구에 최초의 생명체가 육지가 아니라 ‘바다’에서 먼저 탄생한 까닭은 무엇일까요?",
+        "hint": "당시 대기에는 산소($\\mathrm{O_2}$)가 없어 오존층($\\mathrm{O_3}$)이 만들어지지 못했습니다!",
+        "answer": "오존층이 없어 지표면에 강한 자외선이 쏟아졌기 때문에, 바닷물이 자외선을 차단해 주는 보호막 역할을 했기 때문입니다.",
+        "explanation": "이후 바다에서 광합성 생물(남세균)이 등장해 산소를 내뿜고 대기 중에 오존층이 형성된 뒤에야 육상 생물이 출현할 수 있었습니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 비둘기 똥과 노벨 물리학상",
+    "title": "안테나의 잡음을 청소하다 우주의 탄생 소리를 듣다!",
+    "story": "<p>1964년 미국 벨 연구소의 아노 펜지어스와 로버트 윌슨은 거대한 나팔 모양 전파 안테나로 위성 통신을 연구하다 이상한 잡음에 시달렸습니다. 안테나를 낮에 돌리든 밤에 돌리든, 북쪽을 향하든 남쪽을 향하든 똑같은 세기의 미세한 마이크로파 잡음이 365일 내내 들렸던 것이죠. 두 사람은 안테나 안에 둥지를 튼 비둘기를 쫓아내고 배설물까지 싹 닦아 냈지만 잡음은 사라지지 않았습니다.</p><p>그 정체는 다름 아닌 프린스턴 대학의 이론 물리학자들이 찾고 있던 <b>‘빅뱅의 메아리’—우주배경복사</b>였습니다! 비둘기 똥인 줄 알고 닦아 내려던 잡음이 우주 탄생의 결정적 증거로 밝혀지면서, 두 사람은 1978년 노벨 물리학상을 거머쥐었습니다.</p>",
+    "takeaway": "설명되지 않는 작은 ‘잡음’을 끝까지 파고드는 태도가 우주 탄생의 비밀을 열었다!"
+  },
+  "math_history": {
+    "era": "20세기 초반 (1929년 ~ 1948년)",
+    "mathematician": "에드윈 허블(Hubble) · 조지 가모프(Gamow)",
+    "title": "영원히 멈춰 있던 우주를 팽창시킨 허블과 빅뱅의 예언자 가모프",
+    "story": "<p>20세기 초까지 아인슈타인조차 우주는 크기가 변하지 않고 영원히 정지해 있다고 믿었다. 하지만 1929년 미국의 천문학자 <strong>에드윈 허블</strong>은 외부 은하들의 스펙트럼을 관측하다가, 멀리 있는 은하일수록 빛의 파장이 붉은 쪽으로 더 크게 치우치는 <strong>적색 편이</strong>를 발견했다. 우주가 실제로 팽창하고 있었던 것이다!</p><p>이를 바탕으로 1948년 물리학자 <strong>조지 가모프</strong>는 “시간을 거꾸로 돌리면 우주는 초고온의 한 점에서 대폭발(빅뱅)로 시작했을 것”이라며 <strong>빅뱅 우주론</strong>을 제시했다. 그는 당시 아무도 보지 못했던 우주배경복사의 존재와 수소·헬륨 질량비 $3:1$을 정확히 예언했고, 훗날 관측이 그의 예언과 완벽히 일치하면서 빅뱅 우주론은 현대 우주론의 표준이 되었다.</p>",
+    "legacy": "허블의 관측과 가모프의 이론 예측은 인류가 우주의 나이와 기원, 그리고 우리 몸속 원소의 뿌리를 과학적으로 증명하는 길을 열었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "수소와 헬륨의 ‘개수비’와 ‘질량비’를 혼동하기",
+      "wrong": "빅뱅 직후 생성된 수소와 헬륨의 개수비는 $3:1$이다.",
+      "missing_condition": "헬륨 원자핵 1개는 수소 원자핵 1개보다 질량이 4배!",
+      "right": "수소 : 헬륨의 <b>개수비는 약 $12:1$</b>이고, <b>질량비가 약 $3:1$</b>이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "철보다 무거운 원소도 별 내부 핵융합으로 만든다고 착각하기",
+      "wrong": "질량이 매우 큰 별의 중심부에서는 핵융합으로 우라늄까지 생성된다.",
+      "missing_condition": "철($\\mathrm{Fe}$) 원자핵이 가장 안정하여 핵융합 한계!",
+      "right": "별 내부 핵융합은 <b>철($\\mathrm{Fe}$)까지만</b> 가능하며, 금·우라늄 등 철보다 무거운 원소는 <b>초신성 폭발과 중성자별 합병</b> 등으로 생성된다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "목성형 행성이 지구형 행성보다 평균 밀도가 크다고 오해하기",
+      "wrong": "목성형 행성은 질량이 매우 크므로 평균 밀도도 지구형 행성보다 크다.",
+      "missing_condition": "밀도 $=$ 질량 $\\div$ 부피! 주성분이 기체 vs 암석!",
+      "right": "목성형 행성은 가벼운 기체(수소·헬륨)가 주성분이므로 <b>평균 밀도는 지구형 행성보다 작다</b>."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "빅뱅 핵합성 비율",
+      "math": "$p:n = 7:1 \\implies \\mathrm{H}:\\mathrm{He}$ 질량비 $= 3:1$",
+      "condition": "빅뱅 후 약 3분 (개수비는 $12:1$)",
+      "counterexample": "원자 형성(우주배경복사)은 약 38만 년 후!"
+    },
+    {
+      "label": "별빛 스펙트럼 판독",
+      "math": "같은 원소 $\\implies$ 방출선 위치 $=$ 흡수선 위치",
+      "condition": "원소의 모든 선이 빠짐없이 일치해야 포함",
+      "counterexample": "일부 선만 겹치면 해당 원소 미포함"
+    },
+    {
+      "label": "별의 진화와 원소 한계",
+      "math": "태양급: $\\mathrm{C, O}$ / 무거운 별: $\\mathrm{Fe}$ / 초신성·중성자별 합병: $\\mathrm{Au, U}$",
+      "condition": "주계열성 $=$ 중력과 내부 압력의 평형",
+      "counterexample": "태양은 초신성 폭발 없이 백색 왜성으로 종료"
+    },
+    {
+      "label": "지구형 vs 목성형 행성",
+      "math": "지구형(밀도 크고 작음) vs 목성형(밀도 작고 큼)",
+      "condition": "태양계 성운 원반의 거리별 온도 차이",
+      "counterexample": "질량이 큰 목성이 지구보다 밀도는 작음"
+    }
+  ]
+}

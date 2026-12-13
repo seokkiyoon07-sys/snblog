@@ -1,0 +1,240 @@
+.cafe {
+  --surface: linear-gradient(115deg, #a97f5d, #4e2e23);
+  display: grid;
+  grid-template-columns: 35% 65%;
+  padding: 17px;
+  align-items: center;
+  --accent: #ffdfa8 !important;
+}
+.ticket {
+  background: #fffbef;
+  color: #452d1e;
+  transform: rotate(-4deg);
+  padding: 11%;
+  box-shadow: 0 9px 18px #2a170566;
+  display: grid;
+  gap: 8px;
+  text-align: center;
+  border-radius: 6px;
+}
+.ticket small {
+  font-size: 11px;
+}
+.ticket h4 {
+  letter-spacing: 0.16em;
+}
+.vault {
+  --surface: repeating-linear-gradient(
+    115deg,
+    #303d4a,
+    #303d4a 2px,
+    #2a3644 3px,
+    #2a3644 5px
+  );
+  text-align: center;
+}
+.vaultDoor {
+  width: 164px;
+  height: 164px;
+  display: grid;
+  place-items: center;
+  align-self: center;
+  border: 12px ridge #9aaabb;
+  border-radius: 50%;
+  box-shadow: 0 10px 20px #0009;
+  background: repeating-conic-gradient(#8a9baa 0deg 2deg, #25374e 2deg 10deg);
+}
+.vaultDoor div {
+  width: 86%;
+  height: 86%;
+  border-radius: 50%;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  background: #0c182a;
+  color: #ffa579;
+  font-size: 19px;
+}
+.vaultDoor[data-open='true'] div {
+  color: #61ffc8;
+  box-shadow: 0 0 32px #68ffbe;
+}
+.credit {
+  --surface: radial-gradient(ellipse at top right, #543e65, #170e25);
+  --accent: #ffdd91 !important;
+}
+.gauge {
+  position: relative;
+  width: min(100%, 510px);
+  margin: auto;
+  aspect-ratio: 100/53.98;
+  display: grid;
+  place-items: center;
+}
+.gauge article,
+.gauge > i {
+  position: absolute;
+  left: 0;
+  height: 100%;
+  border-radius: 4cqw;
+}
+.gauge article {
+  background: linear-gradient(130deg, #153968, #237996, #183569 75%, #112143);
+  box-shadow:
+    0 11px 22px #0006,
+    inset 0 2px 1px #fff6;
+  padding: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.gauge strong {
+  font-size: clamp(17px, 4cqw, 29px);
+  letter-spacing: 0.21em;
+  font-style: italic;
+}
+.gauge span {
+  font: 500 clamp(9px, 2.55cqw, 19px) monospace;
+  letter-spacing: 0.04em;
+}
+.gauge article i {
+  background: repeating-linear-gradient(#e7c26e 0 20%, #71502c 20% 23%);
+  width: 17%;
+  aspect-ratio: 1.4;
+  border-radius: 20%;
+}
+.gauge > i {
+  border: 2px dashed #ffde80;
+}
+.duel,
+.barber {
+  --surface: #2c1f1a;
+  --accent: #ffd08a !important;
+}
+.lidar {
+  --surface: #0c1728;
+  --accent: #94f4ec !important;
+}
+.hud,
+.address {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.plot,
+.search {
+  --surface: #eff5fa;
+  --fg: #193453;
+  --accent: #006859 !important;
+  --ink: #fff !important;
+}
+.address {
+  border-radius: 30px;
+  background: white;
+  padding: 12px 18px;
+  box-shadow: 0 2px 13px #0b334121;
+  font-size: 17px;
+  font-weight: 700;
+}
+.search article {
+  display: grid;
+  grid-template-columns: 40px 1fr 72px;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  padding: 14px;
+  border-radius: 9px;
+}
+.search article strong {
+  font: 700 23px Georgia;
+  text-align: center;
+  color: #3067ba;
+}
+.search article b {
+  text-align: right;
+  font-size: 17px;
+}
+.search article h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+.slots {
+  --surface: #241948;
+  --accent: #ffce72 !important;
+}
+.bins {
+  display: flex;
+  gap: 7px;
+}
+.bins button {
+  flex: 1;
+  height: 110px;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px !important;
+}
+.bins strong {
+  font-size: 30px;
+  margin-top: 6px;
+}
+.bins span {
+  display: flex;
+  width: 100%;
+  background: #0003;
+  padding: 6px 2px;
+  justify-content: center;
+  gap: 3px;
+}
+.bins i {
+  font-weight: 800;
+  font-style: normal;
+  min-width: 22px;
+  background: white;
+  color: #2c214c;
+  border-radius: 50%;
+}
+.trip {
+  --surface: #142b30;
+  --accent: #fcd05c !important;
+}
+.road {
+  height: 64px;
+  background:
+    linear-gradient(transparent 46%, #fff4 46% 54%, transparent 54%), #425552;
+  border-block: 2px solid #a4b7a3;
+  position: relative;
+}
+.road svg {
+  position: absolute;
+  top: 13px;
+  color: #ffdb6b;
+  fill: #293b3d;
+}
+@container (max-width:580px) {
+  .cafe {
+    grid-template-columns: 100%;
+    padding: 15px 3px 4px;
+  }
+  .ticket {
+    width: 48%;
+    justify-self: center;
+    gap: 4px;
+    padding: 4%;
+  }
+  .ticket h4 {
+    font-size: 12px;
+  }
+  .ticket small {
+    font-size: 9px;
+  }
+  .search article {
+    grid-template-columns: 22px 1fr 60px;
+    gap: 7px;
+  }
+  .search article b {
+    font-size: 14px;
+  }
+}

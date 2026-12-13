@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학1 08단원 이차부등식">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학1 · 08단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 08</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">이차부등식</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">표 외우기 금지! 포물선 그림 한 장으로 끝내는 이차부등식 · 절대부등식 · 근의 분리</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 205" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="c08h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel -->
+  <rect x="14" y="12" width="298" height="182" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <rect x="46" y="21" width="234" height="22" rx="2" fill="#f8f2f1"/>
+  <text x="163" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">바닥을 뚫고 잠수 (교점 2개)</text>
+
+  <polygon points="124.7,114.0 124.8,114.2 126.2,116.6 127.6,118.9 129.0,121.0 130.4,123.2 131.8,125.2 133.2,127.1 134.6,129.0 136.0,130.8 137.4,132.4 138.8,134.0 140.2,135.5 141.6,137.0 143.0,138.3 144.4,139.5 145.8,140.7 147.2,141.8 148.6,142.8 150.0,143.7 151.4,144.5 152.8,145.2 154.2,145.9 155.6,146.4 157.0,146.9 158.4,147.3 159.8,147.6 161.2,147.8 162.6,148.0 164.0,148.0 165.4,148.0 166.8,147.8 168.2,147.6 169.6,147.3 171.0,146.9 172.4,146.4 173.8,145.9 175.2,145.2 176.6,144.5 178.0,143.7 179.4,142.8 180.8,141.8 182.2,140.7 183.6,139.5 185.0,138.3 186.4,137.0 187.8,135.5 189.2,134.0 190.6,132.4 192.0,130.8 193.4,129.0 194.8,127.1 196.2,125.2 197.6,123.2 199.0,121.0 200.4,118.9 201.8,116.6 203.2,114.2 203.3,114.0" fill="#f8f2f1"/>
+  <line x1="34" y1="114" x2="288" y2="114" stroke="#6e6a62" stroke-width="1.4" marker-end="url(#c08h-arr)"/>
+  <path d="M 96.8,48.7 L 98.2,52.7 L 99.6,56.8 L 101.0,60.7 L 102.4,64.5 L 103.8,68.3 L 105.2,71.9 L 106.6,75.5 L 108.0,79.0 L 109.4,82.4 L 110.8,85.7 L 112.2,89.0 L 113.6,92.1 L 115.0,95.2 L 116.4,98.2 L 117.8,101.0 L 119.2,103.8 L 120.6,106.6 L 122.0,109.2 L 123.4,111.7 L 124.7,114.0" fill="none" stroke="#2b4560" stroke-width="2.5"/>
+  <path d="M 124.8,114.2 L 126.2,116.6 L 127.6,118.9 L 129.0,121.0 L 130.4,123.2 L 131.8,125.2 L 133.2,127.1 L 134.6,129.0 L 136.0,130.8 L 137.4,132.4 L 138.8,134.0 L 140.2,135.5 L 141.6,137.0 L 143.0,138.3 L 144.4,139.5 L 145.8,140.7 L 147.2,141.8 L 148.6,142.8 L 150.0,143.7 L 151.4,144.5 L 152.8,145.2 L 154.2,145.9 L 155.6,146.4 L 157.0,146.9 L 158.4,147.3 L 159.8,147.6 L 161.2,147.8 L 162.6,148.0 L 164.0,148.0 L 165.4,148.0 L 166.8,147.8 L 168.2,147.6 L 169.6,147.3 L 171.0,146.9 L 172.4,146.4 L 173.8,145.9 L 175.2,145.2 L 176.6,144.5 L 178.0,143.7 L 179.4,142.8 L 180.8,141.8 L 182.2,140.7 L 183.6,139.5 L 185.0,138.3 L 186.4,137.0 L 187.8,135.5 L 189.2,134.0 L 190.6,132.4 L 192.0,130.8 L 193.4,129.0 L 194.8,127.1 L 196.2,125.2 L 197.6,123.2 L 199.0,121.0 L 200.4,118.9 L 201.8,116.6 L 203.2,114.2" fill="none" stroke="#8c3b32" stroke-width="2.5"/>
+  <path d="M 203.3,114.0 L 204.6,111.7 L 206.0,109.2 L 207.4,106.6 L 208.8,103.8 L 210.2,101.0 L 211.6,98.2 L 213.0,95.2 L 214.4,92.1 L 215.8,89.0 L 217.2,85.7 L 218.6,82.4 L 220.0,79.0 L 221.4,75.5 L 222.8,71.9 L 224.2,68.3 L 225.6,64.5 L 227.0,60.7 L 228.4,56.8 L 229.8,52.7 L 231.2,48.7" fill="none" stroke="#2b4560" stroke-width="2.5"/>
+
+  <circle cx="124.7" cy="114" r="4.5" fill="#1a1917" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="203.3" cy="114" r="4.5" fill="#1a1917" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="114.7" y="131" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">α</text>
+  <text x="213.3" y="131" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">β</text>
+
+  <text x="72" y="84" text-anchor="middle" font-size="11" font-weight="800" fill="#243b53">위 (양수)</text>
+  <text x="254" y="84" text-anchor="middle" font-size="11" font-weight="800" fill="#243b53">위 (양수)</text>
+  <text x="164" y="135" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">아래 (음수)</text>
+  <text x="163" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">바깥쪽은 양수 · 사이 구간은 음수</text>
+
+  <!-- Right panel -->
+  <rect x="328" y="12" width="298" height="182" rx="2" fill="#ffffff" stroke="#c5d3e0" stroke-width="1.4"/>
+  <rect x="360" y="21" width="234" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="477" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">바닥 위에 붕 떠 있음 (교점 0개)</text>
+
+  <rect x="348" y="96" width="248" height="36" fill="#f2f5f8" opacity="0.7"/>
+  <line x1="348" y1="132" x2="600" y2="132" stroke="#6e6a62" stroke-width="1.4" marker-end="url(#c08h-arr)"/>
+  <path d="M 429.6,50.9 L 431.2,53.9 L 432.8,56.7 L 434.4,59.4 L 436.0,62.0 L 437.6,64.5 L 439.2,66.9 L 440.8,69.2 L 442.4,71.4 L 444.0,73.5 L 445.6,75.5 L 447.2,77.4 L 448.8,79.2 L 450.4,80.9 L 452.0,82.5 L 453.6,84.0 L 455.2,85.3 L 456.8,86.6 L 458.4,87.8 L 460.0,88.9 L 461.6,89.9 L 463.2,90.7 L 464.8,91.5 L 466.4,92.2 L 468.0,92.7 L 469.6,93.2 L 471.2,93.5 L 472.8,93.8 L 474.4,93.9 L 476.0,94.0 L 477.6,93.9 L 479.2,93.8 L 480.8,93.5 L 482.4,93.2 L 484.0,92.7 L 485.6,92.2 L 487.2,91.5 L 488.8,90.7 L 490.4,89.9 L 492.0,88.9 L 493.6,87.8 L 495.2,86.6 L 496.8,85.3 L 498.4,84.0 L 500.0,82.5 L 501.6,80.9 L 503.2,79.2 L 504.8,77.4 L 506.4,75.5 L 508.0,73.5 L 509.6,71.4 L 511.2,69.2 L 512.8,66.9 L 514.4,64.5 L 516.0,62.0 L 517.6,59.4 L 519.2,56.7 L 520.8,53.9 L 522.4,50.9" fill="none" stroke="#2b4560" stroke-width="2.5"/>
+  <circle cx="476" cy="94" r="4.5" fill="#2b4560" stroke="#ffffff" stroke-width="1.3"/>
+  <line x1="476" y1="99" x2="476" y2="130" stroke="#2b4560" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text x="530" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#243b53">항상 바닥 위!</text>
+  <text x="477" y="180" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">모든 실수에서 언제나 양수!</text>
+</svg>
+  </g>
+</svg>

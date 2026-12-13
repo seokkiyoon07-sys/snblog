@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합사회1 03단원 자연환경과 인간">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합사회1 · 03단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 03</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">자연환경과 인간</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">기후·지형과 삶의 방식, 자연재해와 안전권, 인간 중심주의 vs 생태 중심주의, 환경 문제의 해법</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid meet">
+  <!-- Latitude bar -->
+  <rect x="20" y="16" width="600" height="24" rx="2" fill="#f5f3ed" stroke="#d6d2c9"></rect>
+  <text x="58" y="32" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">적도 (0°)</text>
+  <text x="320" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">← 저위도 ──────── 중위도 ──────── 고위도 →</text>
+  <text x="582" y="32" text-anchor="middle" font-size="11" font-weight="800" fill="#243b53">극지방 (90°)</text>
+
+  <!-- 5 Climate Cards -->
+  <rect x="20" y="50" width="112" height="176" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.4"></rect>
+  <text x="76" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">A 열대</text>
+  <text x="76" y="90" text-anchor="middle" font-size="11" fill="#7f1d1d">최한월 18°C 이상</text>
+  <rect x="30" y="102" width="92" height="54" rx="2" fill="#ffffff" stroke="#d4ada8"></rect>
+  <text x="76" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">고상 가옥</text>
+  <text x="76" y="138" text-anchor="middle" font-size="11" fill="#4f4c46">급경사 지붕</text>
+  <text x="76" y="176" text-anchor="middle" font-size="11" fill="#6b2a23">향신료·기름 요리</text>
+  <text x="76" y="196" text-anchor="middle" font-size="11" fill="#6b2a23">얇고 헐렁한 옷</text>
+
+  <rect x="142" y="50" width="112" height="176" rx="2" fill="#f5f0e3" stroke="#7c5c2b" stroke-width="1.4"></rect>
+  <text x="198" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#6e5024">B 건조</text>
+  <text x="198" y="90" text-anchor="middle" font-size="10.5" fill="#78350f">기온·계절 건조 기준</text>
+  <rect x="152" y="102" width="92" height="54" rx="2" fill="#ffffff" stroke="#d6c39c"></rect>
+  <text x="198" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">흙벽돌·게르</text>
+  <text x="198" y="138" text-anchor="middle" font-size="11" fill="#4f4c46">작은 창·평지붕</text>
+  <text x="198" y="176" text-anchor="middle" font-size="11" fill="#5e441e">오아시스·유목</text>
+  <text x="198" y="196" text-anchor="middle" font-size="11" fill="#5e441e">온몸 감싸는 천</text>
+
+  <rect x="264" y="50" width="112" height="176" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.4"></rect>
+  <text x="320" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#2a4a3a">C 온대</text>
+  <text x="320" y="90" text-anchor="middle" font-size="11" fill="#244234">최한월 −3~18°C</text>
+  <rect x="274" y="102" width="92" height="54" rx="2" fill="#ffffff" stroke="#b2c7bc"></rect>
+  <text x="320" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">사계절 뚜렷</text>
+  <text x="320" y="138" text-anchor="middle" font-size="11" fill="#4f4c46">온돌+마루(한국)</text>
+  <text x="320" y="176" text-anchor="middle" font-size="11" fill="#1f3b2e">벼농사·혼합농업</text>
+  <text x="320" y="196" text-anchor="middle" font-size="11" fill="#1f3b2e">인구 밀집 지역</text>
+
+  <rect x="386" y="50" width="112" height="176" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"></rect>
+  <text x="442" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">D 냉대</text>
+  <text x="442" y="90" text-anchor="middle" font-size="11" fill="#1d3145">최한월 −3°C 미만</text>
+  <rect x="396" y="102" width="92" height="54" rx="2" fill="#ffffff" stroke="#c5d3e0"></rect>
+  <text x="442" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">통나무집</text>
+  <text x="442" y="138" text-anchor="middle" font-size="11" fill="#4f4c46">침엽수림(타이가)</text>
+  <text x="442" y="176" text-anchor="middle" font-size="11" fill="#1d3145">연교차 매우 큼</text>
+  <text x="442" y="196" text-anchor="middle" font-size="11" fill="#1d3145">임업·펄프 산업</text>
+
+  <rect x="508" y="50" width="112" height="176" rx="2" fill="#f4f2f8" stroke="#4b4363" stroke-width="1.4"></rect>
+  <text x="564" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#403857">E 한대</text>
+  <text x="564" y="90" text-anchor="middle" font-size="11" fill="#362f4a">최난월 10°C 미만</text>
+  <rect x="518" y="102" width="92" height="54" rx="2" fill="#ffffff" stroke="#d5d0e3"></rect>
+  <text x="564" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">툰드라 고상가옥</text>
+  <text x="564" y="138" text-anchor="middle" font-size="8.5" fill="#4f4c46">영구동토층 붕괴방지</text>
+  <text x="564" y="176" text-anchor="middle" font-size="11" fill="#362f4a">순록 유목·날고기</text>
+  <text x="564" y="196" text-anchor="middle" font-size="11" fill="#362f4a">두꺼운 털옷</text>
+</svg>
+  </g>
+</svg>

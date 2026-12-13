@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 05단원 집합의 뜻과 표현">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 05단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 05</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">집합의 뜻과 표현</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">수학의 모든 개념을 담는 그릇 — 집합 · 공집합() · 포함 관계() · 부분집합 개수(2^n)</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 202" preserveAspectRatio="xMidYMid meet">
+  <!-- Left card: Clear criterion (Set O) -->
+  <rect x="14" y="12" width="298" height="178" rx="2" fill="#ffffff" stroke="#b2c7bc" stroke-width="1.5"/>
+  <rect x="28" y="24" width="142" height="24" rx="2" fill="#f2f6f4"/>
+  <text x="99" y="40" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1f3b2e">기준이 분명함 → 집합 O</text>
+  <text x="163" y="72" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">“천연기념물 중 곤충의 모임”</text>
+
+  <rect x="34" y="88" width="122" height="44" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.3"/>
+  <text x="95" y="115" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3b2e">산굴뚝나비</text>
+
+  <rect x="170" y="88" width="122" height="44" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.3"/>
+  <text x="231" y="115" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3b2e">장수하늘소</text>
+
+  <text x="163" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f3b2e">누가 봐도 O / X 판정이 100% 일치!</text>
+  <text x="163" y="176" text-anchor="middle" font-size="11" fill="#4f4c46">예: 6의 약수의 모임, 짝수의 모임</text>
+
+  <!-- Right card: Vague criterion (Set X) -->
+  <rect x="328" y="12" width="298" height="178" rx="2" fill="#ffffff" stroke="#e2c7c3" stroke-width="1.5"/>
+  <rect x="342" y="24" width="142" height="24" rx="2" fill="#f8f2f1"/>
+  <text x="413" y="40" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">기준이 모호함 → 집합 X</text>
+  <text x="477" y="72" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">“몸집이 작은 동물의 모임”</text>
+
+  <rect x="348" y="88" width="122" height="44" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="4 2"/>
+  <text x="409" y="115" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">수달은 작나?</text>
+
+  <rect x="484" y="88" width="122" height="44" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.2" stroke-dasharray="4 2"/>
+  <text x="545" y="115" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">산양은 크나?</text>
+
+  <text x="477" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8c3b32">사람마다 기준이 달라 대상이 불분명!</text>
+  <text x="477" y="176" text-anchor="middle" font-size="11" fill="#4f4c46">예: 큰 수, 예쁜 꽃, 키가 큰 학생</text>
+</svg>
+  </g>
+</svg>

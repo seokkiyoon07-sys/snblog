@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 02단원 직선의 방정식">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 02단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 02</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">직선의 방정식</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">기울기와 한 점으로 직선을 세우고, 수직(mm&apos;=-1)과 최단거리(d)로 도형을 해부하다</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 205" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="c2u02h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Slanted line -->
+  <rect x="14" y="12" width="296" height="181" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <rect x="28" y="24" width="118" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="87" y="39" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">기울기 있는 직선</text>
+  <text x="296" y="39" text-anchor="end" font-size="11" font-weight="700" fill="#1f3b2e">일차함수 OK</text>
+
+  <line x1="42" y1="150" x2="286" y2="150" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#c2u02h-arr)"/>
+  <line x1="86" y1="178" x2="86" y2="58" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#c2u02h-arr)"/>
+  <text x="292" y="154" font-size="11" font-style="italic" fill="#6e6a62">x</text>
+  <text x="93" y="64" font-size="11" font-style="italic" fill="#6e6a62">y</text>
+
+  <line x1="56" y1="166" x2="268" y2="66" stroke="#2b4560" stroke-width="2.6"/>
+  <polygon points="130,131 206,131 206,95" fill="#f2f5f8"/>
+  <line x1="130" y1="131" x2="206" y2="131" stroke="#1a1917" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="206" y1="131" x2="206" y2="95" stroke="#1a1917" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <circle cx="130" cy="131" r="4" fill="#2b4560" stroke="#ffffff" stroke-width="1.3"/>
+  <circle cx="206" cy="95" r="4" fill="#2b4560" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="168" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">가로 변화</text>
+  <text x="242" y="117" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">세로 변화</text>
+
+  <!-- Right panel: Vertical line -->
+  <rect x="330" y="12" width="296" height="181" rx="2" fill="#ffffff" stroke="#e2c7c3" stroke-width="1.3"/>
+  <rect x="344" y="24" width="108" height="22" rx="2" fill="#f8f2f1"/>
+  <text x="398" y="39" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">세로 수직선</text>
+  <text x="612" y="39" text-anchor="end" font-size="11" font-weight="700" fill="#8c3b32">일반형 필수!</text>
+
+  <line x1="358" y1="150" x2="602" y2="150" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#c2u02h-arr)"/>
+  <line x1="402" y1="178" x2="402" y2="58" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#c2u02h-arr)"/>
+  <text x="608" y="154" font-size="11" font-style="italic" fill="#6e6a62">x</text>
+  <text x="409" y="64" font-size="11" font-style="italic" fill="#6e6a62">y</text>
+
+  <line x1="484" y1="62" x2="484" y2="176" stroke="#8c3b32" stroke-width="2.6"/>
+  <path d="M 484 139 L 495 139 L 495 150" fill="none" stroke="#8c3b32" stroke-width="1.2"/>
+  <circle cx="484" cy="150" r="4" fill="#8c3b32" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="484" y="168" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">x = c</text>
+  <rect x="504" y="84" width="108" height="48" rx="2" fill="#f8f2f1" stroke="#e2c7c3"/>
+  <text x="558" y="104" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">기울기 없음</text>
+  <text x="558" y="122" text-anchor="middle" font-size="11" fill="#4f4c46">분모(가로) = 0</text>
+</svg>
+  </g>
+</svg>

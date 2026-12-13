@@ -1,0 +1,159 @@
+{
+  "slug": "mid-02-triangle-centers",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 2,
+  "unit_name": "삼각형의 외심·내심·무게중심",
+  "subtitle": "외접원·내접원 반지름, 중선 2:1 분할, 각의 이등분선 정리까지 수능 도형 핵심 정리",
+  "tagline": "외심은 ‘꼭짓점까지 거리 같음’, 내심은 ‘변까지 거리 같음’, 무게중심은 ‘중선을 2:1로 분할’ — 세 중심의 정의만 알면 모든 공식이 따라옵니다.",
+  "reading_minutes": 12,
+  "difficulty_range": "중학 기하 핵심 · 수능 삼각함수·기하 단골",
+  "standards": ["[9수02-11]", "[9수02-14]"],
+  "sources": ["중학수학 기하 핵심", "수능 도형 연결 정리"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "왜 수능 문제에서 외접원·내접원·무게중심이 계속 나올까?",
+    "body": "수능 수학에서 <b>사인법칙</b>($\\dfrac{a}{\\sin A} = 2R$)은 외접원의 반지름 $R$을 다루고, 삼각형 넓이 공식 $S = \\dfrac{1}{2}r(a+b+c)$는 내접원의 반지름 $r$을 다루며, 좌표평면의 세 점 평균 $\\left(\\dfrac{x_1+x_2+x_3}{3},\\; \\dfrac{y_1+y_2+y_3}{3}\\right)$은 무게중심 $G$입니다.<br/><br/>세 중심의 작도법과 성질을 헷갈리지 않고 한 번에 정리해 두면 고등 도형과 좌표기하가 훨씬 쉬워집니다.",
+    "figure_title": "삼각형의 외심(O) · 내심(I) · 무게중심(G) 비교",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 206\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"삼각형의 외심, 내심, 무게중심 비교 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- Circumcenter O -->\n    <circle cx=\"106\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n    <polygon points=\"106,34 49,134 163,134\" fill=\"#faf9f5\" fill-opacity=\"0.7\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <line x1=\"106\" y1=\"100\" x2=\"106\" y2=\"34\" stroke=\"#2b4560\" stroke-width=\"1.4\"/>\n    <line x1=\"106\" y1=\"100\" x2=\"49\" y2=\"134\" stroke=\"#2b4560\" stroke-width=\"1.4\"/>\n    <line x1=\"106\" y1=\"100\" x2=\"163\" y2=\"134\" stroke=\"#2b4560\" stroke-width=\"1.4\"/>\n    <circle cx=\"106\" cy=\"100\" r=\"3.5\" fill=\"#2b4560\"/>\n    <text x=\"115\" y=\"96\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">O</text>\n    <text x=\"106\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">외심 O (꼭짓점까지 = R)</text>\n\n    <!-- Incenter I -->\n    <polygon points=\"320,34 252,150 388,150\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <circle cx=\"320\" cy=\"112\" r=\"38\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.5\"/>\n    <line x1=\"320\" y1=\"112\" x2=\"320\" y2=\"150\" stroke=\"#8c3b32\" stroke-width=\"1.4\"/>\n    <line x1=\"320\" y1=\"112\" x2=\"287\" y2=\"92\" stroke=\"#8c3b32\" stroke-width=\"1.4\"/>\n    <line x1=\"320\" y1=\"112\" x2=\"353\" y2=\"92\" stroke=\"#8c3b32\" stroke-width=\"1.4\"/>\n    <circle cx=\"320\" cy=\"112\" r=\"3.5\" fill=\"#8c3b32\"/>\n    <text x=\"329\" y=\"110\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">I</text>\n    <text x=\"320\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">내심 I (세 변까지 = r)</text>\n\n    <!-- Centroid G -->\n    <polygon points=\"534,34 466,150 602,150\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <line x1=\"534\" y1=\"34\" x2=\"534\" y2=\"150\" stroke=\"#2f5241\" stroke-width=\"1.5\"/>\n    <line x1=\"466\" y1=\"150\" x2=\"568\" y2=\"92\" stroke=\"#2f5241\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"602\" y1=\"150\" x2=\"500\" y2=\"92\" stroke=\"#2f5241\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n    <circle cx=\"534\" cy=\"111\" r=\"3.5\" fill=\"#2f5241\"/>\n    <text x=\"544\" y=\"76\" font-size=\"11\" font-weight=\"700\" fill=\"#2f5241\">2</text>\n    <text x=\"544\" y=\"135\" font-size=\"11\" font-weight=\"700\" fill=\"#2f5241\">1</text>\n    <text x=\"534\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">무게중심 G (중선 2 : 1)</text>\n  </g>\n</svg>",
+    "figure_caption": "외심(O)은 세 변의 수직이등분선, 내심(I)은 세 내각의 이등분선, 무게중심(G)은 세 중선의 교점이다.",
+    "roadmap": [
+      {
+        "step": "01. 각과 합동",
+        "desc": "이등변삼각형과 RHA·RHS 합동"
+      },
+      {
+        "step": "02. 외심·내심·무게중심 (지금 여기)",
+        "desc": "세 중심의 성질과 각의 이등분선 정리"
+      },
+      {
+        "step": "03. 도형의 닮음",
+        "desc": "평행선과 선분 비, 넓이비·부피비"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "외심(O)과 내심(I) — 직각삼각형 외심과 내접원 넓이 공식",
+      "tldr": "직각삼각형의 외심은 빗변의 중점이고, 내접원 반지름 $r$은 넓이 $S = \\dfrac{1}{2}r(a+b+c)$로 바로 구한다.",
+      "concept_html": "<p><b>외심($O$)</b>은 세 변의 수직이등분선의 교점으로, 세 꼭짓점까지의 거리가 모두 외접원 반지름 $R$로 같습니다($OA=OB=OC=R$). 특히 <b>직각삼각형의 외심은 빗변의 중점</b>이라는 사실은 수능에서 압도적으로 자주 쓰입니다!</p><p><b>내심($I$)</b>은 세 내각의 이등분선의 교점으로, 세 변까지의 수직거리가 모두 내접원 반지름 $r$로 같습니다. 삼각형을 $I$를 기준으로 3개 조각으로 쪼개면 유명한 넓이 공식이 나옵니다.</p><div class='formula-box'><div class='cond-tag'>외심·내심 핵심 공식</div><ul><li>외심 각도: $\\angle BOC = 2\\angle A$ (중심각은 원주각의 $2$배)</li><li>내심 각도: $\\angle BIC = 90^\\circ + \\dfrac{1}{2}\\angle A$</li><li><b>내접원 반지름과 넓이</b>: $S = \\dfrac{1}{2}r(a + b + c)$</li></ul></div>",
+      "figure_title": "직각삼각형의 외심(빗변의 중점)과 내접원 넓이 분할",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 188\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"직각삼각형의 외심이 빗변의 중점임을 보여주는 그림과 내접원 넓이 분할\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <path d=\"M58.0,144.0 A104,104 0 0,1 266.0,144.0\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <polygon points=\"58.0,144.0 266.0,144.0 103.8,57.8\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <path d=\"M 98.7 67.5 L 108.4 72.7 L 113.6 62.9\" fill=\"none\" stroke=\"#1a1917\" stroke-width=\"1.3\"/>\n    <line x1=\"162.0\" y1=\"144.0\" x2=\"103.8\" y2=\"57.8\" stroke=\"#2b4560\" stroke-width=\"1.7\"/>\n    <circle cx=\"162.0\" cy=\"144.0\" r=\"3.8\" fill=\"#2b4560\"/>\n    <text x=\"162.0\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">$M$ (빗변 중점 = 외심)</text>\n    <text x=\"108\" y=\"136\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2b4560\">$R$</text>\n    <text x=\"214\" y=\"136\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2b4560\">$R$</text>\n    <text x=\"142\" y=\"96\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2b4560\">$R$</text>\n\n    <line x1=\"316\" y1=\"20\" x2=\"316\" y2=\"174\" stroke=\"#d6d2c9\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n\n    <polygon points=\"478,34 366,148 590,148\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <circle cx=\"478\" cy=\"108\" r=\"40\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.4\"/>\n    <line x1=\"478\" y1=\"108\" x2=\"478\" y2=\"34\" stroke=\"#78716c\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"478\" y1=\"108\" x2=\"366\" y2=\"148\" stroke=\"#78716c\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"478\" y1=\"108\" x2=\"590\" y2=\"148\" stroke=\"#78716c\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"478\" y1=\"108\" x2=\"478\" y2=\"148\" stroke=\"#8c3b32\" stroke-width=\"1.8\"/>\n    <rect x=\"478\" y=\"138\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.2\"/>\n    <text x=\"466\" y=\"132\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">$r$</text>\n    <text x=\"478\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$S = \\frac{1}{2}r(a+b+c)$</text>\n  </g>\n</svg>",
+      "figure_caption": "직각삼각형의 빗변 중점에서 직각 꼭짓점까지 이은 선분 길이는 빗변의 절반(R)이다.",
+      "worked_example": {
+        "title": "직각삼각형의 외접원·내접원 반지름 한 번에 구하기",
+        "problem": "세 변의 길이가 $6, 8, 10$인 직각삼각형의 외접원 반지름 $R$과 내접원 반지름 $r$을 구하시오.",
+        "idea": "빗변의 절반이 $R$, 넓이 $S = \\frac{1}{2}r(a+b+c)$에서 $r$을 구한다.",
+        "steps": [
+          "빗변의 길이가 $10$이므로 외접원 반지름 $R = \\dfrac{10}{2} = 5$.",
+          "삼각형의 넓이는 $S = \\dfrac{1}{2} \\times 6 \\times 8 = 24$.",
+          "$24 = \\dfrac{1}{2} r (6 + 8 + 10) = 12r \\implies r = 2$."
+        ],
+        "why": "내접원의 접선 길이를 이용해 $r = \\frac{a+b-c}{2} = \\frac{6+8-10}{2} = 2$로도 바로 검산할 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "원 위의 지름을 빗변으로 잡으면 무조건 직각삼각형",
+        "body": "외심이 빗변의 중점이라는 성질의 역입니다. 지름 $AB$와 원 위의 점 $C$를 연결하면 $\\angle ACB = 90^\\circ$가 즉시 성립합니다."
+      },
+      "think_break": {
+        "question": "$\\triangle ABC$의 내심 $I$에 대해 $\\angle A = 60^\\circ$일 때, $\\angle BIC$의 크기는?",
+        "hint": "$\\angle BIC = 90^\\circ + \\frac{1}{2}\\angle A$를 이용해 보세요.",
+        "answer": "$120^\\circ$입니다.",
+        "explanation": "$\\angle BIC = 90^\\circ + \\frac{1}{2} \\times 60^\\circ = 120^\\circ$입니다. (참고로 외심 $O$였다면 $\\angle BOC = 2\\angle A = 120^\\circ$로 우연히 같습니다!)"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "무게중심(G)과 각의 이등분선 정리 — 길이비의 핵심",
+      "tldr": "무게중심은 중선을 꼭짓점으로부터 2:1로 나누고 삼각형을 같은 넓이 6조각으로 분할한다. 내각의 이등분선은 대변을 양옆 변의 비로 나눈다.",
+      "concept_html": "<p><b>무게중심($G$)</b>은 세 중선(꼭짓점과 대변의 중점을 이은 선분)의 교점입니다. 세 중선은 삼각형을 <b>넓이가 모두 같은 $6$개의 작은 삼각형</b>으로 쪼개며, 각 중선을 꼭짓점 쪽에서 <b>$2:1$</b>로 나눕니다.</p><p>함께 반드시 외워야 할 수능 빈출 정리가 <b>각의 이등분선 정리</b>입니다.</p><div class='formula-box'><div class='cond-tag'>각의 이등분선 정리</div>$$\\angle A\\text{의 이등분선이 } BC\\text{와 만나는 점이 } D \\implies AB : AC = BD : DC$$</div>",
+      "figure_title": "각의 이등분선 정리 (AB : AC = BD : DC)",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 186\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"삼각형 내각의 이등분선 정리 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <polygon points=\"176,32 74,152 318,152\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"176\" y1=\"32\" x2=\"185.9\" y2=\"152.0\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <path d=\"M 160.5 50.3 A 24 24 0 0 0 178.0 55.9\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.8\"/>\n    <path d=\"M 178.3 59.9 A 28 28 0 0 0 197.4 50.1\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.8\"/>\n    <text x=\"176\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$A$</text>\n    <text x=\"62\" y=\"158\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$B$</text>\n    <text x=\"324\" y=\"158\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$C$</text>\n    <text x=\"185.9\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">$D$</text>\n    <text x=\"108\" y=\"88\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2b4560\">$m$</text>\n    <text x=\"258\" y=\"88\" font-size=\"12.5\" font-weight=\"700\" fill=\"#8c3b32\">$n$</text>\n    <text x=\"130.0\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2b4560\">$m$</text>\n    <text x=\"252.0\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">$n$</text>\n\n    <rect x=\"364\" y=\"42\" width=\"246\" height=\"104\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\" stroke-width=\"1.2\"/>\n    <text x=\"382\" y=\"70\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">내각의 이등분선 정리</text>\n    <text x=\"382\" y=\"100\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2b4560\">$AB : AC = BD : DC = m : n$</text>\n    <text x=\"382\" y=\"128\" font-size=\"11.5\" fill=\"#57534e\">넓이비 $\\triangle ABD : \\triangle ACD = m : n$</text>\n  </g>\n</svg>",
+      "figure_caption": "각의 이등분선은 대변을 양옆 변의 길이비로 내분하므로, 두 삼각형의 넓이비 역시 m : n이 된다.",
+      "worked_example": {
+        "title": "각의 이등분선으로 선분 길이 구하기",
+        "problem": "$\\triangle ABC$에서 $AB = 6, AC = 9, BC = 10$이고, $\\angle A$의 이등분선이 변 $BC$와 만나는 점을 $D$라 할 때, 선분 $BD$의 길이를 구하시오.",
+        "idea": "$BD : DC = AB : AC = 6 : 9 = 2 : 3$임을 이용한다.",
+        "steps": [
+          "각의 이등분선 정리에 의해 $BD : DC = 6 : 9 = 2 : 3$.",
+          "$BD = 10 \\times \\dfrac{2}{2+3} = 4$."
+        ],
+        "why": "고등 기하의 내분점 공식이나 수능 삼각함수 넓이 분할에서도 이 비율이 그대로 쓰입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "중선 정리(파푸스의 정리)도 함께 기억하자",
+        "body": "변 $BC$의 중점이 $M$일 때 $AB^2 + AC^2 = 2(AM^2 + BM^2)$이 성립합니다. 무게중심이나 중점이 나오고 제곱합을 묻는 문제에서 매우 강력합니다."
+      },
+      "think_break": {
+        "question": "넓이가 $36$인 $\\triangle ABC$의 무게중심을 $G$라 할 때, $\\triangle GAB$의 넓이는?",
+        "hint": "세 중선은 삼각형을 똑같은 넓이 6조각으로 나누고, $\\triangle GAB$는 그중 2조각입니다.",
+        "answer": "$12$입니다.",
+        "explanation": "$\\triangle GAB = \\triangle GBC = \\triangle GCA = \\dfrac{1}{3} \\triangle ABC = \\dfrac{36}{3} = 12$입니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "외심과 내심의 위치·성질을 뒤바꾸기",
+      "wrong": "외심은 세 변까지의 거리가 같고, 내심은 세 꼭짓점까지의 거리가 같다.",
+      "right": "외접원은 꼭짓점을 지나므로 외심은 ‘꼭짓점까지 거리 = R’, 내접원은 변에 접하므로 내심은 ‘변까지 거리 = r’이다."
+    },
+    {
+      "num": "02",
+      "title": "둔각삼각형의 외심이 삼각형 내부에 있다고 착각하기",
+      "wrong": "외심과 내심은 모두 항상 삼각형 안에 있다.",
+      "right": "내심과 무게중심은 항상 내부에 있지만, 외심은 예각(내부)·직각(빗변 중점)·둔각(외부)으로 위치가 달라진다."
+    },
+    {
+      "num": "03",
+      "title": "무게중심의 2:1 방향을 거꾸로 적용하기",
+      "wrong": "변의 중점 쪽이 2, 꼭짓점 쪽이 1이다.",
+      "right": "꼭짓점 쪽이 2, 대변의 중점 쪽이 1이다 ($AG : GM = 2 : 1$)."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "외심 O",
+      "math": "$OA = OB = OC = R$, $\\angle BOC = 2\\angle A$",
+      "condition": "세 변의 수직이등분선 교점",
+      "counterexample": "직각삼각형 외심 = 빗변 중점"
+    },
+    {
+      "label": "내심 I",
+      "math": "$S = \\frac{1}{2}r(a+b+c)$, $\\angle BIC = 90^\\circ + \\frac{1}{2}\\angle A$",
+      "condition": "세 내각의 이등분선 교점",
+      "counterexample": "항상 삼각형 내부에 위치"
+    },
+    {
+      "label": "무게중심 G",
+      "math": "$AG : GM = 2 : 1$, 6조각 넓이 동일",
+      "condition": "세 중선의 교점",
+      "counterexample": "좌표는 세 꼭짓점의 평균"
+    },
+    {
+      "label": "각의 이등분선 정리",
+      "math": "$AB : AC = BD : DC$",
+      "condition": "내각의 이등분선",
+      "counterexample": "중선과 혼동 주의 (중선은 1:1)"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "응급 헬기장(외심) · 소방서(내심) · 균형점(무게중심)의 선택",
+    "story": "세 마을 $A, B, C$를 연결하는 삼각형 지도를 떠올려 보세요. 세 마을 어디서 출발해도 <b>같은 거리에 있는 응급 헬기장</b>을 지으려면 세 꼭짓점까지 거리가 같은 <b>외심($O$)</b>에 지어야 합니다.<br/><br/>반면 세 마을을 잇는 세 고속도로 어디로 출동해도 <b>가장 빨리 도로에 진입할 수 있는 소방서</b>는 세 변까지의 수직거리가 같은 <b>내심($I$)</b>이 최적입니다. 마지막으로 삼각형 모양의 단단한 판을 손가락 끝 하나로 수평하게 받치려면 넓이가 정확히 균형을 이루는 <b>무게중심($G$)</b>을 짚어야 합니다.",
+    "takeaway": "같은 삼각형이라도 ‘꼭짓점까지 거리(외심)’, ‘변까지 거리(내심)’, ‘질량 균형(무게중심)’에 따라 최적의 중심이 달라진다."
+  },
+  "math_history": {
+    "era": "1765년",
+    "mathematician": "레온하르트 오일러 (Leonhard Euler)",
+    "title": "외심·무게중심·수심이 언제나 한 직선 위에 놓이는 ‘오일러 직선’",
+    "story": "삼각형에는 외심($O$), 내심($I$), 무게중심($G$), 수심($H$, 세 높이의 교점) 등 여러 중심이 있습니다. 1765년 오일러는 정삼각형이 아닌 모든 삼각형에서 <b>외심 $O$, 무게중심 $G$, 수심 $H$가 언제나 하나의 직선 위에 놓이며, 심지어 거리비가 항상 $OG : GH = 1 : 2$</b>라는 놀라운 사실을 증명했습니다.",
+    "legacy": "따로 정의된 세 중심이 닮음과 평행선 성질로 하나의 직선 위에 묶인다는 사실은 유클리드 기하학의 대표적 아름다움으로 꼽힙니다."
+  }
+}

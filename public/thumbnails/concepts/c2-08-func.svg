@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 08단원 함수">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 08단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 08</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">함수</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">입력 하나에 출력 딱 하나 — 합성(이어 붙이기)과 역함수(되돌리기)의 모든 것</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 205" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u08h-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+    <marker id="u08h-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3b32"/>
+    </marker>
+    <marker id="u08h-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a1917"/>
+    </marker>
+  </defs>
+
+  <!-- Panel 1: Function OK -->
+  <rect x="10" y="12" width="198" height="182" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <rect x="64" y="22" width="90" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="109" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b4560">함수 OK</text>
+  <ellipse cx="56" cy="112" rx="25" ry="48" fill="#f9f7f2" stroke="#1a1917" stroke-width="1.4"/>
+  <ellipse cx="162" cy="112" rx="25" ry="48" fill="#f9f7f2" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="56" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1a1917">X</text>
+  <text x="162" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b4560">Y</text>
+  <text x="56" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">1</text>
+  <text x="56" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">2</text>
+  <text x="56" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">3</text>
+  <text x="162" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">a</text>
+  <text x="162" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">b</text>
+  <text x="162" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">c</text>
+  <line x1="68" y1="84" x2="146" y2="84" stroke="#2b4560" stroke-width="1.7" marker-end="url(#u08h-b)"/>
+  <line x1="68" y1="112" x2="146" y2="112" stroke="#2b4560" stroke-width="1.7" marker-end="url(#u08h-b)"/>
+  <line x1="68" y1="140" x2="146" y2="116" stroke="#2b4560" stroke-width="1.7" marker-end="url(#u08h-b)"/>
+  <text x="109" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1917">모든 입력에 출력 딱 1개</text>
+
+  <!-- Panel 2: Function NO -->
+  <rect x="221" y="12" width="198" height="182" rx="2" fill="#ffffff" stroke="#e2c7c3" stroke-width="1.3"/>
+  <rect x="275" y="22" width="90" height="22" rx="2" fill="#f8f2f1"/>
+  <text x="320" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">함수 NO</text>
+  <ellipse cx="267" cy="112" rx="25" ry="48" fill="#f9f7f2" stroke="#1a1917" stroke-width="1.4"/>
+  <ellipse cx="373" cy="112" rx="25" ry="48" fill="#f9f7f2" stroke="#6e6a62" stroke-width="1.4"/>
+  <text x="267" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1a1917">X</text>
+  <text x="373" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6e6a62">Y</text>
+  <text x="267" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#8c3b32">1</text>
+  <text x="267" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">2</text>
+  <text x="267" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#8c3b32">3</text>
+  <text x="373" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#6e6a62">a</text>
+  <text x="373" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#6e6a62">b</text>
+  <text x="373" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#6e6a62">c</text>
+  <line x1="279" y1="84" x2="357" y2="84" stroke="#8c3b32" stroke-width="1.7" marker-end="url(#u08h-r)"/>
+  <line x1="279" y1="88" x2="357" y2="110" stroke="#8c3b32" stroke-width="1.7" marker-end="url(#u08h-r)"/>
+  <line x1="279" y1="114" x2="357" y2="140" stroke="#6e6a62" stroke-width="1.4" marker-end="url(#u08h-k)"/>
+  <text x="302" y="146" font-size="11" font-weight="800" fill="#8c3b32">짝 없음!</text>
+  <text x="320" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#8c3b32">양다리 · 누락은 실격</text>
+
+  <!-- Panel 3: Inverse -->
+  <rect x="432" y="12" width="198" height="182" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <rect x="476" y="22" width="110" height="22" rx="2" fill="#ffffff" stroke="#2b4560" stroke-width="1"/>
+  <text x="531" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b4560">역함수 되돌리기</text>
+  <ellipse cx="478" cy="112" rx="25" ry="48" fill="#ffffff" stroke="#1a1917" stroke-width="1.4"/>
+  <ellipse cx="584" cy="112" rx="25" ry="48" fill="#ffffff" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="478" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1a1917">X</text>
+  <text x="584" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b4560">Y</text>
+  <text x="478" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">1</text>
+  <text x="478" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">2</text>
+  <text x="478" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">3</text>
+  <text x="584" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">a</text>
+  <text x="584" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">b</text>
+  <text x="584" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#2b4560">c</text>
+  <line x1="490" y1="80" x2="568" y2="80" stroke="#2b4560" stroke-width="1.7" marker-end="url(#u08h-b)"/>
+  <line x1="568" y1="90" x2="490" y2="90" stroke="#1a1917" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#u08h-k)"/>
+  <line x1="490" y1="112" x2="568" y2="112" stroke="#2b4560" stroke-width="1.7" marker-end="url(#u08h-b)"/>
+  <line x1="490" y1="142" x2="568" y2="142" stroke="#2b4560" stroke-width="1.7" marker-end="url(#u08h-b)"/>
+  <text x="531" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">일대일대응 → 거꾸로 OK</text>
+</svg>
+  </g>
+</svg>

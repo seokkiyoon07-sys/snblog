@@ -1,0 +1,263 @@
+{
+  "slug": "c2-02-line",
+  "subject": "수학",
+  "series": "공통수학2",
+  "unit_no": 2,
+  "unit_name": "직선의 방정식",
+  "subtitle": "기울기와 한 점으로 직선을 세우고, 수직($mm'=-1$)과 최단거리($d$)로 도형을 해부하다",
+  "tagline": "직선은 ‘방향(기울기)’과 ‘위치(지나는 한 점)’ 딱 두 가지 정보면 완벽하게 결정됩니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 내신·수능 도형 해석 핵심",
+  "standards": ["[10공수2-01-02]", "[10공수2-01-03]"],
+  "sources": [
+    "22개정 공통수학2 교과서 (Ⅰ. 도형의 방정식 · 02. 두 직선의 평행과 수직 · 03. 점과 직선 사이의 거리)",
+    "SN 수학 개념서 1:1 과외 에디션 · 정점·수직·거리 실전 전략"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "중학교 때 배운 $y = mx + n$으로 좌표평면의 ‘모든’ 직선을 다 쓸 수 있을까?",
+    "body": "중학교 2학년 때 우리는 직선을 $y = mx + n$이라는 일차함수로 배웠습니다. 기울기 $m$과 $y$절편 $n$만 알면 어떤 직선이든 다 적을 수 있을 것 같죠? <b>잠깐! 점 $(3, 0)$을 지나고 $y$축에 나란히 서 있는 세로 직선 $x = 3$을 $y = mx + n$으로 써 볼 수 있나요?</b><br/><br/>아무리 $m$을 $1000$, $1000000$으로 키워도 $x$의 증가량이 $0$인 완전한 세로선은 기울기를 정의할 수 없어서 절대 $y = mx + n$으로 쓸 수 없습니다! 그래서 고등학교에서는 $x$와 $y$를 동등하게 대우하는 <b>일반형 $ax + by + c = 0$</b>($a, b$ 중 적어도 하나는 $0$이 아님)을 도입합니다. 여기에 $b = 0$을 넣으면 세로선 $x = 3$까지 단 하나의 예외 없이 모두 품을 수 있죠! <b>이 단원에서는 직선의 완벽한 표기법부터 평행·수직, 그리고 점과 직선 사이의 최단거리까지 한 번에 마스터합니다.</b>",
+    "figure_title": "일차함수($y = mx + n$)의 한계와 일반형($ax + by + c = 0$)이 필요한 이유",
+    "svg": "<svg role=\"img\" aria-label=\"기울기가 있는 직선과 y축에 평행한 세로 수직선의 표현 가능 여부 비교 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c2u02h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n\n  <!-- Left panel: Slanted line -->\n  <rect x=\"14\" y=\"12\" width=\"296\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <rect x=\"28\" y=\"24\" width=\"118\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"87\" y=\"39\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">기울기 있는 직선</text>\n  <text x=\"296\" y=\"39\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">일차함수 OK</text>\n\n  <line x1=\"42\" y1=\"150\" x2=\"286\" y2=\"150\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02h-arr)\"/>\n  <line x1=\"86\" y1=\"178\" x2=\"86\" y2=\"58\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02h-arr)\"/>\n  <text x=\"292\" y=\"154\" font-size=\"11\" font-style=\"italic\" fill=\"#71717a\">x</text>\n  <text x=\"93\" y=\"64\" font-size=\"11\" font-style=\"italic\" fill=\"#71717a\">y</text>\n\n  <line x1=\"56\" y1=\"166\" x2=\"268\" y2=\"66\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n  <polygon points=\"130,131 206,131 206,95\" fill=\"#eff4ff\"/>\n  <line x1=\"130\" y1=\"131\" x2=\"206\" y2=\"131\" stroke=\"#111318\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"206\" y1=\"131\" x2=\"206\" y2=\"95\" stroke=\"#111318\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"130\" cy=\"131\" r=\"4\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.3\"/>\n  <circle cx=\"206\" cy=\"95\" r=\"4\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.3\"/>\n  <text x=\"168\" y=\"145\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">가로 변화</text>\n  <text x=\"242\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">세로 변화</text>\n\n  <!-- Right panel: Vertical line -->\n  <rect x=\"330\" y=\"12\" width=\"296\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.3\"/>\n  <rect x=\"344\" y=\"24\" width=\"108\" height=\"22\" rx=\"11\" fill=\"#fef2f2\"/>\n  <text x=\"398\" y=\"39\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">세로 수직선</text>\n  <text x=\"612\" y=\"39\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">일반형 필수!</text>\n\n  <line x1=\"358\" y1=\"150\" x2=\"602\" y2=\"150\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02h-arr)\"/>\n  <line x1=\"402\" y1=\"178\" x2=\"402\" y2=\"58\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02h-arr)\"/>\n  <text x=\"608\" y=\"154\" font-size=\"11\" font-style=\"italic\" fill=\"#71717a\">x</text>\n  <text x=\"409\" y=\"64\" font-size=\"11\" font-style=\"italic\" fill=\"#71717a\">y</text>\n\n  <line x1=\"484\" y1=\"62\" x2=\"484\" y2=\"176\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <path d=\"M 484 139 L 495 139 L 495 150\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <circle cx=\"484\" cy=\"150\" r=\"4\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.3\"/>\n  <text x=\"484\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">x = c</text>\n  <rect x=\"504\" y=\"84\" width=\"108\" height=\"48\" rx=\"9\" fill=\"#fef2f2\" stroke=\"#fecaca\"/>\n  <text x=\"558\" y=\"104\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">기울기 없음</text>\n  <text x=\"558\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">분모(가로) = 0</text>\n</svg>",
+    "figure_caption": "세로 수직선 $x = c$는 기울기가 없지만, 일반형 $ax + by + c = 0$에서 $b = 0$으로 완벽하게 표현된다!",
+    "roadmap": [
+      {
+        "step": "01. 평면좌표 (지난 단원)",
+        "desc": "두 점 사이의 거리와 내분점·중점·무게중심"
+      },
+      {
+        "step": "02. 직선의 방정식 (지금 여기)",
+        "desc": "한 점과 기울기, 정점(회전문), 평행·수직 조건, 점과 직선 사이 거리"
+      },
+      {
+        "step": "03. 원의 방정식",
+        "desc": "원과 직선의 위치 관계를 점과 직선 사이 거리 $d$와 반지름 $r$로 판별"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "직선의 방정식과 정점을 지나는 직선(회전문)",
+      "tldr": "점 $(x_1, y_1)$과 기울기 $m$이 주어지면 $y - y_1 = m(x - x_1)$! 미지수 $k$가 섞인 직선은 $k$로 묶어 ‘고정된 정점’부터 찾아라.",
+      "concept_html": "<p>점 $(3, 1)$을 지나고 기울기가 $2$인 직선을 구해 봅시다. 중학교 방식대로 $y = 2x + n$에 $(3, 1)$을 대입해 $n = -5$를 찾아도 되지만, 고등학교에서는 점과 기울기를 보자마자 한 줄로 <b>$y - 1 = 2(x - 3)$</b>이라고 적는 습관을 들여야 합니다! 왜일까요? 임의의 점 $(x, y)$와 $(3, 1)$ 사이의 기울기 $\\dfrac{y - 1}{x - 3} = 2$에서 분모를 양변에 곱한 식 그 자체이기 때문이죠.</p><p><b>여기서 잠깐! 시험에 자주 나오는 직선 $(k+1)x + (2k-1)y - 5k + 1 = 0$은 도대체 어떻게 생겼을까요?</b> 미지수 $k$ 때문에 막막해 보이지만, <b>$k$가 들어 있는 항과 없는 항으로 묶어 보세요!</b> $k(x + 2y - 5) + (x - y + 1) = 0$. <b>아하!</b> 항등식 원리에 의해 $x + 2y - 5 = 0$과 $x - y + 1 = 0$을 동시에 만족하는 점 <b>$(1, 2)$</b>를 대입하면 $k \\cdot 0 + 0 = 0$이 되어, $k$가 어떤 실수든 이 직선은 <b>점 $(1, 2)$를 회전축으로 빙글빙글 도는 회전문</b>이 됩니다!</p><div class='formula-box'><div class='cond-tag'>직선의 방정식 핵심 공식 · 정점(항등식) 원리</div>$$\\begin{aligned}\\text{① 한 점 } (x_1, y_1)\\text{, 기울기 } m &: \\; y - y_1 = m(x - x_1) \\\\\\text{② 두 절편 } (a, 0),\\; (0, b) &: \\; \\frac{x}{a} + \\frac{y}{b} = 1 \\quad (ab \\neq 0) \\\\\\text{③ 두 직선 교점을 지나는 직선} &: \\; (ax + by + c) + k(a'x + b'y + c') = 0\\end{aligned}$$</div><p><b>주의할 점 딱 하나!</b> ③번 식 $(ax+by+c) + k(a'x+b'y+c') = 0$은 두 직선의 교점을 지나는 거의 모든 직선을 나타내지만, <b>$k$ 옆에 붙은 직선 $a'x + b'y + c' = 0$ 자기 자신 단 하나는 절대 나타낼 수 없습니다!</b> (앞 괄호를 사라지게 할 $k$ 값이 없기 때문이죠.)</p>",
+      "figure_title": "정점 $(1, 2)$를 회전축으로 $k$ 값에 따라 회전하는 직선 다발",
+      "svg": "<svg role=\"img\" aria-label=\"정점 (1,2)를 중심으로 기울기 k 값에 따라 회전하는 직선 다발 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c2u02s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"14\" y=\"12\" width=\"380\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <!-- Axes -->\n  <line x1=\"36\" y1=\"154\" x2=\"374\" y2=\"154\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02s1-arr)\"/>\n  <line x1=\"152\" y1=\"182\" x2=\"152\" y2=\"26\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02s1-arr)\"/>\n  <text x=\"380\" y=\"158\" font-size=\"11\" font-style=\"italic\" fill=\"#52525b\">x</text>\n  <text x=\"159\" y=\"32\" font-size=\"11\" font-style=\"italic\" fill=\"#52525b\">y</text>\n\n  <!-- Fixed pivot point P(210, 96) representing (1, 2) -->\n  <!-- Lines rotating through (210, 96) -->\n  <line x1=\"60\" y1=\"96\" x2=\"360\" y2=\"96\" stroke=\"#a1a1aa\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"112\" y1=\"170\" x2=\"308\" y2=\"24\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <line x1=\"156\" y1=\"176\" x2=\"264\" y2=\"22\" stroke=\"#14532d\" stroke-width=\"2.0\"/>\n  <line x1=\"106\" y1=\"36\" x2=\"314\" y2=\"156\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"6 3\"/>\n\n  <!-- Pivot point -->\n  <circle cx=\"210\" cy=\"96\" r=\"6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <rect x=\"220\" y=\"80\" width=\"90\" height=\"22\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"265\" y=\"95\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">정점 (1, 2)</text>\n\n  <text x=\"314\" y=\"36\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">기울기 1</text>\n  <text x=\"268\" y=\"34\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">기울기 2</text>\n  <text x=\"318\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">기울기 −1</text>\n  <text x=\"72\" y=\"89\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">기울기 0</text>\n\n  <!-- Right card -->\n  <rect x=\"408\" y=\"12\" width=\"218\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"422\" y=\"24\" width=\"120\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"482\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">회전문(정점) 전략</text>\n  <text x=\"422\" y=\"68\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">k가 무슨 값이든</text>\n  <text x=\"422\" y=\"88\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">반드시 지나는 고정점!</text>\n  <text x=\"422\" y=\"114\" font-size=\"11.5\" fill=\"#52525b\">1. 식을 k로 묶는다</text>\n  <text x=\"422\" y=\"134\" font-size=\"11.5\" fill=\"#52525b\">2. ( )k + ( ) = 0 구조</text>\n  <text x=\"422\" y=\"154\" font-size=\"11.5\" fill=\"#52525b\">3. 양쪽 괄호 = 0 연립!</text>\n  <text x=\"422\" y=\"178\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">→ 항등식 + 기하의 만남</text>\n</svg>",
+      "figure_caption": "미지수 $k$가 포함된 직선은 먼저 $k(\\quad) + (\\quad) = 0$으로 묶어 <b>고정된 정점</b>부터 찍고 시작하라!",
+      "worked_example": {
+        "title": "정점을 지나는 직선이 선분과 만날 기울기 범위",
+        "problem": "직선 $y = m(x - 1) + 2$가 두 점 $A(2, 0),\\; B(4, 5)$를 이은 선분 $AB$와 만나도록 하는 실수 $m$의 값의 범위를 구하시오.",
+        "idea": "식 $y - 2 = m(x - 1)$을 보자마자 <b>정점 $P(1, 2)$를 지나는 회전문</b>임을 알아챈다! 정점 $P$에서 선분의 양 끝점 $A, B$로 이은 두 기울기 사이를 훑고 지나가면 된다.",
+        "steps": [
+          "직선은 $m$의 값에 관계없이 항상 정점 $P(1, 2)$를 지난다.",
+          "$P(1, 2)$와 $A(2, 0)$을 지날 때의 기울기: $m_A = \\dfrac{0 - 2}{2 - 1} = -2$.",
+          "$P(1, 2)$와 $B(4, 5)$를 지날 때의 기울기: $m_B = \\dfrac{5 - 2}{4 - 1} = 1$.",
+          "선분 $AB$는 $P$의 오른쪽에 있으므로 기울기가 $m_A$에서 $m_B$까지 커지며 선분을 훑는다. 따라서 $-2 \\le m \\le 1$."
+        ],
+        "why": "주의! 만약 정점 $P$가 선분 $AB$의 위·아래 사이에 걸쳐 세로선을 통과해야 한다면 $m \\le m_1$ 또는 $m \\ge m_2$처럼 바깥 범위가 됩니다. 반드시 간단한 스케치로 세로선 통과 여부를 확인하세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "두 직선의 교점을 직접 구하지 말고 ‘$+ k(\\quad) = 0$’으로 한 번에 세워라",
+        "body": "“두 직선 $x + y - 3 = 0$과 $2x - y + 1 = 0$의 교점과 점 $(0, 1)$을 지나는 직선”을 구할 때, 분수 교점 $\\left(\\frac{2}{3}, \\frac{7}{3}\\right)$을 구해 대입하면 계산이 지저분해집니다. 대신 $(x + y - 3) + k(2x - y + 1) = 0$에 $(0, 1)$을 대입하면 $-2 + k\\cdot 0 = 0$이 되어 만족하는 $k$가 없는데, 이는 직선 $2x - y + 1 = 0$ 자체가 이 다발에서 빠져 있기 때문입니다! (실제로 $(0, 1)$은 $2x - y + 1 = 0$ 위의 점이므로 구하는 직선은 곧 $2x - y + 1 = 0$입니다!)"
+      },
+      "think_break": {
+        "question": "직선 $kx - y + 2k + 3 = 0$은 실수 $k$의 값에 관계없이 항상 어떤 정점을 지날까요?",
+        "hint": "$k$가 붙은 항($kx + 2k$)과 안 붙은 항($-y + 3$)으로 나눠 묶어 보세요!",
+        "answer": "정점 $(-2, 3)$을 항상 지납니다!",
+        "explanation": "$k(x + 2) + (-y + 3) = 0$으로 정리하면, $x + 2 = 0$이고 $-y + 3 = 0$일 때 $k$에 관계없이 성립합니다. 따라서 정점은 $(-2, 3)$!"
+      },
+      "linked_items": {
+        "range": "#1 ~ #65",
+        "label": "직선의 방정식 · 절편 · 사분면 · 교점과 정점 · 선분과 만날 조건"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "두 직선의 평행 조건과 수직 조건",
+      "tldr": "평행은 ‘기울기 같고 $y$절편 다름’, 수직은 직각삼각형을 $90^\\circ$ 돌리면 가로·세로가 바뀌고 부호가 뒤집히므로 ‘기울기 곱 $= -1$’!",
+      "concept_html": "<p>두 직선 $y = mx + n$과 $y = m'x + n'$이 평행하려면 기울기가 같아야 한다는 건 직관적으로 당연하죠. 단, $y$절편까지 같으면 완전히 겹치는 <b>일치</b>가 되므로 평행 조건에는 반드시 <b>$n \\neq n'$</b>이 붙습니다!</p><p><b>잠깐, 두 직선이 수직일 때 왜 기울기의 곱이 하필 $-1$일까요?</b> 교과서에서는 피타고라스 정리로 증명하지만, 아래 오른쪽 그림처럼 <b>직각삼각형 회전</b>으로 보면 3초 만에 평생 안 잊어버립니다! 오른쪽으로 $2$칸, 위로 $1$칸 가는 직선(기울기 $+\\frac{1}{2}$)을 원점 기준으로 반시계 방향 $90^\\circ$ 돌려 보세요. 오른쪽 $2$칸은 위쪽 $2$칸이 되고, 위쪽 $1$칸은 왼쪽 $1$칸이 됩니다! <b>아하!</b> 가로와 세로가 맞바뀌고 부호가 반대가 되어 기울기가 <b>$-2$</b>가 되므로, 두 기울기를 곱하면 언제나 $\\left(+\\dfrac{1}{2}\\right) \\times (-2) = -1$이 됩니다!</p><div class='formula-box'><div class='cond-tag'>두 직선의 위치 관계 · 표준형($y=mx+n$) & 일반형($ax+by+c=0$)</div>$$\\begin{aligned}\\text{표준형} &: \\quad \\text{평행 } (m = m',\\; n \\neq n') \\quad / \\quad \\text{수직 } (mm' = -1) \\\\\\text{일반형} &: \\quad \\text{평행 } \\left(\\frac{a}{a'} = \\frac{b}{b'} \\neq \\frac{c}{c'}\\right) \\quad / \\quad \\text{수직 } (aa' + bb' = 0)\\end{aligned}$$</div><p><b>일반형 수직 조건 $aa' + bb' = 0$이 더 강력한 이유!</b> 표준형 $mm' = -1$은 $x$축($y=0$)과 $y$축($x=0$)처럼 기울기가 없는 수직선을 판별하지 못합니다. 반면 일반형 공식 <b>$aa' + bb' = 0$</b>은 $x$축($0\\cdot x + 1\\cdot y = 0$)과 $y$축($1\\cdot x + 0\\cdot y = 0$)에서도 $0\\cdot 1 + 1\\cdot 0 = 0$으로 <b>예외 없이 100% 작동</b>합니다!</p>",
+      "figure_title": "두 직선의 평행($m=m',\\; n\\neq n'$)과 $90^\\circ$ 회전으로 보는 수직($mm' = -1$)의 직관",
+      "svg": "<svg role=\"img\" aria-label=\"두 직선의 평행 조건과 90도 회전을 통한 수직 조건 기울기 곱 -1의 직관적 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left card: Parallel -->\n  <rect x=\"14\" y=\"12\" width=\"296\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <rect x=\"28\" y=\"24\" width=\"122\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"89\" y=\"39\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1. 평행 (안 만남)</text>\n\n  <line x1=\"48\" y1=\"150\" x2=\"256\" y2=\"62\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"76\" y1=\"174\" x2=\"284\" y2=\"86\" stroke=\"#111318\" stroke-width=\"2.4\"/>\n  <text x=\"116\" y=\"102\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">기울기 m</text>\n  <text x=\"206\" y=\"142\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">기울기 m' = m</text>\n  <rect x=\"44\" y=\"156\" width=\"236\" height=\"26\" rx=\"7\" fill=\"#f8f9fb\" stroke=\"#e4e4e7\"/>\n  <text x=\"162\" y=\"173\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">기울기는 같고, y절편은 다르다!</text>\n\n  <!-- Right card: Perpendicular 90-degree rotation -->\n  <rect x=\"330\" y=\"12\" width=\"296\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"344\" y=\"24\" width=\"166\" height=\"22\" rx=\"11\" fill=\"#f0fdf4\"/>\n  <text x=\"427\" y=\"39\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">2. 수직 (90° 회전 직관)</text>\n\n  <!-- Origin at (468, 128) -->\n  <!-- Line 1: slope +1/2 (right 60, up 30) -> (528, 98) -->\n  <!-- Line 2: slope -2 (left 30, up 60) -> (438, 68) -->\n  <polygon points=\"468,128 548,128 548,88\" fill=\"#eff4ff\" fill-opacity=\"0.8\"/>\n  <polygon points=\"468,128 468,58 433,58\" fill=\"#f0fdf4\" fill-opacity=\"0.9\"/>\n\n  <line x1=\"406\" y1=\"159\" x2=\"574\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <line x1=\"428\" y1=\"48\" x2=\"493\" y2=\"178\" stroke=\"#14532d\" stroke-width=\"2.4\"/>\n  <!-- Right angle mark -->\n  <path d=\"M 480 122 L 474 110 L 462 116\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n\n  <circle cx=\"468\" cy=\"128\" r=\"4\" fill=\"#111318\"/>\n  <text x=\"514\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">가로 2</text>\n  <text x=\"574\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">세로 1</text>\n  <text x=\"580\" y=\"74\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">기울기 +½</text>\n\n  <text x=\"382\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">기울기 −2</text>\n  <rect x=\"352\" y=\"156\" width=\"252\" height=\"26\" rx=\"7\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"478\" y=\"173\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">역수 + 부호 반전 → 곱하면 −1!</text>\n</svg>",
+      "figure_caption": "기울기 $+\\dfrac{1}{2}$을 $90^\\circ$ 회전하면 가로·세로가 맞바뀌고 부호가 반전되어 $-2$가 된다 $\\implies \\left(+\\dfrac{1}{2}\\right)\\times(-2) = -1$",
+      "worked_example": {
+        "title": "세 직선이 삼각형을 이루지 않을 모든 $k$ 값 구하기",
+        "problem": "세 직선 $x + y - 2 = 0$, $\\; x - y = 0$, $\\; kx - y + 4 = 0$이 삼각형을 이루지 않도록 하는 모든 실수 $k$의 값을 구하시오.",
+        "idea": "세 직선이 삼각형을 못 만드는 경우는 딱 2가지 그림뿐이다: ① 어느 두 직선이 <b>평행(또는 일치)</b>할 때, ② 세 직선이 <b>한 점에서 만날</b> 때!",
+        "steps": [
+          "앞의 두 직선 $y = -x + 2$와 $y = x$는 기울기가 $-1, 1$로 서로 다르므로 교점 $(1, 1)$에서 만난다.",
+          "경우 ① 평행: 세 번째 직선 $y = kx + 4$가 첫 번째 직선과 평행하면 $k = -1$, 두 번째 직선과 평행하면 $k = 1$.",
+          "경우 ② 한 점에서 만남: 세 번째 직선이 앞 두 직선의 교점 $(1, 1)$을 지나면 $k(1) - 1 + 4 = 0 \\implies k = -3$.",
+          "따라서 구하는 모든 실수 $k$의 값은 $-3,\\; -1,\\; 1$이다."
+        ],
+        "why": "이 유형은 내신 최다 빈출 단골입니다. ‘평행 2개 + 한 점 1개 = 보통 3개’를 머릿속 체크리스트로 고정해 두면 하나도 안 빠뜨립니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "직선 $ax + by + c = 0$에 평행한 직선과 수직인 직선 1초 세팅법",
+        "body": "$3x - 2y + 5 = 0$에 <b>평행</b>한 직선은 상수항만 바꿔 <b>$3x - 2y + k = 0$</b>으로, <b>수직</b>인 직선은 $x, y$ 계수의 자리를 바꾸고 가운데 부호만 뒤집어 <b>$2x + 3y + k = 0$</b>으로 바로 적으세요! $3(2) + (-2)(3) = 0$이 자동으로 성립해 기울기 분수 계산을 건너뛸 수 있습니다."
+      },
+      "think_break": {
+        "question": "두 직선 $ax + 2y - 1 = 0$과 $3x - 6y + 2 = 0$이 서로 수직일 때, 상수 $a$의 값은?",
+        "hint": "일반형 수직 조건 $aa' + bb' = 0$에 계수들을 바로 넣어 보세요!",
+        "answer": "$a = 4$입니다!",
+        "explanation": "$a(3) + 2(-6) = 0 \\implies 3a - 12 = 0 \\implies a = 4$. 표준형으로 바꾸지 않고 일반형에서 바로 계산하면 훨씬 빠르고 정확합니다!"
+      },
+      "linked_items": {
+        "range": "#66 ~ #110",
+        "label": "평행·일치·수직 조건 · 수직이등분선 · 세 직선이 삼각형을 이루지 않을 조건"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "점과 직선 사이의 거리 공식",
+      "tldr": "점과 직선 사이의 거리는 점 $P$에서 직선에 내린 ‘수선의 발 $H$’까지의 최단거리이며, 일반형에 대입해 절댓값을 씌우고 $\\sqrt{a^2+b^2}$으로 나눈다.",
+      "concept_html": "<p>점 $P(3, 4)$에서 직선 $l : x + 2y - 2 = 0$까지의 ‘거리’란 무엇을 뜻할까요? 직선 위에는 점이 무수히 많지만, 수학에서 점과 직선 사이의 거리는 언제나 점 $P$에서 직선 $l$에 수직으로 내린 <b>수선의 발 $H$까지의 최단거리 $\\overline{PH}$</b>를 뜻합니다! (직각삼각형 $\\triangle PHQ$에서 빗변 $\\overline{PQ}$보다 수선 $\\overline{PH}$가 항상 짧기 때문이죠.)</p><p>매번 수선의 발 $H$의 좌표를 연립해서 구하면 너무 번거롭겠죠? 그래서 교과서에서 일반형 $ax + by + c = 0$과 점 $(x_1, y_1)$에 대해 수선의 발을 한 번에 정리해 둔 황금 공식이 바로 아래 식입니다. <b>이 공식은 다음 단원 ‘원의 방정식’과 수능 기하·미적분까지 평생 쓰이는 핵심 공식</b>이니 모양을 눈에 콕 박아 두세요!</p><div class='formula-box'><div class='cond-tag'>점과 직선 사이의 거리 · 직선은 반드시 일반형 $ax + by + c = 0$ ($a^2 + b^2 \\neq 0$)</div>$$d = \\frac{|ax_1 + by_1 + c|}{\\sqrt{a^2 + b^2}} \\qquad \\Big(\\text{원점 } (0, 0)\\text{과의 거리: } d = \\frac{|c|}{\\sqrt{a^2 + b^2}}\\Big)$$</div><p><b>잠깐! 평행한 두 직선 $ax + by + c = 0$과 $ax + by + c' = 0$ 사이의 거리는 어떻게 구할까요?</b> 새 공식을 억지로 외울 필요 없습니다! 한 직선 위에서 <b>가장 만만한 점 하나</b>(예: $x=0$ 대입한 $y$절편)를 골라 다른 직선까지의 거리를 재면 끝입니다. 정리해 보면 계수 $a, b$를 똑같이 맞췄을 때 <b>$d = \\dfrac{|c - c'|}{\\sqrt{a^2 + b^2}}$</b>이 됩니다! (<b>주의:</b> $x + 2y + 1 = 0$과 $2x + 4y + 5 = 0$처럼 계수가 다르면 먼저 $2x + 4y + 2 = 0$으로 맞춘 뒤 빼야 합니다!)</p>",
+      "figure_title": "점 $P$에서 직선 $l$에 내린 수선의 발 $H$와 최단거리 $d$의 기하적 의미",
+      "svg": "<svg role=\"img\" aria-label=\"점 P에서 직선 l에 내린 수선의 발 H가 임의의 점 Q보다 항상 짧은 최단거리 d임을 보여 주는 도식\" viewBox=\"0 0 640 208\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c2u02s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"14\" y=\"12\" width=\"388\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <!-- Axes -->\n  <line x1=\"36\" y1=\"164\" x2=\"380\" y2=\"164\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02s3-arr)\"/>\n  <line x1=\"88\" y1=\"184\" x2=\"88\" y2=\"24\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c2u02s3-arr)\"/>\n  <text x=\"386\" y=\"168\" font-size=\"11\" font-style=\"italic\" fill=\"#52525b\">x</text>\n  <text x=\"95\" y=\"30\" font-size=\"11\" font-style=\"italic\" fill=\"#52525b\">y</text>\n\n  <!-- Line l from (52, 92) to (348, 178) -->\n  <line x1=\"52\" y1=\"92\" x2=\"348\" y2=\"178\" stroke=\"#111318\" stroke-width=\"2.4\"/>\n  <text x=\"64\" y=\"84\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">직선 l</text>\n\n  <!-- Point P(246, 54), foot H(222, 141), oblique Q(304, 165) -->\n  <line x1=\"246\" y1=\"54\" x2=\"304\" y2=\"165\" stroke=\"#a1a1aa\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"246\" y1=\"54\" x2=\"222\" y2=\"141\" stroke=\"#2563eb\" stroke-width=\"2.8\"/>\n\n  <!-- Right angle mark at H -->\n  <path d=\"M 225 129 L 237 132 L 234 144\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n\n  <circle cx=\"246\" cy=\"54\" r=\"5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"222\" cy=\"141\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"304\" cy=\"165\" r=\"3.8\" fill=\"#71717a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n\n  <text x=\"260\" y=\"52\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">점 P(x₁, y₁)</text>\n  <text x=\"174\" y=\"158\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">수선의 발 H</text>\n  <text x=\"316\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">임의의 점 Q</text>\n  <rect x=\"148\" y=\"84\" width=\"76\" height=\"22\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"186\" y=\"99\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">최단거리 d</text>\n\n  <!-- Right formula intuition card -->\n  <rect x=\"416\" y=\"12\" width=\"210\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"430\" y=\"24\" width=\"128\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"494\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">공식 사용 전 체크!</text>\n  <text x=\"430\" y=\"70\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 반드시 일반형으로</text>\n  <text x=\"430\" y=\"88\" font-size=\"11.5\" fill=\"#52525b\">ax + by + c = 0 꼴 정리</text>\n  <text x=\"430\" y=\"116\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">2. 분자 = 점 대입 + 절댓값</text>\n  <text x=\"430\" y=\"134\" font-size=\"11.5\" fill=\"#52525b\">거리는 음수일 수 없다</text>\n  <text x=\"430\" y=\"162\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">3. 분모 = 계수 제곱합 루트</text>\n  <text x=\"430\" y=\"180\" font-size=\"11.5\" fill=\"#14532d\">평행선 거리는 한 점 잡기!</text>\n</svg>",
+      "figure_caption": "직선을 반드시 <b>일반형 $ax + by + c = 0$</b>으로 고친 뒤, 분자에는 점 대입 + 절댓값, 분모에는 $\\sqrt{a^2 + b^2}$!",
+      "worked_example": {
+        "title": "평행한 두 직선 사이의 거리 구하기",
+        "problem": "평행한 두 직선 $3x - 4y + 2 = 0$과 $6x - 8y - 16 = 0$ 사이의 거리를 구하시오.",
+        "idea": "두 직선의 $x, y$ 계수가 $(3, -4)$와 $(6, -8)$로 다르다! 둘째 식을 $2$로 나눠 계수를 통일한 뒤 공식에 넣거나, 한 직선 위의 만만한 점을 잡아 거리를 잰다.",
+        "steps": [
+          "둘째 식의 양변을 $2$로 나누면 $3x - 4y - 8 = 0$으로 계수가 통일된다.",
+          "평행한 두 직선 $3x - 4y + 2 = 0$과 $3x - 4y - 8 = 0$ 사이의 거리는",
+          "$d = \\dfrac{|2 - (-8)|}{\\sqrt{3^2 + (-4)^2}} = \\dfrac{10}{5} = 2$."
+        ],
+        "why": "계수를 맞추지 않고 $|2 - (-16)| = 18$로 계산하는 실수가 시험장에서 정말 많습니다. 계수 $(a, b)$ 통일을 1번 습관으로 만드세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "정점 $P$를 지나는 직선과 다른 점 $Q$ 사이 거리의 상한(최대 후보)은 $\\overline{PQ}$이다!",
+        "body": "“직선 $(k+1)x + (2k-1)y - 5k + 1 = 0$과 원점 $O$ 사이의 거리”를 묻는 킬러급 단골 문제가 있습니다. 식을 $k$로 묶으면 $(x - y + 1) + k(x + 2y - 5) = 0$이므로 직선은 항상 <b>정점 $P(1, 2)$</b>를 지납니다. 직선이 어떻게 돌아도 수선의 발 $H$에 대해 $\\overline{OH} \\le \\overline{OP} = \\sqrt{5}$이지만, 실제로 거리를 계산하면 $d^2 = 5 - \\dfrac{9}{5k^2 - 2k + 2} \\lt 5$이므로 $\\overline{OP}$와 수직인 직선 $x + 2y - 5 = 0$은 이 다발에서 빠져 있어 <b>상한은 $\\sqrt{5}$이지만 최댓값은 존재하지 않습니다!</b> (반면 수직인 직선이 포함된 형태라면 최댓값이 $\\overline{OP}$가 됩니다.)"
+      },
+      "think_break": {
+        "question": "점 $(2, -1)$과 직선 $y = \\dfrac{3}{4}x + 1$ 사이의 거리를 구하려면 직선을 먼저 어떻게 바꿔야 할까요?",
+        "hint": "분수를 없애고 한쪽으로 모두 넘겨 일반형 $ax + by + c = 0$으로 만드세요!",
+        "answer": "$3x - 4y + 4 = 0$으로 바꾸면 거리는 $\\dfrac{14}{5}$입니다!",
+        "explanation": "양변에 $4$를 곱해 정리하면 $3x - 4y + 4 = 0$. 점 $(2, -1)$을 대입하면 $d = \\dfrac{|3(2) - 4(-1) + 4|}{\\sqrt{3^2 + (-4)^2}} = \\dfrac{|6 + 4 + 4|}{5} = \\dfrac{14}{5}$!"
+      },
+      "linked_items": {
+        "range": "#111 ~ #130",
+        "label": "원점·점과 직선 사이의 거리 · 미지수 결정 · 평행한 두 직선 사이의 거리"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "직선의 실전 활용 — 수직이등분선, 자취, 삼각형 넓이",
+      "tldr": "수직이등분선은 ‘중점 + 수직 기울기’, 삼각형 넓이는 ‘밑변 길이 $\\times$ 점-직선 거리 $\\div 2$’, 각의 이등분선은 ‘두 직선까지 거리 같다($d_1 = d_2$)’!",
+      "concept_html": "<p>앞에서 배운 세 도구(거리 · 수직 · 점과 직선 사이 거리)를 합치면, 좌표평면의 까다로운 도형 문제 3종 세트가 깔끔하게 풀립니다.</p><ul><li><b>① 선분 $AB$의 수직이등분선:</b> 두 가지 조건만 챙기세요! 선분 $AB$의 <b>중점 $M$을 지나고</b>, 선분 $AB$와 <b>기울기의 곱이 $-1$</b>인 직선입니다. (또 다른 해석: 두 점 $A, B$에서 같은 거리에 있는 점 $P(x, y)$의 자취 $\\overline{PA}^2 = \\overline{PB}^2$을 정리해도 똑같은 식이 나옵니다!)</li><li><b>② 세 점 $A, B, C$로 이루어진 삼각형의 넓이:</b> 밑변을 $\\overline{BC}$로 잡으면 높이는 점 $A$에서 직선 $BC$까지의 거리 $d$입니다! 따라서 $S = \\dfrac{1}{2} \\times \\overline{BC} \\times d$. (특히 한 꼭짓점이 원점 $(0, 0)$일 때는 신발끈 공식 $S = \\dfrac{1}{2}|x_1 y_2 - x_2 y_1|$로 검산하면 정확합니다!)</li><li><b>③ 두 직선이 이루는 각의 이등분선:</b> 각의 이등분선 위의 임의의 점 $P(x, y)$는 두 직선까지의 수직 거리가 똑같습니다($d_1 = d_2$). 절댓값 $|A| = |B| \\iff A = \\pm B$에서 <b>서로 수직인 두 개의 각의 이등분선</b>이 한꺼번에 튀어나옵니다!</li></ul><div class='formula-box'><div class='cond-tag'>직선 실전 활용 3종 공식 · 좌표 기하 핵심</div>$$\\begin{aligned}\\text{삼각형 넓이 (정공법)} &: \\; S = \\frac{1}{2} \\cdot \\overline{BC} \\cdot d(A,\\, \\text{직선 } BC) \\\\\\text{신발끈 검산 (원점 포함)} &: \\; S = \\frac{1}{2}|x_1 y_2 - x_2 y_1| \\quad \\big(O(0,0),\\; A(x_1,y_1),\\; B(x_2,y_2)\\big) \\\\\\text{각의 이등분선 자취} &: \\; \\frac{|a_1 x + b_1 y + c_1|}{\\sqrt{a_1^2 + b_1^2}} = \\frac{|a_2 x + b_2 y + c_2|}{\\sqrt{a_2^2 + b_2^2}}\\end{aligned}$$</div>",
+      "figure_title": "수직이등분선(중점 + 수직)과 삼각형 넓이(밑변 $\\times$ 점-직선 거리 $\\div 2$) 전략",
+      "svg": "<svg role=\"img\" aria-label=\"선분의 수직이등분선 조건과 좌표평면 삼각형 넓이 계산 전략 2패널 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left card: Perpendicular bisector -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <rect x=\"28\" y=\"24\" width=\"144\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"100\" y=\"39\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1. 수직이등분선 공식</text>\n\n  <!-- Segment AB from (74, 134) to (254, 98), midpoint M(164, 116) -->\n  <line x1=\"74\" y1=\"134\" x2=\"254\" y2=\"98\" stroke=\"#111318\" stroke-width=\"2.4\"/>\n  <!-- Perpendicular line through M(164,116) with slope 5 -> (150, 46) to (178, 186) -->\n  <line x1=\"152\" y1=\"54\" x2=\"176\" y2=\"174\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <!-- Right angle mark -->\n  <path d=\"M 162 104 L 174 102 L 176 114\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n\n  <circle cx=\"74\" cy=\"134\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"254\" cy=\"98\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"164\" cy=\"116\" r=\"4.8\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n\n  <text x=\"64\" y=\"152\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"262\" y=\"96\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <text x=\"184\" y=\"132\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">중점 M 통과</text>\n  <text x=\"220\" y=\"70\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">기울기 곱 = −1</text>\n  <text x=\"163\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">① 중점 구하기  +  ② 수직 기울기</text>\n\n  <!-- Right card: Triangle Area -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"342\" y=\"24\" width=\"144\" height=\"22\" rx=\"11\" fill=\"#f0fdf4\"/>\n  <text x=\"414\" y=\"39\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">2. 삼각형 넓이 전략</text>\n\n  <!-- Triangle A(464, 58), B(374, 150), C(576, 134) -->\n  <polygon points=\"464,58 374,150 576,134\" fill=\"#f0fdf4\" fill-opacity=\"0.7\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <!-- Height from A(464,58) perpendicular to BC -> approx H(471, 142) -->\n  <line x1=\"464\" y1=\"58\" x2=\"471\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"4 2\"/>\n  <path d=\"M 470 130 L 482 129 L 483 141\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <circle cx=\"464\" cy=\"58\" r=\"4.5\" fill=\"#111318\"/>\n  <circle cx=\"374\" cy=\"150\" r=\"4.5\" fill=\"#111318\"/>\n  <circle cx=\"576\" cy=\"134\" r=\"4.5\" fill=\"#111318\"/>\n\n  <text x=\"478\" y=\"60\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"360\" y=\"158\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <text x=\"584\" y=\"138\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">C</text>\n  <text x=\"482\" y=\"106\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">높이 d</text>\n  <text x=\"477\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">밑변 BC × 높이 d ÷ 2</text>\n  <text x=\"477\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">높이 d = 점 A와 직선 BC 사이 거리!</text>\n</svg>",
+      "figure_caption": "복잡해 보이는 도형도 ‘중점 · 수직 · 최단거리 $d$’ 세 조각으로 쪼개면 계산 경로가 바로 보인다.",
+      "worked_example": {
+        "title": "세 점으로 이루어진 삼각형의 넓이 구하기",
+        "problem": "세 점 $A(1, 5),\\; B(0, 1),\\; C(4, 3)$을 꼭짓점으로 하는 $\\triangle ABC$의 넓이를 구하시오.",
+        "idea": "밑변을 $\\overline{BC}$로 잡고, 직선 $BC$의 방정식을 세운 뒤 점 $A$에서 직선 $BC$까지의 거리 $d$를 높이로 구한다.",
+        "steps": [
+          "밑변 길이: $\\overline{BC} = \\sqrt{(4 - 0)^2 + (3 - 1)^2} = \\sqrt{16 + 4} = 2\\sqrt{5}$.",
+          "직선 $BC$의 기울기는 $\\dfrac{3 - 1}{4 - 0} = \\dfrac{1}{2}$이고 $y$절편이 $1$이므로 $y = \\dfrac{1}{2}x + 1$, 일반형으로 $x - 2y + 2 = 0$.",
+          "높이 $d$ (점 $A(1, 5)$와 직선 $BC$ 사이 거리): $d = \\dfrac{|1 - 2(5) + 2|}{\\sqrt{1^2 + (-2)^2}} = \\dfrac{7}{\\sqrt{5}}$.",
+          "넓이: $S = \\dfrac{1}{2} \\times 2\\sqrt{5} \\times \\dfrac{7}{\\sqrt{5}} = 7$."
+        ],
+        "why": "밑변의 $\\sqrt{5}$와 높이 분모의 $\\sqrt{5}$가 항상 약분되도록 설계되어 있습니다! (검산: $B$를 원점으로 평행이동하면 $A'(1, 4),\\; C'(4, 2) \\implies \\frac{1}{2}|1\\cdot 2 - 4\\cdot 4| = 7$ 완벽 일치!)"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "신발끈 공식은 ‘원점 평행이동’과 짝을 이루면 3초 검산기가 된다",
+        "body": "서술형에서는 정공법(밑변 $\\times$ 점-직선 거리 $\\div 2$)으로 써야 하지만, 객관식이나 검산에서는 세 점 중 가장 숫자가 작은 점을 원점 $(0, 0)$으로 평행이동한 뒤 <b>$\\dfrac{1}{2}|x_1 y_2 - x_2 y_1|$</b>을 쓰세요. 평행이동해도 도형의 넓이는 변하지 않기 때문입니다!"
+      },
+      "think_break": {
+        "question": "두 직선 $x + 2y - 1 = 0$과 $2x - y + 3 = 0$이 이루는 각의 이등분선은 몇 개일까요?",
+        "hint": "두 직선이 교차하면 예각 쪽과 둔각 쪽에 각각 이등분선이 생깁니다!",
+        "answer": "서로 수직인 $2$개의 직선이 나옵니다!",
+        "explanation": "분모가 둘 다 $\\sqrt{1^2 + 2^2} = \\sqrt{5}$로 같으므로 $|x + 2y - 1| = |2x - y + 3|$. 부호 $+$일 때 $x - 3y + 4 = 0$, 부호 $-$일 때 $3x + y + 2 = 0$으로 기울기 곱이 $-1$인 두 직선이 얻어집니다."
+      },
+      "linked_items": {
+        "range": "#131 ~ #150",
+        "label": "삼각형의 넓이 · 각의 이등분선 자취 · 최단거리 활용"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "평행 조건에서 ‘일치’ 제외 안 하기",
+      "wrong": "두 직선 $y = ax + 1$과 $y = 2x + b$가 평행할 조건은 $a = 2$뿐이다.",
+      "missing_condition": "$y$절편이 달라야($b \\neq 1$) 평행이고, $b = 1$이면 일치!",
+      "right": "평행 조건은 기울기가 같고 $y$절편이 달라야 하므로 $a = 2,\\; b \\neq 1$까지 반드시 확인한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "평행한 두 직선 거리에서 계수 통일 누락",
+      "wrong": "$x + 2y + 1 = 0$과 $2x + 4y + 5 = 0$ 사이의 거리는 $\\dfrac{|5 - 1|}{\\sqrt{1^2 + 2^2}}$이다.",
+      "missing_condition": "두 직선의 $x, y$ 계수 $(a, b)$를 먼저 똑같이 맞춘 뒤 상수항을 빼야 함!",
+      "right": "첫째 식에 $2$를 곱해 $2x + 4y + 2 = 0$으로 맞춘 뒤 $\\dfrac{|5 - 2|}{\\sqrt{2^2 + 4^2}} = \\dfrac{3}{2\\sqrt{5}}$로 계산한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "점과 직선 거리 공식에 표준형 그대로 대입",
+      "wrong": "직선 $y = 2x + 3$을 그대로 두고 $a = 2,\\; b = 1,\\; c = 3$으로 대입한다.",
+      "missing_condition": "한쪽으로 모두 이항한 일반형 $2x - y + 3 = 0$에서 계수를 읽어야 함!",
+      "right": "반드시 $2x - y + 3 = 0$으로 고쳐 $a = 2,\\; b = -1,\\; c = 3$을 대입한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "한 점과 기울기",
+      "math": "$y - y_1 = m(x - x_1)$",
+      "condition": "세로선 $x = x_1$은 별도 표기",
+      "counterexample": "기울기가 정의되지 않는 $y$축 평행 직선은 $x = c$"
+    },
+    {
+      "label": "정점을 지나는 직선",
+      "math": "$(ax+by+c) + k(a'x+b'y+c') = 0$",
+      "condition": "$k$에 대한 항등식 $\\implies$ 두 괄호 $= 0$ 연립",
+      "counterexample": "$a'x+b'y+c' = 0$ 자기 자신은 표현 불가"
+    },
+    {
+      "label": "평행 · 일치 조건",
+      "math": "평행: $m = m',\\; n \\neq n'$ ($\\dfrac{a}{a'} = \\dfrac{b}{b'} \\neq \\dfrac{c}{c'}$), 일치: $m = m',\\; n = n'$ ($\\dfrac{a}{a'} = \\dfrac{b}{b'} = \\dfrac{c}{c'}$)",
+      "condition": "일반형 분수비는 $a'b'c' \\neq 0$일 때만 사용 (축 평행·원점 통과 직선은 $ab' - a'b = 0$과 계수비 일치로 직접 비교)",
+      "counterexample": "상수항 비까지 같으면 평행이 아니라 ‘일치’"
+    },
+    {
+      "label": "수직 조건",
+      "math": "$mm' = -1$ / $aa' + bb' = 0$",
+      "condition": "일반형 $aa'+bb'=0$은 축 평행선에도 성립",
+      "counterexample": "$x=1$과 $y=2$는 수직이지만 $mm'=-1$ 적용 불가"
+    },
+    {
+      "label": "점과 직선 사이 거리",
+      "math": "$d = \\dfrac{|ax_1 + by_1 + c|}{\\sqrt{a^2 + b^2}}$",
+      "condition": "반드시 일반형 $ax+by+c=0$ 꼴",
+      "counterexample": "절댓값 누락 시 음수 거리 오답 발생"
+    },
+    {
+      "label": "평행한 두 직선 거리",
+      "math": "$d = \\dfrac{|c - c'|}{\\sqrt{a^2 + b^2}}$",
+      "condition": "두 식의 $x, y$ 계수 $(a, b)$ 통일 필수",
+      "counterexample": "$x+2y+1=0$과 $2x+4y+5=0$을 그대로 빼면 오답"
+    }
+  ],
+  "linked_basic_set_id": "41c885da-f9f5-44a2-a6fb-fd8a7731cbeb",
+  "linked_basic_set_title": "공통수학2 SN기초훈련 02단원 — 직선의 방정식 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 데이터 과학과 선형회귀",
+    "title": "수만 개의 데이터 속에서 미래를 예측하는 첫 번째 무기 — 직선 긋기",
+    "story": "<p>공부 시간과 시험 점수, 집 크기와 매매가, 광고비와 매출처럼 현실 데이터는 좌표평면 위에 점들이 흩뿌려진 산점도로 나타납니다. 데이터 과학자가 가장 먼저 하는 일은 이 점들 사이를 가장 잘 관통하는 <b>최적의 직선 $y = mx + n$</b>을 찾는 <b>선형회귀(Linear Regression)</b>입니다! 각 점 $(x_i, y_i)$에서 직선까지의 세로 오차 $y_i - (mx_i + n)$의 제곱합이 최소가 되는 기울기 $m$과 절편 $n$을 구하는 ‘최소제곱법’이죠.</p><p>또 어떤 경우에는 세로 오차가 아니라 각 점에서 직선까지의 <b>수직 거리</b> $d = \\dfrac{|ax_i + by_i + c|}{\\sqrt{a^2+b^2}}$를 활용합니다. 데이터의 핵심 축을 뽑아내는 주성분분석(PCA)과 두 집단을 가장 안전하게 가르는 분류기(SVM)가 바로 이 ‘점과 직선 사이의 거리’ 공식 위에 세워져 있죠. 고등학교 직선의 방정식이 현대 머신러닝 입문 1장의 주인공인 셈입니다!</p>",
+    "takeaway": "직선의 방정식과 점-직선 거리 공식은 산점도 속에서 패턴을 읽고 미래를 예측하는 AI의 첫 번째 눈이다!"
+  },
+  "math_history": {
+    "era": "17세기 · 19세기 프랑스",
+    "mathematician": "르네 데카르트(Descartes) · 오귀스탱 코시(Cauchy)",
+    "title": "자를 대고 긋던 직선을 ‘기울기’와 $ax + by + c = 0$ 한 줄로 통일하다",
+    "story": "<p>고대 유클리드 기하학에서 직선은 ‘두 점을 곧게 이은 선’으로만 정의되었고, 두 직선이 평행한지 수직인지 따지려면 엇각·동위각을 일일이 작도해 비교해야 했다. 데카르트가 좌표평면을 도입한 뒤 직선은 일차방정식으로 표현되기 시작했지만, $y = mx + n$ 꼴만으로는 $y$축에 평행한 수직선($x = k$)을 담을 수 없는 사각지대가 남아 있었다.</p><p>18~19세기 오일러와 <strong>오귀스탱 코시</strong> 등을 거치며 모든 직선을 예외 없이 아우르는 일반형 $ax + by + c = 0$ ($a, b$는 모두 $0$이 아님)과, 방향을 수치화한 ‘기울기 $m$’의 개념이 정립되었다. 덕분에 평행 조건($m_1 = m_2$), 수직 조건($m_1 m_2 = -1$), 심지어 한 점에서 직선까지의 최단 거리까지 복잡한 작도 없이 계수 $a, b, c$만으로 정확히 계산할 수 있게 되었고, 특히 기울기 개념은 곡선의 순간 기울기를 구하는 ‘미분’으로 직결되는 결정적 다리가 되었다.</p>",
+    "legacy": "직선을 기울기와 일반형 방정식으로 통일한 해석기하학의 성과는 미분(접선)과 선형 회귀·컴퓨터 렌더링의 가장 기초적인 언어다."
+  }
+}

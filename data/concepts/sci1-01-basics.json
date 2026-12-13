@@ -1,0 +1,239 @@
+{
+  "slug": "sci1-01-basics",
+  "subject": "통합과학",
+  "series": "통합과학1",
+  "unit_no": 1,
+  "unit_name": "과학의 기초",
+  "subtitle": "원자핵에서 우주 끝까지 재는 자와 시계 — 시공간 규모 · SI 기본량과 측정 표준 · 아날로그와 디지털 신호",
+  "tagline": "과학은 ‘얼마나 크고 빠른가’를 전 세계가 똑같은 자(SI 기본량)로 재고, 그 정보를 디지털로 안전하게 기록하는 언어입니다!",
+  "reading_minutes": 15,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능형 자료·그래프 해석 기반",
+  "standards": [
+    "[10통과1-01-01]",
+    "[10통과1-01-02]",
+    "[10통과1-01-03]",
+    "[10통과1-01-04]"
+  ],
+  "sources": [
+    "2022 개정 교육과정 통합과학1 교과서 (비상·미래엔·천재·동아)",
+    "SN 통합과학 실전 사고력 · 수능형 실험·자료 분석 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "1999년 화성 탐사선이 ‘단위 불일치’로 예정 경로를 이탈해 통신이 끊겼다고?",
+    "body": "1999년 NASA의 화성 기후 궤도선은 화성에 도착하자마자 임무를 잃고 말았습니다. 원인은 엔진 고장이 아니라 어이없게도 <b>단위 불일치</b>! 제작사는 <b>궤도 수정 분사의 충격량 데이터</b>를 야드파운드법($\\mathrm{lbf\\cdot s}$)으로 보냈는데, NASA 관제팀은 이를 <b>국제단위계(SI, $\\mathrm{N\\cdot s}$)</b>로 읽었던 거죠. 그 결과 탐사선은 <b>예정 경로보다 낮게 화성에 접근한 뒤 통신이 끊어졌습니다</b>.<br/><br/>우리가 스마트폰 GPS로 내 위치를 정밀하게 찾고, 현미경으로 $10^{-15}\\text{ m}$ 원자핵부터 수십억 광년 떨어진 은하까지 이야기할 수 있는 비결은 딱 두 가지입니다. 전 세계가 합의한 <b>측정 표준(SI 기본량)과 어림·측정</b>, 그리고 자연의 연속적인 신호를 잡음에 강하게 전달하는 <b>디지털 변환</b>! 2022 개정 교육과정 통합과학1의 첫 단원에서 과학을 읽는 가장 기본적인 자와 언어를 확실히 세팅해 봅시다.",
+    "figure_title": "미시 세계(원자핵)부터 거시 세계(우주)까지 — 자연의 공간 규모 로그 스케일",
+    "svg": "<svg role=\"img\" aria-label=\"원자핵 10의 -15승 미터에서 관측 가능한 우주 10의 26승 미터까지 자연의 공간 규모 로그 축 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <linearGradient id=\"s1h-bar\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#2563eb\"/>\n      <stop offset=\"50%\" stop-color=\"#16a34a\"/>\n      <stop offset=\"100%\" stop-color=\"#d97706\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"216\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">자연의 공간 규모 (10의 거듭제곱 로그 스케일)</text>\n  <rect x=\"42\" y=\"114\" width=\"556\" height=\"10\" rx=\"5\" fill=\"url(#s1h-bar)\"/>\n  <!-- Ticks and cards -->\n  <circle cx=\"72\" cy=\"119\" r=\"6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <line x1=\"72\" y1=\"111\" x2=\"72\" y2=\"86\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <rect x=\"24\" y=\"52\" width=\"96\" height=\"36\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"72\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">원자핵</text>\n  <text x=\"72\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">약 10⁻¹⁵ m</text>\n\n  <circle cx=\"176\" cy=\"119\" r=\"6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <line x1=\"176\" y1=\"127\" x2=\"176\" y2=\"152\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <rect x=\"128\" y=\"152\" width=\"96\" height=\"36\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"176\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">원자</text>\n  <text x=\"176\" y=\"183\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">약 10⁻¹⁰ m</text>\n\n  <circle cx=\"280\" cy=\"119\" r=\"6\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <line x1=\"280\" y1=\"111\" x2=\"280\" y2=\"86\" stroke=\"#16a34a\" stroke-width=\"1.3\"/>\n  <rect x=\"232\" y=\"52\" width=\"96\" height=\"36\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"280\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">세포</text>\n  <text x=\"280\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">약 10⁻⁵ m</text>\n\n  <circle cx=\"372\" cy=\"119\" r=\"6\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <line x1=\"372\" y1=\"127\" x2=\"372\" y2=\"152\" stroke=\"#16a34a\" stroke-width=\"1.3\"/>\n  <rect x=\"324\" y=\"152\" width=\"96\" height=\"36\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"372\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">사람</text>\n  <text x=\"372\" y=\"183\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">약 10⁰ m (1 m)</text>\n\n  <circle cx=\"468\" cy=\"119\" r=\"6\" fill=\"#d97706\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <line x1=\"468\" y1=\"111\" x2=\"468\" y2=\"86\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <rect x=\"420\" y=\"52\" width=\"96\" height=\"36\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"468\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">지구 지름</text>\n  <text x=\"468\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">약 10⁷ m</text>\n\n  <circle cx=\"566\" cy=\"119\" r=\"6\" fill=\"#d97706\" stroke=\"#ffffff\" stroke-width=\"2\"/>\n  <line x1=\"566\" y1=\"127\" x2=\"566\" y2=\"152\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <rect x=\"514\" y=\"152\" width=\"104\" height=\"36\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"566\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">관측 가능 우주</text>\n  <text x=\"566\" y=\"183\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">약 10²⁶ m</text>\n\n  <text x=\"115\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">← 미시 세계 (전자현미경·입자가속기)</text>\n  <text x=\"510\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">거시 세계 (천체망원경·광년) →</text>\n</svg>",
+    "figure_caption": "원자핵($10^{-15}\\text{ m}$)에서 우주($10^{26}\\text{ m}$)까지 규모 차이가 $10^{41}$배에 달하므로, 과학에서는 $10$의 거듭제곱과 접두어·광년을 사용한다.",
+    "roadmap": [
+      {
+        "step": "01. 자연의 시간·공간 규모",
+        "desc": "미시($10^{-15}\\text{ m}$)부터 거시(광년)까지 시공간 척도와 관측 도구"
+      },
+      {
+        "step": "02. SI 7대 기본량과 유도량",
+        "desc": "기본량 7가지와 속력·밀도·힘 등 유도량의 차원 조립"
+      },
+      {
+        "step": "03. 측정 표준과 어림·측정 활동",
+        "desc": "세슘 원자시계(1초)·빛의 속력(1m) 표준과 눈금 사이 어림값·측정값 비교"
+      },
+      {
+        "step": "04. 아날로그 vs 디지털 신호",
+        "desc": "표본화(샘플링)·양자화·부호화와 잡음 내성·정보 손실 비교"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "자연의 시간과 공간 규모 — 원자핵에서 우주 끝까지 한눈에!",
+      "tldr": "자연 현상은 원자핵($10^{-15}\\text{ m}$)부터 우주($10^{26}\\text{ m}$), 펨토초($10^{-15}\\text{ s}$) 규모의 화학 결합 변화·전자 운동부터 우주 나이($138$억 년)까지 엄청난 규모에 걸쳐 있으며, 각 규모에 맞는 단위와 관측 도구를 쓴다.",
+      "concept_html": "<p>선생님이 하나 물어볼게요. 서울에서 부산까지의 거리를 밀리미터($\\text{mm}$)로 말하거나, 머리카락 굵기를 킬로미터($\\text{km}$)로 말하면 얼마나 불편할까요? 자연에는 눈으로 볼 수 없는 아주 작은 <b>미시 세계</b>와 상상을 초월하게 큰 <b>거시 세계</b>가 공존하기 때문에, 과학자들은 대상의 크기에 딱 맞는 <b>$10$의 거듭제곱 단위</b>를 골라 씁니다.</p><div class='formula-box'><div class='cond-tag'>자주 쓰는 단위 접두어와 천문학 거리 단위</div><ul><li><b>미시 접두어</b>: $\\text{m}$(밀리, $10^{-3}$), $\\;\\mu$(마이크로, $10^{-6}$), $\\;\\text{n}$(나노, $10^{-9}$)</li><li><b>거시 접두어</b>: $\\text{k}$(킬로, $10^{3}$), $\\;\\text{M}$(메가, $10^{6}$), $\\;\\text{G}$(기가, $10^{9}$)</li><li><b>광년($\\text{ly}$, light-year)</b>: 빛이 진공에서 <b>1년 동안 이동하는 거리</b> ($\\approx 9.46 \\times 10^{15}\\text{ m}$). 시간이 아니라 <b>거리 단위</b>!</li></ul></div><table><thead><tr><th>규모 영역</th><th>대표 공간 규모</th><th>대표 시간 규모</th><th>주요 관측 도구</th></tr></thead><tbody><tr><td><b>미시 세계</b></td><td>원자핵 $10^{-15}\\text{ m}$, 원자 $10^{-10}\\text{ m}$, 세포 $10^{-5}\\text{ m}$</td><td>화학 결합 변화·전자 운동 $10^{-15}\\text{ s}$, 신경 전달 $10^{-3}\\text{ s}$</td><td>입자가속기, 전자현미경, 광학현미경</td></tr><tr><td><b>일상 세계</b></td><td>사람 $10^{0}\\text{ m}$, 산 $10^{3}\\text{ m}$</td><td>심장 박동 $1\\text{ s}$, 하루 $8.64\\times 10^4\\text{ s}$</td><td>자, 초시계, 망원경</td></tr><tr><td><b>거시 세계</b></td><td>지구 $10^{7}\\text{ m}$, 태양계 $10^{13}\\text{ m}$, 우리은하 $10^{21}\\text{ m}$</td><td>지구 공전 $1\\text{년}$, 우주 나이 약 $138\\text{억 년}$ ($4.3\\times 10^{17}\\text{ s}$)</td><td>우주망원경, 전파망원경</td></tr></tbody></table>",
+      "figure_title": "자연의 시간 규모 비교 — 펨토초 화학 결합 변화에서 우주 나이까지",
+      "svg": "<svg role=\"img\" aria-label=\"화학 결합 변화와 전자 운동 10의 -15승 초, 심장 박동 1초, 지구 공전 1년, 우주 나이 138억 년을 비교하는 시간 규모 도식\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"196\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">자연의 시간 규모 — 짧은 찰나부터 우주의 역사까지</text>\n  <rect x=\"28\" y=\"56\" width=\"136\" height=\"128\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.3\"/>\n  <text x=\"96\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">화학 결합·전자 운동</text>\n  <text x=\"96\" y=\"110\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">10⁻¹⁵ s</text>\n  <text x=\"96\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">1펨토초 수준</text>\n  <text x=\"96\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">초고속 레이저 측정</text>\n\n  <rect x=\"178\" y=\"56\" width=\"136\" height=\"128\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.3\"/>\n  <text x=\"246\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">일상 생명 현상</text>\n  <text x=\"246\" y=\"110\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">10⁰ s (1초)</text>\n  <text x=\"246\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">심장 1회 박동</text>\n  <text x=\"246\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">눈 깜빡임 약 0.3초</text>\n\n  <rect x=\"328\" y=\"56\" width=\"136\" height=\"128\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#fcd34d\" stroke-width=\"1.3\"/>\n  <text x=\"396\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">지구 자전·공전</text>\n  <text x=\"396\" y=\"110\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">10⁷ s (1년)</text>\n  <text x=\"396\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">약 3.15 × 10⁷ s</text>\n  <text x=\"396\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">계절 변화 주기</text>\n\n  <rect x=\"478\" y=\"56\" width=\"134\" height=\"128\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"/>\n  <text x=\"545\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">우주의 나이</text>\n  <text x=\"545\" y=\"110\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">10¹⁷ s</text>\n  <text x=\"545\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">약 138억 년</text>\n  <text x=\"545\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">빅뱅 이후 경과 시간</text>\n</svg>",
+      "figure_caption": "미시 세계의 화학 반응 시간($10^{-15}\\text{ s}$)과 우주의 나이($10^{17}\\text{ s}$)는 약 $10^{32}$배의 시간 규모 차이를 보인다.",
+      "worked_example": {
+        "title": "광년(ly)과 원자·세포 크기 비율 자료 해석",
+        "problem": "원자의 지름은 약 $10^{-10}\\text{ m}$, 적혈구 세포의 지름은 약 $10^{-5}\\text{ m}$, 지구의 지름은 약 $10^{7}\\text{ m}$이다. 적혈구는 원자보다 약 몇 배 크며, 태양에서 지구까지 빛이 도달하는 데 약 $8\\text{분 } 20\\text{초}$($500\\text{ s}$)가 걸릴 때 태양-지구 거리는 약 몇 $\\text{m}$인가? (단, 빛의 속력은 $3 \\times 10^{8}\\text{ m/s}$이다.)",
+        "idea": "크기 배수는 나눗셈(지수 뺄셈)으로, 거리는 $d = c \\times t$로 계산한다.",
+        "steps": [
+          "적혈구 지름 $\\div$ 원자 지름 $= \\dfrac{10^{-5}\\text{ m}}{10^{-10}\\text{ m}} = 10^{5}$배 (약 10만 배).",
+          "태양에서 지구까지의 거리 $d = (3 \\times 10^{8}\\text{ m/s}) \\times 500\\text{ s} = 1.5 \\times 10^{11}\\text{ m}$ ($= 1.5 \\times 10^{8}\\text{ km}$, 이를 $1\\text{ AU}$라고 한다).",
+          "빛이 $1\\text{년}$ 동안 가는 $1\\text{광년}$은 시간 단위가 아니라 거리 단위임을 함께 확인한다."
+        ],
+        "why": "로그 스케일에서 지수가 $5$ 차이 난다는 것은 $5$배가 아니라 $10^{5}$배(10만 배) 차이를 뜻합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 광년 함정 주의",
+        "title": "“안드로메다 은하까지 250만 광년” = 거리이자 과거를 보는 시간!",
+        "body": "선지에서 ‘광년은 시간의 단위이다’라고 나오면 <b>즉시 오답</b>입니다! 광년($\\text{ly}$)은 <b>거리 단위</b>입니다. 다만 빛의 속력이 유한하므로, $250\\text{만 광년}$ 떨어진 은하를 지금 망원경으로 본다는 것은 그 은하의 <b>$250\\text{만 년}$ 전 모습</b>을 관측하는 것과 같습니다."
+      },
+      "think_break": {
+        "question": "나노미터($1\\text{ nm} = 10^{-9}\\text{ m}$)와 마이크로미터($1\\,\\mu\\text{m} = 10^{-6}\\text{ m}$) 중 더 큰 단위는 무엇이며, 몇 배 차이인가요?",
+        "hint": "음수 지수는 절댓값이 작을수록 더 큰 수입니다. $10^{-6} \\div 10^{-9}$를 계산해 보세요.",
+        "answer": "마이크로미터($\\mu\\text{m}$)가 나노미터($\\text{nm}$)보다 $10^{3}$배($1,000$배) 더 큽니다!",
+        "explanation": "$\\dfrac{10^{-6}}{10^{-9}} = 10^{-6 - (-9)} = 10^{3} = 1,000$이므로 $1\\,\\mu\\text{m} = 1,000\\text{ nm}$입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "SI 7대 기본량과 유도량 — 레고 블록처럼 물리량 조립하기",
+      "tldr": "세상의 모든 물리량은 7가지 SI 기본량(시간·길이·질량·전류·온도·물질량·광도)의 곱과 나눗셈(유도량)으로 표현된다!",
+      "concept_html": "<p>레고 블록 $7$종류만 있으면 자동차도 만들고 성도 만들 수 있듯, 과학의 모든 물리량도 단 <b>$7$가지 기본량(SI 기본 단위)</b>만 약속하면 나머지는 전부 곱하고 나누어 조립할 수 있습니다. 이렇게 기본량을 조합해 만든 물리량을 <b>유도량</b>이라고 합니다!</p><table><thead><tr><th>SI 기본량</th><th>단위 이름</th><th>기호</th><th>대표적인 유도량 예시</th></tr></thead><tbody><tr><td><b>시간</b></td><td>초</td><td>$\\text{s}$</td><td rowspan='7'>• 속력 $= \\dfrac{\\text{이동 거리}}{\\text{시간}}$ ($\\text{m/s}$)<br/>• <b>평균 가속도</b> $= \\dfrac{\\text{속도 변화량}}{\\text{시간}}$ ($\\text{m/s}^2$)<br/>• 밀도 $= \\dfrac{\\text{질량}}{\\text{부피}}$ ($\\text{kg/m}^3$)<br/>• 힘($\\text{N}$) $= \\text{질량} \\times \\text{가속도}$ ($\\text{kg}\\cdot\\text{m/s}^2$)<br/>• <b>일($\\text{J}$)</b>: 힘과 이동 방향이 같을 때 일정한 힘이 한 일 $= \\text{힘의 크기} \\times \\text{이동 거리}$ ($\\text{N}\\cdot\\text{m} = \\text{kg}\\cdot\\text{m}^2\\text{/s}^2$)</td></tr><tr><td><b>길이</b></td><td>미터</td><td>$\\text{m}$</td></tr><tr><td><b>질량</b></td><td>킬로그램</td><td>$\\text{kg}$</td></tr><tr><td><b>전류</b></td><td>암페어</td><td>$\\text{A}$</td></tr><tr><td><b>열역학적 온도</b></td><td>켈빈</td><td>$\\text{K}$</td></tr><tr><td><b>물질량</b></td><td>몰</td><td>$\\text{mol}$</td></tr><tr><td><b>광도</b></td><td>칸델라</td><td>$\\text{cd}$</td></tr></tbody></table><p><b>잠깐! 헷갈리기 쉬운 포인트 3가지!</b> ① 온도의 SI 기본 단위는 섭씨($^{\\circ}\\text{C}$)가 아니라 절대온도 <b>켈빈($\\text{K}$)</b>입니다. ② 질량의 SI 기본 단위는 $\\text{g}$이 아니라 접두어 $\\text{k}$가 붙은 <b>킬로그램($\\text{kg}$)</b>이에요! ③ 실험에서 자주 쓰는 부피 환산으로 <b>$1\\text{ mL} = 1\\text{ cm}^3$</b> ($1\\text{ L} = 1,000\\text{ cm}^3 = 10^{-3}\\text{ m}^3$)를 꼭 기억해 두세요!</p>",
+      "figure_title": "SI 7대 기본량에서 유도량(속력·밀도·힘)이 조립되는 구조",
+      "svg": "<svg role=\"img\" aria-label=\"SI 7대 기본량 m, kg, s, A, K, mol, cd가 조합되어 속력 m/s, 밀도 kg/m³, 힘 N 같은 유도량이 되는 구조도\" viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s1s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"206\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"165\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">SI 7대 기본량 (레고 블록)</text>\n  <!-- 7 pills -->\n  <rect x=\"28\" y=\"50\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"70\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">길이 (m)</text>\n  <rect x=\"122\" y=\"50\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"164\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">질량 (kg)</text>\n  <rect x=\"216\" y=\"50\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"258\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">시간 (s)</text>\n\n  <rect x=\"28\" y=\"96\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#a1a1aa\"/>\n  <text x=\"70\" y=\"117\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3f3f46\">전류 (A)</text>\n  <rect x=\"122\" y=\"96\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#a1a1aa\"/>\n  <text x=\"164\" y=\"117\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3f3f46\">온도 (K)</text>\n  <rect x=\"216\" y=\"96\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#a1a1aa\"/>\n  <text x=\"258\" y=\"117\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3f3f46\">물질량(mol)</text>\n\n  <rect x=\"122\" y=\"142\" width=\"84\" height=\"34\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#a1a1aa\"/>\n  <text x=\"164\" y=\"163\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3f3f46\">광도 (cd)</text>\n\n  <text x=\"164\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">※ g, °C, cm는 SI 기본 단위가 아님!</text>\n\n  <!-- Arrow -->\n  <line x1=\"312\" y1=\"112\" x2=\"352\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#s1s2-arr)\"/>\n  <text x=\"332\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">조합</text>\n\n  <!-- Derived quantities -->\n  <text x=\"488\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">유도량 (조합된 물리량)</text>\n  <rect x=\"364\" y=\"50\" width=\"248\" height=\"42\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.3\"/>\n  <text x=\"378\" y=\"68\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">속력 (m/s)</text>\n  <text x=\"378\" y=\"84\" font-size=\"11\" fill=\"#166534\">= 길이(m) ÷ 시간(s)</text>\n\n  <rect x=\"364\" y=\"102\" width=\"248\" height=\"42\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.3\"/>\n  <text x=\"378\" y=\"120\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">밀도 (kg/m³)</text>\n  <text x=\"378\" y=\"136\" font-size=\"11\" fill=\"#166534\">= 질량(kg) ÷ 길이(m)³</text>\n\n  <rect x=\"364\" y=\"154\" width=\"248\" height=\"48\" rx=\"9\" fill=\"#fef3c7\" stroke=\"#fcd34d\" stroke-width=\"1.3\"/>\n  <text x=\"378\" y=\"173\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">힘 (N) = kg·m/s²</text>\n  <text x=\"378\" y=\"191\" font-size=\"11\" fill=\"#92400e\">= 질량(kg) × 길이(m) ÷ 시간(s)²</text>\n</svg>",
+      "figure_caption": "길이($\\text{m}$), 질량($\\text{kg}$), 시간($\\text{s}$) 3가지 기본량만 조합해도 속력·가속도·밀도·힘·압력·에너지 등 역학의 모든 유도량이 만들어진다.",
+      "worked_example": {
+        "title": "물리량의 기본량·유도량 분류 및 단위 분해",
+        "problem": "다음 물리량 중 SI 기본량에 해당하는 것만 모두 고르고, 일(에너지)의 단위인 줄($\\text{J} = \\text{N}\\cdot\\text{m}$)을 SI 기본 단위($\\text{kg}, \\text{m}, \\text{s}$)로만 표현하시오.<br/>[보기] ① 질량, ② 무게, ③ 전류, ④ 전압, ⑤ 시간, ⑥ 부피",
+        "idea": "7대 기본량(시간·길이·질량·전류·온도·물질량·광도)에 포함되는지 확인하고, 무게는 ‘힘’이므로 유도량임에 주의한다!",
+        "steps": [
+          "기본량: ① 질량($\\text{kg}$), ③ 전류($\\text{A}$), ⑤ 시간($\\text{s}$).",
+          "유도량: ② 무게(중력의 크기 $= \\text{힘}$, $\\text{N}$), ④ 전압($\\text{V}$), ⑥ 부피($\\text{m}^3$).",
+          "힘 $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$이므로, $1\\text{ J} = 1\\text{ N}\\cdot\\text{m} = 1\\text{ kg}\\cdot\\text{m}^2\\text{/s}^2$이다."
+        ],
+        "why": "전류($\\text{A}$)는 기본량이지만 전압($\\text{V}$)과 저항($\\Omega$)은 유도량이고, 질량($\\text{kg}$)은 기본량이지만 무게($\\text{N}$)는 힘(유도량)이라는 구분이 내신·수능 단골입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · 기본량 암기 체크",
+        "title": "질량(기본량) vs 무게(유도량), 전류(기본량) vs 전압(유도량)!",
+        "body": "학생들이 가장 많이 낚이는 쌍이 딱 두 개입니다. <b>‘질량($\\text{kg}$)’은 기본량</b>이지만 <b>‘무게($\\text{N}$)’는 힘이라서 유도량</b>! <b>‘전류($\\text{A}$)’는 기본량</b>이지만 <b>‘전압($\\text{V}$)’과 ‘전하량($\\text{C}$)’은 유도량</b>입니다. 이것만 구분해도 SI 분류 문제는 끝!"
+      },
+      "think_break": {
+        "question": "속력($\\text{m/s}$), 넓이($\\text{m}^2$), 온도($\\text{K}$), 압력($\\text{N/m}^2$) 중 SI 기본량은 몇 개인가요?",
+        "hint": "단위 안에 다른 단위가 곱해지거나 나누어지지 않은 순수 기본량을 찾으세요.",
+        "answer": "오직 1개(온도, $\\text{K}$)입니다!",
+        "explanation": "속력($\\text{m/s}$), 넓이($\\text{m}^2$), 압력($\\text{kg/(m}\\cdot\\text{s}^2)$)은 모두 기본량의 조합인 유도량이고, 열역학적 온도($\\text{K}$)만 7대 기본량입니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "측정 표준의 진화와 어림 활동 — 불변의 기준과 눈금 사이 읽기!",
+      "tldr": "현대 SI 표준은 우주 어디서나 불변하는 자연 상수(세슘 원자 진동수·빛의 속력)로 정의한다! 또한 실험에서는 눈금 사이를 어림해 읽고 측정값과 비교하며 오차를 줄인다.",
+      "concept_html": "<p>옛날에는 왕의 팔꿈치에서 손가락 끝까지의 길이(큐빗)나 파리 금고에 보관한 백금-이리듐 막대(<b>미터 원기</b>)를 $1\\text{ m}$의 기준으로 삼았습니다. 그런데 금속 막대는 온도가 변하면 늘어나고, 세월이 흐르면 미세하게 마모되죠. 과학자들은 고민했습니다. <b>“우주 어디에서나, 1000년이 지나도 변하지 않는 기준은 없을까?”</b></p><p>그 답이 바로 <b>자연의 기본 상수</b>입니다!</p><div class='formula-box'><div class='cond-tag'>현대 SI 측정 표준의 핵심 정의 (시간 & 길이)</div><ul><li><b>$1\\text{초}$($1\\text{ s}$)의 정의</b>: 세슘-133($^{133}\\text{Cs}$) 원자가 특정 상태에서 방출하는 마이크로파가 <b>$9,192,631,770$번 진동하는 데 걸리는 시간</b> (세슘 원자시계).</li><li><b>$1\\text{미터}$($1\\text{ m}$)의 정의</b>: 빛이 진공에서 <b>$\\dfrac{1}{299,792,458}\\text{초}$ 동안 진행한 거리</b> (진공 중 빛의 속력 $c$를 고정!).</li></ul></div><p>2019년에는 킬로그램 원기마저 은퇴시키고 플랑크 상수($h$)로 $1\\text{ kg}$을 재정의함으로써, 이제 7대 기본량 모두가 <b>불변의 자연 상수</b> 위에 서게 되었습니다!</p><div class='formula-box'><div class='cond-tag'>22개정 필수 탐구 · 어림 활동과 측정값 비교</div><ul><li><b>어림(Estimation)</b>: 측정 도구 없이 알고 있는 기준(예: 한 뼘 길이, 책의 가로 길이)을 바탕으로 크기를 짐작하거나, 자의 <b>최소 눈금 사이를 눈대중으로 한 자리 더 읽어 어림값</b>을 구하는 활동이다.</li><li><b>어림값 vs 측정값 비교</b>: 어림한 값을 실제 정밀 측정 도구로 잰 측정값과 비교하면 자신의 감각 오차를 파악하고, 측정값의 타당성(단위 실수 여부 등)을 빠르게 점검할 수 있다!</li></ul></div>",
+      "figure_title": "측정 표준의 변천 — 인공 원기에서 자연 상수(원자시계·빛의 속력)로",
+      "svg": "<svg role=\"img\" aria-label=\"과거 지구 자전과 미터 원기 기준에서 현대 세슘 원자시계와 빛의 속력 자연 상수 기준으로 측정 표준이 진화한 흐름도\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s1s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"196\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: Past -->\n  <rect x=\"26\" y=\"30\" width=\"256\" height=\"162\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"/>\n  <text x=\"154\" y=\"54\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">과거의 기준 (변하는 표준)</text>\n  <rect x=\"42\" y=\"68\" width=\"224\" height=\"46\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\"/>\n  <text x=\"154\" y=\"87\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">1초 = 태양일(지구 자전)의 1/86400</text>\n  <text x=\"154\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">문제: 지구 자전 속도가 미세하게 변함!</text>\n  <rect x=\"42\" y=\"124\" width=\"224\" height=\"52\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\"/>\n  <text x=\"154\" y=\"143\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">1m = 미터 원기 (금속 막대)</text>\n  <text x=\"154\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">문제: 온도 변화·마모·복제 오차 발생!</text>\n\n  <!-- Middle arrow -->\n  <line x1=\"290\" y1=\"111\" x2=\"344\" y2=\"111\" stroke=\"#2563eb\" stroke-width=\"2.4\" marker-end=\"url(#s1s3-arr)\"/>\n  <text x=\"317\" y=\"99\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">불변성</text>\n  <text x=\"317\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">확보!</text>\n\n  <!-- Right: Modern -->\n  <rect x=\"354\" y=\"30\" width=\"260\" height=\"162\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"484\" y=\"54\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">현대의 기준 (불변의 자연 상수)</text>\n  <rect x=\"370\" y=\"68\" width=\"228\" height=\"46\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"484\" y=\"87\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">1초 = 세슘(¹³³Cs) 원자시계</text>\n  <text x=\"484\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">약 91억 9천만 회 진동 시간 (초정밀)</text>\n  <rect x=\"370\" y=\"124\" width=\"228\" height=\"52\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"484\" y=\"143\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">1m = 진공 중 빛의 이동 거리</text>\n  <text x=\"484\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">빛의 속력 c 기반 → 어디서나 재현 가능!</text>\n</svg>",
+      "figure_caption": "현대 측정 표준은 ‘시간과 장소에 따라 변하지 않으며(불변성), 전 세계 누구나 같은 장비로 재현할 수 있다(재현성)’는 두 조건을 만족한다.",
+      "worked_example": {
+        "title": "눈금 사이 어림값 읽기 & GPS 한 위성의 거리 추정 오차 분석",
+        "problem": "(1) 최소 눈금이 $1\\text{ mm}$인 자로 연필 길이를 쟀더니 끝이 $12.4\\text{ cm}$와 $12.5\\text{ cm}$ 눈금의 정가운데에 놓였다. 눈금 사이를 어림하여 읽은 값은 몇 $\\text{cm}$이며, 디지털 캘리퍼스로 잰 $12.46\\text{ cm}$와 비교할 때 차이는 얼마인가? (2) GPS 위성 1기가 보내는 전파의 속력이 $3 \\times 10^{8}\\text{ m/s}$일 때, 시각 오차가 $10^{-6}\\text{ s}$($1\\,\\mu\\text{s}$) 생기면 <b>그 위성까지의 거리 추정 오차</b>는 약 몇 $\\text{m}$인가?",
+        "idea": "(1) 최소 눈금의 $\\frac{1}{10}$ 자리까지 어림해 읽고 측정값과 비교한다. (2) 한 위성까지의 거리 추정 오차는 $\\Delta d = c \\times \\Delta t$로 구한다.",
+        "steps": [
+          "(1) 최소 눈금($0.1\\text{ cm}$) 사이 정가운데이므로 어림값은 <b>$12.45\\text{ cm}$</b>로 읽는다. 정밀 측정값($12.46\\text{ cm}$)과의 차이는 $0.01\\text{ cm}$($0.1\\text{ mm}$)로, 어림값이 매우 합리적임을 확인할 수 있다.",
+          "(2) 한 위성의 거리 추정 오차 $\\Delta d = (3 \\times 10^{8}\\text{ m/s}) \\times 10^{-6}\\text{ s} = $ <b>약 $300\\text{ m}$</b>이다.",
+          "불과 100만 분의 1초 시각 오차만으로도 한 위성의 거리 추정이 약 $300\\text{ m}$ 어긋나므로, GPS 위성에는 세슘·루비듐 기반의 초정밀 <b>원자시계</b>를 탑재해 시각을 정밀하게 동기화한다."
+        ],
+        "why": "눈금 사이를 어림해 읽는 기초 측정 감각과, 자연 상수 기반의 원자시계가 필요한 이유를 함께 연결해 두세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 표준의 2대 조건",
+        "title": "왜 인공 물체를 버리고 자연 상수를 택했나? → 불변성 & 재현성!",
+        "body": "서술형이나 선지에서 현대 SI 표준의 장점을 물을 때 핵심 키워드는 딱 두 단어입니다: <b>① 불변성</b>(시간·온도·장소에 따라 변하지 않음)과 <b>② 재현성</b>(파리에 있는 원기를 빌려 오지 않아도 전 세계 실험실에서 똑같이 구현 가능)."
+      },
+      "think_break": {
+        "question": "현재 $1\\text{ m}$의 정의는 $1\\text{초}$의 정의에 의존합니다. 왜 그럴까요?",
+        "hint": "진공에서 빛이 ‘얼마의 시간 동안’ 이동한 거리를 $1\\text{ m}$로 정했는지 떠올려 보세요!",
+        "answer": "$1\\text{ m}$가 ‘빛이 진공에서 $\\frac{1}{299,792,458}\\text{초}$ 동안 이동한 거리’로 정의되어 있기 때문입니다.",
+        "explanation": "시간의 기준($1\\text{초}$, 세슘 원자시계)이 먼저 정밀하게 확정되어야 빛의 이동 거리인 $1\\text{ m}$도 정밀하게 결정됩니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "아날로그 vs 디지털 신호 — 자연의 파동을 0과 1로 바꾸는 마법",
+      "tldr": "아날로그는 연속적인 신호로 세밀하지만 잡음에 약하고, 디지털은 표본화·양자화를 거쳐 불연속(0과 1)으로 변환해 잡음에 매우 강하며 저장·복사가 쉽다!",
+      "concept_html": "<p>여러분이 마이크에 대고 노래를 부르면 공기 진동(소리)은 시간에 따라 <b>끊어지지 않고 연속적으로 변하는 파동</b>입니다. 이런 연속 신호가 바로 <b>아날로그(Analog) 신호</b>예요. 반면 스마트폰이나 컴퓨터가 저장하는 파일은 $0$과 $1$의 이진수로 이루어진 <b>불연속적인 디지털(Digital) 신호</b>입니다.</p><p>그럼 연속적인 아날로그 신호를 어떻게 디지털로 바꿀까요? <b>표본화(일정 시간 간격으로 값 콕콕 찍기) → 양자화(가장 가까운 눈금 정수로 반올림) → 부호화(0과 1로 변환)</b>의 3단계를 거칩니다!</p><table><thead><tr><th>구분</th><th>아날로그 신호</th><th>디지털 신호</th></tr></thead><tbody><tr><td><b>신호의 형태</b></td><td>시간과 크기가 <b>연속적</b></td><td>0과 1의 조합으로 <b>불연속적(이산적)</b></td></tr><tr><td><b>잡음(노이즈) 내성</b></td><td>잡음이 섞이면 원래 신호와 구별 불가 (복구 어려움)</td><td>어느 정도 잡음이 섞여도 0과 1 판별 가능 (<b>잡음에 강함</b>)</td></tr><tr><td><b>정보 손실</b></td><td>연속 정보 그대로 포함</td><td>변환 시 표본화·양자화 과정에서 <b>미세한 정보 손실 발생</b></td></tr><tr><td><b>저장·편집·복사</b></td><td>복사할수록 화질·음질 저하</td><td>원본과 동일하게 무한 복사·압축·전송 가능</td></tr></tbody></table><p><b>핵심 포인트!</b> 표본화 간격을 <b>더 좁게(표본화 횟수 증가)</b> 하고 양자화 단계를 <b>더 촘촘하게</b> 하면 원래 아날로그 신호에 훨씬 가까워져 정보 손실이 줄어들지만, 대신 <b>데이터 용량이 커진다</b>는 트레이드오프가 생깁니다!</p>",
+      "figure_title": "같은 아날로그 파형의 두 표본 간격 비교(넓은 간격 vs 좁은 간격) 및 디지털 잡음 내성",
+      "svg": "<svg role=\"img\" aria-label=\"같은 아날로그 파형에 넓은 표본 간격과 좁은 표본 간격을 겹쳐 원음 충실도를 비교하고, 잡음이 섞인 디지털 신호가 기준선으로 복원되는 도식\" viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"212\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: Same waveform with 2 sampling intervals -->\n  <text x=\"175\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">같은 파형 · 두 표본 간격 비교 (A 넓음 vs B 좁음)</text>\n  <!-- Axes -->\n  <line x1=\"36\" y1=\"168\" x2=\"314\" y2=\"168\" stroke=\"#71717a\" stroke-width=\"1.3\"/>\n  <line x1=\"36\" y1=\"54\" x2=\"36\" y2=\"176\" stroke=\"#71717a\" stroke-width=\"1.3\"/>\n  <text x=\"318\" y=\"172\" font-size=\"11\" fill=\"#52525b\">t</text>\n  <!-- Smooth analog curve -->\n  <path d=\"M 40 130 C 75 60, 115 60, 150 115 C 185 168, 225 168, 260 105 C 280 72, 298 76, 310 96\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <!-- Coarse sampling A (orange dashed step, 70px interval) -->\n  <path d=\"M 60 96 H 130 V 96 H 200 V 152 H 270 V 92 H 304\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-dasharray=\"5 2\"/>\n  <rect x=\"56\" y=\"92\" width=\"8\" height=\"8\" fill=\"#d97706\"/>\n  <rect x=\"126\" y=\"92\" width=\"8\" height=\"8\" fill=\"#d97706\"/>\n  <rect x=\"196\" y=\"148\" width=\"8\" height=\"8\" fill=\"#d97706\"/>\n  <rect x=\"266\" y=\"88\" width=\"8\" height=\"8\" fill=\"#d97706\"/>\n  <!-- Fine sampling B (blue solid step, 35px interval) -->\n  <path d=\"M 60 96 H 95 V 75 H 130 V 96 H 165 V 134 H 200 V 152 H 235 V 134 H 270 V 92 H 304\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"60\" cy=\"96\" r=\"3.5\" fill=\"#2563eb\"/>\n  <circle cx=\"95\" cy=\"75\" r=\"3.5\" fill=\"#2563eb\"/>\n  <circle cx=\"130\" cy=\"96\" r=\"3.5\" fill=\"#2563eb\"/>\n  <circle cx=\"165\" cy=\"134\" r=\"3.5\" fill=\"#2563eb\"/>\n  <circle cx=\"200\" cy=\"152\" r=\"3.5\" fill=\"#2563eb\"/>\n  <circle cx=\"235\" cy=\"134\" r=\"3.5\" fill=\"#2563eb\"/>\n  <circle cx=\"270\" cy=\"92\" r=\"3.5\" fill=\"#2563eb\"/>\n  <!-- Legend -->\n  <line x1=\"42\" y1=\"186\" x2=\"62\" y2=\"186\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/>\n  <text x=\"66\" y=\"190\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">A: 넓은 간격(오차 큼)</text>\n  <line x1=\"184\" y1=\"186\" x2=\"204\" y2=\"186\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"208\" y=\"190\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">B: 좁은 간격(원음 근접)</text>\n  <text x=\"175\" y=\"210\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">같은 표본당 비트 수·무압축 시 B의 저장 용량 ↑</text>\n\n  <!-- Divider -->\n  <line x1=\"336\" y1=\"26\" x2=\"336\" y2=\"208\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Right: Noise immunity -->\n  <text x=\"480\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">디지털의 잡음 내성 (0과 1 복원)</text>\n  <!-- Clean digital -->\n  <text x=\"352\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">송신 신호 (1 0 1)</text>\n  <path d=\"M 354 106 H 386 V 78 H 442 V 106 H 502 V 78 H 560 V 106 H 604\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n  <text x=\"414\" y=\"73\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">1</text>\n  <text x=\"472\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">0</text>\n  <text x=\"531\" y=\"73\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">1</text>\n\n  <!-- Noisy digital -->\n  <text x=\"352\" y=\"128\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">전송 중 잡음 섞임 → 그래도 판독 OK!</text>\n  <line x1=\"354\" y1=\"154\" x2=\"604\" y2=\"154\" stroke=\"#f59e0b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"606\" y=\"158\" font-size=\"10.5\" fill=\"#b45309\">기준</text>\n  <path d=\"M 354 170 L 368 166 L 386 172 L 392 140 L 410 135 L 426 144 L 442 138 L 448 168 L 470 174 L 488 165 L 502 170 L 508 138 L 530 144 L 548 134 L 560 142 L 566 171 L 590 166 L 604 170\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"480\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">기준선 위=1, 아래=0 → 원래 101 복원!</text>\n</svg>",
+      "figure_caption": "같은 아날로그 파형이라도 표본 간격이 좁은 B가 넓은 A보다 원음에 훨씬 가깝다. 단, 표본당 비트 수가 같고 무압축으로 저장할 때 B의 데이터 용량이 더 크다.",
+      "worked_example": {
+        "title": "음원 표본화(샘플링) 그래프 비교 분석",
+        "problem": "같은 아날로그 소리 신호를 장치 A는 1초에 10회, 장치 B는 1초에 100회 표본화하여 디지털 신호로 변환하였다. (단, A와 B는 <b>표본당 비트 수가 같고 압축하지 않고 저장</b>한다.) 장치 A와 B를 비교한 설명으로 옳은 것을 모두 고르시오.<br/>ㄱ. B가 A보다 원래 아날로그 신호에 더 가깝게 복원된다.<br/>ㄴ. A가 B보다 단위 시간당 저장되는 디지털 정보량이 더 많다.<br/>ㄷ. A와 B 모두 변환 과정에서 정보 손실이 전혀 없다.",
+        "idea": "표본화 횟수가 많을수록 원음에 가깝고(정보 손실 ↓), 같은 표본당 비트 수·무압축 조건에서는 저장되는 데이터 용량이 커진다(용량 ↑).",
+        "steps": [
+          "ㄱ(O): B는 A보다 표본 간격이 $10$배 촘촘하므로 원래 연속 파형에 훨씬 가깝다.",
+          "ㄴ(X): 표본당 비트 수가 같고 무압축 조건이므로, 표본을 $10$배 더 많이 찍는 B가 A보다 단위 시간당 저장 정보량이 $10$배 더 많다.",
+          "ㄷ(X): 아무리 촘촘하게 표본화해도 연속 신호를 불연속으로 바꾸므로 미세한 정보 손실이 발생한다."
+        ],
+        "why": "2022 개정 통합과학1에서 새로 강조된 핵심 단원입니다! ‘표본화 간격 ↔ 원음 충실도 ↔ 데이터 용량(동일 비트·무압축 조건)’의 관계를 정확히 잡아야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 센서와 디지털 변환",
+        "title": "스마트폰 속 센서(마이크·카메라·가속도계)는 ‘자연 → 전기(아날로그) → 디지털’ 다리!",
+        "body": "자연의 빛·소리·온도·압력은 모두 <b>아날로그 신호</b>입니다. 스마트폰의 각종 센서가 이를 전기 신호로 바꾼 뒤, 내부 회로(ADC)가 0과 1의 디지털 신호로 변환해 처리·저장한다는 흐름을 기억하세요!"
+      },
+      "think_break": {
+        "question": "LP 레코드판(아날로그)과 스트리밍 음원(디지털) 중, 여러 번 복제해 친구에게 보내도 잡음에 강해 음질 손실이 적은 쪽은?",
+        "hint": "0과 1의 숫자 열은 판별 기준선 안에서 원래 값으로 복원할 수 있습니다.",
+        "answer": "스트리밍 음원(디지털)입니다!",
+        "explanation": "디지털 신호는 0과 1의 이산적인 값으로 저장되므로 잡음이 0/1 판별 한계 안이면 원본과 동일하게 복원되고, 한계를 넘으면 오류가 생길 수 있어 오류 검출·정정으로 보완합니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 2019년 킬로그램 혁명",
+    "title": "130년 만에 금고에서 은퇴한 ‘백금 덩어리’ — 킬로그램 원기 이야기",
+    "story": "<p>프랑스 파리 외곽의 지하 금고에는 유리종 3겹 안에 모셔진 작은 금속 원기둥이 있었습니다. 1889년부터 전 세계 ‘$1\\text{ kg}$’의 절대 기준이었던 <b>국제 킬로그램 원기</b>였죠. 그런데 수십 년 뒤 각국에 복제해 둔 원기들과 무게를 비교해 보니, 충격적인 사실이 드러났습니다. 세월이 흐르며 원기들의 질량이 서로 약 $50\\,\\mu\\text{g}$(속눈썹 한 가닥 무게)씩 달라져 버린 것입니다!</p><p>결국 2019년 5월 20일, 세계 도량형 총회는 역사적인 결정을 내렸습니다. 인간이 만든 금속 덩어리를 버리고, 양자역학의 불변 상수인 <b>플랑크 상수($h$)</b>로 $1\\text{ kg}$을 정의하기로 한 것이죠. 이제 인류의 모든 측정 표준은 파리의 금고가 아니라 <b>우주 자체의 물리 법칙</b> 속에 안전하게 보관되어 있습니다.</p>",
+    "takeaway": "가장 완벽한 자와 저울은 인간이 만든 물체가 아니라 우주 어디서나 변하지 않는 자연 상수다!"
+  },
+  "math_history": {
+    "era": "18세기 프랑스 혁명 ~ 20세기 현대 물리학",
+    "mathematician": "프랑스 과학아카데미 · 루이 에센(Louis Essen)",
+    "title": "왕의 발길이에서 세슘 원자시계까지 — 인류가 ‘공정한 자’를 만든 역사",
+    "story": "<p>18세기 프랑스에는 마을마다 길이와 무게 단위가 수백 가지나 달라 상인과 농민 사이에 분쟁이 끊이지 않았다. 프랑스 혁명 직후 과학자들은 “모든 시대, 모든 사람을 위한 단위”를 만들자며 지구의 북극에서 적도까지 자오선 길이의 $1,000\\text{만}$ 분의 $1$을 <strong>$1\\text{ 미터}$</strong>로 정하는 미터법을 탄생시켰다.</p><p>그로부터 약 160년 뒤인 1955년, 영국의 물리학자 <strong>루이 에센</strong>은 지구 자전에 의존하던 시간 기준의 한계를 깨고 세계 최초의 실용적인 <strong>세슘 원자시계</strong>를 개발했다. 세슘 원자의 고유한 마이크로파 진동수를 기준으로 삼아 매우 안정적으로 시간을 잴 수 있었고, 이는 1967년 국제단위계(SI)의 공식 1초 정의로 채택되어 오늘날 GPS와 인터넷 통신망의 심장이 되었다.</p>",
+    "legacy": "측정 표준의 통일과 원자시계의 발명은 과학 실험의 재현성을 넘어 전 지구적 위성 항법·금융·통신 문명을 가능하게 했다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "광년(ly)을 시간의 단위로 착각하기",
+      "wrong": "‘년(year)’이 들어 있으므로 $1\\text{광년}$은 시간의 단위이다.",
+      "missing_condition": "광년은 빛이 1년 동안 ‘이동한 거리’!",
+      "right": "광년($\\text{ly}$)은 천문학에서 쓰는 <b>거리(공간 규모)의 단위</b>이다 ($\\approx 9.46 \\times 10^{15}\\text{ m}$)."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "그램($\\text{g}$)과 섭씨($^{\\circ}\\text{C}$)를 SI 기본 단위로 고르기",
+      "wrong": "질량의 SI 기본 단위는 $\\text{g}$, 온도의 SI 기본 단위는 $^{\\circ}\\text{C}$이다.",
+      "missing_condition": "SI 7대 기본 단위의 정확한 약속 확인!",
+      "right": "질량의 SI 기본 단위는 <b>킬로그램($\\text{kg}$)</b>, 온도의 SI 기본 단위는 <b>켈빈($\\text{K}$)</b>이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "디지털 신호는 정보 손실이 전혀 없다고 믿기",
+      "wrong": "디지털 신호는 아날로그보다 우수하므로 변환 시 정보 손실이 없다.",
+      "missing_condition": "연속 → 불연속(표본화·양자화) 과정의 본질!",
+      "right": "디지털 신호는 잡음에 강하고 복사가 쉽지만, 아날로그에서 변환할 때 <b>표본화·양자화로 미세한 정보 손실이 발생</b>한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "자연의 시공간 규모",
+      "math": "원자핵 $10^{-15}\\text{ m}$ ~ 우주 $10^{26}\\text{ m}$",
+      "condition": "규모가 클수록 $10$의 거듭제곱·광년 사용",
+      "counterexample": "$1\\text{광년}$은 시간이 아니라 거리 단위!"
+    },
+    {
+      "label": "SI 7대 기본량",
+      "math": "$\\text{s, m, kg, A, K, mol, cd}$",
+      "condition": "시간·길이·질량·전류·온도·물질량·광도",
+      "counterexample": "무게($\\text{N}$), 전압($\\text{V}$), 부피($\\text{m}^3$)는 유도량"
+    },
+    {
+      "label": "현대 시간·길이 표준",
+      "math": "$1\\text{ s}$(세슘 원자시계), $1\\text{ m}$(진공 중 빛)",
+      "condition": "불변성 + 전 세계 재현성 충족",
+      "counterexample": "인공 금속 원기는 온도·마모로 변형됨"
+    },
+    {
+      "label": "아날로그 vs 디지털",
+      "math": "연속 파동 $\\xrightarrow{\\text{표본화, 양자화}}$ 0과 1 이산 신호",
+      "condition": "표본 간격 좁을수록 원음 충실도 ↑, 용량 ↑",
+      "counterexample": "디지털도 변환 시 미세한 정보 손실 존재"
+    }
+  ]
+}

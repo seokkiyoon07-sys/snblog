@@ -28,6 +28,8 @@
     "backup:posts": "node scripts/backup-posts.js",
     "restore:posts": "node scripts/restore-posts.js",
     "sync:notion": "tsx scripts/sync-notion.ts",
+    "sync:concepts": "node scripts/sync-concepts.mjs && node scripts/build-concept-thumbnails.mjs",
+    "build:concept-thumbnails": "node scripts/build-concept-thumbnails.mjs",
     "deploy": "./scripts/deploy.sh",
     "deploy:github": "./scripts/deploy.sh github",
     "deploy:vercel": "./scripts/deploy.sh vercel",
@@ -66,7 +68,8 @@
     "react-markdown": "^10.1.0",
     "rehype-raw": "^7.0.0",
     "remark-gfm": "^4.0.1",
-    "tailwindcss-animate": "^1.0.7"
+    "tailwindcss-animate": "^1.0.7",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^18.4.3",
@@ -77,6 +80,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/react-katex": "^3.0.4",
+    "@types/three": "^0.180.0",
     "@typescript-eslint/eslint-plugin": "^6.13.1",
     "@typescript-eslint/parser": "^6.13.1",
     "clsx": "^2.1.1",

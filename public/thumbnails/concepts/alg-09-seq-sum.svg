@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="대수 09단원 수열의 합">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">대수 · 09단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 09</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">수열의 합</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">합의 기호 로 덧셈을 압축하고, 망원합으로 100개 항을 2개로 줄이는 기술</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 202" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u09h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+
+  <!-- Left: Long messy sum -->
+  <rect x="14" y="16" width="218" height="170" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <text x="123" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">길고 불편한 덧셈 나열</text>
+  <rect x="30" y="60" width="186" height="44" rx="2" fill="#f8fafc" stroke="#d6d2c9"/>
+  <text x="123" y="87" text-anchor="middle" font-size="13" font-weight="800" fill="#4f4c46">1² + 2² + 3² + ⋯ + 10²</text>
+  <text x="123" y="130" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8c3b32">점 세 개(⋯)는 모호하다!</text>
+  <text x="123" y="152" text-anchor="middle" font-size="11" fill="#6e6a62">어디서 시작해 어디서 끝나는지</text>
+  <text x="123" y="168" text-anchor="middle" font-size="11" fill="#6e6a62">규칙이 한눈에 안 들어옴</text>
+
+  <!-- Arrow -->
+  <line x1="238" y1="101" x2="282" y2="101" stroke="#2b4560" stroke-width="2" marker-end="url(#u09h-arr)"/>
+  <text x="260" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">압축!</text>
+
+  <!-- Right: Sigma Anatomy -->
+  <rect x="290" y="16" width="336" height="170" rx="2" fill="#ffffff" stroke="#c5d3e0" stroke-width="1.5"/>
+  <text x="458" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">시그마(Σ) 3요소 해부도</text>
+
+  <!-- Big Sigma -->
+  <rect x="334" y="64" width="66" height="72" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/>
+  <text x="367" y="114" text-anchor="middle" font-size="42" font-weight="800" fill="#243b53">Σ</text>
+  <text x="367" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">10 (끝)</text>
+  <text x="367" y="154" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3b2e">k = 1 (시작)</text>
+
+  <!-- General term box -->
+  <rect x="412" y="80" width="52" height="42" rx="2" fill="#f5f0e3" stroke="#7c5c2b" stroke-width="1.5"/>
+  <text x="438" y="107" text-anchor="middle" font-size="18" font-weight="800" fill="#6e5024">k²</text>
+
+  <!-- Callout badges on right -->
+  <rect x="478" y="52" width="134" height="32" rx="2" fill="#f8f2f1" stroke="#d4ada8"/>
+  <text x="545" y="72" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">위: 끝 번호 (10까지)</text>
+
+  <rect x="478" y="92" width="134" height="32" rx="2" fill="#f5f0e3" stroke="#d6c39c"/>
+  <text x="545" y="112" text-anchor="middle" font-size="11" font-weight="800" fill="#6e5024">오른쪽: 더할 규칙</text>
+
+  <rect x="478" y="132" width="134" height="32" rx="2" fill="#f2f6f4" stroke="#b2c7bc"/>
+  <text x="545" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#1f3b2e">아래: 시작 (1부터)</text>
+</svg>
+  </g>
+</svg>

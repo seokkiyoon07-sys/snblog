@@ -1,0 +1,128 @@
+{
+  "slug": "mid-07-linear-func",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 7,
+  "unit_name": "일차함수와 직선의 기울기·절편",
+  "subtitle": "기울기 $m = \\frac{\\Delta y}{\\Delta x}$의 기하적 의미, 평행·일치 조건, 두 직선의 교점과 연립방정식",
+  "tagline": "기울기 $m = \\dfrac{y_2 - y_1}{x_2 - x_1}$은 ‘$x$가 $1$ 커질 때 $y$가 얼마나 변하는가’이며, 고등 미분(접선의 기울기)의 출발점입니다.",
+  "reading_minutes": 10,
+  "difficulty_range": "중학 함수 기초 · 고등 직선·미분 직결",
+  "standards": ["[9수03-11]", "[9수03-12]"],
+  "sources": ["중학수학 함수 핵심", "수능 함수 기초 연결"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "기울기를 그림으로 읽을 줄 알면 직선과 미분이 절반은 끝난다",
+    "body": "일차함수 $y = ax + b$에서 $a$는 <b>기울기</b>, $b$는 <b>$y$절편</b>입니다. 기울기는 단순한 숫자가 아니라 <b>가로 변화량($\\Delta x$) 대비 세로 변화량($\\Delta y$)의 비율</b>, 즉 직각삼각형의 $\\tan\\theta$와 완전히 같습니다.<br/><br/>또한 두 일차함수의 그래프가 만나는 <b>교점의 좌표</b>가 곧 두 일차방정식을 연립해 구한 <b>해 $(x, y)$</b>라는 사실은 고등 수학 전체를 관통하는 ‘방정식 = 그래프의 교점’ 원리의 첫걸음입니다.",
+    "figure_title": "일차함수 y = ax + b의 기울기(Δy/Δx), 절편, 두 직선의 교점",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 202\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"일차함수의 기울기와 y절편, 두 직선의 교점과 연립방정식의 해 관계\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- Left: Slope & intercept -->\n    <line x1=\"34\" y1=\"146\" x2=\"282\" y2=\"146\" stroke=\"#57534e\" stroke-width=\"1.3\"/>\n    <line x1=\"96\" y1=\"24\" x2=\"96\" y2=\"178\" stroke=\"#57534e\" stroke-width=\"1.3\"/>\n    <line x1=\"46\" y1=\"162\" x2=\"268\" y2=\"38\" stroke=\"#2b4560\" stroke-width=\"2.2\"/>\n    <!-- Slope triangle -->\n    <polyline points=\"136,112 216,112 216,67\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n    <circle cx=\"96\" cy=\"134\" r=\"3.8\" fill=\"#2f5241\" stroke=\"#fff\" stroke-width=\"1.2\"/>\n    <text x=\"66\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#2f5241\">(0, b)</text>\n    <text x=\"176\" y=\"128\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">Δx</text>\n    <text x=\"232\" y=\"94\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">Δy</text>\n    <text x=\"158\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">기울기 a = Δy / Δx</text>\n\n    <line x1=\"316\" y1=\"24\" x2=\"316\" y2=\"188\" stroke=\"#d6d2c9\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n\n    <!-- Right: Intersection = Solution -->\n    <line x1=\"348\" y1=\"146\" x2=\"606\" y2=\"146\" stroke=\"#57534e\" stroke-width=\"1.3\"/>\n    <line x1=\"402\" y1=\"24\" x2=\"402\" y2=\"178\" stroke=\"#57534e\" stroke-width=\"1.3\"/>\n    <line x1=\"364\" y1=\"156\" x2=\"586\" y2=\"44\" stroke=\"#2b4560\" stroke-width=\"2\"/>\n    <line x1=\"368\" y1=\"42\" x2=\"584\" y2=\"158\" stroke=\"#8c3b32\" stroke-width=\"2\"/>\n    <circle cx=\"482\" cy=\"97\" r=\"4.5\" fill=\"#1a1917\" stroke=\"#fff\" stroke-width=\"1.4\"/>\n    <line x1=\"482\" y1=\"97\" x2=\"482\" y2=\"146\" stroke=\"#9a968e\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n    <line x1=\"482\" y1=\"97\" x2=\"402\" y2=\"97\" stroke=\"#9a968e\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n    <text x=\"494\" y=\"88\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1a1917\">교점 (p, q)</text>\n    <text x=\"478\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">그래프의 교점 = 연립방정식의 해</text>\n  </g>\n</svg>",
+    "figure_caption": "기울기는 직각삼각형의 세로/가로 비이며, 두 직선의 교점 좌표는 두 식을 동시에 만족하는 연립방정식의 해다.",
+    "roadmap": [
+      {
+        "step": "06. 제곱근과 인수분해",
+        "desc": "실수 연산과 기본 인수분해"
+      },
+      {
+        "step": "07. 일차함수와 직선 (지금 여기)",
+        "desc": "기울기·절편, 평행·일치, 교점과 연립방정식"
+      },
+      {
+        "step": "08. 이차함수 그래프",
+        "desc": "완전제곱식, 꼭짓점, 대칭축과 계수 부호"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "기울기와 절편, 두 직선의 위치 관계 (평행·일치·한 점)",
+      "tldr": "두 직선이 평행하려면 기울기는 같고 y절편은 달라야 한다. 한 점 $(x_1, y_1)$과 기울기 $m$을 알면 직선 식이 즉시 나온다.",
+      "concept_html": "<p>두 점 $(x_1, y_1), (x_2, y_2)$를 지나는 직선의 기울기는 $m = \\dfrac{y_2 - y_1}{x_2 - x_1}$ ($x_1 \\neq x_2$)입니다. $m > 0$이면 오른쪽 위로, $m < 0$이면 오른쪽 아래로 향하며, $|m|$이 클수록 $y$축에 가까워(가팔라)집니다.</p><div class='formula-box'><div class='cond-tag'>두 직선 $y = mx + n$, $y = m'x + n'$의 위치 관계</div><ul><li><b>한 점에서 만난다</b> (해 1개): $m \\neq m'$</li><li><b>평행하다</b> (해 없음): $m = m'$ 이고 $n \\neq n'$</li><li><b>일치한다</b> (해 무수히 많음): $m = m'$ 이고 $n = n'$</li><li>(고등 연결) <b>수직이다</b>: $m \\cdot m' = -1$</li></ul></div>",
+      "figure_title": "기울기 m의 부호·크기와 직선의 모양",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 164\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"기울기 양수, 음수, 0일 때의 직선 형태 비교\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- m > 0 -->\n    <line x1=\"36\" y1=\"116\" x2=\"184\" y2=\"116\" stroke=\"#9a968e\" stroke-width=\"1\"/>\n    <line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"134\" stroke=\"#9a968e\" stroke-width=\"1\"/>\n    <line x1=\"56\" y1=\"124\" x2=\"164\" y2=\"34\" stroke=\"#2b4560\" stroke-width=\"2.2\"/>\n    <text x=\"110\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">m &gt; 0 (오른쪽 위)</text>\n\n    <!-- m < 0 -->\n    <line x1=\"246\" y1=\"116\" x2=\"394\" y2=\"116\" stroke=\"#9a968e\" stroke-width=\"1\"/>\n    <line x1=\"320\" y1=\"24\" x2=\"320\" y2=\"134\" stroke=\"#9a968e\" stroke-width=\"1\"/>\n    <line x1=\"266\" y1=\"34\" x2=\"374\" y2=\"124\" stroke=\"#8c3b32\" stroke-width=\"2.2\"/>\n    <text x=\"320\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#8c3b32\">m &lt; 0 (오른쪽 아래)</text>\n\n    <!-- m = 0 -->\n    <line x1=\"456\" y1=\"116\" x2=\"604\" y2=\"116\" stroke=\"#9a968e\" stroke-width=\"1\"/>\n    <line x1=\"530\" y1=\"24\" x2=\"530\" y2=\"134\" stroke=\"#9a968e\" stroke-width=\"1\"/>\n    <line x1=\"468\" y1=\"68\" x2=\"592\" y2=\"68\" stroke=\"#2f5241\" stroke-width=\"2.2\"/>\n    <text x=\"530\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2f5241\">m = 0 (x축과 평행)</text>\n  </g>\n</svg>",
+      "figure_caption": "기울기가 양수면 증가, 음수면 감소, 0이면 수평선(상수함수 y = b)이다.",
+      "worked_example": {
+        "title": "두 점을 지나는 직선의 방정식과 x절편 구하기",
+        "problem": "두 점 $A(1, -2)$와 $B(4, 7)$을 지나는 일차함수의 식과 $x$절편을 구하시오.",
+        "idea": "먼저 기울기 $a = \\frac{\\Delta y}{\\Delta x}$를 구하고, 한 점을 대입해 $b$를 찾는다.",
+        "steps": [
+          "기울기 $a = \\dfrac{7 - (-2)}{4 - 1} = \\dfrac{9}{3} = 3$.",
+          "$y = 3x + b$에 $(1, -2)$를 대입하면 $-2 = 3 + b \\implies b = -5$. 따라서 $y = 3x - 5$.",
+          "$x$절편은 $y = 0$일 때의 $x$값이므로 $3x - 5 = 0 \\implies x = \\dfrac{5}{3}$."
+        ],
+        "why": "고등 과정에서는 한 점 $(x_1, y_1)$과 기울기 $m$을 알 때 $y - y_1 = m(x - x_1)$으로 한 줄에 씁니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "기울기를 알면 가로 길이 하나로 세로 길이와 빗변 길이까지 바로 나온다",
+        "body": "기울기가 $m$인 직선 위의 두 점 사이 가로 거리가 $d$이면, 세로 거리는 $|m|d$, 두 점 사이의 실제 거리는 $d\\sqrt{1 + m^2}$입니다. 수능 좌표기하 계산 속도를 2배 높여 줍니다."
+      },
+      "think_break": {
+        "question": "두 직선 $y = (k-1)x + 3$과 $y = 2x - 5$가 서로 평행할 때, 상수 $k$의 값은?",
+        "hint": "평행하려면 기울기가 같고 $y$절편이 달라야 합니다.",
+        "answer": "$k = 3$입니다.",
+        "explanation": "기울기가 같아야 하므로 $k - 1 = 2 \\implies k = 3$이며, $y$절편은 $3 \\neq -5$로 다르므로 평행합니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "기울기 계산 시 분자·분모의 점 순서를 뒤바꾸기",
+      "wrong": "$(1, 2)$와 $(4, 8)$의 기울기를 $\\frac{8 - 2}{1 - 4} = -2$로 계산한다.",
+      "right": "분자에서 $B - A$를 했으면 분모도 반드시 $B - A$ 순서로 $\\frac{8 - 2}{4 - 1} = 2$로 계산해야 한다."
+    },
+    {
+      "num": "02",
+      "title": "$x$절편과 $y$절편을 구할 때 대입하는 문자를 반대로 쓰기",
+      "wrong": "$x$절편을 구할 때 $x = 0$을 대입한다.",
+      "right": "$x$축 위의 점은 $y = 0$이므로 $x$절편은 $y = 0$ 대입, $y$절편은 $x = 0$ 대입이다."
+    },
+    {
+      "num": "03",
+      "title": "평행 조건에서 $y$절편이 다른지 확인 안 하기",
+      "wrong": "기울기만 같으면 무조건 평행하다.",
+      "right": "기울기와 $y$절편이 모두 같으면 평행이 아니라 ‘일치’한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "기울기",
+      "math": "$m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{\\Delta y}{\\Delta x}$",
+      "condition": "$x_1 \\neq x_2$",
+      "counterexample": "$x_1 = x_2$이면 $y$축에 평행한 직선 $x = k$"
+    },
+    {
+      "label": "절편",
+      "math": "$x$절편: $y=0$ 대입 / $y$절편: $x=0$ 대입",
+      "condition": "$y = ax + b$ ($a \\neq 0$)",
+      "counterexample": "절편은 좌표가 아니라 수(값)로 표기"
+    },
+    {
+      "label": "평행·일치",
+      "math": "평행: $m=m', n\\neq n'$ / 일치: $m=m', n=n'$",
+      "condition": "두 일차함수",
+      "counterexample": "기울기만 같다고 평행이 아님(일치 제외)"
+    },
+    {
+      "label": "교점과 연립방정식",
+      "math": "교점 $(p, q) \\iff$ 연립방정식의 해",
+      "condition": "두 직선이 한 점에서 만남",
+      "counterexample": "평행하면 해 없음, 일치하면 해 무수히 많음"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "산악 도로 표지판 ‘경사도 10%’와 휠체어 경사로 기울기 $\\dfrac{1}{12}$",
+    "story": "가파른 언덕길에 서 있는 ‘경사도 10%’ 표지판은 각도가 ^\\\\circ 뜻이 아닙니다! 바로 일차함수의 <b>기울기 $\\\\dfrac{\\\\Delta y}{\\\\Delta x} = \\\\dfrac{10}{100} = 0.1$</b>, 즉 수평거리 \\\\,\\\\mathrm{m} 높이가 \\\\,\\\\mathrm{m}$ 올라간다는 뜻입니다.<br/><br/>대한민국 편의증진법 시행규칙의 장애인 경사로 <b>일반 기울기 기준 $\\\\dfrac{1}{12}$ 이하</b> 역시 높이 \\\\,\\\\mathrm{m} 오르려면 수평거리를 최소 \\\\,\\\\mathrm{m}$ 확보해야 안전하게 오르내릴 수 있다는 기울기 설계 기준입니다.",
+    "takeaway": "도로 경사도와 건축 경사로 규정은 모두 ‘세로 변화량 ÷ 가로 변화량’이라는 일차함수 기울기 그 자체다."
+  },
+  "math_history": {
+    "era": "1637년",
+    "mathematician": "데카르트 (Descartes) & 페르마 (Fermat)",
+    "title": "직선을 눈금 없는 자에서 방정식 $y = ax + b$로 옮겨 놓다",
+    "story": "고대 그리스부터 직선은 자를 대고 긋는 기하학적 대상이었을 뿐, 식이나 숫자로 계산하는 대상이 아니었습니다. 17세기 데카르트와 페르마가 평면에 $x$축과 $y$축을 도입하면서, 모든 직선은 <b>기울기와 절편이 담긴 일차방정식</b>으로 번역되었고 두 직선의 교점은 곧 연립방정식의 해가 되었습니다.",
+    "legacy": "직선의 기울기 개념은 이후 뉴턴과 라이프니츠가 곡선의 ‘순간 기울기(미분)’를 정의하는 직접적인 발판이 되었습니다."
+  }
+}

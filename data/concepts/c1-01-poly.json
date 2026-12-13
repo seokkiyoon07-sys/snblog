@@ -1,0 +1,257 @@
+{
+  "slug": "c1-01-poly",
+  "subject": "수학",
+  "series": "공통수학1",
+  "unit_no": 1,
+  "unit_name": "다항식의 연산",
+  "subtitle": "다항식은 ‘문자로 이루어진 수’ — 정리 · 곱셈 공식 · 나눗셈 항등식 A = BQ + R까지",
+  "tagline": "공식부터 외우지 마세요! 다항식도 결국 우리가 아는 숫자(정수)와 똑같이 더하고, 곱하고, 나눕니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 내신·수능 대수 계산 핵심",
+  "standards": ["[10공수1-01-01]"],
+  "sources": [
+    "22개정 공통수학1 교과서 (01. 다항식의 연산)",
+    "SN 실전 사고력 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "가로·세로·높이를 하나도 모르는데, 상자 대각선 길이를 어떻게 바로 알까?",
+    "body": "택배 상자 하나를 떠올려 볼까요? 가로, 세로, 높이가 각각 $a, b, c$ ($a, b, c \\gt  0$)인데, 누군가 각 변의 길이는 안 알려 주고 <b>‘모서리 길이의 합은 $36$, 겉넓이는 $52$’</b>라는 두 힌트만 던져 줬습니다. 이때 상자 안쪽을 대각선으로 관통하는 가장 긴 막대기의 길이 $d = \\sqrt{a^2+b^2+c^2}$을 구할 수 있을까요?<br/><br/>변을 하나하나 구하려고 끙끙댈 필요가 전혀 없습니다! 모서리 합에서 $a+b+c = 9$, 겉넓이에서 $2(ab+bc+ca) = 52$를 바로 읽고, 다항식 항등식 $(a+b+c)^2 = (a^2+b^2+c^2) + 2(ab+bc+ca)$에 넣으면 $a^2+b^2+c^2 = 81 - 52 = 29$, 즉 대각선 $d = \\sqrt{29}$가 튀어나오죠!<br/><br/><b>이처럼 다항식은 숫자를 문자로 확장한 ‘식의 사칙연산’</b>입니다. 초등·중학교에서 정수의 사칙연산과 나눗셈($17 = 5\\times 3 + 2$)을 배웠듯, 고등학교 수학은 다항식의 정리·곱셈·나눗셈에서 출발합니다.",
+    "figure_title": "직육면체 상자(가로 $a$, 세로 $b$, 높이 $c$)와 다항식 관계식",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 260\" style=\"max-width:680px;display:block;margin:0 auto;\" class=\"w-full h-auto\" role=\"img\" aria-label=\"가로 a, 세로 b, 높이 c인 직육면체의 치수와 공간 대각선 d, 모서리 길이의 합과 겉넓이 공식\">\n  <defs>\n    <radialGradient id=\"poly3d-floor-shadow\">\n      <stop offset=\"0\" stop-color=\"#193a64\" stop-opacity=\".29\"/>\n      <stop offset=\".55\" stop-color=\"#244d79\" stop-opacity=\".13\"/>\n      <stop offset=\"1\" stop-color=\"#244d79\" stop-opacity=\"0\"/>\n    </radialGradient>\n    <linearGradient id=\"poly3d-top\" gradientUnits=\"userSpaceOnUse\" x1=\"148\" y1=\"23\" x2=\"172\" y2=\"76\">\n      <stop offset=\"0\" stop-color=\"#fcfeff\" stop-opacity=\".9\"/>\n      <stop offset=\".48\" stop-color=\"#e3f6ff\" stop-opacity=\".87\"/>\n      <stop offset=\"1\" stop-color=\"#a9d8f4\" stop-opacity=\".82\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-front\" gradientUnits=\"userSpaceOnUse\" x1=\"94\" y1=\"70\" x2=\"220\" y2=\"177\">\n      <stop offset=\"0\" stop-color=\"#c8edff\" stop-opacity=\".73\"/>\n      <stop offset=\".48\" stop-color=\"#8ac7ee\" stop-opacity=\".7\"/>\n      <stop offset=\"1\" stop-color=\"#5797d0\" stop-opacity=\".79\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-side\" gradientUnits=\"userSpaceOnUse\" x1=\"222\" y1=\"81\" x2=\"315\" y2=\"137\">\n      <stop offset=\"0\" stop-color=\"#639fd6\" stop-opacity=\".82\"/>\n      <stop offset=\".56\" stop-color=\"#427dbb\" stop-opacity=\".86\"/>\n      <stop offset=\"1\" stop-color=\"#244e87\" stop-opacity=\".92\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-section\" gradientUnits=\"userSpaceOnUse\" x1=\"126\" y1=\"160\" x2=\"304\" y2=\"63\">\n      <stop offset=\"0\" stop-color=\"#eaf9ff\" stop-opacity=\".1\"/>\n      <stop offset=\".64\" stop-color=\"#e0f4ff\" stop-opacity=\".24\"/>\n      <stop offset=\"1\" stop-color=\"#c0dbff\" stop-opacity=\".35\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-glass-sheen\" gradientUnits=\"userSpaceOnUse\" x1=\"104\" y1=\"65\" x2=\"126\" y2=\"128\">\n      <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".66\"/>\n      <stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-rim\" gradientUnits=\"userSpaceOnUse\" x1=\"82\" y1=\"66\" x2=\"231\" y2=\"155\">\n      <stop offset=\"0\" stop-color=\"#fff\"/>\n      <stop offset=\".62\" stop-color=\"#f2fcff\" stop-opacity=\".92\"/>\n      <stop offset=\"1\" stop-color=\"#d4f1ff\" stop-opacity=\".54\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-diagonal\" gradientUnits=\"userSpaceOnUse\" x1=\"79\" y1=\"178\" x2=\"313\" y2=\"24\">\n      <stop offset=\"0\" stop-color=\"#2851b7\"/>\n      <stop offset=\".52\" stop-color=\"#2d67e8\"/>\n      <stop offset=\"1\" stop-color=\"#1246bc\"/>\n    </linearGradient>\n    <linearGradient id=\"poly3d-card-blue\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#eff7ff\"/>\n      <stop offset=\"1\" stop-color=\"#e3eeff\"/>\n    </linearGradient>\n    <filter id=\"poly3d-card-shadow\" x=\"-10%\" y=\"-25%\" width=\"120%\" height=\"160%\">\n      <feDropShadow dx=\"0\" dy=\"3\" stdDeviation=\"4\" flood-color=\"#274a77\" flood-opacity=\".11\"/>\n    </filter>\n    <marker id=\"poly3d-dimension-arrow\" viewBox=\"0 0 7 7\" refX=\"6.4\" refY=\"3.5\" markerWidth=\"7\" markerHeight=\"7\" markerUnits=\"userSpaceOnUse\" orient=\"auto-start-reverse\">\n      <path d=\"M1 1 6.1 3.5 1 6\" fill=\"none\" stroke=\"#536b85\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    </marker>\n  </defs>\n\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <g stroke-linecap=\"round\" stroke-linejoin=\"round\">\n      <ellipse cx=\"190\" cy=\"179\" rx=\"153\" ry=\"28\" fill=\"url(#poly3d-floor-shadow)\" transform=\"rotate(-5 190 179)\"/>\n\n      <path d=\"M79 66 170 24H313L222 66Z\" fill=\"url(#poly3d-top)\"/>\n      <path d=\"M79 66H222V178H79Z\" fill=\"url(#poly3d-front)\"/>\n      <path d=\"M222 66 313 24V136L222 178Z\" fill=\"url(#poly3d-side)\"/>\n\n      <path d=\"M89 63 171 26H302L235 57Z\" fill=\"url(#poly3d-glass-sheen)\" opacity=\".66\"/>\n      <path d=\"M80 67H221L80 124Z\" fill=\"url(#poly3d-glass-sheen)\" opacity=\".52\"/>\n      <path d=\"M225 68 309 29V37L225 78Z\" fill=\"#d7f1ff\" opacity=\".19\"/>\n\n      <path d=\"M79 178 313 136V24Z\" fill=\"url(#poly3d-section)\"/>\n      <path d=\"M79 178 170 136H313M170 136V24\" fill=\"none\" stroke=\"#2c5b85\" stroke-opacity=\".72\" stroke-width=\"1.25\" stroke-dasharray=\"2 4.6\"/>\n      <path d=\"M79 178 313 136\" fill=\"none\" stroke=\"#f2faff\" stroke-opacity=\".79\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/>\n      <path d=\"M300 138.33V127.83L313 125.5\" fill=\"none\" stroke=\"#effaff\" stroke-opacity=\".87\" stroke-width=\"1.2\"/>\n\n      <path d=\"M79 66 170 24H313V136L222 178H79ZM79 66H222L313 24M222 66V178\" fill=\"none\" stroke=\"#356287\" stroke-opacity=\".81\" stroke-width=\"1.5\"/>\n      <path d=\"M80 176V67H221V175M224.5 67 311.5 27\" fill=\"none\" stroke=\"url(#poly3d-rim)\" stroke-width=\"1.7\"/>\n      <path d=\"M83 177H220L310 136\" fill=\"none\" stroke=\"#c8eaff\" stroke-opacity=\".43\" stroke-width=\"1\"/>\n\n      <path d=\"M79 178 313 24\" fill=\"none\" stroke=\"#264da9\" stroke-opacity=\".13\" stroke-width=\"8\"/>\n      <path d=\"M79 178 313 24\" fill=\"none\" stroke=\"#f3faff\" stroke-opacity=\".86\" stroke-width=\"4.8\"/>\n      <path d=\"M79 178 313 24\" fill=\"none\" stroke=\"url(#poly3d-diagonal)\" stroke-width=\"2.7\"/>\n      <g fill=\"#2459d3\" stroke=\"#f4fbff\" stroke-width=\"1.5\">\n        <circle cx=\"79\" cy=\"178\" r=\"3.5\"/>\n        <circle cx=\"313\" cy=\"24\" r=\"3.5\"/>\n      </g>\n\n      <path d=\"M175 101 183 109\" fill=\"none\" stroke=\"#305bb0\" stroke-width=\"1.1\"/>\n      <rect x=\"111\" y=\"79\" width=\"82\" height=\"24\" rx=\"8\" fill=\"#f6fcff\" fill-opacity=\".95\" stroke=\"#779ed0\" stroke-opacity=\".62\"/>\n      <text x=\"152\" y=\"95\" text-anchor=\"middle\" fill=\"#234aa0\" font-size=\"12.5\" font-weight=\"700\">대각선 d</text>\n\n      <g fill=\"none\" stroke=\"#9db0c4\" stroke-width=\".9\">\n        <path d=\"M79 183V219M222 183V219M74 66H44M74 178H44\"/>\n        <path d=\"M224 182 235 205M315 140 326 163\"/>\n      </g>\n      <g fill=\"none\" stroke=\"#536b85\" stroke-width=\"1.05\" marker-start=\"url(#poly3d-dimension-arrow)\" marker-end=\"url(#poly3d-dimension-arrow)\">\n        <path d=\"M79 214H222\"/>\n        <path d=\"M49 66V178\"/>\n        <path d=\"M232 199 323 157\"/>\n      </g>\n      <g fill=\"#263e59\" font-size=\"13\" font-weight=\"650\" text-anchor=\"middle\">\n        <text x=\"150.5\" y=\"238\">a (가로)</text>\n        <text x=\"287\" y=\"195\">b (세로)</text>\n        <text x=\"29\" y=\"122\" transform=\"rotate(-90 29 122)\">c (높이)</text>\n      </g>\n    </g>\n\n    <g filter=\"url(#poly3d-card-shadow)\" stroke-width=\"1\">\n      <rect x=\"365\" y=\"17\" width=\"295\" height=\"66\" rx=\"13\" fill=\"#fff\" stroke=\"#dce6f0\"/>\n      <rect x=\"365\" y=\"94\" width=\"295\" height=\"66\" rx=\"13\" fill=\"#fff\" stroke=\"#dce6f0\"/>\n      <rect x=\"365\" y=\"171\" width=\"295\" height=\"77\" rx=\"13\" fill=\"url(#poly3d-card-blue)\" stroke=\"#a9c5f5\"/>\n    </g>\n    <rect x=\"377\" y=\"184\" width=\"3\" height=\"51\" rx=\"1.5\" fill=\"#3269d7\"/>\n\n    <g fill=\"#172d46\" font-size=\"15\" font-weight=\"700\">\n      <text x=\"389\" y=\"42\">1. 모서리 길이의 합</text>\n      <text x=\"389\" y=\"119\">2. 상자의 겉넓이</text>\n      <text x=\"389\" y=\"192\" fill=\"#1f4b9e\">3. 공간 대각선 d</text>\n    </g>\n    <g fill=\"#41566f\" font-size=\"13.5\">\n      <text x=\"389\" y=\"65\"><tspan fill=\"#233f60\" font-weight=\"700\">4(a + b + c)</tspan><tspan> — 각 변이 4개씩</tspan></text>\n      <text x=\"389\" y=\"142\"><tspan fill=\"#233f60\" font-weight=\"700\">2(ab + bc + ca)</tspan><tspan> — 세 면이 2쌍씩</tspan></text>\n      <text x=\"389\" y=\"213\" fill=\"#1648aa\" font-size=\"17\" font-weight=\"700\">d = √(a² + b² + c²)</text>\n      <text x=\"389\" y=\"235\" fill=\"#36547c\">세 변을 몰라도 다항식 관계식으로 직결!</text>\n    </g>\n  </g>\n</svg>",
+    "figure_caption": "모서리 합 $4(a+b+c)$와 겉넓이 $2(ab+bc+ca)$만 알아도 $(a+b+c)^2 = a^2+b^2+c^2 + 2(ab+bc+ca)$로 대각선 $d$를 바로 구한다.",
+    "roadmap": [
+      {
+        "step": "01. 다항식의 연산 (지금 여기)",
+        "desc": "기준 문자 정리 · 곱셈 공식 · 대칭식 변형 · 나눗셈 $A=BQ+R$"
+      },
+      {
+        "step": "02. 나머지정리와 인수분해",
+        "desc": "나눗셈 항등식을 이용해 고차 다항식을 일차인수로 분해"
+      },
+      {
+        "step": "03~05. 복소수 · 이차방정식 · 함수",
+        "desc": "다항식 $= 0$의 해를 복소수와 포물선 그래프로 확장"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "다항식의 정리와 덧셈·뺄셈 — 먼저 ‘주인공 문자’부터 정하자!",
+      "tldr": "문자가 여러 개 섞여 있을 땐 기준 문자(주인공)를 먼저 정해 내림차순으로 줄 세우고, 나머지 문자는 숫자 취급하자.",
+      "concept_html": "<p>잠깐, $3x^2y^3 + 2xy^2 - 5y^4 + 7$이라는 식을 보고 “이 다항식은 몇 차식이고 상수항이 뭐야?”라고 물으면 바로 답할 수 있나요? <b>누구를 주인공으로 보느냐에 따라 답이 완전히 달라집니다!</b> $x$가 주인공이면 최고차항이 $(3y^3)x^2$이라 <b>$2$차식</b>이고 상수항은 $x$가 없는 $-5y^4+7$ 전체지만, $y$가 주인공이면 $-5y^4$ 때문에 <b>$4$차식</b>이 되죠.</p><p>그래서 다항식 연산의 첫 단추는 언제나 <b>기준 문자를 선언하고 높은 차수부터 낮은 차수로 줄 세우는 ‘내림차순 정리’</b>입니다. 아하! 이렇게 칸을 맞춰 정리해 두면 동류항이 한눈에 모여 부호 실수가 확 줄어듭니다.</p><div class='formula-box'><div class='cond-tag'>다항식의 정리와 연산법칙 · 세 다항식 $A, B, C$</div><ul><li><b>내림차순</b>: 기준 문자 $x$의 차수가 높은 항부터 낮은 항 순으로 정리 (표준 형태).</li><li><b>덧셈의 법칙</b>: 교환법칙 $A+B = B+A$, 결합법칙 $(A+B)+C = A+(B+C)$.</li><li><b>연립 다항식</b>: $A+B=P,\\; A-B=Q \\iff A = \\dfrac{P+Q}{2},\\; B = \\dfrac{P-Q}{2}$.</li></ul></div>",
+      "figure_title": "기준 문자 선언 후 내림차순 칸별 정렬 도식",
+      "svg": "<svg role=\"img\" aria-label=\"기준 문자 x를 정해 뒤죽박죽 다항식을 x의 3차, 2차, 1차, 상수항 순서의 내림차순으로 정리하는 도식\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u1s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"16\" y=\"14\" width=\"608\" height=\"48\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"34\" y=\"34\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">정리 전 (뒤죽박죽 항들)</text>\n  <text x=\"34\" y=\"52\" font-size=\"12.5\" font-weight=\"700\" fill=\"#111318\">상수항 7   ·   y가 섞인 2차항   ·   1차항   ·   y만 있는 항   ·   3차항</text>\n\n  <line x1=\"320\" y1=\"64\" x2=\"320\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u1s1-arr)\"/>\n  <rect x=\"196\" y=\"69\" width=\"248\" height=\"22\" rx=\"11\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">기준 문자 x 선언 (y는 숫자 취급!)</text>\n\n  <rect x=\"16\" y=\"102\" width=\"142\" height=\"82\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"87\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">1등석 · 3차항</text>\n  <text x=\"87\" y=\"150\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">가장 높은 차수</text>\n  <text x=\"87\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">맨 앞 배치</text>\n\n  <rect x=\"171\" y=\"102\" width=\"142\" height=\"82\" rx=\"12\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.3\"/>\n  <text x=\"242\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">2등석 · 2차항</text>\n  <text x=\"242\" y=\"150\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">계수에 y 포함</text>\n  <text x=\"242\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">동류항 묶기</text>\n\n  <rect x=\"327\" y=\"102\" width=\"142\" height=\"82\" rx=\"12\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.3\"/>\n  <text x=\"398\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">3등석 · 1차항</text>\n  <text x=\"398\" y=\"150\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">x가 1번 곱해짐</text>\n  <text x=\"398\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">부호 실수 차단</text>\n\n  <rect x=\"482\" y=\"102\" width=\"142\" height=\"82\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"553\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">마지막 · 상수항</text>\n  <text x=\"553\" y=\"150\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#111318\">x 없는 항 전부</text>\n  <text x=\"553\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">y항 + 숫자 모두!</text>\n</svg>",
+      "figure_caption": "기준 문자가 $x$이면 $y$는 모두 숫자(계수) 취급! $x$가 없는 항($y$항과 숫자)이 통째로 상수항이 된다.",
+      "worked_example": {
+        "title": "연립 다항식에서 식을 먼저 정리해 $A + B$ 구하기",
+        "problem": "두 다항식 $A, B$가 $A + 2B = 3x^2 - 2xy + 5y^2$, $\\; A - B = -3x^2 + 4xy - y^2$을 만족할 때, $A + B$를 $x$에 대하여 내림차순으로 정리하시오.",
+        "idea": "복잡한 $x, y$ 식을 처음부터 대입하지 말고, 먼저 $A, B$에 대한 연립방정식으로 $B$와 $A$를 깔끔히 구한다.",
+        "steps": [
+          "두 식을 변끼리 빼면 $(A + 2B) - (A - B) = 3B = 6x^2 - 6xy + 6y^2$.",
+          "양변을 $3$으로 나누면 $B = 2x^2 - 2xy + 2y^2$.",
+          "$A = (A - B) + B = (-3x^2 + 4xy - y^2) + (2x^2 - 2xy + 2y^2) = -x^2 + 2xy + y^2$.",
+          "따라서 $A + B = x^2 + 3y^2$ (내림차순 정리 완료)."
+        ],
+        "why": "문자 $A, B$ 단계에서 먼저 소거하면 동류항 계산 횟수가 절반으로 줄어 부호 실수를 원천 차단합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 식 먼저, 대입은 마지막",
+        "title": "$2(A - B) - (A - 3B)$ 같은 식은 절대 처음부터 대입하지 마라",
+        "body": "먼저 $2A - 2B - A + 3B = A + B$로 간단히 줄인 뒤 마지막에 딱 한 번만 대입하세요. 다항식 계산에서 실수가 나는 가장 큰 원인은 ‘안 줄이고 대입해서 항이 불어나는 것’입니다."
+      },
+      "think_break": {
+        "question": "다항식 $3x^2 y^3 + 2xy^2 - 5y^4 + 7$을 ‘$x$에 대한 다항식’으로 볼 때 차수와 상수항은?",
+        "hint": "$x$가 주인공이면 $y$는 그냥 숫자처럼 취급해 보세요. $x$가 한 번도 안 곱해진 항이 무엇일까요?",
+        "answer": "차수는 $2$, 상수항은 $-5y^4 + 7$입니다!",
+        "explanation": "$x$의 최고차항은 $(3y^3)x^2$이므로 $x$에 대한 차수는 $2$이고, $x$가 전혀 들어 있지 않은 $-5y^4 + 7$ 전체가 상수항이 됩니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #30",
+        "label": "다항식의 정리 · 연산법칙 · 연립 다항식 · 오류 수정"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "다항식의 곱셈과 필수 곱셈 공식 — 넓이·부피로 보면 안 까먹는다!",
+      "tldr": "곱셈 공식은 분배법칙의 단축키다! 정사각형 넓이 분할로 구조를 이해하고, 특정 항의 계수는 필요한 쌍만 골라 뽑자.",
+      "concept_html": "<p>잠깐, $(a+b)^2$을 $a^2+b^2$이라고 써서 틀려 본 적 있죠? 왜 $2ab$가 꼭 살아남을까요? 한 변이 $a+b$인 정사각형을 가로·세로로 잘라 보면, $a\\times a$와 $b\\times b$ 정사각형 말고도 <b>직사각형 $ab$ 조각이 양옆에 2개</b> 남기 때문입니다! 똑같은 원리로 $(a+b+c)^2$도 $3\\times 3$ 격자로 잘라 보면 대각선에 제곱 3개($a^2, b^2, c^2$), 나머지에 $ab, bc, ca$가 정확히 2개씩 들어 있습니다.</p><p>정육면체와 직육면체 블록 8개를 합쳐 $(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$을 유도하죠. 고등학교 필수 곱셈 공식 5가지는 무작정 외우지 말고 <b>대칭성과 부호 교대 패턴</b>으로 익히세요!</p><div class='formula-box'><div class='cond-tag'>필수 곱셈 공식 · 모든 실수 $a, b, c, x$</div>$$\\begin{aligned}\\text{① } &(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca) \\\\\\text{② } &(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3 \\\\\\text{③ } &(a \\pm b)(a^2 \\mp ab + b^2) = a^3 \\pm b^3 \\\\\\text{④ } &(x+a)(x+b)(x+c) = x^3 + (a+b+c)x^2 + (ab+bc+ca)x + abc \\\\\\text{⑤ } &(a^2+ab+b^2)(a^2-ab+b^2) = a^4 + a^2b^2 + b^4\\end{aligned}$$</div><p><b>꿀팁 하나 더!</b> 전개식 $P(x) = a_n x^n + \\cdots + a_1 x + a_0$에서 <b>모든 계수의 합</b>을 구하라고 하면 절대 다 전개하지 마세요! $x = 1$을 넣으면 $1^k = 1$이라 계수만 쏙 남습니다($P(1)$). 상수항은 $x = 0$을 넣은 $P(0)$이죠!</p>",
+      "figure_title": "곱셈 공식의 직관 — 2문자 넓이 분할 & 3문자 $3\\times 3$ 격자",
+      "svg": "<svg role=\"img\" aria-label=\"2문자 합의 제곱을 4조각 정사각형 넓이로, 3문자 합의 제곱을 3x3 격자 9조각 넓이로 분할한 곱셈 공식 직관 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left card: (a+b)^2 area -->\n  <rect x=\"14\" y=\"12\" width=\"290\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"159\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">2문자 넓이 분할 (가로 a+b, 세로 a+b)</text>\n  <rect x=\"64\" y=\"54\" width=\"84\" height=\"72\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"106\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">a × a</text>\n  <rect x=\"148\" y=\"54\" width=\"52\" height=\"72\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.3\"/>\n  <text x=\"174\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">ab</text>\n  <rect x=\"64\" y=\"126\" width=\"84\" height=\"44\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.3\"/>\n  <text x=\"106\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">ab</text>\n  <rect x=\"148\" y=\"126\" width=\"52\" height=\"44\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <text x=\"174\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">b × b</text>\n  <text x=\"106\" y=\"49\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">a</text>\n  <text x=\"174\" y=\"49\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">b</text>\n  <text x=\"52\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">a</text>\n  <text x=\"52\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">b</text>\n  <text x=\"248\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">초록 2개</text>\n  <text x=\"248\" y=\"120\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">2ab가 꼭</text>\n  <text x=\"248\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">살아남음!</text>\n\n  <!-- Right card: (a+b+c)^2 3x3 grid -->\n  <rect x=\"320\" y=\"12\" width=\"306\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"473\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">3문자 3×3 격자 (대각선 3개 + 쌍 6개)</text>\n  <!-- Grid at x=352..496 (48 each), y=52..172 (40 each) -->\n  <rect x=\"352\" y=\"52\" width=\"48\" height=\"40\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"/>\n  <text x=\"376\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">a·a</text>\n  <rect x=\"400\" y=\"52\" width=\"48\" height=\"40\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.1\"/>\n  <text x=\"424\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">ab</text>\n  <rect x=\"448\" y=\"52\" width=\"48\" height=\"40\" fill=\"#fef3c7\" stroke=\"#fcd34d\" stroke-width=\"1.1\"/>\n  <text x=\"472\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\">ca</text>\n\n  <rect x=\"352\" y=\"92\" width=\"48\" height=\"40\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.1\"/>\n  <text x=\"376\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">ab</text>\n  <rect x=\"400\" y=\"92\" width=\"48\" height=\"40\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"/>\n  <text x=\"424\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">b·b</text>\n  <rect x=\"448\" y=\"92\" width=\"48\" height=\"40\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.1\"/>\n  <text x=\"472\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">bc</text>\n\n  <rect x=\"352\" y=\"132\" width=\"48\" height=\"40\" fill=\"#fef3c7\" stroke=\"#fcd34d\" stroke-width=\"1.1\"/>\n  <text x=\"376\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\">ca</text>\n  <rect x=\"400\" y=\"132\" width=\"48\" height=\"40\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.1\"/>\n  <text x=\"424\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">bc</text>\n  <rect x=\"448\" y=\"132\" width=\"48\" height=\"40\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"/>\n  <text x=\"472\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">c·c</text>\n\n  <text x=\"560\" y=\"88\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">대각선 3칸</text>\n  <text x=\"560\" y=\"105\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">각 문자의 제곱</text>\n  <text x=\"560\" y=\"136\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">나머지 6칸</text>\n  <text x=\"560\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">ab, bc, ca가</text>\n  <text x=\"560\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">정확히 2개씩!</text>\n</svg>",
+      "figure_caption": "$(a+b)^2 = a^2 + 2ab + b^2$ &nbsp;·&nbsp; $(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab+bc+ca)$",
+      "worked_example": {
+        "title": "전개식에서 $x^3$의 계수만 쏙 뽑아내기",
+        "problem": "$(2x^3 - x^2 + 3x - 1)(x^2 - 4x + 5)$의 전개식에서 $x^3$의 계수를 구하시오.",
+        "idea": "항 $12$개를 다 전개할 필요 없다! 곱해서 $x^3$이 되는 차수 짝꿍 $(3,0), (2,1), (1,2)$만 골라 곱한다.",
+        "steps": [
+          "$(2x^3) \\times 5 = 10x^3$",
+          "$(-x^2) \\times (-4x) = 4x^3$",
+          "$(3x) \\times (x^2) = 3x^3$",
+          "세 계수를 더하면 $10 + 4 + 3 = 17$."
+        ],
+        "why": "분배법칙의 본질은 ‘앞 괄호에서 하나, 뒤 괄호에서 하나 골라 곱한 것들의 합’이므로 필요한 차수 쌍만 추적하면 됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 치환 짝짓기",
+        "title": "일차식 4개의 곱은 ‘상수항의 합(또는 곱)이 같도록’ 둘씩 짝지어라",
+        "body": "$(x+1)(x+2)(x+3)(x+4)$를 순서대로 전개하지 말고, 상수항의 합이 $5$로 같도록 $(x+1)(x+4) = x^2+5x+4$와 $(x+2)(x+3) = x^2+5x+6$으로 짝지으세요. 공통부분 $x^2+5x = t$가 바로 생겨 이차식 전개 한 번으로 끝납니다."
+      },
+      "think_break": {
+        "question": "다항식 $P(x) = (2x - 1)^4$을 전개했을 때, 상수항을 제외한 모든 항의 계수의 합은?",
+        "hint": "모든 계수의 합은 $P(1)$, 상수항은 $P(0)$입니다. 둘을 빼 보세요!",
+        "answer": "$0$입니다!",
+        "explanation": "$P(1) = (2\\cdot 1 - 1)^4 = 1$, 상수항 $P(0) = (-1)^4 = 1$이므로 상수항을 제외한 계수의 합은 $P(1) - P(0) = 1 - 1 = 0$입니다."
+      },
+      "linked_items": {
+        "range": "#31 ~ #75",
+        "label": "전개식 계수 · 곱셈 공식 · 치환 전개 · 계수의 총합"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "곱셈 공식의 변형과 대칭식 — ‘합’과 ‘곱’ 두 재료만 있으면 끝!",
+      "tldr": "$a$와 $b$를 바꿔도 똑같은 대칭식은 합($a+b$)과 곱($ab$)만으로 조립된다. 역수꼴은 곱이 1이라 재료가 하나만 필요!",
+      "concept_html": "<p>문제에서 $a + b = 5,\\; ab = 3$만 주고 $a^2 + b^2$이나 $a^3 + b^3$을 구하라고 합니다. 잠깐, $a$와 $b$를 직접 구해 볼까요? 근의 공식을 쓰면 $a, b = \\frac{5 \\pm \\sqrt{13}}{2}$… 무리수라 세제곱하기 끔찍하죠!</p><p><b>아하! 그래서 곱셈 공식의 우변에서 방해되는 항만 이항해 ‘합’과 ‘곱’으로 조립하는 겁니다.</b> $(a+b)^2 = a^2 + 2ab + b^2$에서 $2ab$만 넘기면 $a^2+b^2 = (a+b)^2 - 2ab = 25 - 6 = 19$가 바로 나오죠! 특히 $x + \\frac{1}{x}$ 같은 <b>역수꼴</b>은 두 수의 곱 $x \\cdot \\frac{1}{x} = 1$이 자동으로 주어지므로($x \\neq 0$), 합 하나만 알면 제곱합·세제곱합이 줄줄이 풀립니다.</p><div class='formula-box'><div class='cond-tag'>곱셈 공식의 변형 · $a, b, c \\in \\mathbb{R}$, 역수꼴은 $x \\neq 0$</div>$$\\begin{aligned}a^2 + b^2 &= (a+b)^2 - 2ab = (a-b)^2 + 2ab \\\\a^3 + b^3 &= (a+b)^3 - 3ab(a+b), \\qquad a^3 - b^3 = (a-b)^3 + 3ab(a-b) \\\\x^2 + \\frac{1}{x^2} &= \\left(x + \\frac{1}{x}\\right)^2 - 2, \\qquad x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right) \\\\a^2+b^2+c^2 &- ab-bc-ca = \\frac{1}{2}\\left\\{(a-b)^2 + (b-c)^2 + (c-a)^2\\right\\}\\end{aligned}$$</div><p>마지막 식을 눈여겨보세요! 실수의 제곱을 더했으니 항상 $0$ 이상이고, <b>값이 $0$이 되려면 괄호 세 개가 전부 $0$, 즉 $a = b = c$</b>(정삼각형 조건!)여야 합니다.</p>",
+      "figure_title": "합과 곱 두 기본 재료로 대칭식 조립하기",
+      "svg": "<svg role=\"img\" aria-label=\"합(a+b)과 곱(ab) 두 기본 재료만으로 제곱합, 세제곱합, 역수꼴 대칭식을 모두 조립하는 구조도\" viewBox=\"0 0 640 196\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u1s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left ingredients -->\n  <rect x=\"16\" y=\"28\" width=\"164\" height=\"58\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"98\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">기본 재료 1</text>\n  <text x=\"98\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#111318\">합 (a + b)</text>\n\n  <rect x=\"16\" y=\"108\" width=\"164\" height=\"58\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"98\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">기본 재료 2</text>\n  <text x=\"98\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#111318\">곱 (ab)</text>\n\n  <!-- Arrows -->\n  <path d=\"M 184 57 C 228 57, 228 42, 268 42\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u1s3-arr)\"/>\n  <path d=\"M 184 98 L 268 98\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u1s3-arr)\"/>\n  <path d=\"M 184 137 C 228 137, 228 154, 268 154\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u1s3-arr)\"/>\n\n  <!-- Right outputs -->\n  <rect x=\"276\" y=\"16\" width=\"348\" height=\"48\" rx=\"11\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"294\" y=\"37\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">제곱의 합 조립</text>\n  <text x=\"294\" y=\"54\" font-size=\"11\" fill=\"#52525b\">합의 제곱에서 끼어든 2곱(2ab)만 쏙 빼기!</text>\n\n  <rect x=\"276\" y=\"74\" width=\"348\" height=\"48\" rx=\"11\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"294\" y=\"95\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">세제곱의 합 조립</text>\n  <text x=\"294\" y=\"112\" font-size=\"11\" fill=\"#52525b\">합의 세제곱에서 3곱×합(3ab(a+b))만 빼기!</text>\n\n  <rect x=\"276\" y=\"132\" width=\"348\" height=\"48\" rx=\"11\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"294\" y=\"153\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">역수꼴 치트키 (곱 = 1 자동!)</text>\n  <text x=\"294\" y=\"170\" font-size=\"11\" fill=\"#92400e\">x ≠ 0이면 곱이 항상 1이므로 합 하나만 알면 끝</text>\n</svg>",
+      "figure_caption": "역수꼴은 $x \\neq 0$일 때 $x \\cdot \\frac{1}{x} = 1$이 자동 성립하므로 합 $x + \\frac{1}{x}$ 하나로 모든 고차 대칭식이 풀린다.",
+      "worked_example": {
+        "title": "이차방정식 조건에서 역수꼴 세제곱 합 구하기",
+        "problem": "$x^2 - 3x + 1 = 0$일 때, $x^3 + \\dfrac{1}{x^3}$의 값을 구하시오.",
+        "idea": "$x = 0$을 넣어 $1 = 0$(모순)임을 확인해 $x \\neq 0$을 확보한 뒤, 양변을 $x$로 나누어 $x + \\frac{1}{x}$을 뽑는다.",
+        "steps": [
+          "$x = 0$이면 $1 = 0$으로 성립하지 않으므로 $x \\neq 0$이다.",
+          "양변을 $x$로 나누면 $x - 3 + \\dfrac{1}{x} = 0 \\implies x + \\dfrac{1}{x} = 3$.",
+          "$x^3 + \\dfrac{1}{x^3} = \\left(x + \\dfrac{1}{x}\\right)^3 - 3\\left(x + \\dfrac{1}{x}\\right) = 3^3 - 3 \\cdot 3 = 18$."
+        ],
+        "why": "양변을 $x$로 나누기 전에 $x \\neq 0$을 한 줄 확인하는 습관이 서술형 감점과 논리 오류를 막아 줍니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 5제곱·7제곱 공식 안 외우고 만들기",
+        "title": "$a^5 + b^5$는 $(a^2+b^2)(a^3+b^3)$에서 끼어든 항만 빼면 된다",
+        "body": "$(a^2+b^2)(a^3+b^3) = a^5 + b^5 + a^2b^2(a+b)$를 전개해 보면 불필요한 항 $a^2b^2(a+b)$가 눈에 보입니다. 그 항만 쓱 빼면 $a^5+b^5 = (a^2+b^2)(a^3+b^3) - a^2b^2(a+b)$가 즉시 완성됩니다."
+      },
+      "think_break": {
+        "question": "실수 $a, b, c$가 $a+b+c = 0,\\; abc = 4$일 때, $a^3+b^3+c^3$의 값은?",
+        "hint": "$a^3+b^3+c^3 - 3abc = (a+b+c)(a^2+b^2+c^2-ab-bc-ca)$에 $a+b+c=0$을 넣어 보세요!",
+        "answer": "$12$입니다!",
+        "explanation": "우변 전체가 $0$이 되어 $a^3+b^3+c^3 - 3abc = 0 \\implies a^3+b^3+c^3 = 3abc = 3 \\times 4 = 12$입니다."
+      },
+      "linked_items": {
+        "range": "#76 ~ #115",
+        "label": "2문자·역수꼴·3문자 곱셈 공식 변형 · 수의 계산"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "다항식의 나눗셈과 항등식 $A = BQ + R$ — ‘차수 제한’이 핵심!",
+      "tldr": "정수 나눗셈에서 나머지가 나누는 수보다 작듯, 다항식 나눗셈에서는 나머지의 차수가 나누는 식의 차수보다 작아야 한다.",
+      "concept_html": "<p>정수 $17$을 $5$로 나누면 몫이 $3$, 나머지가 $2$죠. 왜 몫이 $2$, 나머지가 $7$이라고 쓰면 틀릴까요? $7$ 안에 $5$가 한 번 더 들어가기 때문이죠! 즉 나머지는 나누는 수 $5$보다 작아야 합니다.</p><p><b>다항식의 나눗셈도 100% 똑같습니다!</b> 한 문자에 대한 다항식 $A$를 다항식 $B$ ($B \\neq 0$)로 나누면 $A = BQ + R$로 쓸 수 있고, 나머지 $R$은 더 이상 $B$로 나눌 수 없도록 <b>$R = 0$이거나 $(R\\text{의 차수}) \\lt (B\\text{의 차수})$</b>여야 합니다. 이 조건을 만족하는 몫 $Q$와 나머지 $R$은 오직 한 쌍뿐입니다!</p><div class='formula-box'><div class='cond-tag'>다항식의 나눗셈 정리 · 한 문자 다항식, $B \\neq 0$</div>$$A = BQ + R \\qquad (\\text{단, } R = 0 \\text{ 또는 } (R\\text{의 차수}) \\lt (B\\text{의 차수}))$$</div><p><b>여기서 시험 단골 질문!</b> $A$를 $B$로 나눈 몫이 $Q$, 나머지가 $R$일 때, $A$를 $2B$로 나누면 어떻게 될까요? 아래 그림처럼 블록 크기가 $2$배($2B$)로 커졌으니 블록 개수(몫)는 절반($\\frac{1}{2}Q$)이 되고, 자투리 $R$은 그대로 남습니다!</p><div class='formula-box'><div class='cond-tag'>나누는 식의 실수배 변형 · $a \\neq 0$</div>$$A = BQ + R = (aB)\\left(\\frac{1}{a}Q\\right) + R \\implies \\text{몫: } \\frac{1}{a}Q,\\; \\text{나머지: } R$$</div>",
+      "figure_title": "다항식 나눗셈 $A = BQ + R$ 막대 분할 & 나누는 식 $2$배 변형 도식",
+      "svg": "<svg role=\"img\" aria-label=\"다항식 A를 B로 나눈 몫 Q와 나머지 R의 막대 분할 도식과 나누는 식을 2배하면 몫은 절반이 되고 나머지는 그대로 유지되는 비교 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Top row: A = B * Q + R -->\n  <text x=\"22\" y=\"28\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 기본 나눗셈 항등식: A = B × Q + R</text>\n  <rect x=\"22\" y=\"38\" width=\"94\" height=\"42\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"69\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">B</text>\n  <rect x=\"120\" y=\"38\" width=\"94\" height=\"42\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"167\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">B</text>\n  <rect x=\"218\" y=\"38\" width=\"94\" height=\"42\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"265\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">B</text>\n  <rect x=\"316\" y=\"38\" width=\"94\" height=\"42\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"363\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">B</text>\n  <text x=\"216\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">← B 블록이 Q개 (몫 = Q) →</text>\n\n  <rect x=\"424\" y=\"38\" width=\"192\" height=\"42\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"520\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">나머지 R (차수 &lt; B의 차수)</text>\n\n  <!-- Bottom row: A = (2B) * (Q/2) + R -->\n  <text x=\"22\" y=\"128\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">2. 나누는 식을 2배(2B)로 묶으면? 몫은 절반, 나머지는 그대로!</text>\n  <rect x=\"22\" y=\"138\" width=\"192\" height=\"42\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"118\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">2B (2배 큰 블록)</text>\n  <rect x=\"218\" y=\"138\" width=\"192\" height=\"42\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"314\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">2B (2배 큰 블록)</text>\n  <text x=\"216\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">← 2B 블록은 절반(Q/2개)만 필요! →</text>\n\n  <rect x=\"424\" y=\"138\" width=\"192\" height=\"42\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"520\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">나머지 R (변함 없음!)</text>\n</svg>",
+      "figure_caption": "나누는 식을 $a$배($a\\neq 0$)해도 차수는 그대로이므로, 몫만 $\\frac{1}{a}$배가 되고 나머지 $R$은 변하지 않는다.",
+      "worked_example": {
+        "title": "$xP(x)$를 $2x-1$로 나눌 때 나머지의 차수 보정하기",
+        "problem": "다항식 $P(x)$를 $x - \\dfrac{1}{2}$로 나눈 몫이 $Q(x)$, 나머지가 $R$일 때, $x P(x)$를 $2x - 1$로 나눈 몫과 나머지를 구하시오.",
+        "idea": "$P(x) = \\left(x - \\frac{1}{2}\\right)Q(x) + R$에 $x$를 곱한 뒤 $2x-1$로 묶고, 남는 일차항 $Rx$의 차수가 $2x-1$과 같으므로 한 번 더 나눈다!",
+        "steps": [
+          "$P(x) = \\left(x - \\dfrac{1}{2}\\right)Q(x) + R = (2x - 1)\\cdot \\dfrac{1}{2}Q(x) + R$.",
+          "양변에 $x$를 곱하면 $xP(x) = (2x - 1)\\cdot \\dfrac{x}{2}Q(x) + Rx$.",
+          "일차식 $2x-1$로 나눈 나머지는 상수여야 하는데 $R \\neq 0$이면 $R \\neq 0$이면 $Rx$는 일차식이다! $Rx$를 $2x-1$로 한 번 더 나눈다: $Rx = \\dfrac{R}{2}(2x - 1) + \\dfrac{R}{2}$.",
+          "합치면 $xP(x) = (2x - 1)\\left\\{\\dfrac{x}{2}Q(x) + \\dfrac{R}{2}\\right\\} + \\dfrac{R}{2}$. 몫은 $\\dfrac{x}{2}Q(x) + \\dfrac{R}{2}$, 나머지는 $\\dfrac{R}{2}$."
+        ],
+        "why": "마지막에 ‘나머지의 차수가 나누는 식의 차수보다 작은가?’를 검산하지 않으면 $Rx$를 그대로 답으로 쓰는 함정에 빠집니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 차수 조건이 검산기",
+        "title": "$A = BQ + R$을 썼다면 마지막에 꼭 $(R\\text{의 차수}) \\lt (B\\text{의 차수})$를 확인하라",
+        "body": "일차식으로 나누면 나머지는 상수, 이차식으로 나누면 나머지는 일차 이하($ax+b$)입니다. 식 변형 끝에 남은 항의 차수가 나누는 식의 차수 이상이면 반드시 한 번 더 나누어 몫으로 넘겨 주세요."
+      },
+      "think_break": {
+        "question": "다항식 $P(x)$를 $x - 2$로 나눈 몫이 $Q(x)$, 나머지가 $5$일 때, $P(x)$를 $3x - 6$으로 나눈 몫과 나머지는?",
+        "hint": "$x - 2 = \\frac{1}{3}(3x - 6)$입니다. 나누는 식이 $3$배 커졌으니 몫은 몇 배가 될까요?",
+        "answer": "몫은 $\\dfrac{1}{3}Q(x)$, 나머지는 $5$입니다!",
+        "explanation": "$P(x) = (x - 2)Q(x) + 5 = (3x - 6)\\cdot\\dfrac{1}{3}Q(x) + 5$. 상수 $5$는 일차식 $3x-6$보다 차수가 작으므로 나머지는 그대로 $5$입니다."
+      },
+      "linked_items": {
+        "range": "#116 ~ #150",
+        "label": "다항식 나눗셈 · 항등식 A = BQ + R · 몫과 나머지 변형 · 도형 응용"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "기준 문자가 $x$인데 $y$항을 상수항에서 빼먹기",
+      "wrong": "$3x^2y - 2y^3 + 5$의 $x$에 대한 상수항은 $5$이다.",
+      "missing_condition": "기준 문자 $x$가 없는 항은 $y$가 있어도 모두 상수항!",
+      "right": "$x$에 대한 상수항은 $-2y^3 + 5$ 전체이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "역수꼴 변형에서 $x \\neq 0$ 확인 없이 양변 나누기",
+      "wrong": "$x^2 - 3x = 0$의 양변을 $x$로 나누면 $x = 3$뿐이다.",
+      "missing_condition": "문자로 나눌 때는 반드시 $x \\neq 0$ 여부 확인!",
+      "right": "$x(x-3)=0$이므로 $x=0$도 해다. $x^2-3x+1=0$처럼 $x=0$이 해가 아닐 때만 나눈다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "나누는 식보다 차수가 크거나 같은 식을 나머지로 적기",
+      "wrong": "$xP(x) = (2x-1)\\cdot\\frac{x}{2}Q(x) + Rx$이므로 나머지는 $Rx$이다.",
+      "missing_condition": "나눗셈 정리의 핵심 조건: $(R\\text{의 차수}) \\lt (B\\text{의 차수})$!",
+      "right": "$Rx = \\frac{R}{2}(2x-1) + \\frac{R}{2}$로 한 번 더 나누어 나머지는 $\\frac{R}{2}$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "3문자 합의 제곱",
+      "math": "$(a+b+c)^2 = a^2+b^2+c^2 + 2(ab+bc+ca)$",
+      "condition": "모든 실수 $a, b, c$",
+      "counterexample": "$2(ab+bc+ca)$의 계수 $2$ 누락 주의"
+    },
+    {
+      "label": "세제곱 공식 & 변형",
+      "math": "$a^3 \\pm b^3 = (a\\pm b)^3 \\mp 3ab(a\\pm b)$",
+      "condition": "모든 실수 $a, b$",
+      "counterexample": "$(a+b)^3 \\neq a^3+b^3$ (중간항 $3ab(a+b)$ 필수)"
+    },
+    {
+      "label": "역수꼴 변형",
+      "math": "$x^2+\\frac{1}{x^2} = (x+\\frac{1}{x})^2 - 2$",
+      "condition": "$x \\neq 0$",
+      "counterexample": "$x=0$일 때 분모가 $0$이라 정의 불가"
+    },
+    {
+      "label": "3문자 완전제곱합",
+      "math": "$a^2+b^2+c^2-ab-bc-ca = \\frac{1}{2}\\{(a-b)^2+(b-c)^2+(c-a)^2\\}$",
+      "condition": "$a, b, c \\in \\mathbb{R}$일 때 $\\ge 0$",
+      "counterexample": "허수에서는 $0$이어도 $a=b=c$가 아닐 수 있음"
+    },
+    {
+      "label": "다항식 나눗셈 정리",
+      "math": "$A = BQ + R$, $\\; A = (aB)(\\frac{1}{a}Q) + R$",
+      "condition": "$B \\neq 0,\\; a \\neq 0$, $\\; R=0$ 또는 $(R\\text{의 차수}) \\lt (B\\text{의 차수})$",
+      "counterexample": "일차식으로 나눈 나머지가 $Rx$이면 차수 조건 위반"
+    }
+  ],
+  "linked_basic_set_id": "0f186b20-5703-4801-95af-75e4cf65f276",
+  "linked_basic_set_title": "공통수학1 SN기초훈련 01단원 — 다항식의 연산 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · QR코드의 수학",
+    "title": "QR코드가 절반 가까이 찢어져도 스캔되는 비밀 — 리드-솔로몬 다항식",
+    "story": "<p>카페 쿠폰 QR코드에 커피가 튀어 꽤 많은 칸이 지워졌는데도 스마트폰 카메라가 순식간에 인식해 본 적 있나요? 비밀은 데이터를 <b>다항식의 계수</b>로 바꿔 저장하는 ‘리드-솔로몬(Reed-Solomon) 오류 정정 부호’에 있습니다. 예를 들어 $k$개의 정보 조각을 계수로 갖는 $(k-1)$차 다항식 $P(x) = a_0 + a_1 x + \\cdots + a_{k-1}x^{k-1}$을 만든 뒤, 원래 필요한 $k$개보다 훨씬 많은 지점 $x_1, x_2, \\dots, x_n$에서의 함숫값 $P(x_i)$를 QR코드에 넉넉히 심어 두는 것이죠.</p><p>다항식의 결정적 성질은 <b>“서로 다른 $k$개의 점만 살아남아도 $(k-1)$차 다항식 $P(x)$는 단 하나로 완벽하게 복원된다”</b>는 것입니다! 직선($1$차)은 점 $2$개, 포물선($2$차)은 점 $3$개면 모양이 완전히 고정되는 원리를 고차 다항식으로 확장한 셈이죠. 덕분에 QR코드(H등급 기준 약 $30\\%$의 코드워드 손상까지 복구)는 물론, 화성 탐사선이 우주 잡음을 뚫고 보내는 사진 데이터까지 다항식이 묵묵히 지켜 내고 있습니다.</p>",
+    "takeaway": "다항식은 시험지 위 전개 연습용 식이 아니라, 찢어진 QR코드와 우주 통신 데이터를 되살리는 디지털 방패다!"
+  },
+  "math_history": {
+    "era": "16~17세기 유럽",
+    "mathematician": "프랑수아 비에트(Viète) · 르네 데카르트(Descartes)",
+    "title": "문장으로 끙끙대던 식을 $x, a, b$ 한 줄로 압축한 기호 대수의 혁명",
+    "story": "<p>16세기 중반까지 수학자들은 다항식 하나를 적으려 해도 소설처럼 긴 문장을 써야 했다. 예를 들어 $x^3 + 5x = 12$ 같은 간단한 식도 ‘어떤 수의 세제곱에 그 수의 다섯 배를 더하면 열둘과 같다’고 줄글로 풀었으니, 차수가 높아질수록 식을 전개하거나 인수분해하는 일은 사실상 암산과 인내력의 싸움이었다. 프랑스의 법률가이자 암호 해독가였던 <strong>프랑수아 비에트</strong>는 1591년 《해석술 입문》에서 모음($A, E, I$)으로 미지수를, 자음($B, C, D$)으로 알려진 계수를 표기하는 ‘기호 대수’를 도입해 숫자 하나가 아니라 다항식의 구조 자체를 다루는 길을 열었다.</p><p>반세기 뒤 <strong>르네 데카르트</strong>는 1637년 《기하학》에서 이 표기법을 오늘날의 모습으로 완성했다. 알파벳 앞쪽 $a, b, c$는 상수(계수), 뒤쪽 $x, y, z$는 미지수로 나누고, 거듭제곱을 $xx$ 대신 $x^2$, $x^3$처럼 위첨자 지수로 압축한 것이다. 덕분에 복잡한 다항식의 덧셈·곱셈과 곱셈공식이 한눈에 들어오는 기호 연산으로 바뀌었고, 인류는 비로소 수식을 ‘읽고 변형하는 언어’로 자유자재로 다룰 수 있게 되었다.</p>",
+    "legacy": "비에트와 데카르트의 문자 기호 체계 덕분에 다항식 연산과 인수분해가 ‘암기된 문장’에서 ‘기계적·보편적 대수 계산’으로 도약했다."
+  }
+}

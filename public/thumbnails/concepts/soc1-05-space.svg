@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합사회1 05단원 생활공간과 사회">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합사회1 · 05단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 05</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">생활공간과 사회</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">산업화·도시화 곡선, 교통·통신과 시공간 수렴·빨대 효과, 우리 지역의 공간과 생태환경 변화</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 242" preserveAspectRatio="xMidYMid meet">
+  <rect x="14" y="10" width="612" height="222" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <!-- Stage background bands -->
+  <rect x="74" y="34" width="110" height="150" fill="#f5f3ed" opacity="0.6"/>
+  <rect x="184" y="34" width="202" height="150" fill="#f2f5f8" opacity="0.7"/>
+  <rect x="386" y="34" width="216" height="150" fill="#f2f6f4" opacity="0.65"/>
+  <line x1="184" y1="34" x2="184" y2="184" stroke="#a8bccf" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="386" y1="34" x2="386" y2="184" stroke="#b2c7bc" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Axes -->
+  <line x1="74" y1="184" x2="604" y2="184" stroke="#4f4c46" stroke-width="1.4"/>
+  <line x1="74" y1="184" x2="74" y2="32" stroke="#4f4c46" stroke-width="1.4"/>
+  <text x="34" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4f4c46" transform="rotate(-90 34 110)">인구 비율 (%)</text>
+
+  <!-- Y ticks: 0, 50, 100 -->
+  <line x1="74" y1="109" x2="600" y2="109" stroke="#dedad2" stroke-dasharray="3 3"/>
+  <line x1="74" y1="34" x2="600" y2="34" stroke="#dedad2" stroke-dasharray="3 3"/>
+  <text x="68" y="188" text-anchor="end" font-size="9.5" fill="#4f4c46">0</text>
+  <text x="68" y="113" text-anchor="end" font-size="9.5" fill="#4f4c46">50</text>
+  <text x="68" y="38" text-anchor="end" font-size="9.5" fill="#4f4c46">100</text>
+
+  <!-- Urban vs Rural stacked bars (uniform 20-year spacing: 130, 270, 410, 550) -->
+  <!-- 1960 (x=130) -->
+  <rect x="113" y="125" width="34" height="59" fill="#a8bccf" stroke="#2b4560" stroke-width="1"/>
+  <rect x="113" y="34" width="34" height="91" fill="#dedad2" stroke="#9a968e" stroke-width="0.8"/>
+  <text x="130" y="158" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1d3145">39.1</text>
+  <text x="130" y="84" text-anchor="middle" font-size="9.5" fill="#4f4c46">60.9</text>
+  <text x="130" y="198" text-anchor="middle" font-size="10" font-weight="700" fill="#1a1917">1960</text>
+
+  <!-- 1980 (x=270) -->
+  <rect x="253" y="81" width="34" height="103" fill="#7a95b0" stroke="#2b4560" stroke-width="1"/>
+  <rect x="253" y="34" width="34" height="47" fill="#dedad2" stroke="#9a968e" stroke-width="0.8"/>
+  <text x="270" y="136" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">68.7</text>
+  <text x="270" y="61" text-anchor="middle" font-size="9.5" fill="#4f4c46">31.3</text>
+  <text x="270" y="198" text-anchor="middle" font-size="10" font-weight="700" fill="#1a1917">1980</text>
+
+  <!-- 2000 (x=410) -->
+  <rect x="393" y="52" width="34" height="132" fill="#3b5875" stroke="#243b53" stroke-width="1"/>
+  <rect x="393" y="34" width="34" height="18" fill="#dedad2" stroke="#9a968e" stroke-width="0.8"/>
+  <text x="410" y="122" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">88.3</text>
+  <text x="410" y="198" text-anchor="middle" font-size="10" font-weight="700" fill="#1a1917">2000</text>
+
+  <!-- 2020 (x=550) -->
+  <rect x="533" y="46" width="34" height="138" fill="#243b53" stroke="#1d3145" stroke-width="1"/>
+  <rect x="533" y="34" width="34" height="12" fill="#dedad2" stroke="#9a968e" stroke-width="0.8"/>
+  <text x="550" y="118" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">91.8</text>
+  <text x="550" y="198" text-anchor="middle" font-size="10" font-weight="800" fill="#243b53">2020</text>
+
+  <!-- Urbanization curve overlay -->
+  <polyline points="130,125 270,81 410,52 550,46" fill="none" stroke="#8c3b32" stroke-width="2.4"/>
+  <circle cx="130" cy="125" r="3.8" fill="#8c3b32"/>
+  <circle cx="270" cy="81" r="3.8" fill="#8c3b32"/>
+  <circle cx="410" cy="52" r="3.8" fill="#8c3b32"/>
+  <circle cx="550" cy="46" r="4.2" fill="#8c3b32"/>
+
+  <!-- Stage labels -->
+  <text x="129" y="25" text-anchor="middle" font-size="10.5" font-weight="800" fill="#4f4c46">초기~전환</text>
+  <text x="285" y="25" text-anchor="middle" font-size="10.5" font-weight="800" fill="#243b53">가속화 단계 (이촌향도 급증)</text>
+  <text x="494" y="25" text-anchor="middle" font-size="10.5" font-weight="800" fill="#2a4a3a">종착 단계 (상승 완만화)</text>
+
+  <!-- Legend & Source -->
+  <rect x="78" y="210" width="12" height="10" fill="#3b5875"/>
+  <text x="95" y="219" font-size="9.5" fill="#1a1917">도시지역 인구 비율(%)</text>
+  <rect x="206" y="210" width="12" height="10" fill="#dedad2" stroke="#9a968e" stroke-width="0.6"/>
+  <text x="223" y="219" font-size="9.5" fill="#4f4c46">비도시(촌락) 비율(%)</text>
+  <text x="602" y="219" text-anchor="end" font-size="9.5" fill="#6e6a62">출처: 국토교통부 도시계획현황(1960~2020)</text>
+</svg>
+  </g>
+</svg>

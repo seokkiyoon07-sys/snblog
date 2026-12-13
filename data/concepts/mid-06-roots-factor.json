@@ -1,0 +1,128 @@
+{
+  "slug": "mid-06-roots-factor",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 6,
+  "unit_name": "제곱근·실수와 인수분해 기초",
+  "subtitle": "$\\sqrt{a^2}=|a|$ 부호 판정, 분모의 유리화, 중학 핵심 곱셈공식·인수분해 5종",
+  "tagline": "고등 수학 계산 실수의 절반은 ‘$\\sqrt{a^2} = a$’라고 부호를 무시하거나, 합차·완전제곱 인수분해를 놓치는 데서 나옵니다.",
+  "reading_minutes": 10,
+  "difficulty_range": "중학 대수 핵심 · 고등 연산 기초",
+  "standards": ["[9수01-06]", "[9수03-04]"],
+  "sources": ["중학수학 대수 핵심", "수능 기초 연산 정리"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "왜 $\\sqrt{(-3)^2}$은 $-3$이 아니라 $+3$일까?",
+    "body": "제곱근 기호 $\\sqrt{\\phantom{a}}$ 앞에는 플러스($+$) 부호가 생략되어 있으므로, $\\sqrt{\\text{양수}}$의 결과는 <b>언제나 $0$ 이상</b>입니다. 따라서 문자 $a$의 부호를 모를 때 $\\sqrt{a^2}$을 그냥 $a$로 꺼내면 $a < 0$일 때 치명적인 부호 오류가 생깁니다.<br/><br/><b>$\\sqrt{a^2} = |a|$</b>라는 단 하나의 원칙과 분모의 유리화, 기초 인수분해 5종만 정확히 다져 놓으면 공통수학1 다항식과 극한 계산이 막힘없이 풀립니다.",
+    "figure_title": "√(a²) = |a| 부호 분기와 분모의 유리화 원리",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 184\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"제곱근과 절댓값의 관계 및 합차 공식을 이용한 분모의 유리화\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- Left: sqrt(a^2) = |a| -->\n    <rect x=\"24\" y=\"24\" width=\"276\" height=\"136\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\"/>\n    <text x=\"162\" y=\"54\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1a1917\">√(a²) = |a|</text>\n    <line x1=\"162\" y1=\"64\" x2=\"100\" y2=\"96\" stroke=\"#2b4560\" stroke-width=\"1.6\"/>\n    <line x1=\"162\" y1=\"64\" x2=\"224\" y2=\"96\" stroke=\"#8c3b32\" stroke-width=\"1.6\"/>\n    <rect x=\"46\" y=\"98\" width=\"108\" height=\"46\" rx=\"2\" fill=\"#f2f5f8\" stroke=\"#2b4560\"/>\n    <text x=\"100\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#4f4c46\">a ≥ 0 이면</text>\n    <text x=\"100\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2b4560\">+a 그대로</text>\n    <rect x=\"170\" y=\"98\" width=\"108\" height=\"46\" rx=\"2\" fill=\"#f8f2f1\" stroke=\"#8c3b32\"/>\n    <text x=\"224\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"#4f4c46\">a &lt; 0 이면</text>\n    <text x=\"224\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#8c3b32\">−a (부호 반전)</text>\n\n    <!-- Right: Rationalization -->\n    <rect x=\"332\" y=\"24\" width=\"284\" height=\"136\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\"/>\n    <text x=\"474\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">합차 공식으로 분모의 유리화</text>\n    <text x=\"474\" y=\"88\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2b4560\">1 / (√a + √b)  ×  (√a − √b) / (√a − √b)</text>\n    <line x1=\"364\" y1=\"104\" x2=\"584\" y2=\"104\" stroke=\"#d6d2c9\" stroke-width=\"1\"/>\n    <text x=\"474\" y=\"132\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1a1917\">= (√a − √b) / (a − b)</text>\n  </g>\n</svg>",
+    "figure_caption": "제곱근 안의 제곱은 반드시 절댓값으로 먼저 바꾼 뒤 부호를 판정하고, 분모의 근호는 켤레(합차 공식)를 곱해 없앤다.",
+    "roadmap": [
+      {
+        "step": "05. 원의 성질과 원주각",
+        "desc": "중학 기하 5개 단원 완성"
+      },
+      {
+        "step": "06. 제곱근과 인수분해 (지금 여기)",
+        "desc": "절댓값 변환, 유리화, 기본 인수분해 5종"
+      },
+      {
+        "step": "07~08. 일차·이차함수",
+        "desc": "기울기·절편, 꼭짓점과 대칭축 그래프 완성"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "제곱근 성질, 분모의 유리화와 기본 인수분해 5종",
+      "tldr": "근호 안의 제곱은 $|a|$로 꺼내고, 인수분해는 항상 ‘공통인수 묶기 → 공식 적용 → 크로스 분해’ 순서로 진행한다.",
+      "concept_html": "<p>실수 $a$에 대해 $\\sqrt{a^2} = |a|$이며, 음수 $a, b$가 아닌 양수($a>0, b>0$)에서 $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$가 성립합니다. (고1 복소수에서는 $a<0, b<0$일 때 $-\\sqrt{ab}$가 되므로 조건이 중요합니다!)</p><div class='formula-box'><div class='cond-tag'>인수분해 필수 5종 (항상 공통인수부터!)</div><ul><li>공통인수: $ma + mb = m(a + b)$</li><li>완전제곱식: $a^2 \\pm 2ab + b^2 = (a \\pm b)^2$</li><li><b>합차 공식</b>: $a^2 - b^2 = (a + b)(a - b)$</li><li>이차식(최고차 1): $x^2 + (a+b)x + ab = (x + a)(x + b)$</li><li>일반 이차식: $acx^2 + (ad+bc)x + bd = (ax+b)(cx+d)$</li></ul></div>",
+      "figure_title": "인수분해 3단계 체크 순서",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 132\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"공통인수 묶기, 공식 적용, 크로스 분해 3단계 인수분해 순서\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <rect x=\"22\" y=\"26\" width=\"176\" height=\"80\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.4\"/>\n    <text x=\"110\" y=\"54\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1a1917\">1단계. 공통인수</text>\n    <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#4f4c46\">숫자·문자 공통인수 먼저 묶기</text>\n    <line x1=\"198\" y1=\"66\" x2=\"230\" y2=\"66\" stroke=\"#57534e\" stroke-width=\"1.6\"/>\n    <polygon points=\"230,66 222,61 222,71\" fill=\"#57534e\"/>\n\n    <rect x=\"232\" y=\"26\" width=\"176\" height=\"80\" rx=\"2\" fill=\"#f2f5f8\" stroke=\"#2b4560\" stroke-width=\"1.4\"/>\n    <text x=\"320\" y=\"54\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2b4560\">2단계. 항 개수 확인</text>\n    <text x=\"320\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#4f4c46\">2항→합차 / 3항→완전제곱·크로스</text>\n    <line x1=\"408\" y1=\"66\" x2=\"440\" y2=\"66\" stroke=\"#57534e\" stroke-width=\"1.6\"/>\n    <polygon points=\"440,66 432,61 432,71\" fill=\"#57534e\"/>\n\n    <rect x=\"442\" y=\"26\" width=\"176\" height=\"80\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#2f5241\" stroke-width=\"1.4\"/>\n    <text x=\"530\" y=\"54\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2f5241\">3단계. 끝까지 분해</text>\n    <text x=\"530\" y=\"80\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#4f4c46\">더 이상 분해 안 될 때까지 확인</text>\n  </g>\n</svg>",
+      "figure_caption": "항이 2개이고 뺄셈이면 합차 공식, 항이 3개면 완전제곱식 또는 크로스 분해를 먼저 확인한다.",
+      "worked_example": {
+        "title": "범위가 주어진 제곱근 식 간단히 하기",
+        "problem": "$1 < x < 3$일 때, $\\sqrt{(x-1)^2} + \\sqrt{(x-3)^2}$을 간단히 하시오.",
+        "idea": "먼저 $|x-1| + |x-3|$으로 바꾼 뒤, $x-1$과 $x-3$의 부호를 각각 판정한다.",
+        "steps": [
+          "$\\sqrt{(x-1)^2} + \\sqrt{(x-3)^2} = |x-1| + |x-3|$.",
+          "$1 < x < 3$이므로 $x - 1 > 0$, $x - 3 < 0$.",
+          "따라서 $(x - 1) + (-(x - 3)) = x - 1 - x + 3 = 2$."
+        ],
+        "why": "이 패턴은 고등 수학 함수의 극한·정적분에서 절댓값과 결합되어 매우 자주 등장합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "수열의 합(망원급수)과 극한 계산의 핵심 = 유리화",
+        "body": "$\\dfrac{1}{\\sqrt{n+1} + \\sqrt{n}} = \\sqrt{n+1} - \\sqrt{n}$처럼 분모가 $1$이 되는 유리화는 대수의 수열 합과 미적분 극한에서 단골 계산 패턴입니다."
+      },
+      "think_break": {
+        "question": "$\\dfrac{1}{\\sqrt{2}+1} + \\dfrac{1}{\\sqrt{3}+\\sqrt{2}} + \\dfrac{1}{\\sqrt{4}+\\sqrt{3}}$의 값은?",
+        "hint": "각 분수를 유리화하면 이웃한 항끼리 줄줄이 소거됩니다.",
+        "answer": "$1$입니다.",
+        "explanation": "$(\\sqrt{2}-1) + (\\sqrt{3}-\\sqrt{2}) + (\\sqrt{4}-\\sqrt{3}) = \\sqrt{4} - 1 = 2 - 1 = 1$입니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "$\\sqrt{a^2} = a$로 부호 확인 없이 꺼내기",
+      "wrong": "$x < 0$일 때도 $\\sqrt{x^2} = x$이다.",
+      "right": "$\\sqrt{x^2} = |x|$이므로 $x < 0$이면 반드시 $-x$로 꺼내야 한다."
+    },
+    {
+      "num": "02",
+      "title": "$\\sqrt{a+b}$를 $\\sqrt{a}+\\sqrt{b}$로 잘못 쪼개기",
+      "wrong": "$\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$.",
+      "right": "근호는 덧셈·뺄셈으로 분배할 수 없다. $\\sqrt{9+16} = \\sqrt{25} = 5$."
+    },
+    {
+      "num": "03",
+      "title": "‘$9$의 제곱근’과 ‘제곱근 $9$’ 혼동하기",
+      "wrong": "둘 다 $\\pm 3$이다.",
+      "right": "‘$9$의 제곱근’은 제곱해서 $9$가 되는 수($\\pm 3$)이고, ‘제곱근 $9$’는 기호 $\\sqrt{9}$를 뜻하므로 $+3$ 하나뿐이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "제곱근과 절댓값",
+      "math": "$\\sqrt{a^2} = |a|$",
+      "condition": "모든 실수 $a$",
+      "counterexample": "$a = -3$이면 $\\sqrt{(-3)^2} = 3 \\neq -3$"
+    },
+    {
+      "label": "분모의 유리화",
+      "math": "$\\frac{1}{\\sqrt{a}+\\sqrt{b}} = \\frac{\\sqrt{a}-\\sqrt{b}}{a-b}$",
+      "condition": "$a > 0, b > 0, a \\neq b$",
+      "counterexample": "덧셈 근호 분배 불가"
+    },
+    {
+      "label": "합차 공식",
+      "math": "$a^2 - b^2 = (a+b)(a-b)$",
+      "condition": "두 제곱의 차",
+      "counterexample": "$a^2 + b^2$은 실수 범위 인수분해 불가"
+    },
+    {
+      "label": "완전제곱식",
+      "math": "$a^2 \\pm 2ab + b^2 = (a \\pm b)^2$",
+      "condition": "가운데 항이 $\\pm 2ab$",
+      "counterexample": "$(a+b)^2 \\neq a^2 + b^2$"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "A4 용지를 반으로 계속 접어도 가로·세로 비율이 똑같은 이유: $1 : \\sqrt{2}$",
+    "story": "우리가 매일 쓰는 A4 용지를 정확히 반으로 자르면 A5가 되고, A3를 반으로 자르면 A4가 됩니다. 놀라운 점은 <b>몇 번을 반으로 잘라도 직사각형의 가로·세로 비율이 단 한 번도 변하지 않는다</b>는 것입니다.<br/><br/>짧은 변을 $1$, 긴 변을 $x$라 하면 반으로 자른 종이의 비율은 $\\dfrac{x}{2} : 1$이 됩니다. 원래 비율 $1 : x$와 같아야 하므로 $x : 1 = 1 : \\dfrac{x}{2} \\implies x^2 = 2$, 즉 <b>$x = \\sqrt{2} \\approx 1.414$</b>일 때만 종이를 한 조각도 버리지 않고 규격을 확대·축소할 수 있습니다.",
+    "takeaway": "종이 규격 A0~A5가 낭비 없이 닮음을 유지하는 비밀은 무리수 $\\sqrt{2}$ 비율에 있다."
+  },
+  "math_history": {
+    "era": "BC 500년경",
+    "mathematician": "히파소스 (Hippasus)와 피타고라스 학파",
+    "title": "정사각형의 대각선 $\\\\sqrt{2} 무리수의 발견",
+    "story": "피타고라스 학파는 모든 길이가 정수의 비(유리수)로 표현된다고 믿었습니다. 그러나 한 변이  정사각형의 대각선 길이 $\\\\sqrt{2} <b>어떤 기약분수 $\\\\dfrac{p}{q} 나타낼 수 없다</b>는 사실이 귀류법으로 밝혀지면서 수학의 기초가 크게 확장되었습니다. 히파소스와 관련된 후대 전승이 전해지지만, 무리성을 누가 처음 증명했는지는 확정하기 어렵습니다.",
+    "legacy": "유리수 사이의 빈틈을 메우는 무리수의 발견은 수직선 전체를 빈틈없이 채우는 ‘실수(Real Number)’ 체계의 문을 열었습니다."
+  }
+}

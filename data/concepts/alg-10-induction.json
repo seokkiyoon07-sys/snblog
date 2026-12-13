@@ -1,0 +1,264 @@
+{
+  "slug": "alg-10-induction",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 10,
+  "unit_name": "수학적 귀납법",
+  "subtitle": "무한한 자연수를 정복하는 도미노 원리와, 나열·역추적으로 꿰뚫는 점화식",
+  "tagline": "점화식은 ‘계산하지 말고 나열하기’가 기본 무기이고, 수학적 귀납법은 ‘첫 패($n=1$) + 연쇄 전달($k \\to k+1$)’ 도미노입니다!",
+  "reading_minutes": 16,
+  "difficulty_range": "교과서 직관 ~ 수능 4점 점화식 역추적·빈칸 추론",
+  "standards": ["[12대수03-06]", "[12대수03-07]"],
+  "sources": [
+    "22개정 대수 교과서 (05. 수열의 귀납적 정의 · 06. 수학적 귀납법)",
+    "SN 실전 핵심 정리 · 3-3 수열의 귀납적 정의(식을 유지한 채 나열하기) · 수학적 귀납법"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "도미노 100만 개를 일일이 다 확인하지 않고도 전부 쓰러짐을 증명할 수 있을까?",
+    "body": "자연수는 $1, 2, 3, \\dots$ 끝없이 무한히 많습니다. 어떤 수학 공식이 <b>‘모든 자연수 $n$에 대하여 성립한다’</b>는 걸 증명하려면 $n = 1, 2, 3, \\dots$을 평생 대입해도 끝이 안 나겠죠!<br/><br/>그런데 도미노를 떠올려 보세요. 도미노가 무한히 늘어서 있어도 딱 두 가지만 확인하면 100% 전부 쓰러집니다!<br/>① <b>첫 번째 도미노($n = 1$)를 실제로 민다.</b><br/>② <b>어느 도미노($n = k$)든 쓰러지기만 하면 바로 다음 도미노($n = k+1$)도 반드시 쓰러지도록 간격을 맞춘다.</b><br/><br/>그러면 $1 \\to 2 \\to 3 \\to 4 \\to \\dots$ 연쇄 반응으로 무한한 자연수 전체가 단번에 정복됩니다! <b>이웃 항의 규칙으로 수열을 만드는 ‘귀납적 정의(점화식)’와 도미노 증명법 ‘수학적 귀납법’을 만나 봅시다!</b>",
+    "figure_title": "수학적 귀납법의 도미노 원리 — ① 첫 패($n=1$) 밀기 + ② 연쇄 전달($k \\to k+1$)",
+    "svg": "<svg role=\"img\" aria-label=\"수학적 귀납법의 도미노 원리: 1단계로 첫 번째 도미노를 쓰러뜨리고, 2단계로 k번째 도미노가 쓰러지면 k+1번째 도미노도 쓰러지게 세우면 무한히 많은 모든 도미노가 전부 쓰러짐\" viewBox=\"0 0 640 212\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u10h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"u10h-arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"188\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">무한히 늘어선 도미노를 전부 쓰러뜨리는 딱 2가지 조건!</text>\n\n  <!-- Floor line -->\n  <line x1=\"36\" y1=\"150\" x2=\"604\" y2=\"150\" stroke=\"#71717a\" stroke-width=\"1.8\"/>\n\n  <!-- Step 1: Finger push arrow on Domino 1 -->\n  <rect x=\"34\" y=\"48\" width=\"142\" height=\"44\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"105\" y=\"67\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">① 첫 패 밀기 (n = 1)</text>\n  <text x=\"105\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">출발점이 진짜 참인지 확인!</text>\n  <line x1=\"56\" y1=\"112\" x2=\"96\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#u10h-arr)\"/>\n\n  <!-- Tilting Domino 1 -->\n  <g transform=\"translate(114, 150) rotate(26)\">\n    <rect x=\"-10\" y=\"-54\" width=\"20\" height=\"54\" rx=\"4\" fill=\"#dc2626\"/>\n    <text x=\"0\" y=\"-22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">1</text>\n  </g>\n  <!-- Tilting Domino 2 -->\n  <g transform=\"translate(166, 150) rotate(18)\">\n    <rect x=\"-10\" y=\"-54\" width=\"20\" height=\"54\" rx=\"4\" fill=\"#3b82f6\"/>\n    <text x=\"0\" y=\"-22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">2</text>\n  </g>\n  <!-- Tilting Domino 3 -->\n  <g transform=\"translate(216, 150) rotate(10)\">\n    <rect x=\"-10\" y=\"-54\" width=\"20\" height=\"54\" rx=\"4\" fill=\"#60a5fa\"/>\n    <text x=\"0\" y=\"-22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">3</text>\n  </g>\n\n  <text x=\"266\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <!-- Step 2: Chain transfer k -> k+1 -->\n  <rect x=\"292\" y=\"48\" width=\"214\" height=\"44\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"399\" y=\"67\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">② 연쇄 전달 (k → k+1)</text>\n  <text x=\"399\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">k번이 쓰러지면 바로 다음도 쓰러짐!</text>\n\n  <!-- Domino k tilting into k+1 -->\n  <g transform=\"translate(334, 150) rotate(24)\">\n    <rect x=\"-12\" y=\"-54\" width=\"24\" height=\"54\" rx=\"4\" fill=\"#2563eb\"/>\n    <text x=\"0\" y=\"-22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">k</text>\n  </g>\n  <path d=\"M 358 106 Q 382 94 402 108\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u10h-arr-b)\"/>\n  <!-- Domino k+1 -->\n  <g transform=\"translate(414, 150) rotate(10)\">\n    <rect x=\"-16\" y=\"-54\" width=\"32\" height=\"54\" rx=\"4\" fill=\"#16a34a\"/>\n    <text x=\"0\" y=\"-22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">k+1</text>\n  </g>\n\n  <text x=\"476\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <!-- Result badge -->\n  <rect x=\"504\" y=\"96\" width=\"106\" height=\"46\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"557\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">모든 자연수</text>\n  <text x=\"557\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">전부 성립!</text>\n\n  <!-- Bottom note -->\n  <text x=\"320\" y=\"180\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">①번이 빠지면 아무것도 안 쓰러지고, ②번이 빠지면 중간에서 멈춘다 — 둘 다 필수!</text>\n</svg>",
+    "figure_caption": "① $n=1$일 때 성립 확인 &nbsp;+&nbsp; ② $n=k$일 때 성립 가정 $\\implies n=k+1$일 때 성립 증명 $\\implies$ 모든 자연수 $n$에 대해 참!",
+    "roadmap": [
+      {
+        "step": "08. 등차·등비수열",
+        "desc": "가장 기본적인 일반항과 합 공식을 익힘"
+      },
+      {
+        "step": "09. 수열의 합",
+        "desc": "$\\Sigma$와 망원합(소거형)으로 복잡한 합을 다룸"
+      },
+      {
+        "step": "10. 수학적 귀납법 (지금 여기)",
+        "desc": "점화식 나열·축차대입·역추적 & 도미노 귀납법으로 대수 완주!"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "수열의 귀납적 정의와 등차·등비 점화식 4종 — 모양만 보고 바로 판독!",
+      "tldr": "수열의 귀납적 정의는 ‘첫째항 + 이웃 항의 관계식’이며, 등차·등비 점화식 4종은 보자마자 공차 $d$와 공비 $r$을 읽어 내야 한다.",
+      "concept_html": "<p>지금까지는 $a_n = 2n + 1$처럼 $n$을 넣으면 바로 답이 나오는 ‘일반항’으로 수열을 알려 줬죠. 하지만 현실에서는 <b>“첫째항은 $3$이고, 다음 항은 바로 앞 항에 $2$를 더해 만든다”</b>처럼 <b>① 출발점($a_1$)</b>과 <b>② 이웃 항의 관계식(점화식)</b>으로 수열을 설명하는 경우가 훨씬 많습니다. 이를 <b>수열의 귀납적 정의</b>라고 합니다.</p><div class='formula-box'><div class='cond-tag'>교과서 필수 등차·등비 점화식 4종 · 모든 자연수 $n \\in \\mathbb{N}$</div>$$\\begin{aligned}\\text{① 등차: } &a_{n+1} - a_n = d &\\qquad \\text{② 등차중항: } &2a_{n+1} = a_n + a_{n+2} \\\\\\text{③ 등비: } &a_{n+1} = r a_n \\;(r \\neq 0) &\\qquad \\text{④ 등비중항: } &a_{n+1}^2 = a_n a_{n+2} \\;(a_n \\neq 0) \\;(a_n \\neq 0)\\end{aligned}$$</div><p>②번 $a_{n+2} - a_{n+1} = a_{n+1} - a_n$은 “이웃 항의 차가 계속 같다 = 등차수열”, ④번 $\\dfrac{a_{n+2}}{a_{n+1}} = \\dfrac{a_{n+1}}{a_n}$은 “이웃 항의 비가 계속 같다 = 등비수열”을 뜻합니다! 이 4가지는 점화식을 보자마자 바로 일반항을 써 내려가야 합니다. (단, ②·④처럼 앞의 두 항을 쓰는 3항 점화식은 $a_1, a_2$가 모두 주어져야 수열이 확정되며, ④에서는 모든 $a_n \\neq 0$ 조건이 있어야 반례 $1, 0, 0, \\dots$을 피합니다.) (단, ②·④처럼 앞의 두 항을 쓰는 3항 점화식은 $a_1, a_2$가 모두 주어져야 수열이 확정되며, ④에서는 모든 $a_n \\neq 0$ 조건이 있어야 반례 $1, 0, 0, \\dots$을 피합니다.)</p>",
+      "figure_title": "귀납적 정의의 구조와 등차·등비 점화식 4종 한눈에 판독 카드",
+      "svg": "<svg role=\"img\" aria-label=\"수열의 귀납적 정의는 첫째항과 이웃 항의 관계식으로 수열을 정의하며, 등차수열 점화식 2종과 등비수열 점화식 2종을 한눈에 판독하는 카드\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Top banner: What is inductive definition -->\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"44\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"39\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">귀납적 정의 = [출발점 첫째항] + [이웃 항 사이의 규칙(점화식)] → 모든 항이 자동으로 생성!</text>\n\n  <!-- Left card: Arithmetic 2 types -->\n  <rect x=\"14\" y=\"68\" width=\"298\" height=\"120\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"163\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">등차수열 점화식 2종</text>\n  <rect x=\"28\" y=\"102\" width=\"270\" height=\"34\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\"/>\n  <text x=\"163\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">① 다음 항 = 현재 항 + 상수 d</text>\n  <rect x=\"28\" y=\"144\" width=\"270\" height=\"34\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\"/>\n  <text x=\"163\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 가운데 항의 2배 = 앞 항 + 뒤 항</text>\n\n  <!-- Right card: Geometric 2 types -->\n  <rect x=\"328\" y=\"68\" width=\"298\" height=\"120\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">등비수열 점화식 2종</text>\n  <rect x=\"342\" y=\"102\" width=\"270\" height=\"34\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"477\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">③ 다음 항 = 현재 항 × 상수 r</text>\n  <rect x=\"342\" y=\"144\" width=\"270\" height=\"34\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"477\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">④ 가운데 항의 제곱 = 앞 항 × 뒤 항</text>\n</svg>",
+      "figure_caption": "등차 점화식($a_{n+1}-a_n = d$, $2a_{n+1} = a_n + a_{n+2}$) &nbsp;·&nbsp; 등비 점화식($a_{n+1} = ra_n$, $a_{n+1}^2 = a_n a_{n+2}$)",
+      "worked_example": {
+        "title": "등차중항 점화식 판독 후 일반항 바로 구하기",
+        "problem": "$a_1 = 5$, $a_2 = 8$이고 모든 자연수 $n$에 대하여 $2a_{n+1} = a_n + a_{n+2}$를 만족시키는 수열 $\\{a_n\\}$의 $a_{20}$을 구하시오.",
+        "idea": "관계식 $2a_{n+1} = a_n + a_{n+2}$는 등차수열의 시그니처 점화식! 첫째항 $a_1 = 5$, 공차 $d = a_2 - a_1 = 3$을 바로 읽는다.",
+        "steps": [
+          "$2a_{n+1} = a_n + a_{n+2}$이므로 $\\{a_n\\}$은 등차수열이다.",
+          "첫째항 $a_1 = 5$, 공차 $d = a_2 - a_1 = 8 - 5 = 3$.",
+          "일반항 $a_n = 5 + (n-1)\\cdot 3 = 3n + 2$.",
+          "따라서 $a_{20} = 3(20) + 2 = 62$."
+        ],
+        "why": "점화식이 $a_{n+2}$까지 3개 항을 묶어 주면 출발점도 $a_1, a_2$ 두 개가 주어져야 수열이 하나로 결정됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 식을 유지한 채 나열하기",
+        "title": "낯선 점화식이 나오면 계산을 끝까지 하지 말고 ‘식의 형태’를 살려 나열하라",
+        "body": "귀납적 정의 문제의 핵심 풀이 기술입니다! 예를 들어 $a_1 = 1,\\; a_{n+1} = 2a_n + 1$을 $1, 3, 7, 15$로 계산해 버리면 규칙이 바로 안 보일 수 있지만, 계산을 멈추고 $a_2 = 2+1,\\; a_3 = 2^2+2+1,\\; a_4 = 2^3+2^2+2+1$로 <b>형태를 살려 나열하면</b> 곧바로 등비수열의 합 $2^n - 1$이 보입니다!"
+      },
+      "think_break": {
+        "question": "$a_1 = 2,\\; a_2 = 6$이고 모든 자연수 $n$에 대하여 $a_{n+1}^2 = a_n a_{n+2}$일 때, $a_5$의 값은 얼마일까요?",
+        "hint": "가운데 항의 제곱 = 앞 항 × 뒤 항! 무슨 수열의 점화식이죠? 공비는 $a_2 \\div a_1$!",
+        "answer": "$162$입니다!",
+        "explanation": "등비중항 점화식이므로 첫째항 $2$, 공비 $r = \\dfrac{6}{2} = 3$인 등비수열입니다. 따라서 $a_5 = 2 \\cdot 3^4 = 2 \\times 81 = 162$입니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #30",
+        "label": "귀납적 정의 항 직접 구하기 · 등차·등비 점화식 4종"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "[확장·교육과정 외] 축차대입법 — 계차형은 ‘변변 더하기’, 곱셈형은 ‘변변 곱하기’!",
+      "tldr": "$a_{n+1} - a_n = f(n)$은 $n=1$부터 $n-1$까지 세로로 써서 변변 더하고, $\\dfrac{a_{n+1}}{a_n} = f(n)$은 변변 곱해 대각선으로 소거한다.",
+      "concept_html": "<p>등차수열에서는 이웃 항의 차가 상수 $d$였지만, <b>$a_{n+1} = a_n + 2n$</b>처럼 더해지는 값이 $n$에 따라 변하면 어떻게 할까요? 겁먹지 말고 $n = 1, 2, 3, \\dots, n-1$을 차례로 대입해 세로로 줄 세워 보세요! 이를 <b>축차대입법</b>이라고 합니다.</p><div class='formula-box'><div class='cond-tag'>축차대입법 2대 패턴 · $n \\ge 2$일 때 $k = 1$부터 $n-1$까지 대입!</div>$$\\begin{aligned}\\text{① 계차형: } &a_{n+1} - a_n = f(n) \\implies a_n = a_1 + \\sum_{k=1}^{n-1} f(k) \\quad (n \\ge 2) \\\\\\text{② 곱셈형: } &\\frac{a_{n+1}}{a_n} = f(n)\\;(a_n \\neq 0)\\;(a_n \\neq 0) \\implies a_n = a_1 \\cdot f(1) f(2) \\cdots f(n-1) \\quad (n \\ge 2)\\end{aligned}$$</div><p><b>주의! 시그마 위끝이 $n$이 아니라 $(n - 1)$입니다!</b> $a_1$에서 $a_n$까지 가는 데는 징검다리를 $(n-1)$번 건너기 때문이에요. 곱셈형에서는 분모와 분자가 대각선으로 시원하게 약분되는 쾌감을 꼭 맛보세요!</p>",
+      "figure_title": "축차대입법 2대 패턴 — 계차형(변변 더하기 소거) vs 곱셈형(변변 곱하기 약분)",
+      "svg": "<svg role=\"img\" aria-label=\"축차대입법 두 가지 패턴: 왼쪽은 계차형 점화식을 세로로 늘어놓고 변변 더하여 대각선 소거하는 도식, 오른쪽은 곱셈형 점화식을 변변 곱하여 대각선 약분하는 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Additive telescoping -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"178\" rx=\"16\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"1.4\"/>\n  <text x=\"163\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">1. 계차형 → 변변 더하기 (+)</text>\n\n  <rect x=\"30\" y=\"48\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#eff4ff\"/>\n  <text x=\"163\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">2항 − 1항 = 첫 번째 변화량</text>\n  <rect x=\"30\" y=\"78\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#eff4ff\"/>\n  <text x=\"163\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">3항 − 2항 = 두 번째 변화량</text>\n  <text x=\"163\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#71717a\">⋮ (대각선으로 싹 소거!)</text>\n  <rect x=\"30\" y=\"124\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#eff4ff\"/>\n  <text x=\"163\" y=\"142\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">n항 − (n−1)항 = 마지막 변화량</text>\n\n  <text x=\"163\" y=\"174\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">결과: n항 = 첫째항 + 변화량의 시그마!</text>\n\n  <!-- Right: Multiplicative telescoping -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"178\" rx=\"16\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">2. 곱셈형 → 변변 곱하기 (×)</text>\n\n  <rect x=\"344\" y=\"48\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#f0fdf4\"/>\n  <text x=\"477\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">(2항 ÷ 1항) = 첫 번째 배수</text>\n  <rect x=\"344\" y=\"78\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#f0fdf4\"/>\n  <text x=\"477\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">(3항 ÷ 2항) = 두 번째 배수</text>\n  <text x=\"477\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#71717a\">⋮ (분자·분모 대각선 약분!)</text>\n  <rect x=\"344\" y=\"124\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#f0fdf4\"/>\n  <text x=\"477\" y=\"142\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">(n항 ÷ (n−1)항) = 마지막 배수</text>\n\n  <text x=\"477\" y=\"174\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">결과: n항 = 첫째항 × 배수들의 곱!</text>\n</svg>",
+      "figure_caption": "계차형: $a_n = a_1 + \\sum_{k=1}^{n-1} f(k)$ &nbsp;·&nbsp; 곱셈형: $a_n = a_1 \\cdot f(1)f(2)\\cdots f(n-1)$ (둘 다 위끝 $n-1$ 주의!)",
+      "worked_example": {
+        "title": "곱셈형 점화식에서 대각선 약분으로 $a_{10}$ 구하기",
+        "problem": "$a_1 = 2$이고 모든 자연수 $n$에 대하여 $a_{n+1} = \\dfrac{n+2}{n} a_n$일 때, $a_{10}$의 값을 구하시오.",
+        "idea": "항 앞에 분수 식이 곱해져 있는 곱셈형! $n = 1$부터 $9$까지 대입해 변변 곱하면 분자·분모가 대각선으로 싹 약분된다.",
+        "steps": [
+          "$\\dfrac{a_{n+1}}{a_n} = \\dfrac{n+2}{n}$에 $n = 1, 2, 3, \\dots, 9$를 대입해 변변 곱한다.",
+          "좌변: $\\dfrac{a_2}{a_1} \\cdot \\dfrac{a_3}{a_2} \\cdots \\dfrac{a_{10}}{a_9} = \\dfrac{a_{10}}{a_1}$.",
+          "우변: $\\dfrac{3}{1} \\cdot \\dfrac{4}{2} \\cdot \\dfrac{5}{3} \\cdot \\dfrac{6}{4} \\cdots \\dfrac{10}{8} \\cdot \\dfrac{11}{9} = \\dfrac{10 \\cdot 11}{1 \\cdot 2} = 55$ (분모 $1, 2$와 분자 $10, 11$ 대칭 생존!).",
+          "따라서 $a_{10} = a_1 \\times 55 = 2 \\times 55 = 110$."
+        ],
+        "why": "2칸 차이 분수 $\\frac{n+2}{n}$이므로 망원합처럼 분모에서 가장 작은 2개($1, 2$), 분자에서 가장 큰 2개($10, 11$)가 대칭으로 남습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · $a_{n+1} = p a_n + q$ 처리법",
+        "title": "$a_{n+1} = 2a_n + 1$ 꼴은 양변에 같은 상수($+1$)를 더해 등비수열로 바꿀 수 있다",
+        "body": "$a_{n+1} = 2a_n + 1$의 양변에 $1$을 더하면 $a_{n+1} + 1 = 2(a_n + 1)$! 즉 수열 $\\{a_n + 1\\}$이 공비가 $2$인 등비수열이 되어 $a_n + 1 = (a_1 + 1)2^{n-1}$로 한 방에 풀립니다. 수능에서는 보통 $a_5$나 $a_6$처럼 작은 항을 물으므로, 억지로 변형하다 실수하느니 직접 $5$번 대입하는 게 더 빠르고 안전할 때도 많습니다!"
+      },
+      "think_break": {
+        "question": "$a_1 = 1$, $a_{n+1} = a_n + 2n$일 때, $a_5$의 값은 얼마일까요?",
+        "hint": "$a_5 = a_1 + \\sum_{k=1}^{4} 2k$ (위끝이 $5$가 아니라 $4$!)를 계산하거나, $a_2, a_3, a_4, a_5$를 직접 더해 보세요.",
+        "answer": "$21$입니다!",
+        "explanation": "$a_5 = 1 + 2(1 + 2 + 3 + 4) = 1 + 20 = 21$. 직접 확인: $a_1=1 \\xrightarrow{+2} a_2=3 \\xrightarrow{+4} a_3=7 \\xrightarrow{+6} a_4=13 \\xrightarrow{+8} a_5=21$!"
+      },
+      "linked_items": {
+        "range": "#31 ~ #65",
+        "label": "계차형 · 곱셈형 · $a_{n+1}=pa_n+q$ · 점화식 역추적"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "주기성 · 분기형 점화식과 $S_n$ 연계 — 수능 4점 역추적 수형도 공략!",
+      "tldr": "항을 몇 개 나열해 같은 값이 돌아오면 주기성으로 나머지를 쓰고, 조건 분기형 점화식은 뒤에서 앞으로 ‘수형도 역추적’을 그린다.",
+      "concept_html": "<p>최근 수능 수학에서 가장 핫한 킬러·준킬러 단골이 바로 <b>조건 분기형 점화식</b>입니다! 예를 들어 “$a_n$이 짝수면 반으로 나누고, 홀수면 $3$을 더한다”처럼 항의 상태(부호·홀짝)에 따라 규칙이 두 갈래로 갈라집니다.</p><div class='formula-box'><div class='cond-tag'>수능 4점 점화식 3대 패턴 · 나열 → 주기 · 역추적 · $S_n$ 소거</div>$$\\text{① 주기성(같은 상태에 같은 규칙 적용 시): } a_{n+p} = a_n \\qquad \\text{② 분기형: } a_{n+1} = \\begin{cases} f(a_n) & (\\text{조건 A}) \\\\ g(a_n) & (\\text{조건 B}) \\end{cases} \\qquad \\text{③ } S_n\\text{ 연계: } S_{n+1} - S_n = a_{n+1}$$</div><p><b>분기형에서 $a_5 = 2$를 주고 가능한 $a_1$을 모두 구하라고 하면?</b> 앞에서 $a_1$을 미지수로 두고 전진하면 경우의 수가 너무 복잡해집니다. 대신 <b>$a_5$에서 $a_4 \\to a_3 \\to a_2 \\to a_1$로 거꾸로(역추적) 수형도를 그리면서</b>, 각 갈래에서 원래 분기 조건(홀수인지, 양수인지 등)에 <b>모순되는 가지를 즉시 쳐내는 것</b>이 최강의 풀이입니다!</p>",
+      "figure_title": "주기성 순환 고리 & 분기형 점화식의 거꾸로 역추적 수형도(모순 가지치기)",
+      "svg": "<svg role=\"img\" aria-label=\"수능 4점 단골 패턴 두 가지: 왼쪽은 몇 항 나열하면 같은 값이 반복되는 주기성 순환 고리, 오른쪽은 조건 분기형 점화식에서 끝 항부터 거꾸로 가능한 경우를 찾는 역추적 수형도\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u10s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u10s3-arr-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#14532d\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: Cycle loop -->\n  <rect x=\"14\" y=\"12\" width=\"290\" height=\"178\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"159\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 주기성 발견 (나열하면 제자리!)</text>\n\n  <!-- 3 cycle nodes -->\n  <circle cx=\"159\" cy=\"70\" r=\"20\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"159\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">1항</text>\n\n  <circle cx=\"222\" cy=\"136\" r=\"20\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"222\" y=\"141\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">2항</text>\n\n  <circle cx=\"96\" cy=\"136\" r=\"20\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"96\" y=\"141\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">3항</text>\n\n  <path d=\"M 176 82 Q 214 96 218 114\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#u10s3-arr)\"/>\n  <path d=\"M 198 142 L 120 142\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#u10s3-arr)\"/>\n  <path d=\"M 100 114 Q 108 92 138 78\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#u10s3-arr)\"/>\n\n  <text x=\"159\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">주기로 나눈 나머지가 항을 결정!</text>\n\n  <!-- Right: Backtracking tree -->\n  <rect x=\"318\" y=\"12\" width=\"308\" height=\"178\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"472\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 분기형 점화식 → 거꾸로 역추적!</text>\n\n  <!-- Root on right: a4 -->\n  <rect x=\"540\" y=\"88\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <text x=\"573\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">끝 항</text>\n\n  <!-- Branches to a3 -->\n  <line x1=\"538\" y1=\"98\" x2=\"486\" y2=\"74\" stroke=\"#14532d\" stroke-width=\"1.6\" marker-end=\"url(#u10s3-arr-g)\"/>\n  <line x1=\"538\" y1=\"110\" x2=\"486\" y2=\"132\" stroke=\"#14532d\" stroke-width=\"1.6\" marker-end=\"url(#u10s3-arr-g)\"/>\n\n  <rect x=\"424\" y=\"56\" width=\"58\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"453\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">경로 A</text>\n\n  <rect x=\"424\" y=\"120\" width=\"58\" height=\"28\" rx=\"7\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"453\" y=\"139\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">경로 B</text>\n\n  <!-- Branches to a2 -->\n  <line x1=\"422\" y1=\"64\" x2=\"386\" y2=\"56\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n  <line x1=\"422\" y1=\"74\" x2=\"386\" y2=\"88\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n  <line x1=\"422\" y1=\"128\" x2=\"386\" y2=\"118\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n  <line x1=\"422\" y1=\"138\" x2=\"386\" y2=\"152\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n\n  <text x=\"358\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">합격 ✓</text>\n  <text x=\"358\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">모순 ✕</text>\n  <text x=\"358\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">합격 ✓</text>\n  <text x=\"358\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">합격 ✓</text>\n\n  <text x=\"472\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">갈래길마다 조건(홀·짝, 부호) 모순 체크!</text>\n</svg>",
+      "figure_caption": "주기 $p$가 발견되면 $a_{100}$도 $100 \\div p$의 나머지로 즉시 계산 &nbsp;·&nbsp; 분기형은 끝 항부터 역추적 + 조건 모순 체크!",
+      "worked_example": {
+        "title": "분기형 점화식에서 거꾸로 역추적하기 (모순 가지치기)",
+        "problem": "자연수 수열 $\\{a_n\\}$이 $a_{n+1} = \\begin{cases} \\dfrac{1}{2}a_n & (a_n\\text{이 짝수}) \\\\[6pt] a_n + 3 & (a_n\\text{이 홀수}) \\end{cases}$를 만족시키고 $a_3 = 4$일 때, 가능한 모든 자연수 $a_1$의 합을 구하시오.",
+        "idea": "$a_3 = 4$에서 거꾸로 $a_2 \\to a_1$을 추적한다! 역연산 후에는 반드시 ‘짝수/홀수 조건’과 ‘자연수 조건’에 맞는지 검산해야 한다.",
+        "steps": [
+          "<b>$a_3 = 4$에서 $a_2$ 찾기</b>: ① 짝수 경로 $\\frac{1}{2}a_2 = 4 \\implies a_2 = 8$ (짝수 OK!). ② 홀수 경로 $a_2 + 3 = 4 \\implies a_2 = 1$ (홀수 OK!).",
+          "<b>Case 1 ($a_2 = 8$)에서 $a_1$ 찾기</b>: ① 짝수 경로 $a_1 = 16$ (짝수 OK!). ② 홀수 경로 $a_1 = 5$ (홀수 OK!).",
+          "<b>Case 2 ($a_2 = 1$)에서 $a_1$ 찾기</b>: ① 짝수 경로 $a_1 = 2$ (짝수 OK!). ② 홀수 경로 $a_1 = -2$ (자연수 아님 ✕ 탈락!).",
+          "따라서 가능한 자연수 $a_1$은 $16, 5, 2$이고, 합은 $16 + 5 + 2 = 23$."
+        ],
+        "why": "역추적할 때 ‘나온 값이 그 경로의 전제 조건(짝수/홀수/자연수)을 실제로 만족하는지’ 매 단계 체크하는 것이 100% 정답의 비결입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · $S_n$과 $a_n$이 섞인 점화식",
+        "title": "$S_n = 2a_n - 1$처럼 $S_n$과 $a_n$이 섞여 있으면 $n+1$식을 써서 변변 빼 $S_n$을 없애라",
+        "body": "$S_n$과 $a_n$이 한 식에 공존하면 $n$ 자리에 $(n+1)$을 대입한 식을 위에 쓰고 원래 식을 빼 보세요! $S_{n+1} - S_n = a_{n+1}$로 $S$가 말끔히 사라지고 순수한 $a_n$ 점화식($a_{n+1} = 2a_n$)만 남습니다. 단, $n = 1$을 원래 식에 넣어 $S_1 = a_1$으로 첫째항을 구하는 것만 절대 잊지 마세요!"
+      },
+      "think_break": {
+        "question": "$a_1 = 2$이고 $a_{n+1} = 1 - \\dfrac{1}{a_n}$일 때, $a_{100}$의 값은 얼마일까요?",
+        "hint": "$a_1, a_2, a_3, a_4$까지만 직접 계산해 보세요! 몇 개마다 제자리로 돌아오나요?",
+        "answer": "$2$입니다!",
+        "explanation": "$a_1 = 2$, $a_2 = 1 - \\dfrac{1}{2} = \\dfrac{1}{2}$, $a_3 = 1 - 2 = -1$, $a_4 = 1 - (-1) = 2 = a_1$! 주기가 $3$이므로 $100 = 3 \\times 33 + 1 \\implies a_{100} = a_1 = 2$입니다."
+      },
+      "linked_items": {
+        "range": "#66 ~ #115",
+        "label": "주기성 · 분기형 점화식 · 피보나치 · $S_n$ 연계 · 역수 치환"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "수학적 귀납법의 원리와 빈칸 추론 공략 — 가정식과 목표식을 비교하라!",
+      "tldr": "수학적 귀납법은 ① $n = 1$(또는 시작값 $m$) 성립 확인 + ② $n = k$ 가정 $\\implies n = k+1$ 성립 증명의 2단계로 완성한다.",
+      "concept_html": "<p>이제 Hook에서 본 도미노 원리를 수학 문장으로 정리해 볼까요? 자연수 $n$에 대한 명제 $p(n)$이 모든 자연수 $n$에 대하여 성립함을 보이려면 딱 두 가지만 증명하면 됩니다.</p><div class='formula-box'><div class='cond-tag'>수학적 귀납법 · 모든 자연수 $n \\ge m$ (보통 $m = 1$)에 대하여</div>$$\\begin{aligned}\\text{(ⅰ) } &n = m\\text{일 때 명제 } p(m)\\text{이 성립함을 확인한다.} \\\\\\text{(ⅱ) } &n = k\\;(k \\ge m)\\text{일 때 } p(k)\\text{가 성립한다고 가정하면, } n = k+1\\text{일 때도 } p(k+1)\\text{이 성립함을 보인다.}\\end{aligned}$$</div><p><b>수능·내신에서 가장 자주 나오는 ‘빈칸 추론’은 어떻게 공략할까요?</b> 지문을 처음부터 다 해석하려다 시간을 뺏기지 말고, <b>(ⅱ) 단계의 ‘가정식($n=k$)’과 맨 아래 ‘목표식($n=k+1$)’의 좌변을 나란히 비교</b>하세요! 두 좌변의 차이가 바로 <b>양변에 더하거나 곱해야 할 빈칸 (가)</b>입니다! 그리고 <b>부등식 귀납법</b>에서는 $(n=k+1\\text{의 좌변}) \\gt (\\text{중간식})$을 만든 뒤, <b>$(\\text{중간식}) \\gt (n=k+1\\text{의 목표 우변})$</b>임을 보이는 ‘중간 다리’가 핵심입니다!</p>",
+      "figure_title": "수학적 귀납법 빈칸 추론 3단계 지도 — 가정식($n=k$) → 양변 조작 → 목표식($n=k+1$)",
+      "svg": "<svg role=\"img\" aria-label=\"수학적 귀납법 빈칸 추론 로드맵: n=k 가정식에서 출발해 양변에 같은 항을 더하거나 곱해 n=k+1 목표식으로 연결하며, 부등식에서는 중간 다리 비교를 사용함\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u10s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"178\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">귀납법 빈칸 추론 3단계 지도 — 위(가정)와 아래(목표)를 비교하라!</text>\n\n  <!-- Step 1 -->\n  <rect x=\"28\" y=\"52\" width=\"166\" height=\"74\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"111\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① n = k 가정식</text>\n  <text x=\"111\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">좌변(k) = 우변(k)</text>\n  <text x=\"111\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">이 식을 반드시 활용!</text>\n\n  <line x1=\"198\" y1=\"89\" x2=\"228\" y2=\"89\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u10s4-arr)\"/>\n\n  <!-- Step 2 -->\n  <rect x=\"234\" y=\"52\" width=\"172\" height=\"74\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">② 빈칸 (가): 양변 조작</text>\n  <text x=\"320\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">목표 좌변과 차이만큼</text>\n  <text x=\"320\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">양변에 더하기 · 곱하기!</text>\n\n  <line x1=\"410\" y1=\"89\" x2=\"440\" y2=\"89\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u10s4-arr)\"/>\n\n  <!-- Step 3 -->\n  <rect x=\"446\" y=\"52\" width=\"166\" height=\"74\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"529\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">③ n = k+1 목표식</text>\n  <text x=\"529\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">좌변(k+1) = 우변(k+1)</text>\n  <text x=\"529\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">우변이 목표와 일치하면 끝!</text>\n\n  <!-- Bottom inequality bridge tip -->\n  <rect x=\"28\" y=\"140\" width=\"584\" height=\"36\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"320\" y=\"163\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">부등식 귀납법 핵심: [좌변(k+1) &gt; 중간식]을 만든 뒤, [중간식 &gt; 목표 우변(k+1)] 다리만 연결!</text>\n</svg>",
+      "figure_caption": "등식: 양변에 같은 항 추가 후 인수분해 &nbsp;·&nbsp; 부등식: $A \\gt B$이고 $B \\gt C \\implies A \\gt C$ (중간 다리 연결!)",
+      "worked_example": {
+        "title": "실전 핵심 예제 — 등식의 수학적 귀납법 증명",
+        "problem": "모든 자연수 $n$에 대하여 $1\\cdot 2 + 2\\cdot 3 + \\dots + n(n+1) = \\dfrac{n(n+1)(n+2)}{3}$이 성립함을 수학적 귀납법으로 증명하시오.",
+        "idea": "(ⅰ) $n=1$일 때 좌변과 우변이 모두 $2$임을 확인. (ⅱ) $n=k$ 가정식의 양변에 $(k+1)$번째 항인 $(k+1)(k+2)$를 더해 우변을 정리한다!",
+        "steps": [
+          "<b>(ⅰ) $n = 1$일 때</b>: $(\\text{좌변}) = 1\\cdot 2 = 2$, $(\\text{우변}) = \\dfrac{1\\cdot 2\\cdot 3}{3} = 2$이므로 성립.",
+          "<b>(ⅱ) $n = k$일 때 성립 가정</b>: $1\\cdot 2 + \\dots + k(k+1) = \\dfrac{k(k+1)(k+2)}{3}$.",
+          "양변에 $(k+1)(k+2)$를 더하면 우변은 $\\dfrac{k(k+1)(k+2)}{3} + (k+1)(k+2)$.",
+          "공통인수 $(k+1)(k+2)$로 묶으면 $(k+1)(k+2)\\left(\\dfrac{k}{3} + 1\\right) = \\dfrac{(k+1)(k+2)(k+3)}{3}$ $\\implies n=k+1$에서도 성립! 증명 끝."
+        ],
+        "why": "우변을 다 전개하지 말고 <b>공통인수 $(k+1)(k+2)$로 묶어 내는 것</b>이 목표식 $\\frac{(k+1)(k+2)(k+3)}{3}$에 도달하는 가장 깔끔한 지름길입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 부등식 귀납법의 ‘중간 다리’",
+        "title": "부등식 $A \\gt C$를 직접 못 보이면, 가정식으로 $A \\gt B$를 만들고 $B - C \\gt 0$만 보여라",
+        "body": "예를 들어 $n \\ge 5$일 때 $2^n \\gt n^2$을 증명할 때($n=4$에서는 $2^4 = 16 = 4^2$이므로 $n \\ge 5$부터 성립!), $n=k\\;(k \\ge 5)$ 가정식 $2^k \\gt k^2$의 양변에 $2$를 곱하면 $2^{k+1} \\gt 2k^2$ (중간식 $B = 2k^2$)을 얻습니다. 이제 목표 우변 $C = (k+1)^2$과 비교해 $2k^2 - (k+1)^2 = k^2 - 2k - 1 = (k-1)^2 - 2 \\gt 0\\;(k \\ge 5)$만 보이면 $2^{k+1} \\gt 2k^2 \\gt (k+1)^2$로 완벽히 끝납니다!"
+      },
+      "think_break": {
+        "question": "명제 “$n \\ge 5$인 모든 자연수 $n$에 대하여 $2^n \\gt n^2$이다”를 수학적 귀납법으로 증명할 때, (ⅰ) 단계에서 가장 먼저 확인해야 할 $n$의 값은 얼마일까요?",
+        "hint": "도미노의 첫 패가 항상 $n = 1$은 아닙니다! 조건이 ‘$n \\ge 5$’라면 첫 패는 몇 번일까요?",
+        "answer": "$n = 5$입니다!",
+        "explanation": "$n = 4$일 때는 $2^4 = 16 = 4^2$이라 성립하지 않습니다. 조건이 $n \\ge 5$이므로 첫 패는 $n = 5$ ($2^5 = 32 \\gt 25 = 5^2$)를 확인해야 합니다!"
+      },
+      "linked_items": {
+        "range": "#116 ~ #150",
+        "label": "수학적 귀납법 기초 · 등식/부등식/배수 빈칸 추론 · 실생활 점화식"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "축차대입법 시그마의 위끝을 $n$으로 잘못 쓰기",
+      "wrong": "$a_{n+1} - a_n = f(n)$이면 $a_n = a_1 + \\displaystyle\\sum_{k=1}^{n} f(k)$이다.",
+      "missing_condition": "$a_1$에서 $a_n$까지는 $(n-1)$번 더해야 하므로 위끝은 $n-1$!",
+      "right": "$n \\ge 2$일 때 $a_n = a_1 + \\displaystyle\\sum_{k=1}^{n-1} f(k)$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "분기형 역추적에서 조건 모순 가지를 안 버리기",
+      "wrong": "$a_2 + 3 = 1$에서 $a_2 = -2$가 나왔으므로 가능한 $a_2$에 포함시킨다.",
+      "missing_condition": "분기 조건(‘$a_n$이 홀수’ 또는 ‘자연수 수열’)에 부합하는지 매 단계 검산 필수!",
+      "right": "역연산으로 나온 값이 원래 경로의 전제 조건(홀/짝, 부호, 자연수)을 어기면 즉시 버린다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "수학적 귀납법에서 시작값 $m$과 가정식 활용 놓치기",
+      "wrong": "‘$n \\ge 4$인 모든 자연수’ 명제인데 $n = 1$을 확인하거나, $n=k$ 가정식을 쓰지 않고 증명함",
+      "missing_condition": "첫 패는 명제의 최솟값 $n = m$, (ⅱ) 단계에서는 반드시 $p(k)$ 가정식을 사용해야 함",
+      "right": "(ⅰ) $n = m$ 성립 확인, (ⅱ) $p(k)$ 가정식을 양변 조작해 $p(k+1)$을 도출한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "등차·등비 점화식 4종",
+      "math": "$a_{n+1}-a_n=d$, $2a_{n+1}=a_n+a_{n+2}$, $a_{n+1}=ra_n$, $a_{n+1}^2=a_n a_{n+2}$",
+      "condition": "모든 자연수 $n$, 등비는 $r \\neq 0$, 등비중항은 모든 $a_n \\neq 0$ (반례 $1, 0, 0, \\dots$)",
+      "counterexample": "3항 점화식은 $a_1, a_2$ 두 개가 주어져야 수열 확정"
+    },
+    {
+      "label": "계차형 축차대입",
+      "math": "$a_{n+1} - a_n = f(n) \\implies a_n = a_1 + \\displaystyle\\sum_{k=1}^{n-1} f(k)$",
+      "condition": "$n \\ge 2$ (위끝은 $n-1$!)",
+      "counterexample": "위끝을 $n$으로 쓰면 $a_{n+1}$이 구해짐"
+    },
+    {
+      "label": "곱셈형 축차대입",
+      "math": "$a_{n+1} = f(n)a_n \\implies a_n = a_1 \\cdot f(1)f(2)\\cdots f(n-1)$",
+      "condition": "$n \\ge 2$, 모든 $a_n \\neq 0$, 변변 곱하여 대각선 약분",
+      "counterexample": "분자·분모 남는 개수는 앞·뒤 대칭!"
+    },
+    {
+      "label": "주기성 & 분기형 역추적",
+      "math": "$a_{n+p} = a_n$ (주기 $p$), 분기형은 끝 항 $\\to$ 첫 항 역추적",
+      "condition": "역추적 시 매 단계 분기 조건(홀짝·부호) 검산",
+      "counterexample": "조건에 모순되는 가지를 포함하면 합이 틀림"
+    },
+    {
+      "label": "$S_n$ 연계 점화식",
+      "math": "$S_{n+1} - S_n = a_{n+1}\\;(n \\ge 1)$, $S_1 = a_1$",
+      "condition": "$n+1$식에서 $n$식을 빼 $S_n$ 소거",
+      "counterexample": "$a_1 = S_1$을 원래 식에서 따로 구하지 않으면 오답"
+    },
+    {
+      "label": "수학적 귀납법 2단계",
+      "math": "(ⅰ) $n=m$ 성립 확인 &nbsp; (ⅱ) $p(k)$ 가정 $\\implies p(k+1)$ 성립",
+      "condition": "모든 자연수 $n \\ge m$ (부등식은 중간 다리 $A \\gt B \\gt C$)",
+      "counterexample": "두 단계 중 하나라도 빠지면 증명이 완성되지 않음"
+    }
+  ],
+  "linked_basic_set_id": "81159fd1-f871-428e-9f60-c3b27b200919",
+  "linked_basic_set_title": "대수 SN기초훈련 10단원 — 수학적 귀납법 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 알고리즘과 우주",
+    "title": "황금 원반 64개를 옮기면 우주가 끝난다? 하노이의 탑과 점화식",
+    "story": "<p>전설에 따르면 어느 신전에는 다이아몬드 기둥 세 개와 크기가 서로 다른 황금 원반 $64$개가 쌓여 있다. 승려들이 한 번에 원반 하나씩만, 큰 원반이 작은 원반 위에 올라가지 않도록 규칙을 지켜 다른 기둥으로 모두 옮기는 날 세상이 끝난다고 한다. 원반 $n$개를 옮기는 최소 횟수를 $a_n$이라 하면, 원반 $(n+1)$개를 옮길 때 먼저 위쪽 $n$개를 보조 기둥으로 옮기고($a_n$), 맨 아래 가장 큰 원반을 목표 기둥으로 옮긴 뒤($1$), 보조 기둥의 $n$개를 다시 그 위로 옮겨야($a_n$) 하므로 완벽한 점화식 $a_{n+1} = 2a_n + 1$ ($a_1 = 1$)이 탄생한다.</p><p>수학적 귀납법으로 이 점화식의 일반항을 증명하면 정확히 $a_n = 2^n - 1$이다. 승려들이 쉬지 않고 $1$초에 원반을 하나씩 옮긴다고 해도 $64$개를 다 옮기는 데는 $2^{64} - 1 \\approx 1.84 \\times 10^{19}$초, 즉 무려 <b>5845억 년</b>이 걸린다. 현재 우주의 나이가 약 $138$억 년이니 우주가 $40$번 넘게 태어나고 사라져도 끝나지 않는 시간이다. 컴퓨터 과학의 재귀 알고리즘 시간 복잡도를 분석하는 핵심 도구가 바로 이 점화식과 귀납법이다.</p>",
+    "takeaway": "복잡해 보이는 문제도 ‘$n$단계와 $n+1$단계의 관계(점화식)’ 한 줄로 압축하면, 귀납법이 전체 미래를 단번에 계산해 준다."
+  },
+  "math_history": {
+    "era": "1575년 이탈리아 · 1654년 프랑스",
+    "mathematician": "프란체스코 마우롤리코 · 블레즈 파스칼",
+    "title": "무한히 많은 자연수 명제를 ‘유한한 두 단계’로 증명하는 도미노 논리의 탄생",
+    "story": "<p>‘모든 자연수 $n$에 대하여 $1 + 3 + 5 + \\dots + (2n-1) = n^2$이 성립한다.’ 고대부터 수학자들은 $n=1, 2, 3, 4$를 대입해 보며 이 규칙이 참일 것이라 확신했지만, 심각한 벽에 부딪혔다. 자연수는 끝이 없는데, 유한한 수명을 가진 인간이 어떻게 <b>무한히 많은 경우를 하나도 빠짐없이</b> 증명할 수 있을까? 백만 번째까지 확인해도 백만 첫 번째에서 깨지지 않는다는 보장이 없었기 때문이다.</p><p>이 벽을 처음 돌파한 인물은 1575년 이탈리아 시칠리아의 수학자 <b>프란체스코 마우롤리코(Francesco Maurolico)</b>였다. 그는 《산술서》에서 바로 위 홀수의 합 공식을 증명하며 ‘앞 단계가 참이면 다음 단계도 필연적으로 참’이라는 연쇄 추론을 역사상 최초로 명시적으로 선보였다. 뒤이어 1654년 프랑스의 천재 <b>블레즈 파스칼(Blaise Pascal)</b>이 《산술 삼각형론》에서 (1) $n=1$일 때 성립함을 보이고, (2) $n=k$일 때 성립한다고 가정하면 $n=k+1$일 때도 성립함을 보이는 <b>수학적 귀납법</b>의 현대적 두 단계 틀을 완벽히 정립했다. 무한을 유한한 두 걸음으로 정복하는 도미노 증명이 마침내 완성된 것이다.</p>",
+    "legacy": "무한히 많은 자연수 명제를 ‘첫 도미노 + 연쇄 전파’ 두 단계로 증명하는 수학적 귀납법은 정수론과 컴퓨터 알고리즘 증명의 핵심 기둥이 되었다."
+  }
+}

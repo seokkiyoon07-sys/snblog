@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
+import './mobile.css';
 import { ThemeProvider } from 'next-themes';
 import Header from '@/components/Header';
 import Sidebar from '@/components/Sidebar';
+import BlogFrame from '@/components/BlogFrame';
 import StructuredData from '@/components/StructuredData';
 import { Analytics } from '@vercel/analytics/next';
 import ContentActivityTracker from '@/components/analytics/ContentActivityTracker';
@@ -224,14 +226,7 @@ export default function RootLayout({
           {/* <ThemeDebugger /> */}
           <div className="min-h-screen">
             <Header />
-            <div className="max-w-6xl mx-auto px-4 py-4 sm:py-6 lg:py-8">
-              <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8">
-                <main className="lg:col-span-3 order-1">{children}</main>
-                <aside className="order-2 lg:order-2 print:hidden">
-                  <Sidebar />
-                </aside>
-              </div>
-            </div>
+            <BlogFrame sidebar={<Sidebar />}>{children}</BlogFrame>
           </div>
         </ThemeProvider>
         <Analytics />

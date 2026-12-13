@@ -1,0 +1,263 @@
+{
+  "slug": "c2-07-prop",
+  "subject": "수학",
+  "series": "공통수학2",
+  "unit_no": 7,
+  "unit_name": "명제",
+  "subtitle": "말싸움을 벤다이어그램 포함관계로 번역하고, 산술·기하로 최솟값을 뽑는 논리 도구",
+  "tagline": "명제가 헷갈릴 때는 말로 고민하지 말고 진리집합 $P \\subset Q$ 그림으로 바꾸세요. 화살표 방향이 곧 포함관계입니다.",
+  "reading_minutes": 18,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·4점 논리·최소화",
+  "standards": [
+    "[10공수2-02-04]",
+    "[10공수2-02-05]",
+    "[10공수2-02-06]",
+    "[10공수2-02-07]",
+    "[10공수2-02-08]"
+  ],
+  "sources": [
+    "22개정 공통수학2 교과서 (03. 명제와 조건 · 04. 명제 사이의 관계 · 05. 절대부등식)",
+    "SN 실전 핵심·SN 실전 원리 중심 관점 반영"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "“비가 오면 땅이 젖는다” — 왜 “땅이 마르면 비가 안 왔다”는 자동 참일까?",
+    "body": "아침에 커튼을 열었더니 도로가 바싹 말라 있습니다. 그러면 “아, 방금 비는 안 왔구나!” 하고 바로 확신하죠. 반면 도로가 젖어 있다고 해서 반드시 비가 왔다고 할 순 없어요. 물청소차가 지나갔을 수도 있거든요!<br/><br/>이 직관을 지난 06단원의 <b>집합 그림</b>으로 옮겨 보면 놀라운 일이 벌어집니다. ‘비가 옴($P$)’이 ‘땅이 젖음($Q$)’ 안에 쏙 들어가 있으니($P \\subset Q$), <b>$Q$ 바깥(땅이 마름)에 있으면 자동으로 $P$ 바깥(비가 안 옴)일 수밖에 없는 것</b>이죠! 이 단원에서는 말의 논리를 <b>집합의 포함관계</b>로 깔끔하게 번역하고, 수능 단골 최솟값 무기인 <b>산술·기하평균</b>까지 한 번에 정복합니다.",
+    "figure_title": "명제 $p \\to q$ 의 참은 포함관계 $P \\subset Q$, 대우 $\\sim q \\to \\sim p$ 는 바깥 영역 $Q^C \\subset P^C$",
+    "svg": "<svg role=\"img\" aria-label=\"가정 P가 결론 Q 안에 포함되는 참인 명제와 Q 바깥이면 P 바깥인 대우 관계 도식\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"14\" width=\"356\" height=\"172\" rx=\"14\" fill=\"#ffffff\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"28\" y=\"34\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">U (전체 상황)</text>\n  <ellipse cx=\"180\" cy=\"108\" rx=\"116\" ry=\"62\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"252\" y=\"72\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">Q (결론)</text>\n  <text x=\"248\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">땅이 젖음</text>\n  <ellipse cx=\"138\" cy=\"112\" rx=\"58\" ry=\"36\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <text x=\"138\" y=\"108\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">P (가정)</text>\n  <text x=\"138\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">비가 옴</text>\n  <circle cx=\"330\" cy=\"146\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"330\" y=\"134\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">Q 바깥</text>\n  <text x=\"330\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">땅이 마름</text>\n\n  <rect x=\"386\" y=\"14\" width=\"240\" height=\"78\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"402\" y=\"38\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">1. 참인 명제의 그림</text>\n  <text x=\"402\" y=\"58\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">가정 P가 결론 Q 안에 쏙!</text>\n  <text x=\"402\" y=\"76\" font-size=\"11\" fill=\"#52525b\">비가 오면 예외 없이 땅이 젖음</text>\n\n  <rect x=\"386\" y=\"106\" width=\"240\" height=\"80\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.4\"/>\n  <text x=\"402\" y=\"130\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">2. 대우도 자동으로 참!</text>\n  <text x=\"402\" y=\"150\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">Q 밖이면 당연히 P 밖!</text>\n  <text x=\"402\" y=\"168\" font-size=\"11\" fill=\"#52525b\">땅이 마르면 비가 안 왔음</text>\n</svg>",
+    "figure_caption": "$P \\subset Q$ 그림 하나만 그리면 원래 명제($p \\to q$)와 대우($\\sim q \\to \\sim p$)가 왜 운명 공동체인지 1초 만에 보인다.",
+    "roadmap": [
+      {
+        "step": "06. 집합의 연산",
+        "desc": "포함관계와 여집합·드모르간 법칙 완성"
+      },
+      {
+        "step": "07. 명제 (지금 여기)",
+        "desc": "진리집합, 역·대우, 충분·필요조건, 증명법, 산술·기하평균"
+      },
+      {
+        "step": "08. 함수",
+        "desc": "명제의 논리 구조 위에서 대응·일대일대응·역함수를 엄밀히 정의"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "명제·조건·진리집합과 ‘모든’·‘어떤’의 부정",
+      "tldr": "명제 $p \\to q$가 참 $\\iff P \\subset Q$, 거짓이면 $P - Q$ 안에 반례가 최소 1개 존재! ‘모든’과 ‘어떤’은 부정하면 서로 바뀐다.",
+      "concept_html": "<p>잠깐, 두 문장을 비교해 볼까요? ① “$\\sqrt{2}$는 무리수이다.” ② “$x$는 $3$의 약수이다.” ①은 누가 봐도 참이 확실하니 <b>명제</b>지만, ②는 $x=1$이면 참, $x=2$면 거짓이라 $x$ 값에 따라 달라지죠. 이렇게 $x$ 값에 따라 참·거짓이 갈리는 문장을 <b>조건</b>이라 하고, 그 조건을 참으로 만드는 원소들을 모은 집합($\\{1, 3\\}$)을 <b>진리집합</b>이라 합니다.</p><p>이제 두 조건을 연결한 명제 <b>“$p$이면 $q$이다” ($p \\to q$)</b>는 언제 참일까요? $p$를 만족하는 원소가 <b>예외 없이 전부</b> $q$에도 들어가야 하므로, 바로 <b>$P \\subset Q$</b>일 때 참입니다! 반대로 거짓임을 보이려면 $P$에는 들어 있지만 $Q$에는 없는 원소($P - Q$), 즉 <b>반례</b>를 딱 하나만 찾아내면 끝이죠.</p><div class='formula-box'><div class='cond-tag'>명제의 참·거짓 & 조건의 부정 · 진리집합 $P, Q \\subset U$</div>$$\\begin{aligned}p \\to q \\text{ 가 참} &\\iff P \\subset Q, \\qquad p \\to q \\text{ 가 거짓} \\iff P - Q \\neq \\emptyset \\;\\text{(반례 존재)} \\\\\\sim(p \\text{ 또는 } q) &\\equiv (\\sim p) \\text{ 그리고 } (\\sim q), \\qquad \\sim(p \\text{ 그리고 } q) \\equiv (\\sim p) \\text{ 또는 } (\\sim q)\\end{aligned}$$</div><p><b>‘모든’과 ‘어떤’을 부정할 때도 일상 언어로 생각하면 절대 안 틀립니다!</b> “우리 반 <b>모든</b> 학생이 안경을 썼다”가 거짓이라면, 전부 안 쓴 걸까요? 아니죠! <b>“안경을 안 쓴 학생이 적어도 한 명(어떤 학생) 있다”</b>면 바로 거짓이 됩니다. 그래서 부정하면 <b>‘모든’ $\\leftrightarrow$ ‘어떤’</b>으로 바뀌고 뒤의 조건도 함께 부정됩니다!</p><div class='formula-box'><div class='cond-tag'>‘모든’과 ‘어떤’을 포함한 명제의 부정</div>$$\\sim(\\text{모든 } x\\text{에 대하여 } p) \\equiv (\\text{어떤 } x\\text{에 대하여 } \\sim p), \\qquad \\sim(\\text{어떤 } x\\text{에 대하여 } p) \\equiv (\\text{모든 } x\\text{에 대하여 } \\sim p)$$</div>",
+      "figure_title": "참인 명제($P \\subset Q$) vs 거짓인 명제(반례 영역 $P - Q$에 빨간 점 존재)",
+      "svg": "<svg role=\"img\" aria-label=\"명제가 참일 때 진리집합 포함관계와 거짓일 때 반례가 존재하는 영역 비교 벤다이어그램\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <mask id=\"u07s1-ce\">\n      <rect x=\"348\" y=\"38\" width=\"268\" height=\"142\" fill=\"#ffffff\"/>\n      <circle cx=\"512\" cy=\"109\" r=\"46\" fill=\"#000000\"/>\n    </mask>\n  </defs>\n\n  <text x=\"158\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">참인 명제: P가 Q 안에 100% 포함</text>\n  <rect x=\"24\" y=\"38\" width=\"268\" height=\"142\" rx=\"12\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"38\" y=\"56\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">U</text>\n  <circle cx=\"158\" cy=\"109\" r=\"54\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"146\" cy=\"112\" r=\"28\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <text x=\"146\" y=\"116\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">P</text>\n  <text x=\"192\" y=\"88\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">Q</text>\n\n  <text x=\"482\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">거짓인 명제: Q 바깥의 P에 반례 존재!</text>\n  <rect x=\"348\" y=\"38\" width=\"268\" height=\"142\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.4\"/>\n  <text x=\"362\" y=\"56\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">U</text>\n  <circle cx=\"456\" cy=\"109\" r=\"44\" fill=\"#fee2e2\" mask=\"url(#u07s1-ce)\"/>\n  <circle cx=\"456\" cy=\"109\" r=\"44\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <circle cx=\"512\" cy=\"109\" r=\"46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"434\" cy=\"112\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"434\" y=\"99\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">반례!</text>\n  <text x=\"424\" y=\"138\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">P</text>\n  <text x=\"536\" y=\"113\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">Q</text>\n</svg>",
+      "figure_caption": "명제 $p \\to q$의 반례는 항상 $P \\cap Q^C = P - Q$ 영역에 속하는 원소다.",
+      "worked_example": {
+        "title": "부등식 명제가 참이 되도록 하는 미정계수 범위 구하기",
+        "problem": "두 조건 $p: -2 \\lt x \\le a$, $q: -3 \\le x \\le 5$에 대하여 명제 $p \\to q$가 참이 되도록 하는 실수 $a$의 최댓값을 구하시오. (단, $a \\gt -2$)",
+        "idea": "$p \\to q$가 참 $\\iff P \\subset Q$! 수직선 위에 $P$가 $Q$ 안에 완전히 들어가도록 그린 뒤 <b>경계점 등호 성립 여부</b>를 직접 대입해 확인한다.",
+        "steps": [
+          "두 조건의 진리집합은 $P = \\{x \\mid -2 \\lt x \\le a\\}$, $Q = \\{x \\mid -3 \\le x \\le 5\\}$이다.",
+          "명제 $p \\to q$가 참이 되려면 $P \\subset Q$여야 하므로 수직선에서 $P$가 $Q$ 안에 쏙 들어가야 한다.",
+          "오른쪽 경계에서 $a \\le 5$ ($a = 5$이면 $P = (-2, 5] \\subset [-3, 5] = Q$ 성립!).",
+          "따라서 $-2 \\lt a \\le 5$이므로 구하는 실수 $a$의 최댓값은 $5$이다."
+        ],
+        "why": "부등식 포함관계에서 가장 많이 틀리는 부분이 바로 <b>경계점의 등호($\\le$ vs $\\lt$)</b>입니다. 경계값을 직접 넣어 ‘안쪽 집합엔 있고 바깥쪽엔 없는 점’이 생기는지 꼭 확인하세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 경계 등호 판별 공식",
+        "title": "안쪽이 색칠(●)이고 바깥쪽이 구멍(○)일 때만 등호 금지!",
+        "body": "수직선 포함관계 $P \\subset Q$를 풀 때, 안쪽 $P$의 끝점이 색칠($\\le$)이고 바깥쪽 $Q$의 끝점이 구멍($\\lt$)이면 두 끝점이 같아지는 순간 $P$가 $Q$ 밖으로 삐져나오므로 <b>등호를 붙이면 안 됩니다</b>. 그 외의 3가지 조합은 모두 등호가 가능합니다!"
+      },
+      "think_break": {
+        "question": "명제 “어떤 실수 $x$에 대하여 $x^2 - 4x + 5 \\le 0$이다.”의 부정을 말하고, 그 부정의 참·거짓을 판정해 보세요.",
+        "hint": "‘어떤’은 ‘모든’으로, ‘$\\le$’는 ‘$\\gt$’로 바뀝니다. $x^2 - 4x + 5$를 완전제곱식으로 묶어 보세요!",
+        "answer": "부정: “모든 실수 $x$에 대하여 $x^2 - 4x + 5 \\gt 0$이다.” (참!)",
+        "explanation": "$x^2 - 4x + 5 = (x-2)^2 + 1 \\ge 1 \\gt 0$이므로 모든 실수 $x$에 대하여 참입니다. (따라서 원래 명제는 거짓!)"
+      },
+      "linked_items": {
+        "range": "#1 ~ #65",
+        "label": "명제 판별, 진리집합, 부정, ‘모든’·‘어떤’, 반례, 부등식 미정계수"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "명제의 역·대우와 충분·필요·필요충분조건 — 화살표만 쏘면 끝!",
+      "tldr": "원래 명제와 대우는 참·거짓이 항상 같다! $p \\Rightarrow q$일 때 화살표를 쏘는 $p$는 충분조건, 맞는 $q$는 필요조건이다.",
+      "concept_html": "<p>간단한 예시로 바로 확인해 볼까요? 명제 <b>“정수이면 유리수이다.”</b>는 참이죠. 가정과 결론의 자리를 바꾼 <b>역</b>(“유리수이면 정수이다”)은 거짓(반례: $\\frac{1}{2}$)입니다. 그런데 자리를 바꾸면서 둘 다 부정한 <b>대우</b>(“유리수가 아니면 정수가 아니다”)는 어떨까요? 당연히 참입니다! 왜냐하면 지난 절에서 봤듯 $P \\subset Q \\iff Q^C \\subset P^C$이기 때문에 <b>원래 명제와 대우는 참·거짓을 100% 공유</b>하기 때문입니다.</p><div class='formula-box'><div class='cond-tag'>명제의 역·대우 & 삼단논법</div>$$\\begin{aligned}\\text{원래 명제 } (p \\to q) &\\;\\text{와 대우 } (\\sim q \\to \\sim p)\\text{는 참, 거짓이 항상 같다!} \\\\\\text{삼단논법: } & (p \\to q)\\text{가 참이고 } (q \\to r)\\text{이 참이면 } (p \\to r)\\text{도 참!}\\end{aligned}$$</div><p><b>이제 학생들이 가장 헷갈려하는 충분조건·필요조건! 딱 한 문장으로 종결합니다.</b> 두 조건 $p, q$ 사이에 $p \\Rightarrow q$가 참이면, 화살표를 <b>주는(쏘는) 쪽 $p$는 넘치니까 ‘충분조건’</b>, 화살표를 <b>받는(맞는) 쪽 $q$는 모자라서 받으니 ‘필요조건’</b>입니다! 양쪽 화살표가 다 통하면($p \\iff q$) 서로 똑같은 조건이므로 <b>필요충분조건</b>이죠.</p><div class='formula-box'><div class='cond-tag'>충분·필요·필요충분조건 · 화살표와 진리집합</div>$$\\begin{aligned}p \\Rightarrow q \\;(P \\subset Q): &\\quad p\\text{는 } q\\text{이기 위한 } \\mathbf{충분조건}, \\quad q\\text{는 } p\\text{이기 위한 } \\mathbf{필요조건} \\\\p \\iff q \\;(P = Q): &\\quad p\\text{는 } q\\text{이기 위한 } \\mathbf{필요충분조건}\\end{aligned}$$</div>",
+      "figure_title": "역·대우의 진릿값 동치와 충분조건(화살표 쏘기) · 필요조건(화살표 맞기) 도식",
+      "svg": "<svg role=\"img\" aria-label=\"명제의 역과 대우 관계 및 충분조건과 필요조건의 화살표 방향 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u07s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u07s2-garr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#14532d\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: Converse & Contrapositive -->\n  <rect x=\"14\" y=\"14\" width=\"286\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"157\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">① 역 vs 대우 (진릿값 운명 공동체)</text>\n\n  <rect x=\"34\" y=\"54\" width=\"102\" height=\"36\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"85\" y=\"77\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">p → q (원래)</text>\n\n  <rect x=\"178\" y=\"54\" width=\"102\" height=\"36\" rx=\"10\" fill=\"#fafafa\" stroke=\"#a1a1aa\" stroke-width=\"1.2\"/>\n  <text x=\"229\" y=\"77\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#52525b\">q → p (역)</text>\n\n  <line x1=\"140\" y1=\"72\" x2=\"172\" y2=\"72\" stroke=\"#71717a\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n  <text x=\"156\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">역</text>\n\n  <rect x=\"178\" y=\"132\" width=\"102\" height=\"36\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"229\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">~q → ~p (대우)</text>\n\n  <line x1=\"112\" y1=\"92\" x2=\"196\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2\" marker-start=\"url(#u07s2-arr)\" marker-end=\"url(#u07s2-arr)\"/>\n  <text x=\"98\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">참·거짓</text>\n  <text x=\"98\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">항상 일치!</text>\n\n  <!-- Right: Sufficient vs Necessary -->\n  <rect x=\"316\" y=\"14\" width=\"310\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"471\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 충분조건 · 필요조건 (화살표 방향!)</text>\n\n  <rect x=\"336\" y=\"68\" width=\"96\" height=\"54\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"384\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">p (작은 집합)</text>\n  <text x=\"384\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">화살표를 쏨</text>\n\n  <line x1=\"438\" y1=\"95\" x2=\"504\" y2=\"95\" stroke=\"#14532d\" stroke-width=\"2.4\" marker-end=\"url(#u07s2-garr)\"/>\n  <text x=\"471\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">참 (⇒)</text>\n\n  <rect x=\"510\" y=\"68\" width=\"96\" height=\"54\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"558\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14532d\">q (큰 집합)</text>\n  <text x=\"558\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">화살표를 맞음</text>\n\n  <text x=\"384\" y=\"148\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">p는 충분조건</text>\n  <text x=\"384\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">(주니까 충분!)</text>\n  <text x=\"558\" y=\"148\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">q는 필요조건</text>\n  <text x=\"558\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">(받으니 필요!)</text>\n</svg>",
+      "figure_caption": "문장에서 주어(‘$p$는’)를 확인한 뒤, 주어가 화살표를 쏘면 충분조건($P \\subset Q$), 맞으면 필요조건($Q \\subset P$)!",
+      "worked_example": {
+        "title": "대우를 이용해 ‘$\\neq$’ 조건의 미정계수 구하기",
+        "problem": "명제 “$x^2 - ax + 6 \\neq 0$이면 $x \\neq 2$이다.”가 참이 되도록 하는 상수 $a$의 값을 구하시오.",
+        "idea": "‘$\\neq$’가 들어간 명제는 다루기 까다롭다! 즉시 <b>대우(“$x = 2$이면 $x^2 - ax + 6 = 0$이다”)</b>로 바꾸면 등식 대입 한 줄로 끝난다!",
+        "steps": [
+          "원래 명제의 대우는 “$x = 2$이면 $x^2 - ax + 6 = 0$이다.”이다.",
+          "원래 명제가 참이므로 대우도 참이어야 한다.",
+          "$x = 2$를 대입하면 $4 - 2a + 6 = 0 \\implies 2a = 10 \\implies a = 5$."
+        ],
+        "why": "가정과 결론에 ‘$\\neq$’가 보이면 반드시 대우로 바꿔 ‘$=$’ 방정식으로 푸는 것이 가장 빠르고 정확합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 주어 체크 습관",
+        "title": "충분·필요조건 문제에서는 반드시 ‘~은/는’ 앞의 주어에 밑줄 쳐라",
+        "body": "“$p$는 $q$이기 위한 무슨 조건인가?”와 “$q$는 $p$이기 위한 무슨 조건인가?”는 답이 정반대입니다! 먼저 $p \\Rightarrow q$와 $q \\Rightarrow p$ 중 어느 화살표가 참인지 체크한 뒤, <b>주어에 밑줄</b>을 긋고 화살표를 쏘는지 맞는지 확인하면 실수 0%입니다."
+      },
+      "think_break": {
+        "question": "실수 $x, y$에 대하여 조건 $p: x + y = 0$은 조건 $q: x = 0 \\text{ 그리고 } y = 0$이기 위한 무슨 조건일까요?",
+        "hint": "$p \\Rightarrow q$의 반례($x=1, y=-1$)와 $q \\Rightarrow p$의 참·거짓을 각각 확인해 보세요!",
+        "answer": "필요조건이지만 충분조건은 아닙니다!",
+        "explanation": "$q \\Rightarrow p$는 참($0+0=0$)이지만, $p \\Rightarrow q$는 거짓(반례: $x=1, y=-1$)입니다. 주어 $p$가 화살표를 맞고 있으므로 필요조건입니다."
+      },
+      "linked_items": {
+        "range": "#66 ~ #110",
+        "label": "역·대우, 대우 미정계수, 삼단논법, 충분·필요·필요충분조건"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "대우 증명법과 귀류법 — 정면 돌파가 막히면 우회해서 모순을 터뜨려라!",
+      "tldr": "‘$n^2$이 짝수이면 $n$도 짝수’처럼 가정이 복잡하면 대우 증명법, ‘$\\sqrt{2}$는 무리수’처럼 결론이 부정형이면 귀류법을 쓴다.",
+      "concept_html": "<p>잠깐, “자연수 $n$에 대하여 $n^2$이 짝수이면 $n$도 짝수이다”를 정면으로 증명해 볼까요? $n^2 = 2k$라고 두면 $n = \\sqrt{2k}$가 되어 근호 때문에 꽉 막혀 버립니다! 이때 <b>대우</b>로 우회해 보세요: <b>“$n$이 홀수이면 $n^2$도 홀수이다.”</b> $n = 2k - 1$이라 두면 $n^2 = 4k^2 - 4k + 1 = 2(2k^2 - 2k) + 1$로 한 줄 만에 홀수임이 증명됩니다! 이게 바로 <b>대우를 이용한 증명법</b>입니다.</p><p>그럼 <b>“$\\sqrt{2}$는 무리수이다”</b>는 어떻게 증명할까요? 무리수는 ‘유리수가 아닌 수’라서 직접 식을 세울 수가 없습니다. 그래서 일부러 결론을 부정해 <b>“$\\sqrt{2}$가 유리수라고 치자!”</b>고 가정한 뒤, 논리를 굴려 <b>명백한 모순</b>을 터뜨리는 방법이 바로 <b>귀류법</b>입니다!</p><div class='formula-box'><div class='cond-tag'>간접증명의 두 기둥 · 대우 증명법 vs 귀류법</div>$$\\begin{aligned}\\text{① 대우 증명법: } & p \\to q \\text{ 대신 } \\sim q \\to \\sim p \\text{ 가 참임을 증명} \\\\\\text{② 귀류법: } & \\text{결론을 부정}(\\sim q)\\text{하여 가정이나 이미 알려진 사실에 모순임을 유도}\\end{aligned}$$</div>",
+      "figure_title": "간접증명 2트랙 전략 — 대우 증명법(우회 돌파) vs 귀류법(결론 부정 → 모순 폭발)",
+      "svg": "<svg role=\"img\" aria-label=\"대우를 이용한 증명과 귀류법의 논리 흐름을 비교한 2트랙 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u07s3-barr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u07s3-rarr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n\n  <!-- Track 1: Contrapositive -->\n  <rect x=\"14\" y=\"16\" width=\"612\" height=\"76\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"30\" y=\"38\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 대우 증명법: 정면 돌파가 막히면 대우로 우회!</text>\n  <rect x=\"30\" y=\"48\" width=\"166\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#93c5fd\"/>\n  <text x=\"113\" y=\"69\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">원래 명제 (p → q)</text>\n  <line x1=\"202\" y1=\"64\" x2=\"238\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#u07s3-barr)\"/>\n  <rect x=\"244\" y=\"48\" width=\"174\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"331\" y=\"69\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">대우 (~q → ~p) 증명</text>\n  <line x1=\"424\" y1=\"64\" x2=\"460\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#u07s3-barr)\"/>\n  <rect x=\"466\" y=\"48\" width=\"144\" height=\"32\" rx=\"8\" fill=\"#2563eb\"/>\n  <text x=\"538\" y=\"69\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">원래 명제도 참!</text>\n\n  <!-- Track 2: Contradiction -->\n  <rect x=\"14\" y=\"106\" width=\"612\" height=\"76\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#fecaca\" stroke-width=\"1.4\"/>\n  <text x=\"30\" y=\"128\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">② 귀류법: 결론을 일부러 부정해 모순을 터뜨리기!</text>\n  <rect x=\"30\" y=\"138\" width=\"166\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"113\" y=\"159\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">결론 부정 가정 (유리수)</text>\n  <line x1=\"202\" y1=\"154\" x2=\"238\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"1.8\" marker-end=\"url(#u07s3-rarr)\"/>\n  <rect x=\"244\" y=\"138\" width=\"174\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"331\" y=\"159\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">서로소 조건에 모순!</text>\n  <line x1=\"424\" y1=\"154\" x2=\"460\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"1.8\" marker-end=\"url(#u07s3-rarr)\"/>\n  <rect x=\"466\" y=\"138\" width=\"144\" height=\"32\" rx=\"8\" fill=\"#dc2626\"/>\n  <text x=\"538\" y=\"159\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">가정 기각 → 참!</text>\n</svg>",
+      "figure_caption": "정면 증명이 막힐 때 ‘~이면 ~이다’ 꼴은 대우 증명법을, ‘무리수이다 / 존재하지 않는다’ 꼴은 귀류법을 선택한다.",
+      "worked_example": {
+        "title": "귀류법으로 $\\sqrt{2}$가 무리수임을 증명하기 (교과서 필수 빈칸)",
+        "problem": "귀류법을 이용하여 $\\sqrt{2}$가 무리수임을 증명하시오.",
+        "idea": "결론을 부정하여 $\\sqrt{2} = \\dfrac{q}{p}$ ($p, q$는 서로소인 자연수)라 두고, $p, q$가 모두 $2$의 배수가 되는 <b>서로소 모순</b>을 끌어낸다!",
+        "steps": [
+          "$\\sqrt{2}$가 유리수라고 가정하면, 서로소인 두 자연수 $p, q$에 대하여 $\\sqrt{2} = \\dfrac{q}{p}$로 나타낼 수 있다.",
+          "양변을 제곱하면 $q^2 = 2p^2$이므로 $q^2$은 짝수이고, 대우 증명 결과에 따라 $q$도 짝수이다. ($q = 2k$, $k$는 자연수)",
+          "이를 대입하면 $(2k)^2 = 2p^2 \\implies p^2 = 2k^2$이므로 $p^2$도 짝수, 따라서 $p$도 짝수이다.",
+          "$p$와 $q$가 모두 짝수(공약수 $2$ 존재)이므로 <b>$p, q$가 서로소라는 가정에 모순</b>! 따라서 $\\sqrt{2}$는 무리수이다."
+        ],
+        "why": "내신·수능 빈칸 추론에서 ‘서로소인 두 자연수’, ‘짝수($2k$)’, ‘서로소라는 가정에 모순’ 3군데가 가장 자주 빈칸으로 나옵니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 3의 배수 변형 대비",
+        "title": "$\\sqrt{3}$ 무리수 증명에서는 $n = 3k-1,\\; 3k-2$ 두 경우를 나눈다",
+        "body": "$\\sqrt{2}$에서는 짝수·홀수만 나누면 되지만, $\\sqrt{3}$이 무리수임을 보일 때는 $3$의 배수가 아닌 수를 <b>$3k - 2$와 $3k - 1$ 두 가지</b>로 나눠 각각 제곱해 $3$의 배수가 아님을 확인하는 것이 정석입니다."
+      },
+      "think_break": {
+        "question": "명제 “자연수 $a, b$에 대하여 $ab$가 짝수이면 $a$ 또는 $b$가 짝수이다”의 대우는 무엇일까요?",
+        "hint": "‘$a$ 또는 $b$가 짝수’를 부정하면 ‘또는’이 ‘그리고’로 바뀝니다!",
+        "answer": "“$a$와 $b$가 모두 홀수이면 $ab$도 홀수이다.”",
+        "explanation": "대우가 홀수×홀수=홀수이므로 한 줄 만에 참임이 증명됩니다! ‘또는’을 ‘그리고(모두)’로 바꾸는 것이 핵심입니다."
+      },
+      "linked_items": {
+        "range": "#111 ~ #120",
+        "label": "대우를 이용한 증명 빈칸, 귀류법을 이용한 증명 빈칸"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "절대부등식, 산술·기하평균과 [심화] 코시-슈바르츠 부등식",
+      "tldr": "양수 조건 + 역수 꼴 합이 보이면 산술·기하평균($a+b \\ge 2\\sqrt{ab}$, 등호는 $a=b$)! 실수 제곱합과 일차식이면 코시-슈바르츠!",
+      "concept_html": "<p>잠깐, $x \\gt 0$일 때 $x + \\dfrac{4}{x}$의 최솟값은 얼마일까요? $x=1$이면 $5$, $x=2$면 $4$, $x=4$면 $5$... 신기하게 $x=2$일 때 딱 $4$가 제일 작죠! <b>왜 그럴까요?</b> $(\\sqrt{a} - \\sqrt{b})^2 \\ge 0$을 전개하면 $a + b - 2\\sqrt{ab} \\ge 0$, 즉 <b>$a + b \\ge 2\\sqrt{ab}$</b>가 모든 양수 $a, b$에서 항상 성립하기 때문입니다!</p><p>오른쪽 반원 그림을 보세요. 지름이 $a+b$인 반원에서 반지름(산술평균 $\\frac{a+b}{2}$)은 수선의 길이(기하평균 $\\sqrt{ab}$)보다 언제나 크거나 같고, <b>수선이 정중앙($a=b$)에 올 때 딱 한 번 같아집니다!</b></p><div class='formula-box'><div class='cond-tag'>절대부등식 2대장 · 산술·기하평균(양수) & 코시-슈바르츠(실수)</div>$$\\begin{aligned}\\text{① 산술, 기하평균 } (a \\gt 0,\\; b \\gt 0): &\\quad \\frac{a+b}{2} \\ge \\sqrt{ab} \\iff a + b \\ge 2\\sqrt{ab} \\quad (\\text{등호: } a = b) \\\\\\text{② 코시-슈바르츠 } (a,b,x,y \\in \\mathbb{R}): &\\quad (a^2+b^2)(x^2+y^2) \\ge (ax+by)^2 \\quad (\\text{등호: } ay = bx)\\end{aligned}$$</div><p><b>주의!</b> 산술·기하평균을 쓸 때는 반드시 <b>① 양수 조건 확인 → ② 곱이 상수로 약분되는지 확인 → ③ 등호 조건($a=b$)이 실제로 가능한지 확인</b> 3단계를 거쳐야 합니다. 특히 $(a+\\frac{1}{b})(b+\\frac{4}{a})$처럼 두 괄호의 곱은 각각 산술·기하를 따로 쓰면 등호 조건이 충돌하므로, <b>먼저 전개한 뒤 한 번만 써야</b> 합니다!</p>",
+      "figure_title": "지름 $a+b$인 반원 속 산술평균($\\dfrac{a+b}{2}$) $\\ge$ 기하평균($\\sqrt{ab}$) 기하적 증명",
+      "svg": "<svg role=\"img\" aria-label=\"지름이 a+b인 반원에서 반지름인 산술평균이 수선 길이인 기하평균보다 항상 크거나 같음을 보여주는 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Semicircle visual proof -->\n  <rect x=\"14\" y=\"14\" width=\"358\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"193\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">반원 속 산술평균 vs 기하평균</text>\n\n  <!-- Semicircle center (193, 152), radius 110 -->\n  <path d=\"M 83 152 A 110 110 0 0 1 303 152 Z\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <!-- Diameter split at x = 237 (a = 154, b = 66) -->\n  <line x1=\"83\" y1=\"152\" x2=\"303\" y2=\"152\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <!-- Radius (AM) -->\n  <line x1=\"193\" y1=\"152\" x2=\"193\" y2=\"42\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"152\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">반지름</text>\n  <text x=\"152\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(산술평균)</text>\n\n  <!-- Vertical chord (GM) at x=237: dy = 100.8 -> y = 51.2 -->\n  <line x1=\"237\" y1=\"152\" x2=\"237\" y2=\"51\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n  <circle cx=\"237\" cy=\"51\" r=\"4\" fill=\"#dc2626\"/>\n  <text x=\"275\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">수선</text>\n  <text x=\"275\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(기하평균)</text>\n\n  <!-- Segment labels a and b -->\n  <text x=\"160\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">a</text>\n  <text x=\"270\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">b</text>\n  <circle cx=\"237\" cy=\"152\" r=\"3.5\" fill=\"#111318\"/>\n\n  <!-- Right: Key takeaway cards -->\n  <rect x=\"388\" y=\"14\" width=\"238\" height=\"82\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"404\" y=\"38\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">언제나 반지름 ≥ 수선!</text>\n  <text x=\"404\" y=\"60\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">산술평균 ≥ 기하평균</text>\n  <text x=\"404\" y=\"80\" font-size=\"11\" fill=\"#52525b\">단, 양수 조건(a &gt; 0, b &gt; 0) 필수!</text>\n\n  <rect x=\"388\" y=\"108\" width=\"238\" height=\"82\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"404\" y=\"132\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">등호(=)는 딱 한 순간!</text>\n  <text x=\"404\" y=\"154\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">수선이 정중앙에 올 때 (a = b)</text>\n  <text x=\"404\" y=\"174\" font-size=\"11\" fill=\"#52525b\">최솟값 문제에서 등호 확인은 생명!</text>\n</svg>",
+      "figure_caption": "양수 $a, b$에 대해 반지름 $\\dfrac{a+b}{2}$는 수선 $\\sqrt{ab}$보다 항상 크거나 같으며, $a=b$일 때만 등호가 성립한다.",
+      "worked_example": {
+        "title": "전개형 산술·기하평균 최솟값 구하기 (수능·내신 최빈출)",
+        "problem": "양수 $a, b$에 대하여 $\\left(a + \\dfrac{1}{b}\\right)\\left(b + \\dfrac{4}{a}\\right)$의 최솟값과 그때의 $ab$의 값을 구하시오.",
+        "idea": "두 괄호에 각각 산술·기하를 따로 쓰면 틀린다! <b>먼저 전개</b>하여 상수항과 역수 쌍을 만든 뒤 산술·기하를 딱 한 번 쓴다.",
+        "steps": [
+          "전개하면 $ab + 4 + 1 + \\dfrac{4}{ab} = 5 + \\left(ab + \\dfrac{4}{ab}\\right)$.",
+          "$a \\gt 0,\\; b \\gt 0$이므로 $ab \\gt 0,\\; \\dfrac{4}{ab} \\gt 0$. 산술·기하평균 적용: $ab + \\dfrac{4}{ab} \\ge 2\\sqrt{ab \\cdot \\dfrac{4}{ab}} = 4$.",
+          "따라서 전체의 최솟값은 $5 + 4 = 9$.",
+          "등호는 $ab = \\dfrac{4}{ab} \\implies (ab)^2 = 4 \\implies ab = 2$ ($ab \\gt 0$)일 때 성립한다."
+        ],
+        "why": "만약 두 괄호에 따로 산술·기하평균을 적용하면 $\\ge 2\\sqrt{a/b}\\cdot 2\\sqrt{4b/a} = 8$을 얻지만, 앞 괄호 등호($ab=1$)와 뒤 괄호 등호($ab=4$)가 동시에 성립할 수 없어 $8$은 달성 불가능합니다. 반드시 전개 후 한 번만 적용해야 진짜 최솟값 $9$를 얻습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 분모 모양 맞추기",
+        "title": "$x \\gt 1$일 때 $x + \\dfrac{4}{x-1}$는 $(x-1) + \\dfrac{4}{x-1} + 1$로 강제 변형하라",
+        "body": "산술·기하평균의 핵심은 두 항을 곱했을 때 문자가 약분되어 <b>상수</b>가 되는 것입니다. 분모가 $x - 1$이면 앞의 $x$도 억지로 $(x - 1) + 1$로 쪼개서 $(x - 1)$을 맞춘 뒤 적용하세요!"
+      },
+      "think_break": {
+        "question": "실수 $x, y$가 $x^2 + y^2 = 5$를 만족할 때, $x + 2y$의 최댓값은 얼마일까요?",
+        "hint": "양수 조건이 없고 제곱합과 일차식이 보이면? 코시-슈바르츠 부등식 $(1^2+2^2)(x^2+y^2) \\ge (x+2y)^2$!",
+        "answer": "최댓값은 $5$입니다!",
+        "explanation": "$(1^2 + 2^2)(x^2 + y^2) \\ge (x + 2y)^2 \\implies 5 \\times 5 = 25 \\ge (x + 2y)^2 \\implies -5 \\le x + 2y \\le 5$이므로 최댓값은 $5$입니다."
+      },
+      "linked_items": {
+        "range": "#121 ~ #150",
+        "label": "절대부등식, 산술·기하평균 최솟값·등호 조건·전개형, 코시-슈바르츠, 도형 활용"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "‘모든’·‘어떤’ 부정 시 뒤 조건 안 바꾸기",
+      "wrong": "“모든 실수 $x$에 대하여 $x^2 \\ge 0$”의 부정은 “어떤 실수 $x$에 대하여 $x^2 \\ge 0$”이다.",
+      "missing_condition": "‘모든↔어떤’뿐 아니라 뒤의 조건 $p$도 $\\sim p$로 함께 부정해야 함",
+      "right": "“어떤 실수 $x$에 대하여 $x^2 \\lt 0$이다.”가 정확한 부정이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "전개형 산술·기하에서 두 괄호에 따로 적용하기",
+      "wrong": "$(a+\\frac{1}{b})(b+\\frac{4}{a}) \\ge 2\\sqrt{\\frac{a}{b}} \\cdot 2\\sqrt{\\frac{4b}{a}} = 8$",
+      "missing_condition": "앞 등호($ab=1$)와 뒤 등호($ab=4$)가 동시에 성립할 수 없음!",
+      "right": "반드시 먼저 전개해 $5 + ab + \\frac{4}{ab} \\ge 5 + 4 = 9$ (등호: $ab = 2$)로 구한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "충분조건과 필요조건의 주어를 반대로 읽기",
+      "wrong": "$p \\Rightarrow q$이면 $q$가 $p$이기 위한 충분조건이다.",
+      "missing_condition": "화살표를 쏘는 쪽($p$)이 충분조건, 맞는 쪽($q$)이 필요조건",
+      "right": "$p \\Rightarrow q$일 때 $p$는 충분조건, $q$는 필요조건이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "명제의 참·거짓",
+      "math": "$p \\to q$ 참 $\\iff P \\subset Q$ · 반례 영역 $P - Q$",
+      "condition": "진리집합 $P, Q \\subset U$",
+      "counterexample": "수직선에서 안쪽●·바깥쪽○이면 등호 불가"
+    },
+    {
+      "label": "역·대우와 삼단논법",
+      "math": "$(p \\to q) \\equiv (\\sim q \\to \\sim p)$",
+      "condition": "원래 명제와 대우는 참·거짓 항상 일치",
+      "counterexample": "원래 명제가 참이어도 역($q \\to p$)은 거짓일 수 있음"
+    },
+    {
+      "label": "충분·필요조건",
+      "math": "$p \\Rightarrow q$: $p$는 충분, $q$는 필요 · $p \\iff q$: 필요충분",
+      "condition": "주어(‘~은/는’)가 화살표를 쏘는지 맞는지 확인",
+      "counterexample": "$x+y=0$은 $x=y=0$의 필요조건(반례: $1, -1$)"
+    },
+    {
+      "label": "산술·기하평균",
+      "math": "$a + b \\ge 2\\sqrt{ab}$",
+      "condition": "$a \\gt 0,\\; b \\gt 0$ · 등호는 $a = b$",
+      "counterexample": "두 괄호 곱은 따로 쓰지 말고 전개 후 1회 적용"
+    },
+    {
+      "label": "[심화] 코시-슈바르츠",
+      "math": "$(a^2+b^2)(x^2+y^2) \\ge (ax+by)^2$",
+      "condition": "$a,b,x,y \\in \\mathbb{R}$ · 등호는 $ay = bx$",
+      "counterexample": "양수 조건 없이 실수 전체에서 사용 가능"
+    }
+  ],
+  "linked_basic_set_id": "9e301b03-6451-4a6b-9b6c-b6026dc2be7d",
+  "linked_basic_set_title": "공통수학2 SN기초훈련 07단원 — 명제 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 인지심리학 논리 퍼즐",
+    "title": "대부분의 사람이 속는 웨이슨(Wason) 카드 퍼즐 — 대우를 쓰면 바로 보인다!",
+    "story": "<p>책상 위에 한쪽에는 알파벳, 다른 쪽에는 숫자가 적힌 카드 4장이 놓여 있습니다: <b>[ A ] [ K ] [ 4 ] [ 7 ]</b>. 누군가 “한쪽 면에 <b>모음</b>이 적혀 있으면, 반대쪽 면에는 반드시 <b>짝수</b>가 적혀 있다”고 주장합니다. 이 주장이 참인지 확인하려면 <b>최소 어떤 카드들</b>을 뒤집어 봐야 할까요? 인지심리학자 피터 웨이슨의 실험에서 대부분의 사람은 [ A ]와 [ 4 ]를 골라 틀렸습니다!</p><p>정답은 <b>[ A ]와 [ 7 ]</b>입니다! 명제 $p \\to q$ (“모음이면 짝수다”)에서 [ A ]는 $p$가 참이므로 뒤집어 짝수인지 봐야 합니다. 반면 [ 4 ]는 $q$가 참일 뿐이라 뒷면이 자음이어도 명제는 거짓이 되지 않죠. 진짜 함정은 [ 7 ]입니다! 원래 명제의 <b>대우</b> $\\sim q \\to \\sim p$는 “<b>홀수이면 자음</b>이다”이므로, 홀수인 [ 7 ]의 뒷면에 모음이 나오면 명제가 단번에 거짓으로 깨집니다. 대우를 떠올리는 순간 인간의 직관 함정이 순식간에 풀립니다!</p>",
+    "takeaway": "명제 $p \\to q$의 진실을 검증할 때, $q$를 확인하는 건 시간 낭비 — 본명제($p$)와 대우($\\sim q$)를 겨냥하라!"
+  },
+  "math_history": {
+    "era": "기원전 4세기 그리스 · 19세기 영국",
+    "mathematician": "아리스토텔레스(Aristotle) · 조지 불(George Boole)",
+    "title": "인간의 논리를 $0$과 $1$의 방정식으로 번역해 컴퓨터의 씨앗을 심은 조지 불",
+    "story": "<p>기원전 4세기 <strong>아리스토텔레스</strong>가 ‘모든 사람은 죽는다, 소크라테스는 사람이다’ 같은 삼단논법을 정리한 뒤, 2천 년 넘게 논리학은 철학자들이 문장으로 토론하는 학문으로 남아 있었다. 그런데 19세기 영국의 독학 천재 <strong>조지 불</strong>은 ‘인간의 참·거짓 추론도 대수학처럼 방정식으로 계산할 수 있지 않을까?’라는 기발한 질문에 매달렸다. 그는 1854년 《사고의 법칙》에서 참을 $1$, 거짓을 $0$으로 두고 ‘그리고(AND)’를 곱셈으로, 배타적·논리적 합(OR)을 대수 연산으로 다루는 ‘불 대수(Boolean Algebra)’를 창안했다.</p><p>당시에는 철학적인 수학 장난처럼 보였던 불의 아이디어는 80여 년 뒤인 1937년, MIT 석사 과정 학생이던 클로드 섀넌의 손에서 역사를 바꾼다. 섀넌은 전기 스위치의 ON/OFF가 정확히 불 대수의 $1$과 $0$, 그리고 명제의 참·거짓 논리 연산과 일치한다는 사실을 증명했다. 오늘날 스마트폰과 슈퍼컴퓨터 속 수십억 개의 트랜지스터는 바로 우리가 배우는 명제의 부정·대우·필요충분조건 논리를 초당 수십억 번씩 계산하고 있는 셈이다.</p>",
+    "legacy": "명제 논리를 $0$과 $1$의 대수로 번역한 조지 불의 혁명은 클로드 섀넌의 스위칭 회로를 거쳐 현대 디지털 컴퓨터와 소프트웨어의 심장이 되었다."
+  }
+}

@@ -1,0 +1,50 @@
+---
+id: korean-generation-notes
+title: 국어 문제 개발노트
+excerpt: SNarGEN으로 수능형 국어 문제를 만드는 과정에서 바뀐 점을 날짜별로 기록합니다. 생성 품질, 검수 방식, 참고 기출의 변화를 확인하세요.
+category: ai-problem
+problemContentType: devlog
+problemSubject: korean
+tags:
+  - AI출제
+  - 수능국어
+  - SNarGEN
+  - 개발노트
+  - SN독학기숙학원
+author: SN독학기숙학원
+date: 2026-10-27
+readTime: "3"
+featured: false
+# 국어 전용 항목이 쌓이면 공개
+published: false
+thumbnail: /images/thumbnail/problems/korean-generation-notes.svg
+url: /problems/korean-generation-notes
+---
+<div class="sn-update-timeline not-prose">
+<div class="sn-note-about">
+<section><h3>우리는</h3><p>SN독학기숙학원입니다. 출제 AI <strong>SNarGEN</strong>과 범용 AI를 활용해 수능형 국어 문제를 만들고, 그 과정에서 무엇이 되고 무엇이 안 되는지 기록합니다.</p></section>
+<section><h3>무엇을 만드나요</h3><p>수능형 국어 지문과 문항 세트, 해설을 만듭니다. 고등학교 교과서와 SNarGPT에 축적된 기출을 참고하며, 평가원 문제를 1순위, 교육청 문제를 2순위로 둡니다.</p></section>
+<section class="sn-note-wide sn-note-todo"><h3>왜 하나요</h3><p>(작성 예정) 국어 문제를 AI로 만드는 이유를 여기에 적습니다.</p></section>
+<section class="sn-note-wide"><h3>어떻게 만드나요</h3><ol><li>출제 담당자가 범위, 평가할 능력, 목표 난도를 정합니다.</li><li>SNarGEN이 문항과 해설 초안을 씁니다.</li><li>SNarGO·Claude·GPT가 정답의 유일성과 선지 근거를 교차 검수합니다.</li><li>검수 포인트를 반영해 수정하고, AI가 다시 풀어 확인합니다.</li><li>국어 선생님이 직접 풀고 검증합니다. 통과한 문항만 공개합니다.</li></ol><p>국어에서 가장 중요하게 묻는 질문은 <strong>“이 문항을 맞히려면 의도한 독해가 실제로 필요한가?”</strong>입니다. 표의 숫자만 계산해도 답이 나온다면, 정답이 맞아도 고쳐야 할 문항으로 봅니다. <a href="/problems/how-ai-makes-suneung-problems">자세한 출제 과정 보기 →</a></p></section>
+</div>
+<div class="sn-update-intro"><p>2026.02.25 — 10.21 <span>7개 날짜 · 최신순</span></p><p>SNarGEN으로 수능형 국어 문제를 만드는 과정에서 바뀐 점을 날짜별로 모았습니다. 날마다의 출제 기록은 AI 출제 로그에서 확인하세요.</p></div>
+<nav class="sn-update-months" aria-label="업데이트 월별 이동"><a href="#updates-2026-10">10월</a><a href="#updates-2026-06">6월</a><a href="#updates-2026-05">5월</a><a href="#updates-2026-03">3월</a><a href="#updates-2026-02">2월</a></nav>
+<p class="sn-update-note">‘공통’ 표시 항목은 국어를 포함한 전 과목 문제 생성 파이프라인의 변경으로, SNarGPT 업데이트 노트에서 옮겨 왔습니다. 프롬프트는 요약만 공개합니다.</p>
+<div class="sn-update-month" id="updates-2026-10"><h2>10월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-10-21">10.21</time><div class="sn-update-card"><h3>출제 과정 공개</h3><p class="sn-update-brief">사람의 출제 설계 · SNarGEN 초안 · AI 교차 검수 · 교과 선생님 최종 검증</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">안내</span><div><h4>출제 과정과 검토 기준</h4><p>출제 담당자가 범위·평가 능력·난도를 정하면 SNarGEN이 문제와 해설 초안을 쓰고, 여러 AI의 교차 검수와 수정을 거친 뒤 국어 선생님이 최종 검증합니다. 통과하지 못한 문항은 수정 단계로 돌아갑니다. 자세한 과정은 <a href="/problems/how-ai-makes-suneung-problems">AI는 수능형 문제를 어떻게 만들까?</a>에 정리했습니다.</p></div></div></div></details></div></div>
+<div class="sn-update-entry"><time datetime="2026-10-17">10.17</time><div class="sn-update-card"><h3>출제 노하우 전면 반영</h3><p class="sn-update-brief">공통 · 검수 포인트와 선생님 피드백을 생성 파이프라인에 반영</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>문제 생성 품질</h4><p>그동안 쌓은 문제 생성 노하우를 snargen_genesis 파이프라인에 전면 반영했습니다. 생성 품질은 수치보다 체감으로 판단하는 영역이어서, 선생님 대상 테스트를 거치며 계속 개선합니다.</p></div></div></div></details></div></div>
+<div class="sn-update-entry"><time datetime="2026-10-14">10.14</time><div class="sn-update-card"><h3>생성 모델 일부 교체</h3><p class="sn-update-brief">공통 · 파이프라인 일부에 Gemini 4 Argon 적용</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>Gemini 4 Argon 적용</h4><p>snargen_genesis 파이프라인의 일부 단계에 Gemini 4 Argon을 적용했습니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-06"><h2>6월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-06-06">06.06</time><div class="sn-update-card"><h3>동시 생성 한도 확대</h3><p class="sn-update-brief">공통 · 동시 생성 5문제</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">한도</span><div><h4>동시 생성</h4><p>snargen_genesis가 한 번에 만들 수 있는 문제 수를 5문제로 늘렸습니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-05"><h2>5월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-05-12">05.12</time><div class="sn-update-card"><h3>국어 기출 검색 기반 확충</h3><p class="sn-update-brief">공식 모의고사 국어 대부분 수록 · 5월 모의고사 추가</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">추가</span><div><h4>참고 기출 확충</h4><p>5월 모의고사를 포함해 공식 모의고사 국어 문항 대부분을 RAG에 수록했습니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-03"><h2>3월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-03-27">03.27</time><div class="sn-update-card"><h3>피드백 반영 품질 개선</h3><p class="sn-update-brief">공통 · 교사·학생 피드백 반영</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">개선</span><div><h4>SNarGen Genesis</h4><p>교사와 학생의 피드백을 반영해 문제 생성 품질을 개선했습니다.</p></div></div></div></details></div></div>
+</div></div>
+<div class="sn-update-month" id="updates-2026-02"><h2>2월 <span>2026</span></h2><div class="sn-update-list">
+<div class="sn-update-entry"><time datetime="2026-02-25">02.25</time><div class="sn-update-card"><h3>국어 문제 생성 시작</h3><p class="sn-update-brief">공통 · 수학 특화 SNarGen Genesis를 전 과목으로 확장</p><details class="sn-update-details"><summary><span class="sn-update-show">자세히 보기</span><span class="sn-update-hide">접기</span><span class="sn-update-chevron" aria-hidden="true">⌄</span></summary><div class="sn-update-body"><div class="sn-update-change"><span class="sn-update-badge">추가</span><div><h4>전 과목 문제 생성</h4><p>수학에 특화됐던 SNarGen Genesis를 국어를 포함한 전 과목 문제 생성으로 확장했습니다. 도표·실사 이미지가 들어간 문제도 지원합니다.</p></div></div></div></details></div></div>
+</div></div>
+</div>
