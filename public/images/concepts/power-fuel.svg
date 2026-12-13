@@ -1,0 +1,5 @@
+<svg viewBox="0 0 160 100" xmlns="http://www.w3.org/2000/svg">
+<rect width="160" height="100" fill="#dbf3f3"/><path d="M51 49V17H110V49" stroke="#2a5262" stroke-width="4" fill="none"/><circle cx="80" cy="17" r="13" fill="#ffb82a"/><path d="M83 6L72 19H80L77 28L89 14H81Z" fill="white"/>
+<rect x="42" y="34" width="10" height="53" rx="2" fill="#255275"/><rect x="53" y="34" width="10" height="53" rx="2" fill="#4ca6de"/><rect x="64" y="34" width="10" height="53" rx="2" fill="#bae0f3"/><rect x="75" y="34" width="10" height="53" rx="2" fill="#268d7c"/><rect x="86" y="34" width="10" height="53" rx="2" fill="#ffe6ba"/><rect x="97" y="34" width="10" height="53" rx="2" fill="#ec8666"/><rect x="108" y="34" width="10" height="53" rx="2" fill="#914d4a"/>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="bold"><text x="6" y="52" fill="#21679b">H₂</text><text x="129" y="52" fill="#a54739">O₂</text></g><path fill="#2272ab" d="M6 60H24V55L36 63L24 71V66H6Z"/><path fill="#d36250" d="M152 60H134V55L122 63L134 71V66H152Z"/><path d="M139 73Q124 93 139 94Q154 93 139 73" fill="#169ad4"/>
+</svg>

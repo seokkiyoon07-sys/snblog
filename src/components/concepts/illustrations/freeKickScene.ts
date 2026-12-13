@@ -54,7 +54,7 @@ function grass() {
   map.anisotropy = 8;
   return map;
 }
-function football() {
+export function football() {
   const ball = new T.Group();
   ball.add(
     new T.Mesh(

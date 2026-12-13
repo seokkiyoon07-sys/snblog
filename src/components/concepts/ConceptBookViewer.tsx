@@ -16,6 +16,8 @@ import { IdentityInteractiveLab } from '@/components/concepts/IdentityInteractiv
 import { ComplexRotationGame } from '@/components/concepts/ComplexRotationGame';
 import { ParabolaLab } from '@/components/concepts/ParabolaLab';
 import { ReadingLab } from '@/components/concepts/illustrations/ReadingLab';
+import { WorldScales } from '@/components/concepts/illustrations/WorldScales';
+import { PowerLab } from '@/components/concepts/illustrations/PowerLab';
 import { PageRankLab } from '@/components/concepts/illustrations/PageRankLab';
 import { AttentionLab } from '@/components/concepts/illustrations/AttentionLab';
 import { CircleAngleLab } from '@/components/concepts/CircleAngleLab';
@@ -128,9 +130,18 @@ export function ConceptBookViewer({
     s => checkedSections[s.id]
   ).length;
   const totalSections = unit.sections.length;
+  const science = unit.subject === '통합과학';
+  const historyLabel = science
+    ? '과학사'
+    : unit.subject === '통합사회'
+      ? '사상사 · 사회사'
+      : '수학사';
 
   return (
-    <article className="sn-unit mx-auto max-w-[780px] pb-20 text-[#1c1b18] dark:text-stone-100">
+    <article
+      data-science={science || undefined}
+      className="sn-unit mx-auto max-w-[780px] pb-20 text-[#1c1b18] dark:text-stone-100"
+    >
       {/* Top Breadcrumb */}
       <div className="mb-8 flex items-center justify-between border-b border-stone-200 pb-3 text-xs dark:border-stone-800">
         <Link
@@ -138,7 +149,7 @@ export function ConceptBookViewer({
           className="inline-flex items-center gap-1.5 text-stone-600 transition hover:text-stone-950 dark:text-stone-400 dark:hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          수학 개념서 목록
+          {unit.subject} 개념서 목록
         </Link>
         <span className="font-mono text-[11px] text-stone-500 dark:text-stone-400">
           읽기 약 {unit.reading_minutes}분 · 체크 {completedCount}/
@@ -188,7 +199,7 @@ export function ConceptBookViewer({
 
       <div className="sn-unit-jumps lg:hidden">
         {unit.creative_spark && <a href="#creative-spark">더 알아보기</a>}
-        {unit.math_history && <a href="#math-history">수학사</a>}
+        {unit.math_history && <a href="#math-history">{historyLabel}</a>}
         <a href="#cheatsheet">핵심 정리</a>
       </div>
       {/* On phones the full index is available in the header. */}
@@ -238,7 +249,7 @@ export function ConceptBookViewer({
               href="#math-history"
               className="underline-offset-4 transition hover:text-stone-950 hover:underline dark:hover:text-white"
             >
-              수학사
+              {historyLabel}
             </a>
           )}
           <a
@@ -377,9 +388,19 @@ export function ConceptBookViewer({
                 <ConceptMathHtml html={sec.tldr} />
               </div>
 
+              {unit.slug === 'sci1-01-basics' && sec.id === 'sec-1' && (
+                <WorldScales />
+              )}
+              {unit.slug === 'sci2-04-energy' && sec.id === 'sec-4' && (
+                <PowerLab />
+              )}
+
               {/* Concept Body (LaTeX theorem & table styling) */}
               <div className="mt-6 space-y-4 text-[15.5px] leading-[1.9] text-stone-800 dark:text-stone-200 [&_b]:font-bold [&_b]:text-stone-950 dark:[&_b]:text-white [&_ol]:list-decimal [&_ol]:space-y-2.5 [&_ol]:pl-5 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-5 [&_.formula-box]:my-6 [&_.formula-box]:overflow-x-auto [&_.formula-box]:border-y [&_.formula-box]:border-stone-300 [&_.formula-box]:bg-[#faf9f5] [&_.formula-box]:px-5 [&_.formula-box]:py-4 [&_.formula-box]:text-stone-950 dark:[&_.formula-box]:border-stone-700 dark:[&_.formula-box]:bg-stone-900/60 dark:[&_.formula-box]:text-stone-100 [&_.cond-tag]:mb-1.5 [&_.cond-tag]:inline-block [&_.cond-tag]:border [&_.cond-tag]:border-stone-300 [&_.cond-tag]:px-1.5 [&_.cond-tag]:py-0.5 [&_.cond-tag]:font-mono [&_.cond-tag]:text-[11px] [&_.cond-tag]:font-semibold [&_.cond-tag]:text-stone-700 dark:[&_.cond-tag]:border-stone-700 dark:[&_.cond-tag]:text-stone-300 [&_.cmp-table]:my-6 [&_.cmp-table]:w-full [&_.cmp-table]:border-collapse [&_.cmp-table]:border-y-2 [&_.cmp-table]:border-stone-900 [&_.cmp-table]:text-sm dark:[&_.cmp-table]:border-stone-400 [&_.cmp-table_th]:border-b [&_.cmp-table_th]:border-stone-400 [&_.cmp-table_th]:px-3 [&_.cmp-table_th]:py-2.5 [&_.cmp-table_th]:text-left [&_.cmp-table_th]:font-bold [&_.cmp-table_th]:text-stone-950 dark:[&_.cmp-table_th]:border-stone-600 dark:[&_.cmp-table_th]:text-stone-100 [&_.cmp-table_td]:border-t [&_.cmp-table_td]:border-stone-200 [&_.cmp-table_td]:px-3 [&_.cmp-table_td]:py-2.5 dark:[&_.cmp-table_td]:border-stone-800">
-                <ConceptMathHtml html={sec.concept_html} />
+                <ConceptMathHtml
+                  html={sec.concept_html}
+                  className="concept-body"
+                />
               </div>
 
               {/* Visual Figure (or Custom Interactive Lab) */}
@@ -553,12 +574,8 @@ export function ConceptBookViewer({
         {unit.math_history && (
           <section id="math-history" className="scroll-mt-24 py-10">
             <p className="text-xs text-stone-500 dark:text-stone-400">
-              {unit.subject === '통합과학'
-                ? '과학사'
-                : unit.subject === '통합사회'
-                  ? '사상사 · 사회사'
-                  : '수학사'}{' '}
-              · {unit.math_history.era} · {unit.math_history.mathematician}
+              {historyLabel} · {unit.math_history.era} ·{' '}
+              {unit.math_history.mathematician}
             </p>
             <h2 className="mt-1.5 font-serif text-xl font-bold text-stone-950 dark:text-white">
               <ConceptMathHtml html={unit.math_history.title} as="span" />
@@ -637,21 +654,33 @@ export function ConceptBookViewer({
             단원 요약
           </p>
           <h2 className="mt-1.5 font-serif text-xl font-bold text-stone-950 dark:text-white">
-            핵심 공식 · 성립 조건 · 반례
+            {science ? '핵심 개념과 주의할 점' : '핵심 공식 · 성립 조건 · 반례'}
           </h2>
           <div className="mt-5 overflow-x-auto">
-            <table className="w-full border-collapse border-y-2 border-stone-900 text-left text-[13.5px] dark:border-stone-400">
+            <table
+              className={
+                science
+                  ? 'science-table summary-table'
+                  : 'w-full border-collapse border-y-2 border-stone-900 text-left text-[13.5px] dark:border-stone-400'
+              }
+            >
               <thead>
                 <tr className="border-b border-stone-400 text-stone-950 dark:border-stone-600 dark:text-stone-100">
-                  <th className="py-2.5 pr-4 font-bold">항목 · 공식</th>
-                  <th className="px-4 py-2.5 font-bold">성립 조건</th>
-                  <th className="py-2.5 pl-4 font-bold">주의 · 반례</th>
+                  <th scope="col" className="py-2.5 pr-4 font-bold">
+                    {science ? '핵심 개념' : '항목 · 공식'}
+                  </th>
+                  <th scope="col" className="px-4 py-2.5 font-bold">
+                    성립 조건
+                  </th>
+                  <th scope="col" className="py-2.5 pl-4 font-bold">
+                    주의 · 반례
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-200 dark:divide-stone-800">
                 {unit.cheatsheet.map(c => (
                   <tr key={c.label}>
-                    <td className="py-3 pr-4 align-top">
+                    <td role="rowheader" className="py-3 pr-4 align-top">
                       <div className="font-bold text-stone-950 dark:text-white">
                         <ConceptMathHtml html={c.label} />
                       </div>
@@ -660,9 +689,19 @@ export function ConceptBookViewer({
                       </div>
                     </td>
                     <td className="px-4 py-3 align-top text-stone-700 dark:text-stone-300">
+                      {science && (
+                        <span className="cell-label" aria-hidden="true">
+                          성립 조건
+                        </span>
+                      )}
                       <ConceptMathHtml html={c.condition ?? '—'} />
                     </td>
                     <td className="py-3 pl-4 align-top text-stone-600 dark:text-stone-400">
+                      {science && (
+                        <span className="cell-label" aria-hidden="true">
+                          주의 · 반례
+                        </span>
+                      )}
                       <ConceptMathHtml html={c.counterexample ?? '—'} />
                     </td>
                   </tr>

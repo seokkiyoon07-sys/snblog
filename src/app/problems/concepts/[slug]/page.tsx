@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ConceptBookViewer } from '@/components/concepts/ConceptBookViewer';
+import { formatScienceBody } from '@/lib/science-reading';
 import {
   MATH_SERIES_LIST,
   getAdjacentConceptUnits,
@@ -78,7 +79,17 @@ export default async function MathConceptUnitPage({
 
   return (
     <ConceptBookViewer
-      unit={unit}
+      unit={
+        unit.subject === '통합과학'
+          ? {
+              ...unit,
+              sections: unit.sections.map(section => ({
+                ...section,
+                concept_html: formatScienceBody(section.concept_html),
+              })),
+            }
+          : unit
+      }
       prevUnit={prev}
       nextUnit={next}
       pastExams={pastExams}

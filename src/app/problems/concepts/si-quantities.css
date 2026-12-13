@@ -1,0 +1,123 @@
+.si-quantities {
+  --accent: #116354;
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: start;
+  gap: 1.75rem;
+  margin-block: 1.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.dark .si-quantities {
+  --accent: #81debf;
+}
+
+.si-quantities > div {
+  --accent: #305586;
+}
+
+.dark .si-quantities > div {
+  --accent: #a3ceff;
+}
+
+.sn-unit .si-quantities table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.si-quantities caption {
+  padding-bottom: 0.625rem;
+  border-bottom: 2px solid var(--accent);
+  font-size: 1.0625rem;
+  font-weight: 750;
+  text-align: left;
+  color: var(--accent);
+}
+
+.sn-unit .si-quantities :is(th, td) {
+  min-width: 0;
+  padding: 0.675rem 0.375rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  vertical-align: middle;
+}
+
+.si-quantities thead {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  font-size: 0.875rem;
+}
+
+.si-quantities td:last-child {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.si-quantities td:last-child > span,
+.si-reminders span span {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.si-quantities > div td {
+  height: 3.6rem;
+}
+
+.si-quantities p {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.si-reminders {
+  padding: 1rem 1.25rem;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  font-size: 0.9rem;
+}
+
+.si-reminders h3 {
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.si-reminders p {
+  display: grid;
+  grid-template-columns: 3em 1fr;
+  margin-top: 0.35rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .si-quantities {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .si-quantities {
+    font-size: 0.875rem;
+  }
+
+  .si-quantities > div th:first-child {
+    width: 25%;
+  }
+
+  .si-quantities > div td:last-child {
+    width: 33%;
+  }
+
+  .si-quantities td:last-child > span {
+    display: block;
+    font-size: 0.8125rem;
+  }
+
+  .si-quantities .katex {
+    font-size: 1em;
+    white-space: nowrap;
+  }
+
+  .si-quantities td {
+    text-wrap: balance;
+  }
+}

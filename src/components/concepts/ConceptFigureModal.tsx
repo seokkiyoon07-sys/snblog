@@ -152,7 +152,7 @@ export function ConceptFigureModal({
       <div className="relative z-10 flex max-h-[94vh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl dark:bg-gray-900">
         {/* Modal Header & Zoom Controls */}
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-200 px-4 py-3 dark:border-gray-700 sm:px-5">
-          <div className="min-w-0 flex-1 text-sm font-bold text-gray-900 dark:text-white">
+          <div className="min-w-0 flex-[1_1_14rem] text-sm font-bold text-gray-900 dark:text-white">
             {figure.title ? (
               <ConceptMathHtml html={figure.title} as="span" />
             ) : (
