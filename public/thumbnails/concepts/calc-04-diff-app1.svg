@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="미적분Ⅰ 04단원 도함수의 활용(1)">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">미적분Ⅰ · 04단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 04</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">도함수의 활용(1)</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">접선은 ‘접점 (t, f(t))’ 하나로 통일된다 — 공통접선부터 평균값 정리까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 206" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u04h-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="10" width="408" height="186" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1"/>
+  <line x1="42.0" y1="165.6" x2="412.0" y2="165.6" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u04h-arr-g)"/>
+  <line x1="60.9" y1="176.0" x2="60.9" y2="18.0" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u04h-arr-g)"/>
+  <text x="408.0" y="180.6" text-anchor="end" font-size="11" font-weight="700" fill="#6e6a62">시간 (분)</text>
+  <text x="67.9" y="26.0" font-size="11" font-weight="700" fill="#6e6a62">거리 (km)</text>
+
+  <line x1="222.5" y1="127.0" x2="222.5" y2="165.6" stroke="#8c3b32" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="222.5" y="179.6" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">c</text>
+
+  <line x1="60.9" y1="165.6" x2="384.1" y2="36.9" stroke="#2b4560" stroke-width="2" stroke-dasharray="6 3"/>
+  <line x1="135.3" y1="161.7" x2="329.2" y2="84.5" stroke="#8c3b32" stroke-width="2.2"/>
+  <path d="M 60.9,165.6 L 65.0,165.2 L 69.0,164.9 L 73.0,164.5 L 77.1,164.0 L 81.1,163.6 L 85.2,163.1 L 89.2,162.5 L 93.2,162.0 L 97.3,161.4 L 101.3,160.7 L 105.4,160.1 L 109.4,159.4 L 113.5,158.7 L 117.5,157.9 L 121.5,157.1 L 125.6,156.3 L 129.6,155.4 L 133.7,154.6 L 137.7,153.6 L 141.7,152.7 L 145.8,151.7 L 149.8,150.7 L 153.9,149.7 L 157.9,148.6 L 161.9,147.5 L 166.0,146.3 L 170.0,145.2 L 174.1,143.9 L 178.1,142.7 L 182.1,141.4 L 186.2,140.1 L 190.2,138.8 L 194.3,137.4 L 198.3,136.0 L 202.3,134.6 L 206.4,133.1 L 210.4,131.6 L 214.5,130.1 L 218.5,128.5 L 222.5,127.0 L 226.6,125.3 L 230.6,123.7 L 234.7,122.0 L 238.7,120.3 L 242.7,118.5 L 246.8,116.7 L 250.8,114.9 L 254.9,113.1 L 258.9,111.2 L 262.9,109.3 L 267.0,107.3 L 271.0,105.3 L 275.1,103.3 L 279.1,101.3 L 283.1,99.2 L 287.2,97.1 L 291.2,95.0 L 295.3,92.8 L 299.3,90.6 L 303.3,88.3 L 307.4,86.1 L 311.4,83.8 L 315.5,81.4 L 319.5,79.1 L 323.5,76.7 L 327.6,74.3 L 331.6,71.8 L 335.7,69.3 L 339.7,66.8 L 343.7,64.2 L 347.8,61.6 L 351.8,59.0 L 355.9,56.4 L 359.9,53.7 L 363.9,50.9 L 368.0,48.2 L 372.0,45.4 L 376.1,42.6 L 380.1,39.7 L 384.1,36.9" fill="none" stroke="#1a1917" stroke-width="2.4"/>
+
+  <circle cx="60.9" cy="165.6" r="4.6" fill="#2b4560" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="68.9" y="179.6" font-size="11" font-weight="800" fill="#2b4560">A (출발 카메라)</text>
+  <circle cx="384.1" cy="36.9" r="4.6" fill="#2b4560" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="376.1" y="52.9" text-anchor="end" font-size="11" font-weight="800" fill="#2b4560">B (도착 카메라)</text>
+  <circle cx="222.5" cy="127.0" r="5" fill="#8c3b32" stroke="#ffffff" stroke-width="1.6"/>
+
+  <text x="164.4" y="99.9" font-size="11.5" font-weight="800" fill="#2b4560">평균속도 직선</text>
+  <text x="238.7" y="134.7" font-size="11.5" font-weight="800" fill="#8c3b32">평행한 순간접선</text>
+
+  <rect x="436" y="14" width="190" height="52" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.3"/>
+  <text x="450" y="34" font-size="11" font-weight="800" fill="#2b4560">구간 평균속도 (A → B)</text>
+  <text x="450" y="54" font-size="12.5" font-weight="800" fill="#1a1917">120 km/h (할선 기울기)</text>
+
+  <rect x="436" y="76" width="190" height="52" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.3"/>
+  <text x="450" y="96" font-size="11" font-weight="800" fill="#8c3b32">단속 확정 순간 (시각 c)</text>
+  <text x="450" y="116" font-size="12.5" font-weight="800" fill="#1a1917">120 km/h (접선 기울기)</text>
+
+  <rect x="436" y="138" width="190" height="54" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="531" y="160" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1a1917">두 직선이 반드시 평행</text>
+  <text x="531" y="179" text-anchor="middle" font-size="11" font-weight="600" fill="#6e6a62">평균값 정리의 기하적 본질</text>
+</svg>
+  </g>
+</svg>

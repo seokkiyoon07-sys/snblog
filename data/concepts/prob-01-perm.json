@@ -1,0 +1,261 @@
+{
+  "slug": "prob-01-perm",
+  "subject": "수학",
+  "series": "확통",
+  "unit_no": 1,
+  "unit_name": "순열",
+  "subtitle": "공식 암기 금지 — ‘중복 허용’과 ‘구별 불가’ 두 스위치로 순열을 한 번에 꿰뚫기",
+  "tagline": "순열 기호를 외우기 전에 딱 두 가지만 물어보세요: “같은 걸 또 써도 되나? 자리를 바꿔도 티가 나나?”",
+  "reading_minutes": 14,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·사고력 확장",
+  "standards": ["[12확통01-01]"],
+  "sources": [
+    "22개정 교육과정 확률과 통계 (중복순열 · 같은 것이 있는 순열)",
+    "SN 1:1 과외 사고력 · 원리 중심 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "기차역 사물함 비밀번호 4자리와 바둑판 최단거리, 대체 뭐가 다를까?",
+    "body": "교과서에 자주 등장하는 기차역 물품 보관함을 떠올려 볼까요? $0$부터 $9$까지 숫자로 $4$자리 비밀번호를 만들 때, $3772$처럼 <b>같은 숫자 $7$을 또 눌러도 되죠!</b> 그래서 각 자리마다 $10$가지씩, 총 $10^4 = 10{,}000$가지가 나옵니다.<br/><br/>반면 바둑판 모양의 도로에서 $A$에서 $B$까지 최단거리로 갈 때는 어떨까요? 오른쪽($\\to$) $4$번과 위($\\uparrow$) $3$번을 일렬로 나열해야 하는데, <b>똑같이 생긴 화살표끼리는 자리를 바꿔도 티가 안 납니다!</b> <b>순열 단원은 ‘같은 걸 또 쓰는 곱셈(중복순열)’과 ‘티가 안 나는 묶음을 지우는 나눗셈(같은 것이 있는 순열)’ 두 가지 원리가 전부입니다!</b>",
+    "figure_title": "22개정 교과서 핵심 대비 — 중복 허용(${}_{10}\\Pi_4$) vs 구별 불가($\\dfrac{7!}{4!\\,3!}$)",
+    "svg": "<svg role=\"img\" aria-label=\"사물함 4자리 중복순열과 4x3 격자 최단경로 같은 것이 있는 순열 비교 도표\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"296\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"162\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">기차역 사물함 4자리 (중복순열)</text>\n  <text x=\"162\" y=\"51\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">각 자리에 0~9를 중복해서 선택</text>\n  <rect x=\"38\" y=\"66\" width=\"52\" height=\"52\" rx=\"10\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"64\" y=\"99\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#111318\">3</text>\n  <rect x=\"104\" y=\"66\" width=\"52\" height=\"52\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"130\" y=\"99\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#2563eb\">7</text>\n  <rect x=\"170\" y=\"66\" width=\"52\" height=\"52\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"196\" y=\"99\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#2563eb\">7</text>\n  <rect x=\"236\" y=\"66\" width=\"52\" height=\"52\" rx=\"10\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"262\" y=\"99\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#111318\">2</text>\n  <text x=\"64\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">10가지</text>\n  <text x=\"97\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">×</text>\n  <text x=\"130\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">10가지</text>\n  <text x=\"163\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">×</text>\n  <text x=\"196\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">10가지</text>\n  <text x=\"229\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">×</text>\n  <text x=\"262\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">10가지</text>\n  <rect x=\"48\" y=\"154\" width=\"228\" height=\"26\" rx=\"8\" fill=\"#eff4ff\"/>\n  <text x=\"162\" y=\"171\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">같은 숫자(7) 반복 OK · 순서 구별</text>\n\n  <rect x=\"330\" y=\"12\" width=\"296\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"478\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">바둑판 최단경로 (같은 것 포함)</text>\n  <text x=\"478\" y=\"51\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">오른쪽(→) 4번과 위(↑) 3번 나열</text>\n  <line x1=\"382\" y1=\"64\" x2=\"382\" y2=\"136\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"428\" y1=\"64\" x2=\"428\" y2=\"136\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"474\" y1=\"64\" x2=\"474\" y2=\"136\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"520\" y1=\"64\" x2=\"520\" y2=\"136\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"566\" y1=\"64\" x2=\"566\" y2=\"136\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"382\" y1=\"136\" x2=\"566\" y2=\"136\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"382\" y1=\"112\" x2=\"566\" y2=\"112\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"382\" y1=\"88\" x2=\"566\" y2=\"88\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/><line x1=\"382\" y1=\"64\" x2=\"566\" y2=\"64\" stroke=\"#d4d4d8\" stroke-width=\"1.2\"/>\n  <path d=\"M 382 136 L 428 136 L 474 136 L 474 112 L 520 112 L 520 88 L 520 64 L 566 64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"382\" cy=\"136\" r=\"5\" fill=\"#111318\"/>\n  <text x=\"368\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <circle cx=\"566\" cy=\"64\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"580\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">B</text>\n  <rect x=\"360\" y=\"154\" width=\"236\" height=\"26\" rx=\"8\" fill=\"#f0fdf4\"/>\n  <text x=\"478\" y=\"171\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">같은 화살표는 구별 불가 (나눗셈!)</text>\n</svg>",
+    "figure_caption": "비밀번호 $4$자리는 $10^4 = 10{,}000$가지(중복 허용), $4\\times 3$ 격자 최단경로는 $\\dfrac{7!}{4!\\,3!} = 35$가지(동일 화살표 구별 불가)!",
+    "roadmap": [
+      {
+        "step": "01. 순열 (지금 여기)",
+        "desc": "순열 복습·중복순열·같은 것이 있는 순열과 최단경로"
+      },
+      {
+        "step": "02. 조합",
+        "desc": "순서를 없앤 중복조합(칸막이)과 이항정리"
+      },
+      {
+        "step": "03. 확률의 뜻과 활용",
+        "desc": "순열·조합으로 센 경우의 수를 수학적 확률로 연결"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "중복을 허용하는 배열과 허용하지 않는 배열 — 순열 ${}_n\\mathrm{P}_r$ vs 중복순열 ${}_n\\Pi_r$",
+      "tldr": "한 번 고른 것을 다시 못 쓰면 순열(${}_n\\mathrm{P}_r$), 같은 것을 또 써도 되면 중복순열(${}_n\\Pi_r = n^r$)! 배열 문제를 만나면 ‘중복 허용 여부’부터 먼저 확인한다.",
+      "concept_html": "<p>순열 문제를 풀 때 가장 먼저 갈라지는 갈림길은 딱 하나입니다. <b>“한 번 고른 것을 또 골라도 되는가?”</b></p><p>예를 들어 서로 다른 $6$명 중 $4$명을 뽑아 $1, 2, 3, 4$번이 적힌 일렬 좌석에 앉힐 때는 한 사람이 두 자리에 동시에 앉을 수 없으므로 $6 \\times 5 \\times 4 \\times 3 = {}_6\\mathrm{P}_4 = 360$가지(<b>중복 불가 순열</b>)입니다. 반면 $1, 2, 3, 4$ 네 숫자로 세 자리 비밀번호를 만들 때는 $222$처럼 같은 숫자를 여러 번 써도 되므로 $4 \\times 4 \\times 4 = 4^3 = {}_4\\Pi_3 = 64$가지(<b>중복순열</b>)가 됩니다!</p><div class='formula-box'><div class='cond-tag'>22개정 [12확통01-01] · 중복 불가 순열 vs 중복순열</div>$$\\text{중복 불가: } {}_n\\mathrm{P}_r = n(n-1)\\cdots(n-r+1) \\quad (r \\le n) \\qquad \\text{중복 허용: } {}_n\\Pi_r = n^r \\quad (r \\gt n\\text{도 가능!})$$</div>",
+      "svg": "<svg role=\"img\" aria-label=\"중복 불가 순열 6P4와 중복 허용 중복순열 4파이3의 구조 비교\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1. 중복 불가 · 순열 ₆P₄</text>\n  <text x=\"163\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">6명 중 4명을 1~4번 좌석에 앉히기</text>\n  <rect x=\"34\" y=\"72\" width=\"54\" height=\"44\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"61\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#71717a\">1번 좌석</text>\n  <text x=\"61\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">6가지</text>\n  <rect x=\"100\" y=\"72\" width=\"54\" height=\"44\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"127\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#71717a\">2번 좌석</text>\n  <text x=\"127\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">5가지</text>\n  <rect x=\"166\" y=\"72\" width=\"54\" height=\"44\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"193\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#71717a\">3번 좌석</text>\n  <text x=\"193\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">4가지</text>\n  <rect x=\"232\" y=\"72\" width=\"54\" height=\"44\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"259\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#71717a\">4번 좌석</text>\n  <text x=\"259\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">3가지</text>\n  <text x=\"163\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">한 명 앉을 때마다 후보 1씩 감소!</text>\n  <text x=\"163\" y=\"170\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">6 × 5 × 4 × 3 = 360가지</text>\n\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">2. 중복 허용 · 중복순열 ₄Π₃</text>\n  <text x=\"477\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">숫자 {1, 2, 3, 4}로 세 자리 비밀번호 만들기</text>\n  <rect x=\"358\" y=\"72\" width=\"70\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"393\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">첫째 자리</text>\n  <text x=\"393\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">4가지</text>\n  <rect x=\"442\" y=\"72\" width=\"70\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"477\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">둘째 자리</text>\n  <text x=\"477\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">4가지</text>\n  <rect x=\"526\" y=\"72\" width=\"70\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"561\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1d4ed8\">셋째 자리</text>\n  <text x=\"561\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">4가지</text>\n  <text x=\"477\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">같은 숫자 재사용 가능 → 매번 4가지 유지!</text>\n  <text x=\"477\" y=\"170\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">4 × 4 × 4 = 4³ = 64가지</text>\n</svg>",
+      "figure_title": "중복 불가 순열(${}_6\\mathrm{P}_4 = 360$) vs 중복 허용 중복순열(${}_4\\Pi_3 = 64$)",
+      "figure_caption": "후보가 1씩 줄어들면 순열(${}_n\\mathrm{P}_r$), 매 자리마다 후보 $n$개가 그대로 유지되면 중복순열($n^r$)!",
+      "worked_example": {
+        "title": "번호가 붙은 좌석에 배정하기 (중복 불가 순열)",
+        "problem": "서로 다른 $6$명 중에서 $4$명을 뽑아 번호가 $1, 2, 3, 4$로 붙은 일렬 좌석에 앉히는 경우의 수를 구하시오.",
+        "idea": "좌석에 번호가 붙어 있으므로 순서가 중요하고, 한 사람이 여러 좌석에 앉을 수 없으므로 중복이 불가능하다!",
+        "steps": [
+          "$1$번 좌석에는 $6$명 중 누구나 앉을 수 있으므로 $6$가지.",
+          "$2, 3, 4$번 좌석에는 이미 앉은 사람을 제외하고 차례로 $5, 4, 3$가지.",
+          "따라서 구하는 경우의 수는 ${}_6\\mathrm{P}_4 = 6 \\times 5 \\times 4 \\times 3 = 360$가지이다."
+        ],
+        "why": "만약 ‘$6$명의 학생이 $4$개의 동아리 중 하나씩 지원한다’면 같은 동아리에 여러 명이 지원할 수 있어 중복순열 ${}_4\\Pi_6 = 4^6$이 됩니다. 중복 가능 여부가 공식을 가릅니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 배열 문제 첫 체크",
+        "title": "문제를 읽자마자 ‘순서 유무’와 ‘중복 허용 여부’ 두 가지를 체크하라",
+        "body": "번호가 붙은 좌석·자리 배치·일대일함수는 <b>중복 불가(${}_n\\mathrm{P}_r$)</b>, 비밀번호·기명투표·일반 함수의 개수는 <b>중복 허용(${}_n\\Pi_r = n^r$)</b>입니다. 공식 기호보다 매 단계 선택 가능한 후보 수가 줄어드는지 유지되는지를 먼저 떠올리세요."
+      },
+      "think_break": {
+        "question": "네 개의 숫자 $1, 2, 3, 4$에서 중복을 허용하여 만들 수 있는 세 자리 자연수의 개수는? (중복을 허용하지 않을 때와 비교해 보세요!)",
+        "hint": "백의 자리, 십의 자리, 일의 자리에 각각 몇 가지 숫자가 올 수 있는지 곱해 보세요!",
+        "answer": "중복 허용 시 $4^3 = 64$개입니다! (중복 불가 시 ${}_4\\mathrm{P}_3 = 24$개)",
+        "explanation": "세 자리 모두 $1, 2, 3, 4$ 중 아무 숫자나 고를 수 있으므로 $4 \\times 4 \\times 4 = 4^3 = 64$개입니다."
+      },
+      "linked_items": {
+        "range": "1~20번, 76~90번",
+        "label": "순열 복습·중복순열 기초·자릿수·함수 개수"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "중복순열 ${}_n\\Pi_r$ — 편지 $4$통과 우체통 $3$개, $3^4$일까 $4^3$일까?",
+      "tldr": "공식 외우다 밑과 지수를 거꾸로 쓰면 바로 오답! “누가 선택을 하는가?”를 물으면 지수 자리가 즉시 결정된다.",
+      "concept_html": "<p>학생들이 중복순열에서 제일 많이 헷갈리는 질문부터 해 볼까요? <b>서로 다른 편지 $4$통을 우체통 $3$개($A, B, C$)에 넣는 경우의 수(각 편지는 한 곳에 넣고, 비는 우체통과 여러 통이 든 우체통을 허용)는 $3^4 = 81$일까요, $4^3 = 64$일까요?</b></p><p>잠깐, 반대로 상상해 보세요. 만약 $4^3$이라면 ‘우체통 $A$가 편지 $1$을 고르고, 우체통 $B$도 편지 $1$을 고른다’는 뜻인데… <b>편지 $1$통을 찢어서 두 우체통에 동시에 넣을 수는 없죠!</b> 반면 <b>편지 $1$번</b> 입장에서는 $A, B, C$ 중 $3$가지, 편지 $2$번도 $3$가지, $3$번도 $3$가지, $4$번도 $3$가지입니다. 아하! <b>선택하는 주체(편지 $4$통)가 지수, 선택받는 후보(우체통 $3$개)가 밑</b>이 되어 $3 \\times 3 \\times 3 \\times 3 = 3^4 = 81$이 됩니다!</p><div class='formula-box'><div class='cond-tag'>중복순열의 수 · 서로 다른 $n$개에서 중복 허용해 $r$개 나열 ($n \\ge 1,\\; r \\ge 0$)</div>$${}_n\\Pi_r = \\underbrace{n \\times n \\times \\cdots \\times n}_{r\\text{개}} = n^r \\qquad (r \\gt n\\text{ 이어도 성립!})$$</div><ul><li><b>함수의 개수와 100% 같다</b>: 정의역 $X$($r$개)에서 공역 $Y$($n$개)로 가는 함수는 정의역 원소 하나당 화살표 $1$개씩만 쏘므로, 화살표를 쏘는 정의역이 지수($r$), 과녁인 공역이 밑($n$) $\\implies n^r$!</li><li><b>$0$이 끼어 있는 자연수</b>: 맨 앞자리에는 $0$이 못 오므로 맨 앞자리만 따로 세고, 나머지 자리에 중복순열을 곱하세요.</li></ul>",
+      "figure_title": "중복순열 밑($n$)과 지수($r$) 판별 — 편지 4통이 우체통 3개를 고른다 ($3^4 = 81$)",
+      "svg": "<svg role=\"img\" aria-label=\"편지 4통을 우체통 3개에 넣는 중복순열 매핑 도식: 선택 주체 4개가 각각 후보 3개를 선택해 3x3x3x3=81가지\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p1s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"16\" y=\"14\" width=\"186\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"109\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">선택 주체 (지수 r = 4)</text>\n  <rect x=\"44\" y=\"48\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"109\" y=\"65\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">편지 1  (3가지 선택)</text>\n  <rect x=\"44\" y=\"82\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"109\" y=\"99\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">편지 2  (3가지 선택)</text>\n  <rect x=\"44\" y=\"116\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"109\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">편지 3  (3가지 선택)</text>\n  <rect x=\"44\" y=\"150\" width=\"130\" height=\"26\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"109\" y=\"167\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">편지 4  (3가지 선택)</text>\n\n  <!-- Arrows from letters to mailboxes -->\n  <line x1=\"178\" y1=\"61\" x2=\"298\" y2=\"66\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p1s2-arr)\"/>\n  <line x1=\"178\" y1=\"95\" x2=\"298\" y2=\"69\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p1s2-arr)\"/>\n  <line x1=\"178\" y1=\"129\" x2=\"298\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p1s2-arr)\"/>\n  <line x1=\"178\" y1=\"163\" x2=\"298\" y2=\"156\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p1s2-arr)\"/>\n\n  <!-- Middle: Mailboxes -->\n  <rect x=\"304\" y=\"14\" width=\"142\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"375\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">후보 (밑 n = 3)</text>\n  <rect x=\"326\" y=\"52\" width=\"98\" height=\"32\" rx=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"375\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">우체통 A</text>\n  <rect x=\"326\" y=\"96\" width=\"98\" height=\"32\" rx=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"375\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">우체통 B</text>\n  <rect x=\"326\" y=\"140\" width=\"98\" height=\"32\" rx=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"375\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">우체통 C</text>\n\n  <!-- Right summary -->\n  <rect x=\"462\" y=\"14\" width=\"162\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"543\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">누가 고르나?</text>\n  <text x=\"543\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">편지가 우체통을 고른다!</text>\n  <rect x=\"478\" y=\"86\" width=\"130\" height=\"44\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"543\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">3 × 3 × 3 × 3</text>\n  <text x=\"543\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">= 81가지</text>\n  <rect x=\"478\" y=\"142\" width=\"130\" height=\"34\" rx=\"8\" fill=\"#fef2f2\"/>\n  <text x=\"543\" y=\"157\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">주의! 4×4×4 아님</text>\n  <text x=\"543\" y=\"171\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">(편지 1통이 2곳 불가)</text>\n</svg>",
+      "figure_caption": "화살표를 쏘는 주체(편지 $4$통)가 지수, 과녁(우체통 $3$개)이 밑 $\\implies {}_3\\Pi_4 = 3^4 = 81$!",
+      "worked_example": {
+        "title": "$0$을 포함한 중복 허용 세 자리 짝수의 개수",
+        "problem": "다섯 개의 숫자 $0, 1, 2, 3, 4$에서 중복을 허락하여 만들 수 있는 세 자리 자연수 중 짝수의 개수를 구하시오.",
+        "idea": "백의 자리($0$ 금지)와 일의 자리(짝수만 가능)에 제약이 있다! 제약이 있는 자리부터 채우고, 중복 허용이므로 두 자리가 서로 영향을 주지 않는다.",
+        "steps": [
+          "백의 자리: $0$을 제외한 $1, 2, 3, 4$ 중 선택 $\\to 4$가지.",
+          "일의 자리: 짝수이므로 $0, 2, 4$ 중 선택 $\\to 3$가지.",
+          "십의 자리: 제한 없이 $5$개 모두 가능 $\\to 5$가지.",
+          "곱의 법칙에 의해 $4 \\times 5 \\times 3 = 60$가지."
+        ],
+        "why": "중복이 허용되기 때문에 백의 자리와 일의 자리가 겹칠 걱정이 전혀 없습니다. 만약 중복 불가였다면 일의 자리가 $0$일 때와 $2, 4$일 때를 꼭 나눠야 합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 함수로 번역하기",
+        "title": "우체통·호텔 방·기명투표 문제가 보이면 전부 ‘정의역 → 공역’ 함수로 번역하라",
+        "body": "투표자 $5$명이 후보 $3$명에게 기명투표한다면? 투표자 $1$명이 후보 $2$명에게 투표할 수 없으니 <b>투표자(5명)가 정의역(지수), 후보(3명)가 공역(밑)</b>입니다. 답은 바로 $3^5 = 243$!"
+      },
+      "think_break": {
+        "question": "정의역 $X = \\{1, 2, 3\\}$에서 공역 $Y = \\{a, b, c, d\\}$로의 함수 $f$의 개수는 $3^4$일까요, $4^3$일까요?",
+        "hint": "$1, 2, 3$이 각각 화살표를 쏘는 주체입니다. 각 원소가 고를 수 있는 후보가 몇 개인지 곱해 보세요!",
+        "answer": "정답은 $4^3 = 64$개입니다!",
+        "explanation": "$f(1), f(2), f(3)$이 각각 $4$가지씩 선택할 수 있으므로 $4 \\times 4 \\times 4 = 4^3 = 64$개입니다."
+      },
+      "linked_items": {
+        "range": "21~50번, 91~115번",
+        "label": "중복순열 기호·우체통·함수의 개수·자연수 만들기"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "같은 것이 있는 순열 — 왜 같은 문자 개수만큼 팩토리얼로 나눌까?",
+      "tldr": "같은 문자에 임시로 번호표를 붙여 일렬로 세운 뒤($n!$), 번호표를 떼면서 겹치는 묶음($p!\\,q!\\cdots$)으로 나눈다.",
+      "concept_html": "<p>문자 $a, a, a, b$ $4$개를 일렬로 나열하면 몇 가지일까요? 직접 적어 보면 <b>$aaab,\\; aaba,\\; abaa,\\; baaa$ 딱 $4$가지</b>뿐입니다. 그런데 $4! = 24$가 아니라 왜 하필 $4$가지일까요?</p><p>잠깐! 똑같은 $a$ 세 개에 몰래 이름표 $a_1, a_2, a_3$를 붙여 보세요. 그러면 $a, a, a, b$ 하나를 만들 때도 $a_1 a_2 a_3 b,\\; a_1 a_3 a_2 b,\\; \\dots,\\; a_3 a_2 a_1 b$까지 <b>$3! = 6$가지가 서로 다른 줄로 세어집니다.</b> 이제 이름표를 떼는 순간, <b>$6$줄이 단 $1$줄($aaab$)로 합체</b>되죠! 아하! 전체 $4! = 24$를 겹치는 묶음 크기 $3! = 6$으로 나누면 $\\dfrac{4!}{3!} = 4$가지가 딱 떨어집니다!</p><div class='formula-box'><div class='cond-tag'>같은 것이 있는 순열 · 총 $n$개 중 같은 것이 각각 $p, q, \\dots, r$개 ($p+q+\\cdots+r = n$)</div>$$\\dfrac{n!}{p!\\,q!\\cdots r!}$$</div><ul><li><b>왜 뺄셈이 아니라 나눗셈일까?</b> 어떤 배열을 고르더라도 같은 문자 $p$개가 자기들끼리 자리 바꾸는 $p!$가지가 <b>똑같이 곱해져 있으므로</b> 나눗셈으로 원상 복구하는 것입니다.</li><li><b>조합 ${}_n\\mathrm{C}_r$과의 숨은 연결</b>: 같은 문자 $a$가 $r$개, $b$가 $(n-r)$개라면 $\\dfrac{n!}{r!(n-r)!} = {}_n\\mathrm{C}_r$과 정확히 똑같습니다!</li></ul>",
+      "figure_title": "이름표 붙였다 떼기 원리 — $a_1, a_2, a_3$의 $3! = 6$줄이 이름표를 떼면 $1$줄로 합체!",
+      "svg": "<svg role=\"img\" aria-label=\"같은 문자 a 3개와 b 1개를 나열할 때 이름표를 떼면 6가지가 1가지로 합쳐져 3!으로 나누는 원리 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p1s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"16\" y=\"14\" width=\"248\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"140\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">이름표를 붙였을 때 (6가지)</text>\n  <text x=\"140\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">a₁, a₂, a₃가 서로 다르면 3! = 6줄</text>\n  <rect x=\"34\" y=\"66\" width=\"96\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"82\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">a₁ a₂ a₃ b</text>\n  <rect x=\"150\" y=\"66\" width=\"96\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"198\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">a₁ a₃ a₂ b</text>\n  <rect x=\"34\" y=\"102\" width=\"96\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"82\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">a₂ a₁ a₃ b</text>\n  <rect x=\"150\" y=\"102\" width=\"96\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"198\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">a₂ a₃ a₁ b</text>\n  <rect x=\"34\" y=\"138\" width=\"96\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"82\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">a₃ a₁ a₂ b</text>\n  <rect x=\"150\" y=\"138\" width=\"96\" height=\"28\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"198\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">a₃ a₂ a₁ b</text>\n\n  <!-- Center Arrow -->\n  <line x1=\"274\" y1=\"102\" x2=\"366\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#p1s3-arr)\"/>\n  <rect x=\"278\" y=\"64\" width=\"84\" height=\"26\" rx=\"7\" fill=\"#fef3c7\"/>\n  <text x=\"320\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">이름표 제거!</text>\n  <text x=\"320\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">6개 → 1개로 합체</text>\n  <text x=\"320\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">(3!으로 나눈다)</text>\n\n  <!-- Right Result -->\n  <rect x=\"376\" y=\"14\" width=\"248\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"500\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">이름표를 떼면 단 1가지!</text>\n  <rect x=\"424\" y=\"68\" width=\"152\" height=\"50\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"500\" y=\"100\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#111318\">a  a  a  b</text>\n  <rect x=\"404\" y=\"134\" width=\"192\" height=\"40\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"500\" y=\"152\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">전체 4! = 24가지를 3! = 6으로 나눔</text>\n  <text x=\"500\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">결과 = 단 4가지!</text>\n</svg>",
+      "figure_caption": "전체 $4! = 24$가지에서 $a$ 세 개의 내부 순서 $3! = 6$을 나누면 $\\dfrac{4!}{3!} = 4$가지!",
+      "worked_example": {
+        "title": "같은 숫자가 포함된 여섯 자리 자연수 (맨 앞자리 0 제외)",
+        "problem": "여섯 개의 숫자 $0, 1, 1, 2, 2, 2$를 모두 일렬로 나열하여 만들 수 있는 여섯 자리 자연수의 개수를 구하시오.",
+        "idea": "전체 나열에서 맨 앞자리가 $0$인 경우만 빼는 ‘여사건’이 가장 빠르고 깔끔하다!",
+        "steps": [
+          "일단 $0$ 위치 제한 없이 $6$개 모두 나열: $\\dfrac{6!}{2!\\,3!} = \\dfrac{720}{2 \\times 6} = 60$가지.",
+          "맨 앞자리가 $0$으로 고정된 경우: 남은 $1, 1, 2, 2, 2$ 나열 $\\to \\dfrac{5!}{2!\\,3!} = \\dfrac{120}{12} = 10$가지.",
+          "따라서 여섯 자리 자연수는 $60 - 10 = 50$가지."
+        ],
+        "why": "맨 앞자리가 $1$일 때와 $2$일 때로 케이스를 나눠도 $20 + 30 = 50$으로 같지만, 여사건(전체 $-$ 맨 앞 $0$)이 실수가 훨씬 적습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 팩토리얼 약분 습관",
+        "title": "큰 팩토리얼은 끝까지 곱하지 말고 분모에서 가장 큰 팩토리얼로 먼저 약분하라",
+        "body": "$\\dfrac{7!}{4!\\,3!}$를 계산할 때 $7! = 5040$을 구하지 마세요! $\\dfrac{7\\times 6\\times 5}{3\\times 2\\times 1} = 35$처럼 가장 큰 $4!$을 바로 날려 버려야 계산 속도와 정확도가 동시에 올라갑니다."
+      },
+      "think_break": {
+        "question": "단어 $\\text{BANANA}$의 $6$개 문자를 모두 일렬로 나열하는 경우의 수는 얼마일까요?",
+        "hint": "$B$ $1$개, $A$ $3$개, $N$ $2$개입니다. $6!$을 무엇과 무엇으로 나눠야 할까요?",
+        "answer": "정답은 $60$가지입니다!",
+        "explanation": "$\\dfrac{6!}{3!\\,2!} = \\dfrac{6\\times 5\\times 4}{2\\times 1} = 60$가지입니다."
+      },
+      "linked_items": {
+        "range": "51~60번, 116~130번",
+        "label": "같은 것이 있는 순열 기본·양 끝·이웃·자연수"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "순서가 정해진 순열 & 바둑판 최단경로 — 둘 다 똑같은 ‘같은 것 나열’!",
+      "tldr": "“$a$가 $b$보다 앞에 온다”처럼 순서가 고정된 문자는 똑같은 빈칸($\\square$)으로 취급하고, 최단경로는 $\\to$와 $\\uparrow$의 나열로 번역한다.",
+      "concept_html": "<p>문제에서 <b>“$a, b, c, d, e$ $5$개를 일렬로 나열하는데, $a$는 $b$보다 앞에, $b$는 $c$보다 앞에 오게 해 달라”</b>고 하면 갑자기 막막해지죠? 그런데 여기 마법 같은 치환이 있습니다!</p><p>$a, b, c$ 세 문자를 그냥 <b>똑같이 생긴 빈칸 $\\square, \\square, \\square$</b>으로 바꿔 놓고, $\\square, \\square, \\square, d, e$를 자유롭게 나열해 보세요. 예를 들어 $\\square\\, d\\, \\square\\, e\\, \\square$가 나왔다면, <b>세 빈칸에 왼쪽부터 $a, b, c$를 넣는 방법은 오직 $1$가지($a\\, d\\, b\\, e\\, c$)뿐입니다!</b> 아하! 순서가 정해진 $k$개의 문자는 <b>‘서로 같은 문자 $k$개’로 보고 $k!$으로 나누면 끝</b>입니다.</p><div class='formula-box'><div class='cond-tag'>순서 고정 순열 &amp; 격자 최단경로 · 가로 $p$칸, 세로 $q$칸</div>$$\\text{순서 고정} = \\dfrac{n!}{k!} \\qquad\\quad \\text{격자 최단경로} = \\dfrac{(p+q)!}{p!\\,q!}$$</div><ul><li><b>지점 $P$를 꼭 지나기</b>: $(A \\to P\\text{ 최단경로}) \\times (P \\to B\\text{ 최단경로})$로 두 직사각형의 곱!</li><li><b>지점 $Q$를 피해서 가기</b>: 전체 최단경로에서 $Q$를 지나가는 경로를 빼면($\\text{전체} - (A\\to Q\\to B)$) 깔끔하게 해결됩니다.</li></ul>",
+      "figure_title": "순서 고정 치환($\\square, \\square, \\square$)과 경유점 $P$의 두 직사각형 분해",
+      "svg": "<svg role=\"img\" aria-label=\"순서가 정해진 문자를 같은 빈칸으로 치환하는 원리와 경유점 P를 기준으로 두 직사각형으로 분해하는 최단경로 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p1s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left Card: Fixed Order -> Same Box -->\n  <rect x=\"14\" y=\"14\" width=\"294\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"161\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 순서 고정 (a → b → c) = 같은 빈칸!</text>\n  <text x=\"161\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">먼저 □, □, □, d, e 를 자유롭게 나열</text>\n  <rect x=\"44\" y=\"68\" width=\"36\" height=\"32\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"62\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#2563eb\">□</text>\n  <rect x=\"88\" y=\"68\" width=\"36\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"106\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">d</text>\n  <rect x=\"132\" y=\"68\" width=\"36\" height=\"32\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"150\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#2563eb\">□</text>\n  <rect x=\"176\" y=\"68\" width=\"36\" height=\"32\" rx=\"7\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"194\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">e</text>\n  <rect x=\"220\" y=\"68\" width=\"36\" height=\"32\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"238\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#2563eb\">□</text>\n\n  <line x1=\"161\" y1=\"106\" x2=\"161\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#p1s4-arr)\"/>\n  <text x=\"235\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">왼쪽부터 a, b, c 자동 투입</text>\n\n  <rect x=\"44\" y=\"134\" width=\"212\" height=\"34\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"150\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#14532d\">a   d   b   e   c  (유일!)</text>\n\n  <!-- Right Card: Waypoint P Decomposition -->\n  <rect x=\"322\" y=\"14\" width=\"304\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"474\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 지점 P 경유 최단경로 = 두 직사각형 곱!</text>\n  <rect x=\"366\" y=\"122\" width=\"92\" height=\"30\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <rect x=\"458\" y=\"62\" width=\"92\" height=\"60\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <line x1=\"366\" y1=\"62\" x2=\"366\" y2=\"152\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"412\" y1=\"62\" x2=\"412\" y2=\"152\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"458\" y1=\"62\" x2=\"458\" y2=\"152\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"504\" y1=\"62\" x2=\"504\" y2=\"152\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"550\" y1=\"62\" x2=\"550\" y2=\"152\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"366\" y1=\"152\" x2=\"550\" y2=\"152\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"366\" y1=\"122\" x2=\"550\" y2=\"122\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"366\" y1=\"92\" x2=\"550\" y2=\"92\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/><line x1=\"366\" y1=\"62\" x2=\"550\" y2=\"62\" stroke=\"#d4d4d8\" stroke-width=\"1.1\"/>\n  <circle cx=\"366\" cy=\"152\" r=\"4.5\" fill=\"#111318\"/>\n  <text x=\"354\" y=\"156\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <circle cx=\"458\" cy=\"122\" r=\"5.5\" fill=\"#dc2626\"/>\n  <text x=\"470\" y=\"136\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">P</text>\n  <circle cx=\"550\" cy=\"62\" r=\"4.5\" fill=\"#14532d\"/>\n  <text x=\"560\" y=\"66\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">B</text>\n  <text x=\"474\" y=\"180\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">(A→P: 3가지) × (P→B: 6가지) = 18가지</text>\n</svg>",
+      "figure_caption": "순서가 정해진 $a, b, c$는 같은 $\\square$로 치환($\\dfrac{5!}{3!}=20$), $P$ 경유는 $(A\\to P)\\times(P\\to B) = 3\\times 6 = 18$!",
+      "worked_example": {
+        "title": "$P(2, 1)$을 반드시 지나는 최단경로",
+        "problem": "막힌 변이 없는 가로 $4$칸, 세로 $3$칸 직사각형 격자에서 왼쪽 아래 $A(0,0)$에서 오른쪽 위 $B(4,3)$까지 최단경로로 갈 때, $P(2,1)$을 반드시 지나는 경로의 수를 구하시오.",
+        "idea": "$A(0,0) \\to P(2,1)$은 가로 $2$칸·세로 $1$칸, $P(2,1) \\to B(4,3)$은 가로 $2$칸·세로 $2$칸이다. 두 구간의 경로 수를 곱한다!",
+        "steps": [
+          "$A(0,0) \\to P(2,1)$: 오른쪽 $2$번, 위 $1$번 $\\implies \\dfrac{3!}{2!\\,1!} = 3$가지.",
+          "$P(2,1) \\to B(4,3)$: 오른쪽 $2$번, 위 $2$번 $\\implies \\dfrac{4!}{2!\\,2!} = 6$가지.",
+          "곱의 법칙에 의해 $3 \\times 6 = 18$가지."
+        ],
+        "why": "최단경로는 뒤로 돌아가지 않으므로 $P$를 지나는 모든 경로는 왼쪽 아래 직사각형과 오른쪽 위 직사각형 내부에만 존재합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 끊어진 길 대처법",
+        "title": "호수나 공사 구간이 복잡한 격자는 ‘대각선 필수 경유점’을 잡거나 합의 법칙으로 직접 적어라",
+        "body": "장애물이 여러 곳이라 여사건이 복잡해 보이면, $A$에서 $B$로 가는 대각선 위에 서로 동시에 지날 수 없는 경유점 $P_1, P_2, P_3$을 잡아 각각 곱해 더하세요. 격자가 작을 때는 꼭짓점마다 왼쪽+아래 숫자를 직접 더해 나가는 합의 법칙이 가장 안전합니다!"
+      },
+      "think_break": {
+        "question": "문자 $a, b, c, d, e$를 일렬로 나열할 때, 모음 $a$가 $e$보다 반드시 앞에 오도록 나열하는 경우의 수는?",
+        "hint": "$a$와 $e$를 똑같은 빈칸 $\\square, \\square$로 바꿔 놓고 $5$개를 나열해 보세요!",
+        "answer": "정답은 $60$가지입니다!",
+        "explanation": "$\\square, \\square, b, c, d$를 나열하는 경우의 수는 $\\dfrac{5!}{2!} = 60$가지이며, 각 경우마다 앞의 $\\square$에 $a$, 뒤의 $\\square$에 $e$가 자동으로 들어갑니다."
+      },
+      "linked_items": {
+        "range": "61~75번, 131~150번",
+        "label": "순서 고정 순열·최단경로·지점 경유 및 회피"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "중복순열에서 밑($n$)과 지수($r$) 뒤바꾸기",
+      "wrong": "편지 $4$통을 우체통 $3$개에 넣는 경우의 수는 $4^3 = 64$이다.",
+      "missing_condition": "편지 $1$통이 여러 우체통에 들어갈 수 없으므로 편지가 선택 주체(지수)!",
+      "right": "편지 $1$통당 $3$가지 선택이므로 ${}_3\\Pi_4 = 3^4 = 81$가지이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "함수의 개수에서 정의역과 공역의 밑·지수 뒤바꾸기",
+      "wrong": "정의역 $X=\\{1, 2, 3\\}$에서 공역 $Y=\\{a, b, c, d\\}$로의 함수의 개수는 $3^4 = 81$이다.",
+      "missing_condition": "정의역의 원소 $1, 2, 3$이 각각 공역의 $4$개 원소 중 하나를 선택함",
+      "right": "$f(1), f(2), f(3)$이 각각 $4$가지씩 선택하므로 ${}_4\\Pi_3 = 4^3 = 64$개이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "숫자 $0$이 맨 앞에 오는 자연수 누락",
+      "wrong": "$0, 1, 1, 2, 2, 2$로 만드는 여섯 자리 자연수는 $\\dfrac{6!}{2!\\,3!} = 60$이다.",
+      "missing_condition": "자연수의 최고차 자리에는 $0$이 올 수 없음",
+      "right": "맨 앞이 $0$인 경우 $\\dfrac{5!}{2!\\,3!} = 10$을 반드시 빼서 $60 - 10 = 50$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "순열 vs 중복순열",
+      "math": "중복 불가: ${}_n\\mathrm{P}_r$, 중복 허용: ${}_n\\Pi_r = n^r$",
+      "condition": "순열은 $r \\le n$, 중복순열은 $r \\gt n$도 가능",
+      "counterexample": "같은 원소 재사용 가능 여부를 문제에서 반드시 확인"
+    },
+    {
+      "label": "중복순열",
+      "math": "${}_n\\Pi_r = n^r$",
+      "condition": "후보(밑) $n$개, 선택 주체(지수) $r$개",
+      "counterexample": "편지 $4$통 $\\to$ 우체통 $3$개는 $3^4$ ($4^3$ 아님)"
+    },
+    {
+      "label": "함수의 개수",
+      "math": "$|Y|^{|X|} = n^r$",
+      "condition": "$f: X \\to Y$, $|X|=r,\\; |Y|=n$",
+      "counterexample": "일대일함수는 중복 불가이므로 ${}_n\\mathrm{P}_r$"
+    },
+    {
+      "label": "같은 것이 있는 순열",
+      "math": "$\\dfrac{n!}{p!\\,q!\\cdots r!}$",
+      "condition": "$p+q+\\cdots+r = n$",
+      "counterexample": "$0$ 포함 자연수는 맨 앞 $0$ 케이스 차감 필수"
+    },
+    {
+      "label": "순서 고정 순열",
+      "math": "$\\dfrac{n!}{k!}$",
+      "condition": "$k$개의 상대적 순서가 고정됨",
+      "counterexample": "순서 고정된 $k$개를 같은 $\\square$로 치환"
+    },
+    {
+      "label": "격자 최단경로",
+      "math": "$\\dfrac{(p+q)!}{p!\\,q!}$",
+      "condition": "가로 $p$칸, 세로 $q$칸 직사각형 격자",
+      "counterexample": "$P$ 경유는 곱, $Q$ 회피는 전체 $-$ 경유"
+    }
+  ],
+  "linked_basic_set_id": "b7210e54-de53-4bfe-8d57-e7a539f3e369",
+  "linked_basic_set_title": "확통 SN기초훈련 01단원 — 순열 (150제)",
+  "creative_spark": {
+    "badge": "COSMIC SHUFFLE · 우주를 압도하는 팩토리얼",
+    "title": "트럼프 카드 $52$장을 한 번 섞으면, 우주 최초의 배열이 탄생한다",
+    "story": "<p>트럼프 카드 한 벌($52$장)을 손으로 잘 섞어 테이블에 내려놓는 순간, 당신은 어쩌면 <b>우주 탄생 이래 단 한 번도 존재한 적 없는 배열</b>을 만들어 냈을 가능성이 압도적으로 높습니다. $52$장의 카드를 일렬로 나열하는 순열의 수는 $52! \\approx 8.07 \\times 10^{67}$인데, 이 숫자는 지구에 있는 모든 모래알의 수보다도, 심지어 우리 은하의 별의 수보다도 비교할 수 없을 만큼 큽니다.</p><p>우주의 나이는 약 $138$억 년으로 초로 환산해도 약 $4.35 \\times 10^{17}$초에 불과합니다. 가령 지금의 전 세계 인구 약 $80$억 명이 빅뱅 직후부터 쉬지 않고 매초 카드를 한 번씩 섞어 왔다고 해도, 지금까지 만든 총 배열 수는 약 $3.5 \\times 10^{27}$가지뿐입니다. $52!$ 전체에서 차지하는 비율은 $10^{-40}$ 수준이니, 우리가 매번 카드를 섞을 때마다 사실상 <b>인류 역사상 최초이자 유일한 순열</b>을 창조하는 셈입니다.</p>",
+    "takeaway": "순열 $n!$은 $n$이 조금만 커져도 우주적 규모로 폭발하며, 단 한 번의 카드 셔플에도 천문학적인 경우의 수가 담겨 있다."
+  },
+  "math_history": {
+    "era": "1713년 · 1808년",
+    "mathematician": "야코프 베르누이 & 크리스티앙 크랑프",
+    "title": "끝없는 곱셈이 낳은 감탄의 기호, 느낌표 $n!$의 탄생",
+    "story": "<p>17세기 말까지도 여러 물건을 일렬로 늘어놓는 경우의 수를 세는 일은 일일이 나열해 보는 고된 수작업에 가까웠습니다. 스위스의 수학자 <b>야코프 베르누이</b>는 사후인 1713년 출간된 명저 《추측술(<i>Ars Conjectandi</i>)》 제2부에서 순열과 조합의 법칙을 체계적으로 다루며, 글자 배열이나 주사위 눈의 경우를 막연한 직관이 아니라 $n(n-1)(n-2)\\cdots 1$이라는 일반 공식으로 다루는 길을 열었습니다.</p><p>하지만 $n$이 커질수록 $1 \\times 2 \\times 3 \\times \\cdots \\times n$을 매번 길게 쓰거나 꺾쇠 기호로 표기하는 일은 식자공과 수학자 모두에게 큰 골칫거리였습니다. 결국 1808년 프랑스의 수학자 <b>크리스티앙 크랑프(Christian Kramp)</b>는 《보편산술 원론》에서 인쇄의 번거로움을 단숨에 해결하기 위해 오늘날의 계승 기호 <b>$n!$</b>을 처음 도입했습니다. 숫자가 조금만 커져도 폭발적으로 치솟는 계승의 크기를 보며 감탄한다는 뜻과도 절묘하게 어울려, 이 느낌표 기호는 점차 전 세계 수학의 표준 기호로 자리 잡았습니다.</p>",
+    "legacy": "베르누이의 체계화와 크랑프의 기호 $n!$ 덕분에, 손으로 셀 수 없던 거대한 배열의 세계가 단 두 글자의 수식으로 압축되었다."
+  }
+}

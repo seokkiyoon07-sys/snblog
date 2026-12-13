@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학1 01단원 다항식의 연산">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학1 · 01단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 01</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">다항식의 연산</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">다항식은 ‘문자로 이루어진 수’ — 정리 · 곱셈 공식 · 나눗셈 항등식 A = BQ + R까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 680 260" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="poly3d-floor-shadow">
+      <stop offset="0" stop-color="#193a64" stop-opacity=".29"/>
+      <stop offset=".55" stop-color="#244d79" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#244d79" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="poly3d-top" gradientUnits="userSpaceOnUse" x1="148" y1="23" x2="172" y2="76">
+      <stop offset="0" stop-color="#fcfeff" stop-opacity=".9"/>
+      <stop offset=".48" stop-color="#e3f6ff" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#a9d8f4" stop-opacity=".82"/>
+    </linearGradient>
+    <linearGradient id="poly3d-front" gradientUnits="userSpaceOnUse" x1="94" y1="70" x2="220" y2="177">
+      <stop offset="0" stop-color="#c8edff" stop-opacity=".73"/>
+      <stop offset=".48" stop-color="#8ac7ee" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#5797d0" stop-opacity=".79"/>
+    </linearGradient>
+    <linearGradient id="poly3d-side" gradientUnits="userSpaceOnUse" x1="222" y1="81" x2="315" y2="137">
+      <stop offset="0" stop-color="#639fd6" stop-opacity=".82"/>
+      <stop offset=".56" stop-color="#427dbb" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#244e87" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="poly3d-section" gradientUnits="userSpaceOnUse" x1="126" y1="160" x2="304" y2="63">
+      <stop offset="0" stop-color="#eaf9ff" stop-opacity=".1"/>
+      <stop offset=".64" stop-color="#e0f4ff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#c0dbff" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="poly3d-glass-sheen" gradientUnits="userSpaceOnUse" x1="104" y1="65" x2="126" y2="128">
+      <stop offset="0" stop-color="#fff" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="poly3d-rim" gradientUnits="userSpaceOnUse" x1="82" y1="66" x2="231" y2="155">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".62" stop-color="#f2fcff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#d4f1ff" stop-opacity=".54"/>
+    </linearGradient>
+    <linearGradient id="poly3d-diagonal" gradientUnits="userSpaceOnUse" x1="79" y1="178" x2="313" y2="24">
+      <stop offset="0" stop-color="#2851b7"/>
+      <stop offset=".52" stop-color="#2d67e8"/>
+      <stop offset="1" stop-color="#1246bc"/>
+    </linearGradient>
+    <linearGradient id="poly3d-card-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff7ff"/>
+      <stop offset="1" stop-color="#e3eeff"/>
+    </linearGradient>
+    <filter id="poly3d-card-shadow" x="-10%" y="-25%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#274a77" flood-opacity=".11"/>
+    </filter>
+    <marker id="poly3d-dimension-arrow" viewBox="0 0 7 7" refX="6.4" refY="3.5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M1 1 6.1 3.5 1 6" fill="none" stroke="#536b85" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="190" cy="179" rx="153" ry="28" fill="url(#poly3d-floor-shadow)" transform="rotate(-5 190 179)"/>
+
+      <path d="M79 66 170 24H313L222 66Z" fill="url(#poly3d-top)"/>
+      <path d="M79 66H222V178H79Z" fill="url(#poly3d-front)"/>
+      <path d="M222 66 313 24V136L222 178Z" fill="url(#poly3d-side)"/>
+
+      <path d="M89 63 171 26H302L235 57Z" fill="url(#poly3d-glass-sheen)" opacity=".66"/>
+      <path d="M80 67H221L80 124Z" fill="url(#poly3d-glass-sheen)" opacity=".52"/>
+      <path d="M225 68 309 29V37L225 78Z" fill="#d7f1ff" opacity=".19"/>
+
+      <path d="M79 178 313 136V24Z" fill="url(#poly3d-section)"/>
+      <path d="M79 178 170 136H313M170 136V24" fill="none" stroke="#2c5b85" stroke-opacity=".72" stroke-width="1.25" stroke-dasharray="2 4.6"/>
+      <path d="M79 178 313 136" fill="none" stroke="#f2faff" stroke-opacity=".79" stroke-width="1.3" stroke-dasharray="4 4"/>
+      <path d="M300 138.33V127.83L313 125.5" fill="none" stroke="#effaff" stroke-opacity=".87" stroke-width="1.2"/>
+
+      <path d="M79 66 170 24H313V136L222 178H79ZM79 66H222L313 24M222 66V178" fill="none" stroke="#356287" stroke-opacity=".81" stroke-width="1.5"/>
+      <path d="M80 176V67H221V175M224.5 67 311.5 27" fill="none" stroke="url(#poly3d-rim)" stroke-width="1.7"/>
+      <path d="M83 177H220L310 136" fill="none" stroke="#c8eaff" stroke-opacity=".43" stroke-width="1"/>
+
+      <path d="M79 178 313 24" fill="none" stroke="#264da9" stroke-opacity=".13" stroke-width="8"/>
+      <path d="M79 178 313 24" fill="none" stroke="#f3faff" stroke-opacity=".86" stroke-width="4.8"/>
+      <path d="M79 178 313 24" fill="none" stroke="url(#poly3d-diagonal)" stroke-width="2.7"/>
+      <g fill="#2459d3" stroke="#f4fbff" stroke-width="1.5">
+        <circle cx="79" cy="178" r="3.5"/>
+        <circle cx="313" cy="24" r="3.5"/>
+      </g>
+
+      <path d="M175 101 183 109" fill="none" stroke="#305bb0" stroke-width="1.1"/>
+      <rect x="111" y="79" width="82" height="24" rx="2" fill="#f6fcff" fill-opacity=".95" stroke="#779ed0" stroke-opacity=".62"/>
+      <text x="152" y="95" text-anchor="middle" fill="#234aa0" font-size="12.5" font-weight="700">대각선 d</text>
+
+      <g fill="none" stroke="#9db0c4" stroke-width=".9">
+        <path d="M79 183V219M222 183V219M74 66H44M74 178H44"/>
+        <path d="M224 182 235 205M315 140 326 163"/>
+      </g>
+      <g fill="none" stroke="#536b85" stroke-width="1.05" marker-start="url(#poly3d-dimension-arrow)" marker-end="url(#poly3d-dimension-arrow)">
+        <path d="M79 214H222"/>
+        <path d="M49 66V178"/>
+        <path d="M232 199 323 157"/>
+      </g>
+      <g fill="#263e59" font-size="13" font-weight="650" text-anchor="middle">
+        <text x="150.5" y="238">a (가로)</text>
+        <text x="287" y="195">b (세로)</text>
+        <text x="29" y="122" transform="rotate(-90 29 122)">c (높이)</text>
+      </g>
+    </g>
+
+    <g stroke-width="1">
+      <rect x="365" y="17" width="295" height="66" rx="2" fill="#fff" stroke="#dce6f0"/>
+      <rect x="365" y="94" width="295" height="66" rx="2" fill="#fff" stroke="#dce6f0"/>
+      <rect x="365" y="171" width="295" height="77" rx="2" fill="url(#poly3d-card-blue)" stroke="#a9c5f5"/>
+    </g>
+    <rect x="377" y="184" width="3" height="51" rx="1.5" fill="#3269d7"/>
+
+    <g fill="#172d46" font-size="15" font-weight="700">
+      <text x="389" y="42">1. 모서리 길이의 합</text>
+      <text x="389" y="119">2. 상자의 겉넓이</text>
+      <text x="389" y="192" fill="#1f4b9e">3. 공간 대각선 d</text>
+    </g>
+    <g fill="#41566f" font-size="13.5">
+      <text x="389" y="65"><tspan fill="#233f60" font-weight="700">4(a + b + c)</tspan><tspan> — 각 변이 4개씩</tspan></text>
+      <text x="389" y="142"><tspan fill="#233f60" font-weight="700">2(ab + bc + ca)</tspan><tspan> — 세 면이 2쌍씩</tspan></text>
+      <text x="389" y="213" fill="#1648aa" font-size="17" font-weight="700">d = √(a² + b² + c²)</text>
+      <text x="389" y="235" fill="#36547c">세 변을 몰라도 다항식 관계식으로 직결!</text>
+    </g>
+  </g>
+</svg>
+  </g>
+</svg>

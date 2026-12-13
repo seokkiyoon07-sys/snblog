@@ -1,0 +1,116 @@
+.city {
+  margin: 1.25rem 0;
+  overflow: hidden;
+  container-type: inline-size;
+  border-radius: 16px;
+  background: #102531;
+  color: white;
+  font-size: 15px;
+  word-break: keep-all;
+  line-height: 1.55;
+}
+.city header,
+.city strong,
+.city figcaption > div,
+.city figcaption button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+.city header {
+  padding: 16px 20px;
+}
+.city strong,
+.city figcaption b {
+  color: #ffe77f;
+}
+.city strong {
+  font-size: 19px;
+}
+.city header span,
+.city em {
+  color: #81f6ff;
+  font-style: normal;
+}
+.map {
+  position: relative;
+  background: linear-gradient(#80b5d7, #b3d8da 47%, #619795);
+  isolation: isolate;
+}
+.map > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.map button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 5%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.map button:before {
+  content: '';
+  width: 30%;
+  height: 30%;
+  border: 1px solid white;
+  border-radius: 50%;
+  background: #385165;
+}
+.map button[data-equal='true']:before {
+  background: #ffcc33;
+  box-shadow: 0 0 0 2px #47311d;
+}
+.map button[aria-pressed='true']:before {
+  visibility: hidden;
+}
+.map button:hover,
+.map button:focus-visible {
+  outline: 2px solid white;
+  background: #ffe15355;
+}
+.city figcaption {
+  padding: 16px 20px;
+}
+.city figcaption div b {
+  font-size: 20px;
+}
+.city figcaption button {
+  padding: 7px 12px;
+  background: #254659;
+  border-radius: 20px;
+  font-size: 13px;
+}
+.city figcaption button:disabled {
+  opacity: 0.4;
+}
+.city p {
+  margin-top: 9px;
+}
+@container (max-width:520px) {
+  .city header,
+  .city figcaption {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+  .city strong,
+  .city figcaption div b {
+    font-size: 15px;
+  }
+  .city figcaption button {
+    font-size: 12px;
+  }
+  .map {
+    overflow: hidden;
+  }
+  .map svg {
+    width: 100%;
+    max-width: none;
+  }
+  .map button {
+    width: 6.5%;
+  }
+}

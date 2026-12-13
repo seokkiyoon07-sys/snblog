@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합사회2 02단원 사회정의와 불평등">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합사회2 · 02단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 02</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">사회정의와 불평등</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">‘공정하다’는 말은 왜 사람마다 다를까? — 분배적 정의 3기준 · 롤스 vs 노직 vs 샌델·…</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid meet">
+  <rect x="10" y="10" width="620" height="220" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="320" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">한정된 보상을 어떻게 나눌까? — 분배적 정의의 3가지 렌즈</text>
+
+  <!-- Card 1: 업적 -->
+  <rect x="26" y="50" width="184" height="164" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="118" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#243b53">① 업적에 따른 분배</text>
+  <rect x="44" y="88" width="148" height="28" rx="2" fill="#ffffff" stroke="#c5d3e0"/>
+  <text x="118" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">“성과 낸 만큼 가져가!” </text>
+  <text x="40" y="138" font-size="11.5" fill="#1d3145">• 예: 영업 실적별 성과급</text>
+  <text x="40" y="158" font-size="11.5" fill="#2a4a3a">+ 장점: 생산성·동기↑</text>
+  <text x="40" y="178" font-size="11.5" fill="#7a3129">− 한계: 약자 배려 부족</text>
+  <text x="40" y="198" font-size="11" fill="#4f4c46">과열 경쟁·빈부격차 우려</text>
+
+  <!-- Card 2: 능력 -->
+  <rect x="228" y="50" width="184" height="164" rx="2" fill="#f4f2f8" stroke="#4b4363" stroke-width="1.4"/>
+  <text x="320" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#403857">② 능력에 따른 분배</text>
+  <rect x="246" y="88" width="148" height="28" rx="2" fill="#ffffff" stroke="#d5d0e3"/>
+  <text x="320" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">“잠재력·재능에 맞게!”</text>
+  <text x="242" y="138" font-size="11.5" fill="#4c1d95">• 예: 전문 자격·직무 배치</text>
+  <text x="242" y="158" font-size="11.5" fill="#2a4a3a">+ 장점: 전문성·잠재력↑</text>
+  <text x="242" y="178" font-size="11.5" fill="#7a3129">− 한계: 타고난 운의 영향</text>
+  <text x="242" y="198" font-size="11" fill="#4f4c46">능력 측정의 객관성 난제</text>
+
+  <!-- Card 3: 필요 -->
+  <rect x="430" y="50" width="184" height="164" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.4"/>
+  <text x="522" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#2a4a3a">③ 필요에 따른 분배</text>
+  <rect x="448" y="88" width="148" height="28" rx="2" fill="#ffffff" stroke="#b2c7bc"/>
+  <text x="522" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">“더 절실한 사람 먼저!”</text>
+  <text x="444" y="138" font-size="11.5" fill="#244234">• 예: 기초생활보장·의료</text>
+  <text x="444" y="158" font-size="11.5" fill="#2a4a3a">+ 장점: 최소 생계·연대↑</text>
+  <text x="444" y="178" font-size="11.5" fill="#7a3129">− 한계: 근로 의욕 저하</text>
+  <text x="444" y="198" font-size="11" fill="#4f4c46">모든 필요 충족은 불가능</text>
+</svg>
+  </g>
+</svg>

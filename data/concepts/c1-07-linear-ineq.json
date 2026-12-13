@@ -1,0 +1,258 @@
+{
+  "slug": "c1-07-linear-ineq",
+  "subject": "수학",
+  "series": "공통수학1",
+  "unit_no": 7,
+  "unit_name": "일차부등식",
+  "subtitle": "음수 반전 직관부터 2층 수직선 연립, 절댓값의 ‘거리’와 ‘밥그릇 그래프’까지",
+  "tagline": "부등식은 눈으로 풀면 실수하지만, 수직선 위에 ‘거리’와 ‘겹침’으로 그리면 절대 틀리지 않습니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 내신 고난도 · 수능 기본기",
+  "standards": ["[10공수1-02-09]", "[10공수1-02-10]"],
+  "sources": [
+    "22개정 공통수학1 교과서 (여러 가지 일차부등식 · 절댓값을 포함한 일차부등식)",
+    "SN 1:1 과외 개념서 사고력 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "나사 길이가 10.0 mm에서 ±0.2 mm 이내여야 합격이라면, 이걸 수학 한 줄로 어떻게 쓸까?",
+    "body": "스마트폰에 들어가는 정밀 나사는 설계 기준이 $10.0\\,\\text{mm}$이고 허용 오차가 $\\pm 0.2\\,\\text{mm}$입니다. 즉 실제 길이 $x$가 $9.8\\,\\text{mm}$ 이상 $10.2\\,\\text{mm}$ 이하일 때만 합격이죠.<br/><br/>이걸 매번 ‘$9.8 \\le x$ 그리고 $x \\le 10.2$’라고 두 줄로 쓸 수도 있지만, 수학자들은 <b>‘$x$와 $10.0$ 사이의 거리가 $0.2$ 이하’</b>라는 뜻으로 단 한 줄 <b>$|x - 10.0| \\le 0.2$</b>로 적습니다! 이 단원에서는 부등식의 기본 성질부터 연립일차부등식, 그리고 수직선 위의 ‘거리’로 풀리는 절댓값 일차부등식까지 그림으로 완벽히 정복합니다.",
+    "figure_title": "수직선 위의 허용 오차 구간 $|x - 10.0| \\le 0.2 \\iff 9.8 \\le x \\le 10.2$",
+    "svg": "<svg role=\"img\" aria-label=\"기준 길이 10.0 mm를 중심으로 왼쪽 9.8 mm부터 오른쪽 10.2 mm까지 오차 0.2 mm 이내의 합격 구간을 나타낸 수직선\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c07h-k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#111318\"/>\n    </marker>\n    <marker id=\"c07h-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Acceptance band -->\n  <rect x=\"176\" y=\"78\" width=\"288\" height=\"38\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#bfdbfe\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">합격 구간 (기준과의 거리 0.2 이하)</text>\n\n  <text x=\"98\" y=\"101\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">불합격 (너무 짧음)</text>\n  <text x=\"542\" y=\"101\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">불합격 (너무 김)</text>\n\n  <!-- Distance guides -->\n  <line x1=\"320\" y1=\"40\" x2=\"320\" y2=\"116\" stroke=\"#a1a1aa\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"176\" y1=\"46\" x2=\"176\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"464\" y1=\"46\" x2=\"464\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/>\n\n  <line x1=\"312\" y1=\"54\" x2=\"184\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-start=\"url(#c07h-b)\" marker-end=\"url(#c07h-b)\"/>\n  <rect x=\"214\" y=\"22\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"248\" y=\"37\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">왼쪽 0.2</text>\n\n  <line x1=\"328\" y1=\"54\" x2=\"456\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-start=\"url(#c07h-b)\" marker-end=\"url(#c07h-b)\"/>\n  <rect x=\"358\" y=\"22\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"392\" y=\"37\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">오른쪽 0.2</text>\n\n  <!-- Number line -->\n  <line x1=\"32\" y1=\"116\" x2=\"604\" y2=\"116\" stroke=\"#111318\" stroke-width=\"1.8\" marker-end=\"url(#c07h-k)\"/>\n  <line x1=\"176\" y1=\"116\" x2=\"464\" y2=\"116\" stroke=\"#2563eb\" stroke-width=\"5\"/>\n  <circle cx=\"176\" cy=\"116\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"464\" cy=\"116\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"320\" cy=\"116\" r=\"5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n\n  <text x=\"176\" y=\"146\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">9.8 mm</text>\n  <text x=\"176\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">(최소 허용)</text>\n\n  <text x=\"320\" y=\"146\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">10.0 mm</text>\n  <text x=\"320\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">(설계 기준점)</text>\n\n  <text x=\"464\" y=\"146\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">10.2 mm</text>\n  <text x=\"464\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">(최대 허용)</text>\n</svg>",
+    "figure_caption": "절댓값 $|x - a|$는 수직선 위에서 점 $x$와 기준점 $a$ 사이의 <b>거리</b>를 뜻하므로, $|x - a| \\le r$은 곧 $a - r \\le x \\le a + r$이 된다.",
+    "roadmap": [
+      {
+        "step": "01. 일차부등식 · 절댓값 (지금 여기)",
+        "desc": "부호 분류 · 2층 수직선 연립 · 절댓값 거리/꺾은선 해석"
+      },
+      {
+        "step": "02. 이차부등식 (08단원)",
+        "desc": "수직선을 포물선 그래프로 올려 이차식의 부호 구간 판정"
+      },
+      {
+        "step": "03. 함수·미적분 부등식",
+        "desc": "절댓값 그래프와 구간 분할을 함수의 연속·미분까지 확장"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "부등식의 성질과 $ax \\gt b$ — 문자로 나눌 땐 반드시 멈춰라!",
+      "tldr": "양변에 음수를 곱하거나 나누면 수직선이 좌우 반전되어 부등호가 뒤집힌다. 계수 $a$가 문자이면 $a \\gt 0,\\; a \\lt 0,\\; a = 0$ 세 갈래로 나누어 풀어야 한다.",
+      "concept_html": "<p><b>잠깐, 왜 음수를 곱하면 부등호 방향이 바뀔까요?</b> 수직선 위에 $2$와 $5$를 찍어 보세요. $2$가 $5$보다 왼쪽에 있으니 $2 \\lt 5$죠. 이제 양변에 $-1$을 곱해 볼까요? 수직선이 원점 $0$을 거울 삼아 <b>좌우로 통째로 뒤집히면서</b> $-5$가 왼쪽, $-2$가 오른쪽으로 갑니다! 그래서 $-2 \\gt -5$로 부등호가 반대가 되는 거예요.</p><p>그럼 부등식 $ax \\gt b$를 풀 때 아무 생각 없이 $x \\gt \\dfrac{b}{a}$라고 쓰면 왜 위험할까요? <b>문자 $a$가 양수인지, 음수인지, 심지어 $0$인지 모르기 때문</b>입니다! $a$의 정체에 따라 답이 완전히 달라집니다.</p><div class='formula-box'><div class='cond-tag'>미정계수 일차부등식 $ax \\gt b$의 3갈래 완전 분류</div><ul><li><b>① $a \\gt 0$</b>: 부등호 유지 $\\implies x \\gt \\dfrac{b}{a}$</li><li><b>② $a \\lt 0$</b>: 부등호 반전 $\\implies x \\lt \\dfrac{b}{a}$</li><li><b>③ $a = 0$</b>: $0 \\cdot x \\gt b$이므로, $b \\lt 0$이면 <b>모든 실수</b>, $b \\ge 0$이면 <b>해가 없다</b>!</li></ul></div>",
+      "figure_title": "양변에 음수를 곱할 때 수직선 좌우 반전과 부등호 방향 전환",
+      "svg": "<svg role=\"img\" aria-label=\"수직선에서 2가 5보다 왼쪽에 있지만 음수 -1을 곱하면 -5가 -2보다 왼쪽으로 좌우 반전되어 부등호 방향이 반대로 바뀌는 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c07s1-k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#111318\"/>\n    </marker>\n    <marker id=\"c07s1-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n\n  <!-- Top box: Before multiplying by -1 -->\n  <rect x=\"20\" y=\"12\" width=\"600\" height=\"72\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"36\" y=\"34\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">원래 위치: 2가 5보다 왼쪽 (2가 더 작음)</text>\n  <line x1=\"60\" y1=\"60\" x2=\"580\" y2=\"60\" stroke=\"#71717a\" stroke-width=\"1.6\" marker-end=\"url(#c07s1-k)\"/>\n  <circle cx=\"320\" cy=\"60\" r=\"3.5\" fill=\"#71717a\"/>\n  <text x=\"320\" y=\"77\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">0</text>\n  <circle cx=\"396\" cy=\"60\" r=\"6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"396\" y=\"48\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <circle cx=\"510\" cy=\"60\" r=\"6\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"510\" y=\"48\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">5</text>\n\n  <!-- Mirror flip badge -->\n  <rect x=\"206\" y=\"89\" width=\"228\" height=\"22\" rx=\"11\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"320\" y=\"104\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">양변에 음수 곱하기 → 거울 좌우 반전!</text>\n\n  <!-- Bottom box: After multiplying by -1 -->\n  <rect x=\"20\" y=\"116\" width=\"600\" height=\"72\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"/>\n  <text x=\"36\" y=\"138\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">반전 후: −5가 −2보다 왼쪽 (−2가 더 큼! 부등호 반대)</text>\n  <line x1=\"60\" y1=\"164\" x2=\"580\" y2=\"164\" stroke=\"#71717a\" stroke-width=\"1.6\" marker-end=\"url(#c07s1-k)\"/>\n  <circle cx=\"320\" cy=\"164\" r=\"3.5\" fill=\"#71717a\"/>\n  <text x=\"320\" y=\"181\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">0</text>\n  <circle cx=\"130\" cy=\"164\" r=\"6\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"130\" y=\"152\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">−5</text>\n  <circle cx=\"244\" cy=\"164\" r=\"6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"244\" y=\"152\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">−2</text>\n</svg>",
+      "figure_caption": "$2 \\lt 5$에 $-1$을 곱하면 원점 대칭으로 위치가 뒤바뀌어 $-5 \\lt -2$가 된다. 문자 계수로 나누기 전엔 반드시 부호($+, -, 0$)를 분류하자.",
+      "worked_example": {
+        "title": "미정계수가 들어 있는 일차부등식의 해가 주어졌을 때",
+        "problem": "$x$에 대한 부등식 $(a - 2)x \\gt a^2 - 4$의 해가 $x \\lt 1$일 때, 실수 $a$의 값을 구하시오.",
+        "idea": "원래 부등호는 $\\gt$인데 해의 부등호가 $\\lt$로 뒤집혔다! 아하, $x$의 계수 $(a-2)$가 <b>음수</b>라는 강력한 힌트다.",
+        "steps": [
+          "부등호 방향이 바뀌었으므로 반드시 $a - 2 \\lt 0$, 즉 $a \\lt 2$여야 한다.",
+          "양변을 음수 $(a-2)$로 나누면 $x \\lt \\dfrac{a^2 - 4}{a - 2} = \\dfrac{(a-2)(a+2)}{a-2} = a + 2$.",
+          "해가 $x \\lt 1$이므로 $a + 2 = 1 \\implies a = -1$.",
+          "검산: $a = -1$은 처음 조건 $a \\lt 2$를 만족하므로 정답은 $a = -1$이다."
+        ],
+        "why": "나눗셈 후 얻은 $a$값을 반드시 처음에 세운 부호 조건($a - 2 \\lt 0$)에 다시 넣어 검산하는 습관이 실수를 막아 줍니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · $0 \\cdot x$ 특수 해 판정",
+        "title": "‘해가 없다’ 또는 ‘모든 실수’가 나오면 곧바로 $x$의 계수 $= 0$을 세워라",
+        "body": "일차부등식 $Ax \\gt B$에서 $A \\neq 0$이면 해는 항상 $x \\gt \\frac{B}{A}$ 또는 $x \\lt \\frac{B}{A}$ 형태의 반직선이 됩니다. 따라서 ‘해가 모든 실수’이거나 ‘해가 없다’라는 특수 해 조건이 보이면 고민 없이 <b>$x$의 계수 $A = 0$</b>부터 적어 놓고 상수 $B$의 부호를 따지세요!"
+      },
+      "think_break": {
+        "question": "부등식 $0 \\cdot x \\ge 0$의 해와 $0 \\cdot x \\gt 0$의 해는 각각 무엇일까요?",
+        "hint": "아무 숫자 $x = 1, 2, -5$를 넣어 봤을 때 $0 \\ge 0$과 $0 \\gt 0$이 참인지 거짓인지 확인해 보세요!",
+        "answer": "$0 \\cdot x \\ge 0$은 <b>모든 실수</b>, $0 \\cdot x \\gt 0$은 <b>해가 없다</b>입니다!",
+        "explanation": "어떤 $x$를 넣어도 좌변은 $0$입니다. $0 \\ge 0$은 등호 덕분에 항상 참(모든 실수), $0 \\gt 0$은 항상 거짓(해가 없다)이 됩니다. 등호 하나 차이가 정반대 답을 만듭니다!"
+      },
+      "linked_items": {
+        "range": "#1 ~ #25",
+        "label": "부등식의 성질 · 일차부등식 기본 풀이 · 미정계수와 특수 해"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "연립일차부등식 — 2층 수직선을 그려 ‘겹치는 지붕’을 찾아라!",
+      "tldr": "연립부등식은 두 해의 교집합이며, $A \\lt B \\lt C$ 꼴은 반드시 가운데 $B$를 끼워 $A \\lt B$와 $B \\lt C$로 쪼개야 한다.",
+      "concept_html": "<p>연립일차부등식은 두 조건을 <b>동시에</b> 만족하는 $x$를 찾는 게임입니다. 머릿속으로만 풀면 경계에 등호가 들어가는지($\\le$ vs $\\lt$) 꼭 헷갈리므로, 항상 <b>1층과 2층 높이를 다르게 수직선에 그려</b> 겹치는 공통 구간을 눈으로 확인하세요!</p><p><b>잠깐, $A \\lt B \\lt C$처럼 부등호가 두 개 연달아 붙어 있으면 어떻게 쪼갤까요?</b> 가운데 $B$를 빼놓고 $A \\lt C$와 $B \\lt C$로 묶으면 안 됩니다! ($A=4,\\; B=2,\\; C=5$이면 $A \\lt C$와 $B \\lt C$는 모두 참이지만 $A \\lt B$는 거짓이어서, $A$와 $B$의 순서 정보가 사라집니다.)</p><div class='formula-box'><div class='cond-tag'>연립부등식 $A \\lt B \\lt C$의 유일한 올바른 분리</div>$$A \\lt B \\lt C \\;\\Longleftrightarrow\\; \\begin{cases} A \\lt B \\\\ B \\lt C \\end{cases}$$</div><p><b>내신 단골 킬러 — 정수 해가 $3$개일 때 경계 $a$의 범위 구하기!</b> 예를 들어 $2 \\lt x \\le a$ 안에 정수가 딱 $3$개($3, 4, 5$)만 들어가야 한다고 해 봅시다. 일단 $a$는 $5$와 $6$ 사이($5 \\le a \\lt 6$)에 있어야 할 것 같은데, <b>$a = 5$일 때와 $a = 6$일 때를 직접 대입해 보는 게 가장 안전합니다!</b> $a = 5$면 $2 \\lt x \\le 5$ (정수 $3, 4, 5$ → OK!), $a = 6$면 $2 \\lt x \\le 6$ (정수 $3, 4, 5, 6$으로 $4$개 → 탈락!). 따라서 $5 \\le a \\lt 6$!</p>",
+      "figure_title": "연립일차부등식 $\\begin{cases} x \\gt 2 \\\\ x \\le 5 \\end{cases}$의 2층 수직선 겹침과 정수 해 $3, 4, 5$",
+      "svg": "<svg role=\"img\" aria-label=\"1층 조건 2 초과와 2층 조건 5 이하를 수직선 위에 그려 공통으로 겹치는 구간과 정수 해 3, 4, 5를 확인하는 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c07s2-k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#111318\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"16\" y=\"12\" width=\"608\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Overlap shaded column: x from 2 (220) to 5 (460) -->\n  <rect x=\"220\" y=\"54\" width=\"240\" height=\"80\" fill=\"#eff4ff\"/>\n  <text x=\"340\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">두 조건이 겹치는 공통 구간 (정수 3개: 3, 4, 5)</text>\n\n  <!-- Layer 1: x > 2 -->\n  <polyline points=\"220,134 220,70 572,70\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"530\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">조건 ① (2 초과)</text>\n\n  <!-- Layer 2: x <= 5 -->\n  <polyline points=\"460,134 460,96 68,96\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\"/>\n  <text x=\"128\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">조건 ② (5 이하)</text>\n\n  <!-- Number line -->\n  <line x1=\"48\" y1=\"134\" x2=\"596\" y2=\"134\" stroke=\"#111318\" stroke-width=\"1.8\" marker-end=\"url(#c07s2-k)\"/>\n  <line x1=\"220\" y1=\"134\" x2=\"460\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"5\"/>\n\n  <!-- Ticks: 1(140), 2(220), 3(300), 4(380), 5(460), 6(540) -->\n  <line x1=\"140\" y1=\"128\" x2=\"140\" y2=\"140\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n  <text x=\"140\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" fill=\"#71717a\">1</text>\n\n  <!-- Hollow at 2 -->\n  <circle cx=\"220\" cy=\"134\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"220\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">2 (미포함)</text>\n\n  <!-- Integer dots 3, 4, 5 -->\n  <circle cx=\"300\" cy=\"134\" r=\"5\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"300\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">3</text>\n\n  <circle cx=\"380\" cy=\"134\" r=\"5\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"380\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">4</text>\n\n  <!-- Solid at 5 -->\n  <circle cx=\"460\" cy=\"134\" r=\"5.5\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"460\" y=\"158\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">5 (포함)</text>\n\n  <line x1=\"540\" y1=\"128\" x2=\"540\" y2=\"140\" stroke=\"#71717a\" stroke-width=\"1.4\"/>\n  <text x=\"540\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" fill=\"#71717a\">6</text>\n\n  <text x=\"320\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">경계의 빈 동그라미(미포함) vs 색칠 동그라미(포함)가 정수 개수를 결정한다!</text>\n</svg>",
+      "figure_caption": "경계가 빈 동그라미($2$ 미포함)인지 색칠 동그라미($5$ 포함)인지에 따라 정수 해의 개수가 달라지므로, 경계값을 직접 대입해 검산한다.",
+      "worked_example": {
+        "title": "연립부등식의 정수 해가 정확히 3개일 때 상수 $a$의 범위",
+        "problem": "연립부등식 $\\begin{cases} 2x - 1 \\gt 3 \\\\ x - a \\le 0 \\end{cases}$을 만족시키는 정수 $x$가 $3$개뿐일 때, 실수 $a$의 값의 범위를 구하시오.",
+        "idea": "두 부등식을 풀어 $2 \\lt x \\le a$를 만든 뒤, 정수 $3, 4, 5$는 들어오고 $6$은 못 들어오도록 경계 $a=5$와 $a=6$을 직접 대입해 판정한다.",
+        "steps": [
+          "첫째 식: $2x \\gt 4 \\implies x \\gt 2$. 둘째 식: $x \\le a$. 공통 범위는 $2 \\lt x \\le a$.",
+          "$2$보다 큰 정수부터 차례로 $3$개를 담으려면 정수 해는 $3, 4, 5$여야 하므로 대략 $5$와 $6$ 사이에 $a$가 위치한다.",
+          "경계 검산 ① $a = 5$: $2 \\lt x \\le 5$의 정수는 $3, 4, 5$로 $3$개 (합격 $\\implies a = 5$ 포함!).",
+          "경계 검산 ② $a = 6$: $2 \\lt x \\le 6$의 정수는 $3, 4, 5, 6$으로 $4$개 (불합격 $\\implies a = 6$ 제외!).",
+          "따라서 정답은 $5 \\le a \\lt 6$이다."
+        ],
+        "why": "‘등호를 어디에 붙일지’를 외우려 하지 말고, 경계 숫자($5$와 $6$)를 $a$ 자리에 실제로 넣어 보고 개수를 세면 실수가 0건이 됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 경계 대입 검산법",
+        "title": "연립부등식의 ‘해가 없다’ 조건에서도 등호($=$)가 붙는지 직접 넣어 확인하라",
+        "body": "예컨대 $x \\gt a$와 $x \\le 3$이 겹치지 않아 해가 없으려면 $a$가 $3$보다 오른쪽에 있어야 하죠. 이때 $a = 3$을 직접 넣어 보세요! $x \\gt 3$과 $x \\le 3$은 공통점이 하나도 없으므로 해가 없습니다. 따라서 등호가 붙어 <b>$a \\ge 3$</b>이 정답입니다! 반면 둘 다 색칠 동그라미($x \\ge a$와 $x \\le 3$)라면 $a = 3$일 때 $x = 3$이라는 해가 생기므로 <b>$a \\gt 3$</b>이 됩니다."
+      },
+      "think_break": {
+        "question": "연립부등식 $\\begin{cases} x \\ge 4 \\\\ x \\le 4 \\end{cases}$의 해는 무엇일까요? 또, $\\begin{cases} x \\gt 4 \\\\ x \\le 4 \\end{cases}$의 해는?",
+        "hint": "두 조건을 <b>동시에</b> 만족하는 숫자 $4$가 포함되는지 확인해 보세요!",
+        "answer": "앞은 $x = 4$ (딱 한 점!), 뒤는 <b>해가 없다</b>입니다!",
+        "explanation": "둘 다 $4$를 포함하면 공통부분이 점 $x = 4$ 하나이고, 하나라도 빈 동그라미($x \\gt 4$)이면 $4$에서 만나지 못하므로 해가 없습니다."
+      },
+      "linked_items": {
+        "range": "#26 ~ #80",
+        "label": "연립일차부등식 · $A\\lt B\\lt C$ 꼴 · 특수 해 · 정수 해 개수 조건"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "절댓값 1개 부등식 — “기준점과의 거리”로 1초 직관 해독!",
+      "tldr": "$|x - a| \\lt r$은 기준점 $a$에서 거리 $r$ 안쪽(사잇값), $|x - a| \\gt r$은 거리 $r$ 바깥쪽(양날개)이다.",
+      "concept_html": "<p>절댓값 기호 $|x - 2| \\lt 3$을 보면 일일이 $x \\ge 2$, $x \\lt 2$로 경우를 나누고 있진 않나요? <b>잠깐, $|x - 2|$의 원래 뜻이 뭐였죠?</b> 바로 수직선 위에서 <b>‘$x$와 $2$ 사이의 거리’</b>입니다!</p><p>그럼 $|x - 2| \\lt 3$은 이렇게 읽힙니다: <b>“$2$에서 왼쪽·오른쪽으로 $3$칸보다 가까이 있는 모든 점!”</b> $2$에서 왼쪽으로 $3$칸 가면 $-1$, 오른쪽으로 $3$칸 가면 $5$이므로, 눈으로 바로 <b>$-1 \\lt x \\lt 5$</b>가 나오죠! 반대로 $|x - 2| \\gt 3$은 $2$에서 $3$칸보다 멀리 떨어진 바깥쪽 양날개, 즉 $x \\lt -1$ 또는 $x \\gt 5$입니다.</p><div class='formula-box'><div class='cond-tag'>절댓값 1개 기본 공식 · 우변 $r \\gt 0$일 때</div>$$\\begin{aligned}|A| \\lt r &\\;\\Longleftrightarrow\\; -r \\lt A \\lt r \\qquad (\\text{안쪽 사잇값}) \\\\|A| \\gt r &\\;\\Longleftrightarrow\\; A \\lt -r \\;\\text{ 또는 }\\; A \\gt r \\qquad (\\text{바깥쪽 양날개})\\end{aligned}$$</div><p><b>주의!</b> 우변 $r$이 $0$이나 음수이면 공식을 기계적으로 쓰면 안 됩니다. 절댓값은 항상 $0$ 이상이므로 $|x - 2| \\lt -3$은 <b>해가 없고</b>, $|x - 2| \\gt -3$은 <b>모든 실수</b>가 답이에요!</p>",
+      "figure_title": "절댓값 거리 해석 — $|x-2| \\lt 3$ (안쪽 사잇값) vs $|x-2| \\gt 3$ (바깥쪽 양날개)",
+      "svg": "<svg role=\"img\" aria-label=\"기준점 2에서 거리가 3보다 작은 안쪽 사잇값 구간과 거리가 3보다 큰 바깥 양날개 구간 비교 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Top panel: Distance < 3 (Inside) -->\n  <rect x=\"16\" y=\"12\" width=\"608\" height=\"82\" rx=\"12\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"34\" y=\"34\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 거리가 3보다 작다 → 기준 2에서 가까움 (안쪽 사잇값)</text>\n  <line x1=\"48\" y1=\"64\" x2=\"592\" y2=\"64\" stroke=\"#a1a1aa\" stroke-width=\"1.6\"/>\n  <line x1=\"184\" y1=\"64\" x2=\"456\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"5.5\"/>\n  <circle cx=\"184\" cy=\"64\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <circle cx=\"320\" cy=\"64\" r=\"4.5\" fill=\"#111318\"/>\n  <circle cx=\"456\" cy=\"64\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"184\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">−1</text>\n  <text x=\"320\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">2 (중심)</text>\n  <text x=\"456\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">5</text>\n  <text x=\"252\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">거리 3</text>\n  <text x=\"388\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">거리 3</text>\n\n  <!-- Bottom panel: Distance > 3 (Outside) -->\n  <rect x=\"16\" y=\"106\" width=\"608\" height=\"82\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.4\"/>\n  <text x=\"34\" y=\"128\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">② 거리가 3보다 크다 → 기준 2에서 멀어짐 (바깥쪽 양날개)</text>\n  <line x1=\"48\" y1=\"158\" x2=\"592\" y2=\"158\" stroke=\"#a1a1aa\" stroke-width=\"1.6\"/>\n  <line x1=\"48\" y1=\"158\" x2=\"184\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"5.5\"/>\n  <line x1=\"456\" y1=\"158\" x2=\"592\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"5.5\"/>\n  <circle cx=\"184\" cy=\"158\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <circle cx=\"320\" cy=\"158\" r=\"4.5\" fill=\"#111318\"/>\n  <circle cx=\"456\" cy=\"158\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <text x=\"116\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">왼쪽 날개</text>\n  <text x=\"524\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">오른쪽 날개</text>\n  <text x=\"184\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">−1</text>\n  <text x=\"320\" y=\"178\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">2 (중심)</text>\n  <text x=\"456\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">5</text>\n</svg>",
+      "figure_caption": "중심 $2$에서 거리 $3$ 미만이면 $-1 \\lt x \\lt 5$, 거리 $3$ 초과면 $x \\lt -1$ 또는 $x \\gt 5$로 즉시 번역된다.",
+      "worked_example": {
+        "title": "우변에 일차식이 붙은 절댓값 부등식 $|2x - 1| \\lt x + 2$",
+        "problem": "부등식 $|2x - 1| \\lt x + 2$를 푸시오.",
+        "idea": "우변이 상수가 아니라 $x+2$이다! 절댓값 안이 $0$이 되는 $x = \\frac{1}{2}$을 경계로 두 구간으로 나누어 풀고, 각 구간과의 교집합을 구한 뒤 합집합한다.",
+        "steps": [
+          "Case 1 ($x \\ge \\dfrac{1}{2}$): $2x - 1 \\lt x + 2 \\implies x \\lt 3$. 구간 조건과 합치면 $\\dfrac{1}{2} \\le x \\lt 3$.",
+          "Case 2 ($x \\lt \\dfrac{1}{2}$): $-(2x - 1) \\lt x + 2 \\implies -3x \\lt 1 \\implies x \\gt -\\dfrac{1}{3}$. 구간 조건과 합치면 $-\\dfrac{1}{3} \\lt x \\lt \\dfrac{1}{2}$.",
+          "두 케이스의 해를 합집합하면 $\\dfrac{1}{2}$에서 매끄럽게 이어져 $-\\dfrac{1}{3} \\lt x \\lt 3$이다."
+        ],
+        "why": "우변이 $x+2$처럼 미지수가 들어 있을 때는 ‘사잇값 공식’을 쓰더라도 $x+2 \\gt 0$ 조건을 함께 챙겨야 하므로, 구간 분할법이 가장 안전하고 일관됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 구간 분할의 교집합·합집합 원칙",
+        "title": "각 Case 안에서는 ‘교집합’, 모든 Case를 모을 때는 ‘합집합’!",
+        "body": "절댓값을 풀기 위해 $x \\ge \\frac{1}{2}$이라고 가정하고 푼 해는 반드시 그 가정($x \\ge \\frac{1}{2}$)과 <b>교집합</b>해야 합니다. 그리고 Case 1의 최종 결과와 Case 2의 최종 결과는 ‘또는’ 관계이므로 마지막에 <b>합집합</b>으로 합쳐 주세요. 이 원칙만 지키면 절댓값이 몇 개든 흔들리지 않습니다."
+      },
+      "think_break": {
+        "question": "부등식 $|x - 5| \\le 0$의 해는 무엇일까요? 해가 없을까요?",
+        "hint": "절댓값은 음수가 될 수 없지만, 딱 $0$이 되는 순간이 하나 있습니다!",
+        "answer": "$x = 5$ 딱 하나가 해입니다!",
+        "explanation": "$|x - 5| \\lt 0$은 불가능하지만 등호($=$)가 붙어 있으므로 $|x - 5| = 0$, 즉 $x = 5$일 때 참이 됩니다."
+      },
+      "linked_items": {
+        "range": "#81 ~ #105",
+        "label": "절댓값 1개 일차부등식 · 이중 절댓값 부등식"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "절댓값 2개 부등식 — 3구간 분할 & ‘밥그릇 그래프’ 직관!",
+      "tldr": "$|x+1|+|x-2|$는 꺾이는 두 점 $-1, 2$를 경계로 3개 구간으로 나누어 풀며, 그래프를 그리면 바닥이 평평한 밥그릇 모양으로 최솟값이 두 점 사이의 거리 $3$이다.",
+      "concept_html": "<p>절댓값이 두 개나 붙은 $|x + 1| + |x - 2| \\le 5$를 만나면 계산이 길어 보여 살짝 겁이 나죠. <b>잠깐, 이걸 수직선 위의 거리 합으로 읽어 볼까요?</b> $|x + 1| + |x - 2|$는 점 $x$에서 <b>$-1$까지의 거리 + $2$까지의 거리</b>입니다!</p><p>만약 $x$가 $-1$과 $2$ 사이에 있다면, 왼쪽 거리와 오른쪽 거리를 더하면 어디에 있든 정확히 두 점 사이의 거리인 <b>$3$</b>으로 똑같습니다! 그래서 그래프를 그리면 $-1 \\le x \\le 2$ 구간이 높이 $3$으로 <b>평평한 밥그릇 바닥</b>이 되고, 바깥으로 한 칸 나갈 때마다 양쪽 거리가 동시에 $1$씩 늘어나 기울기 $\\pm 2$로 쭉 올라가요!</p><div class='formula-box'><div class='cond-tag'>절댓값 2개 부등식 정석 · 꺾이는 점 $\\alpha \\lt \\beta$ 기준 3구간 분할</div>$$\\text{① } x \\lt \\alpha \\;\\;(-, -) \\qquad \\text{② } \\alpha \\le x \\lt \\beta \\;\\;(+, -) \\qquad \\text{③ } x \\ge \\beta \\;\\;(+, +)$$</div><p><b>아하!</b> 그래프를 알면 $|x+1|+|x-2| \\le k$가 <b>해를 갖기 위한 조건</b>도 1초 만에 보입니다. 밥그릇 바닥 높이가 $3$이므로, 수평선 $y = k$가 바닥 높이 $3$보다 높거나 같아야($k \\ge 3$) 그래프와 만나 해가 생깁니다!</p>",
+      "figure_title": "절댓값 2개 합 $y = |x+1| + |x-2|$의 평평한 밥그릇 그래프와 $y = 5$의 교점",
+      "svg": "<svg role=\"img\" aria-label=\"절댓값 두 개의 합 그래프가 -1과 2 사이에서 높이 3으로 평평한 바닥을 이루고 높이 5인 수평선과 (-2,5), (3,5)에서 만나는 도식\" viewBox=\"0 0 620 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:620px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"sp-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <clipPath id=\"sp-clip\"><rect x=\"46\" y=\"26\" width=\"538\" height=\"184\"/></clipPath>\n  </defs>\n  <line x1=\"85.4\" y1=\"26\" x2=\"85.4\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"151.0\" y1=\"26\" x2=\"151.0\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"216.6\" y1=\"26\" x2=\"216.6\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"282.2\" y1=\"26\" x2=\"282.2\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"347.8\" y1=\"26\" x2=\"347.8\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"413.4\" y1=\"26\" x2=\"413.4\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"479.0\" y1=\"26\" x2=\"479.0\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"544.6\" y1=\"26\" x2=\"544.6\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"192.5\" x2=\"584\" y2=\"192.5\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"170.6\" x2=\"584\" y2=\"170.6\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"148.7\" x2=\"584\" y2=\"148.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"126.8\" x2=\"584\" y2=\"126.8\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"104.9\" x2=\"584\" y2=\"104.9\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"83.0\" x2=\"584\" y2=\"83.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"61.0\" x2=\"584\" y2=\"61.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"39.1\" x2=\"584\" y2=\"39.1\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"192.5\" x2=\"594\" y2=\"192.5\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#sp-arr)\"/><text x=\"599\" y=\"196.5\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text><line x1=\"282.2\" y1=\"218\" x2=\"282.2\" y2=\"16\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#sp-arr)\"/><text x=\"289.2\" y=\"20\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text><text x=\"269.2\" y=\"206.5\" font-size=\"11\" fill=\"#71717a\">O</text><line x1=\"46\" y1=\"83.0\" x2=\"584\" y2=\"83.0\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><text x=\"580\" y=\"78.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">높이 5</text><line x1=\"216.6\" y1=\"26\" x2=\"216.6\" y2=\"210\" stroke=\"#a1a1aa\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"221.6\" y=\"40\" font-size=\"11\" font-weight=\"700\" fill=\"#a1a1aa\">꺾임 −1</text><line x1=\"413.4\" y1=\"26\" x2=\"413.4\" y2=\"210\" stroke=\"#a1a1aa\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"418.4\" y=\"40\" font-size=\"11\" font-weight=\"700\" fill=\"#a1a1aa\">꺾임 2</text><path d=\"M 46.0,12.9 L 50.5,15.9 L 55.0,18.8 L 59.5,21.8 L 63.9,24.8 L 68.4,27.8 L 72.9,30.8 L 77.4,33.8 L 81.9,36.8 L 86.3,39.8 L 90.8,42.8 L 95.3,45.8 L 99.8,48.8 L 104.3,51.8 L 108.8,54.8 L 113.2,57.8 L 117.7,60.8 L 122.2,63.7 L 126.7,66.7 L 131.2,69.7 L 135.7,72.7 L 140.2,75.7 L 144.6,78.7 L 149.1,81.7 L 153.6,84.7 L 158.1,87.7 L 162.6,90.7 L 167.0,93.7 L 171.5,96.7 L 176.0,99.7 L 180.5,102.7 L 185.0,105.7 L 189.5,108.7 L 194.0,111.6 L 198.4,114.6 L 202.9,117.6 L 207.4,120.6 L 211.9,123.6 L 216.4,126.6 L 220.8,126.8 L 225.3,126.8 L 229.8,126.8 L 234.3,126.8 L 238.8,126.8 L 243.3,126.8 L 247.8,126.8 L 252.2,126.8 L 256.7,126.8 L 261.2,126.8 L 265.7,126.8 L 270.2,126.8 L 274.7,126.8 L 279.1,126.8 L 283.6,126.8 L 288.1,126.8 L 292.6,126.8 L 297.1,126.8 L 301.6,126.8 L 306.0,126.8 L 310.5,126.8 L 315.0,126.8 L 319.5,126.8 L 324.0,126.8 L 328.4,126.8 L 332.9,126.8 L 337.4,126.8 L 341.9,126.8 L 346.4,126.8 L 350.9,126.8 L 355.4,126.8 L 359.8,126.8 L 364.3,126.8 L 368.8,126.8 L 373.3,126.8 L 377.8,126.8 L 382.2,126.8 L 386.7,126.8 L 391.2,126.8 L 395.7,126.8 L 400.2,126.8 L 404.7,126.8 L 409.1,126.8 L 413.6,126.6 L 418.1,123.6 L 422.6,120.6 L 427.1,117.6 L 431.6,114.6 L 436.1,111.6 L 440.5,108.7 L 445.0,105.7 L 449.5,102.7 L 454.0,99.7 L 458.5,96.7 L 462.9,93.7 L 467.4,90.7 L 471.9,87.7 L 476.4,84.7 L 480.9,81.7 L 485.4,78.7 L 489.9,75.7 L 494.3,72.7 L 498.8,69.7 L 503.3,66.7 L 507.8,63.7 L 512.3,60.8 L 516.8,57.8 L 521.2,54.8 L 525.7,51.8 L 530.2,48.8 L 534.7,45.8 L 539.2,42.8 L 543.6,39.8 L 548.1,36.8 L 552.6,33.8 L 557.1,30.8 L 561.6,27.8 L 566.1,24.8 L 570.5,21.8 L 575.0,18.8 L 579.5,15.9 L 584.0,12.9\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.4\" clip-path=\"url(#sp-clip)\"/><circle cx=\"151.0\" cy=\"83.0\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"113.0\" y=\"75.0\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(-2, 5)</text><circle cx=\"479.0\" cy=\"83.0\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"485.0\" y=\"75.0\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(3, 5)</text><circle cx=\"315.0\" cy=\"126.8\" r=\"4.2\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"289.0\" y=\"142.8\" font-size=\"11\" font-weight=\"700\" fill=\"#16a34a\">바닥 높이 3</text>\n</svg>",
+      "figure_caption": "$-1 \\le x \\le 2$에서 최솟값 $3$으로 평평하며, 양옆 기울기가 $\\pm 2$이므로 높이 $5$와 만나는 점은 $-1$에서 왼쪽 $1$칸($-2$), $2$에서 오른쪽 $1$칸($3$)이다.",
+      "worked_example": {
+        "title": "절댓값 2개 부등식 $|x+1| + |x-2| \\le 5$ 정석 풀이",
+        "problem": "부등식 $|x+1| + |x-2| \\le 5$를 푸시오.",
+        "idea": "꺾이는 점 $x = -1, 2$를 기준으로 $3$구간으로 나누어 각각 교집합을 구한 뒤 마지막에 합집합한다.",
+        "steps": [
+          "Case 1 ($x \\lt -1$): $-(x+1) - (x-2) \\le 5 \\implies -2x + 1 \\le 5 \\implies x \\ge -2$. 구간과 교집합하면 $-2 \\le x \\lt -1$.",
+          "Case 2 ($-1 \\le x \\lt 2$): $(x+1) - (x-2) \\le 5 \\implies 3 \\le 5$ (항상 참!). 구간 전체 $-1 \\le x \\lt 2$가 해.",
+          "Case 3 ($x \\ge 2$): $(x+1) + (x-2) \\le 5 \\implies 2x - 1 \\le 5 \\implies x \\le 3$. 구간과 교집합하면 $2 \\le x \\le 3$.",
+          "세 구간의 해를 모두 합집합하면 $-2 \\le x \\le 3$이다."
+        ],
+        "why": "그래프 직관으로 검산해 볼까요? 바닥 높이 $3$에서 목표 높이 $5$까지 $2$만큼 올라가야 하고, 양쪽 기울기가 $2$이므로 바깥으로 딱 $2 \\div 2 = 1$칸씩 더 나간 $[-2, 3]$이 정확히 일치합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 항상 성립 / 해 없음 판정",
+        "title": "$|x-a| + |x-b|$의 최솟값은 항상 두 점 사이의 거리 $|a - b|$이다",
+        "body": "내신에서 ‘부등식 $|x+1| + |x-2| \\lt k$의 해가 없도록 하는 $k$의 범위’를 물으면, 3구간을 다 풀 필요 없이 <b>좌변의 최솟값이 $3$</b>이라는 사실만 쓰면 됩니다! 최솟값 $3$보다 작은 수가 없어야 하므로 $k \\le 3$이면 해가 하나도 생기지 않습니다. (등호 주의: $k=3$이면 $|x+1|+|x-2| \\lt 3$은 여전히 해가 없음!)"
+      },
+      "think_break": {
+        "question": "부등식 $|x - 1| + |x - 5| \\lt 4$의 해는 존재할까요?",
+        "hint": "점 $1$과 점 $5$ 사이의 거리가 얼마인지 먼저 계산해 보세요!",
+        "answer": "<b>해가 없습니다!</b>",
+        "explanation": "수직선에서 $1$과 $5$ 사이의 거리는 $4$이므로, 어떤 실수 $x$를 잡아도 $|x-1| + |x-5| \\ge 4$입니다. 따라서 $4$보다 <b>엄격히 작아지는</b> 실수 $x$는 단 하나도 존재하지 않습니다."
+      },
+      "linked_items": {
+        "range": "#106 ~ #150",
+        "label": "절댓값 2개 부등식 · 절댓값과 일차식 비교 · 실생활 연립부등식"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "문자 계수 $a$의 부호 확인 없이 나눗셈",
+      "wrong": "$ax \\gt b$의 해는 항상 $x \\gt \\dfrac{b}{a}$이다.",
+      "missing_condition": "$a \\gt 0,\\; a \\lt 0,\\; a = 0$ 세 갈래 분류 누락!",
+      "right": "$a \\lt 0$이면 부등호 반전, $a = 0$이면 $0\\cdot x \\gt b$의 참/거짓으로 특수 해를 판정해야 한다. (예: $(a-2)x \\gt a^2-4$의 해가 $x \\lt 5$라면 $a+2=5 \\implies a=3$이지만 조건 $a \\lt 2$에 모순이므로 해가 존재하지 않는다!)"
+    },
+    {
+      "num": "TRAP 02",
+      "title": "$A \\lt B \\lt C$를 잘못 분리하기",
+      "wrong": "$A \\lt B \\lt C$는 $A \\lt C$와 $B \\lt C$의 연립과 같다.",
+      "missing_condition": "$A$와 $B$의 대소 관계($A \\lt B$)가 사라짐!",
+      "right": "반드시 가운데 식 $B$를 공통으로 끼워 $A \\lt B$ 그리고 $B \\lt C$로 분리해야 한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "정수 해 개수 문제에서 경계 등호 찍기",
+      "wrong": "$2 \\lt x \\le a$의 정수가 $3$개면 $5 \\lt a \\lt 6$이다.",
+      "missing_condition": "경계 $a = 5$와 $a = 6$을 직접 대입해 검산하지 않음!",
+      "right": "$a=5$일 때 $2 \\lt x \\le 5$는 정수 $3, 4, 5$($3$개, 합격), $a=6$은 $4$개(불합격)이므로 $5 \\le a \\lt 6$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "미정계수 부등식 $ax \\gt b$",
+      "math": "$a \\gt 0 \\Rightarrow x \\gt \\frac{b}{a}$, $\\; a \\lt 0 \\Rightarrow x \\lt \\frac{b}{a}$",
+      "condition": "$a = 0$일 때 $0\\cdot x \\gt b$ 별도 판정",
+      "counterexample": "$0\\cdot x \\gt -2$는 모든 실수, $0\\cdot x \\gt 0$은 해 없음"
+    },
+    {
+      "label": "$A \\lt B \\lt C$ 연립",
+      "math": "$A \\lt B$ 그리고 $B \\lt C$",
+      "condition": "가운데 식 $B$를 양쪽에 포함",
+      "counterexample": "$A \\lt C$와 $B \\lt C$로 쪼개면 오답"
+    },
+    {
+      "label": "절댓값 1개 ($r \\gt 0$)",
+      "math": "$|A| \\lt r \\iff -r \\lt A \\lt r$",
+      "condition": "$r \\gt 0$ 필수 ($|A| \\gt r$은 양날개)",
+      "counterexample": "$|x-1| \\lt -2$는 해 없음"
+    },
+    {
+      "label": "절댓값 2개 합 최솟값",
+      "math": "$|x-a| + |x-b| \\ge |a-b|$",
+      "condition": "등호는 $x$가 $a$와 $b$ 사이에 있을 때",
+      "counterexample": "$|x-1|+|x-5| \\lt 4$는 해 없음"
+    },
+    {
+      "label": "구간 분할 합·교집합",
+      "math": "Case 내부 = 교집합 · Case 간 = 합집합",
+      "condition": "꺾이는 점 기준 모든 실수 분할",
+      "counterexample": "구간 조건과 교집합 빼먹으면 가짜 해 포함"
+    }
+  ],
+  "linked_basic_set_id": "c6e80580-70d1-4593-a89b-3c288e9b958a",
+  "linked_basic_set_title": "공통수학1 SN기초훈련 07단원 — 일차부등식 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 자율주행 & AI 분류",
+    "title": "자율주행차 안전거리 마진과 AI의 ‘최대 여백’ 경계선",
+    "story": "<p>자율주행차 지붕 위 라이다(LiDAR) 센서는 초당 수십만 개의 레이저를 쏘아 앞차와의 거리를 잽니다. 이때 센서에는 미세한 측정 오차 $\\varepsilon$이 항상 존재하므로, 제어 컴퓨터는 “앞차와의 실제 거리 $d$가 오차를 감안해도 최소 제동거리 $d_{\\min}$보다 크다”는 조건을 절댓값 일차부등식 $|d - d_{\\text{측정}}| \\le \\varepsilon$과 $d_{\\text{측정}} - \\varepsilon \\gt d_{\\min}$으로 매 밀리초마다 검사합니다. 부등호 하나가 승객의 안전 마진을 지키는 셈이죠.</p><p>인공지능 머신러닝의 고전 명작인 <b>서포트 벡터 머신(SVM)</b>도 본질은 일차부등식입니다. 스팸 메일과 정상 메일을 가르는 경계선 $ax + by + c = 0$을 그을 때, 단순히 두 집단을 나누기만 하는 게 아니라 양쪽 데이터로부터 <b>안전 여백(마진)</b>이 가장 넓어지도록 $ax + by + c \\ge 1$과 $ax + by + c \\le -1$ 사이의 폭을 최대화합니다. 연립일차부등식의 해 영역이 곧 인공지능이 ‘확신하는 구간’입니다!</p>",
+    "takeaway": "방정식이 ‘딱 맞는 한 점’을 찾는다면, 부등식은 자율주행과 인공지능이 안전하게 버틸 ‘생존 영역(마진)’을 설계한다!"
+  },
+  "math_history": {
+    "era": "17세기 초 영국",
+    "mathematician": "토머스 해리엇(Thomas Harriot)",
+    "title": "원래는 길쭉한 삼각형이었다? — 부등호 $\\lt$, $\\gt$ 기호의 탄생과 오차의 과학",
+    "story": "<p>등호($=$)는 1557년 로버트 레코드가 ‘세상에 평행한 두 선분보다 더 똑같은 것은 없다’며 일찍 발명했지만, 두 수의 크기를 비교하는 부등호는 그로부터 70년 넘게 통일된 기호가 없었다. 천문학자이자 항해 수학자였던 영국의 <strong>토머스 해리엇</strong>은 망원경으로 달 표면을 관측하고 대항해 시대 선박의 항로 오차를 계산하면서, ‘~보다 크다’와 ‘~보다 작다’를 매번 라틴어 문장으로 쓰는 극심한 불편을 겪었다.</p><p>해리엇이 세상을 떠난 뒤 1631년 출간된 유고집 《해석술의 실무》에는 부등호 기호 $\\lt, \\gt$가 사후 출간본에 처음으로 인쇄되어 등장한다. 흥미롭게도 원래 원고 속 기호는 지금처럼 작은 꺾쇠가 아니라 한쪽이 넓고 반대쪽이 뾰족한 길쭉한 화살촉 모양이었는데, 인쇄공이 활자를 조판하기 쉽게 줄이면서 오늘날의 $\\lt$, $\\gt$로 정착했다. 여기에 1734년 프랑스의 피에르 부게가 등호를 덧붙여 $\\le$, $\\ge$를 완성하면서, 세상의 수많은 측정 오차·허용 범위·예산 제약을 정밀한 수식으로 다루는 부등식의 시대가 열렸다.</p>",
+    "legacy": "부등호 기호의 발명은 ‘정확히 같음’을 넘어 ‘허용 오차와 최적 범위’를 다루는 현대 공학·경제학·최적화 이론의 출발점이 되었다."
+  }
+}

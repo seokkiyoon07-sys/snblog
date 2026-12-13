@@ -1,0 +1,263 @@
+{
+  "slug": "alg-08-seq-arith-geo",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 8,
+  "unit_name": "등차수열과 등비수열",
+  "subtitle": "규칙의 두 기둥 — 일정하게 더하는 ‘직선 계단’과 일정하게 곱하는 ‘지수 폭발’",
+  "tagline": "수열은 공식 암기가 아닙니다: 등차수열은 ‘일차함수’, 등차합은 ‘상수항 없는 이차함수’, 등비수열은 ‘지수함수’입니다!",
+  "reading_minutes": 16,
+  "difficulty_range": "교과서 직관 ~ 수능 3·4점 수열 추론",
+  "standards": ["[12대수03-01]", "[12대수03-02]", "[12대수03-03]"],
+  "sources": [
+    "22개정 대수 교과서 (01. 수열의 뜻 · 02. 등차수열 · 03. 등비수열)",
+    "SN 실전 핵심 정리 · 3-1 등차·등비수열의 빠른 계산 · 등차수열의 합과 이차함수"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "매일 10만 원씩 더 받기 vs 1원부터 매일 2배씩 받기, 30일 뒤 누가 이길까?",
+    "body": "두 가지 아르바이트 계약서가 눈앞에 놓여 있습니다.<br/>• <b>A 계약(등차)</b>: 첫날 $10$만 원, 둘째 날 $20$만 원, 셋째 날 $30$만 원… 매일 <b>$+10$만 원씩</b> 일정하게 추가.<br/>• <b>B 계약(등비)</b>: 첫날 고작 $1$원, 둘째 날 $2$원, 셋째 날 $4$원… 매일 <b>$\\times 2$배씩</b> 증가.<br/><br/>$10$일째까지만 해도 A 계약은 $100$만 원인데 B 계약은 겨우 $512$원이라 A가 압승처럼 보입니다. 하지만 $30$일째 되는 날, A는 $300$만 원이지만 B는 무려 $2^{29} \\approx 5\\text{억 } 3{,}687\\text{만 원}$으로 완전히 역전합니다! <b>일정하게 더하며 오르는 ‘직선 계단’(등차수열)과 일정하게 곱하며 폭발하는 ‘지수 곡선’(등비수열), 수열 세계의 두 주인공을 지금부터 파헤쳐 봅시다!</b>",
+    "figure_title": "직선 계단(등차수열) vs 지수 폭발(등비수열) — 성장 속도의 결정적 차이",
+    "svg": "<svg role=\"img\" aria-label=\"등차수열의 일정한 직선 계단 성장과 등비수열의 지수 폭발 성장을 비교하는 그래프: 초반에는 등차가 앞서지만 곧 등비가 압도적으로 역전함\" viewBox=\"0 0 640 212\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n\n  <!-- Left graph panel -->\n  <rect x=\"14\" y=\"12\" width=\"380\" height=\"188\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"204\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">직선 계단(등차) vs 지수 폭발(등비)</text>\n\n  <!-- Axes -->\n  <line x1=\"52\" y1=\"168\" x2=\"368\" y2=\"168\" stroke=\"#71717a\" stroke-width=\"1.4\" marker-end=\"url(#u08h-arr)\"/>\n  <line x1=\"52\" y1=\"168\" x2=\"52\" y2=\"46\" stroke=\"#71717a\" stroke-width=\"1.4\" marker-end=\"url(#u08h-arr)\"/>\n  <text x=\"374\" y=\"172\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">n</text>\n  <text x=\"44\" y=\"54\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">항</text>\n\n  <!-- X ticks n=1..6 -->\n  <text x=\"90\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">1</text>\n  <text x=\"142\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">2</text>\n  <text x=\"194\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">3</text>\n  <text x=\"246\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">4</text>\n  <text x=\"298\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">5</text>\n  <text x=\"350\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">6</text>\n\n  <!-- Arithmetic steps: +10 each (y=152, 138, 124, 110, 96, 82) -->\n  <polyline points=\"90,152 142,152 142,138 194,138 194,124 246,124 246,110 298,110 298,96 350,96 350,82\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"90\" y1=\"152\" x2=\"350\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"90\" cy=\"152\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"142\" cy=\"138\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"194\" cy=\"124\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"246\" cy=\"110\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"298\" cy=\"96\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"350\" cy=\"82\" r=\"4\" fill=\"#2563eb\"/>\n  <text x=\"290\" y=\"114\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">등차 (+d씩 일정)</text>\n\n  <!-- Geometric curve: 1, 2, 4, 8, 16, 32 -> y = 165, 162, 156, 144, 118, 56 -->\n  <polyline points=\"90,165 142,162 194,156 246,144 298,118 350,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <circle cx=\"90\" cy=\"165\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"142\" cy=\"162\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"194\" cy=\"156\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"246\" cy=\"144\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"298\" cy=\"118\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"350\" cy=\"56\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"314\" y=\"58\" text-anchor=\"end\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">등비 (×2배 폭발!)</text>\n\n  <!-- Right summary cards -->\n  <rect x=\"408\" y=\"12\" width=\"218\" height=\"88\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"517\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">등차수열 (덧셈 계단)</text>\n  <text x=\"517\" y=\"58\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">매일 +10만 원씩 추가</text>\n  <text x=\"517\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">30일째: 300만 원 (차분한 직선)</text>\n\n  <rect x=\"408\" y=\"112\" width=\"218\" height=\"88\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"517\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">등비수열 (곱셈 폭발)</text>\n  <text x=\"517\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">1원부터 매일 ×2배씩 증가</text>\n  <text x=\"517\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">30일째: 약 5억 3천만 원!</text>\n</svg>",
+    "figure_caption": "등차수열 $a_n = a + (n-1)d$ (일정한 기울기 $d$) &nbsp;vs&nbsp; 등비수열 $a_n = ar^{n-1}$ (매 항 $\\times r$배 폭발)",
+    "roadmap": [
+      {
+        "step": "08. 등차·등비수열 (지금 여기)",
+        "desc": "가장 기본이 되는 덧셈 규칙(등차)과 곱셈 규칙(등비) 완전 정복"
+      },
+      {
+        "step": "09. 수열의 합 (다음 단원)",
+        "desc": "합의 기호 $\\sum$와 자연수 거듭제곱의 합, 망원합(소거형)"
+      },
+      {
+        "step": "10. 수학적 귀납법",
+        "desc": "이웃 항의 관계식(점화식)과 도미노 증명 원리 완성"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "등차수열의 일반항과 등차중항 — 기울기가 공차 $d$인 일차함수!",
+      "tldr": "등차수열은 $n$에 대한 일차함수 $a_n = dn + (a-d)$이며, 어떤 두 항의 차는 번호 차이에 공차를 곱한 $(m-k)d$다.",
+      "concept_html": "<p>수열 $3,\\; 7,\\; 11,\\; 15,\\; 19,\\; \\dots$을 보세요. 한 칸 오른쪽으로 갈 때마다 똑같이 <b>$+4$</b>씩 커지죠? 이렇게 일정하게 더해지는 수 $4$를 <b>공차($d$)</b>라고 부릅니다. 그럼 $10$번째 항 $a_{10}$은 얼마일까요? 첫째항 $3$에서 출발해 오른쪽으로 <b>몇 칸</b> 점프했을까요? $10$칸이 아니라 <b>$(10 - 1) = 9$칸</b> 점프했으니 $3 + 9 \\times 4 = 39$입니다!</p><p>아하! $n$번째 항 $a_n$은 첫째항 $a$에서 공차 $d$를 $(n-1)$번 더한 것이고, 전개해 보면 <b>$n$에 대한 일차식 $a_n = dn + (a-d)$</b>입니다! 즉, <b>$n$ 앞의 계수가 곧 직선의 기울기(공차 $d$)</b>라는 뜻이죠.</p><div class='formula-box'><div class='cond-tag'>등차수열 일반항 & 등차중항 · $n \\in \\mathbb{N}$, 공차 $d \\in \\mathbb{R}$</div>$$a_n = a + (n-1)d = dn + (a-d), \\qquad a_m - a_k = (m-k)d, \\qquad 2b = a + c$$</div><p>세 수 $a, b, c$가 등차수열을 이루면 $b - a = c - b$이므로 <b>$2b = a + c$</b>, 즉 가운데 수 $b = \\dfrac{a+c}{2}$는 양 끝 수의 <b>정확한 중점(평균)</b>입니다!</p>",
+      "figure_title": "등차수열 = 기울기가 $d$인 일차함수 점들 & 등차중항(수직선 위 중점)",
+      "svg": "<svg role=\"img\" aria-label=\"등차수열의 항은 기울기가 공차 d인 직선 위의 점들이며, 세 항이 등차수열을 이루면 가운데 항이 양 끝 항의 중점인 등차중항이 됨\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u08s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: Stepping jumps & slope -->\n  <rect x=\"14\" y=\"12\" width=\"356\" height=\"174\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"192\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">등차수열 = 기울기가 공차 d인 직선 위의 점!</text>\n\n  <!-- Line through (60,144), (130,120), (200,96), (270,72), (340,48) -->\n  <line x1=\"48\" y1=\"148\" x2=\"352\" y2=\"44\" stroke=\"#93c5fd\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <!-- Step triangle between n=2 and n=4 -->\n  <polyline points=\"130,120 270,120 270,72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <text x=\"200\" y=\"136\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">번호 차이: +2칸</text>\n  <text x=\"280\" y=\"102\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">+2d 상승!</text>\n\n  <circle cx=\"60\" cy=\"144\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"130\" cy=\"120\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"200\" cy=\"96\" r=\"5\" fill=\"#dc2626\"/>\n  <circle cx=\"270\" cy=\"72\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"340\" cy=\"48\" r=\"5\" fill=\"#2563eb\"/>\n\n  <text x=\"60\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">1항(3)</text>\n  <text x=\"130\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2항(7)</text>\n  <text x=\"200\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">3항(11)</text>\n  <text x=\"270\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">4항(15)</text>\n  <text x=\"340\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">5항(19)</text>\n\n  <!-- Right: Arithmetic mean (midpoint) -->\n  <rect x=\"384\" y=\"12\" width=\"242\" height=\"174\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"505\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">등차중항 = 양 끝의 딱 가운데!</text>\n\n  <!-- Number line -->\n  <line x1=\"406\" y1=\"102\" x2=\"604\" y2=\"102\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <circle cx=\"426\" cy=\"102\" r=\"6\" fill=\"#2563eb\"/>\n  <circle cx=\"505\" cy=\"102\" r=\"7\" fill=\"#dc2626\"/>\n  <circle cx=\"584\" cy=\"102\" r=\"6\" fill=\"#2563eb\"/>\n\n  <!-- Jump arcs -->\n  <path d=\"M 432 94 Q 465 64 498 94\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\" marker-end=\"url(#u08s1-arr)\"/>\n  <path d=\"M 512 94 Q 545 64 578 94\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\" marker-end=\"url(#u08s1-arr)\"/>\n  <text x=\"465\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">+d</text>\n  <text x=\"545\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">+d</text>\n\n  <text x=\"426\" y=\"126\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">5</text>\n  <text x=\"505\" y=\"126\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">13 (중점)</text>\n  <text x=\"584\" y=\"126\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">21</text>\n\n  <rect x=\"404\" y=\"142\" width=\"202\" height=\"32\" rx=\"9\" fill=\"#eff4ff\"/>\n  <text x=\"505\" y=\"162\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">가운데 2배 = 앞 + 뒤 (26)</text>\n</svg>",
+      "figure_caption": "$a_4 - a_2 = (4-2)d = 2d$ (번호 차이 = 공차 개수!) &nbsp;·&nbsp; $5, 13, 21$에서 가운데 $13 = \\dfrac{5+21}{2}$",
+      "worked_example": {
+        "title": "번호 차이로 빠른 계산 — 첫째항을 거치지 않고 공차 바로 뽑기",
+        "problem": "등차수열 $\\{a_n\\}$에서 $a_3 = 11$, $a_7 = 27$일 때, 일반항 $a_n$과 $a_{10}$을 구하시오.",
+        "idea": "$a + 2d = 11$, $a + 6d = 27$을 연립해도 되지만, 실전 시선으로 <b>번호 차이 $7 - 3 = 4$칸</b>만 보고 바로 $4d = 27 - 11$을 뽑자!",
+        "steps": [
+          "번호 차이가 $7 - 3 = 4$칸이므로 $4d = a_7 - a_3 = 27 - 11 = 16 \\implies d = 4$.",
+          "기울기가 $4$인 일차식이므로 $a_n = 4n + c$라 두고 $a_3 = 12 + c = 11 \\implies c = -1$.",
+          "따라서 $a_n = 4n - 1$이고, $a_{10} = 40 - 1 = 39$ (또는 $a_{10} = a_7 + 3d = 27 + 12 = 39$)."
+        ],
+        "why": "직선의 기울기 $d = \\dfrac{a_m - a_k}{m - k}$ 감각을 쓰면 연립방정식 없이 암산 수준으로 일반항이 나옵니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 등차수열의 대칭성",
+        "title": "번호의 합이 같으면 항의 합도 같다: $a_1 + a_{10} = a_2 + a_9 = a_3 + a_8$",
+        "body": "등차수열 실전 풀이에서 가장 강력한 무기 중 하나입니다! 예를 들어 $a_2 + a_8 = 20$이 주어지면 $2 + 8 = 10 = 5 + 5$이므로 곧바로 <b>$2a_5 = 20 \\implies a_5 = 10$</b>을 뽑아낼 수 있습니다. 항들의 합 조건이 나오면 첫째항 $a$와 공차 $d$로 다 풀기 전에 <b>가운데 항(평균)</b>이 보이는지 먼저 확인하세요!"
+      },
+      "think_break": {
+        "question": "등차수열 $\\{a_n\\}$에서 $a_4 + a_8 = 24$일 때, $a_6$의 값은 얼마일까요?",
+        "hint": "$4$와 $8$의 딱 가운데 번호는 $6$입니다! 등차중항을 떠올려 보세요.",
+        "answer": "$a_6 = 12$입니다!",
+        "explanation": "$a_4, a_6, a_8$은 공차가 $2d$인 등차수열을 이루므로 $2a_6 = a_4 + a_8 = 24 \\implies a_6 = 12$입니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #55",
+        "label": "수열의 뜻 · 등차수열의 일반항 · 등차중항 · 두 수 사이 삽입"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "등차수열의 합 $S_n$ — 가우스 대칭 쌍 덧셈 & 상수항 없는 이차함수!",
+      "tldr": "등차수열의 합은 ‘(평균 항) × (항의 개수)’이며, $n$에 대한 상수항이 없는 이차함수 $S_n = An^2 + Bn$ 꼴이다.",
+      "concept_html": "<p>초등학생 가우스가 $1 + 2 + 3 + \\dots + 100$을 순식간에 계산한 비결, 들어 보셨죠? 그냥 순서대로 더하지 않고, <b>같은 합을 거꾸로 뒤집어 아래에 포개어 세로로 더했습니다!</b> 그러면 $(1+100),\\; (2+99),\\; (3+98),\\; \\dots,\\; (100+1)$까지 <b>모든 세로 기둥이 똑같이 $101$</b>이 되고, 그런 기둥이 $100$개 있으니 $2S = 101 \\times 100 \\implies S = 5050$!</p><p>일반적인 등차수열에서도 똑같습니다. 첫째항 $a$와 끝항 $l = a + (n-1)d$를 더한 값이 $n$쌍 생기므로 $2$로 나누면 끝입니다!</p><div class='formula-box'><div class='cond-tag'>등차수열의 합 $S_n$ · $n \\in \\mathbb{N}$, 첫째항 $a$, 공차 $d$, 끝항 $l = a_n$</div>$$S_n = \\frac{n(a + l)}{2} = \\frac{n\\{2a + (n-1)d\\}}{2} = \\frac{d}{2}n^2 + \\left(a - \\frac{d}{2}\\right)n$$</div><p><b>여기서 소름 돋는 관찰 2가지!</b></p><ul><li><b>관찰 ① $d \\neq 0$이면 $S_n$은 상수항이 $0$인 이차식!</b> ($d = 0$이면 일차식 $S_n = an$) $S_n = An^2 + Bn$ 꼴이면 첫째항부터 등차수열이고, <b>공차 $d = 2A$</b>(이차항 계수의 2배!)가 바로 읽힙니다. 만약 상수항 $C \\neq 0$이 붙어 있으면 $n \\ge 2$부터만 등차수열이에요!</li><li><b>관찰 ② 합의 최대·최소는 언제?</b> 첫째항이 양수이고 공차가 음수라면, 항이 계속 줄어들다가 <b>마지막 양수항까지 더했을 때 합 $S_n$이 최대</b>가 됩니다! (음수항을 더하는 순간 합이 깎이기 때문!)</li></ul>",
+      "figure_title": "가우스의 대칭 쌍 덧셈 — 정방향과 역방향을 포개면 모든 기둥의 합이 같다!",
+      "svg": "<svg role=\"img\" aria-label=\"가우스의 대칭 쌍 덧셈 원리: 1부터 10까지 정방향과 역방향을 위아래로 포개어 더하면 모든 세로 쌍의 합이 11로 똑같아져 11 곱하기 10 나누기 2로 바로 계산됨\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"182\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">가우스의 1초 아이디어 — 거꾸로 뒤집어 포개면 모든 기둥이 똑같아진다!</text>\n\n  <!-- Row 1: Forward S -->\n  <text x=\"54\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">정방향</text>\n  <rect x=\"92\" y=\"48\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"125\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">1</text>\n\n  <rect x=\"170\" y=\"48\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"203\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n\n  <rect x=\"248\" y=\"48\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"281\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">3</text>\n\n  <text x=\"350\" y=\"69\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <rect x=\"386\" y=\"48\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"419\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">9</text>\n\n  <rect x=\"464\" y=\"48\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"497\" y=\"69\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">10</text>\n\n  <!-- Row 2: Reverse S -->\n  <text x=\"54\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">역방향</text>\n  <rect x=\"92\" y=\"90\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"125\" y=\"111\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">10</text>\n\n  <rect x=\"170\" y=\"90\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"203\" y=\"111\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">9</text>\n\n  <rect x=\"248\" y=\"90\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"281\" y=\"111\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">8</text>\n\n  <text x=\"350\" y=\"111\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <rect x=\"386\" y=\"90\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"419\" y=\"111\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">2</text>\n\n  <rect x=\"464\" y=\"90\" width=\"66\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\"/>\n  <text x=\"497\" y=\"111\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">1</text>\n\n  <!-- Divider line -->\n  <line x1=\"36\" y1=\"132\" x2=\"538\" y2=\"132\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <text x=\"54\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">합 (2배)</text>\n\n  <!-- Row 3: All 11s -->\n  <rect x=\"92\" y=\"140\" width=\"66\" height=\"34\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"125\" y=\"162\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b45309\">11</text>\n\n  <rect x=\"170\" y=\"140\" width=\"66\" height=\"34\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"203\" y=\"162\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b45309\">11</text>\n\n  <rect x=\"248\" y=\"140\" width=\"66\" height=\"34\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"281\" y=\"162\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b45309\">11</text>\n\n  <text x=\"350\" y=\"162\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <rect x=\"386\" y=\"140\" width=\"66\" height=\"34\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"419\" y=\"162\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b45309\">11</text>\n\n  <rect x=\"464\" y=\"140\" width=\"66\" height=\"34\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"497\" y=\"162\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b45309\">11</text>\n\n  <!-- Right callout -->\n  <rect x=\"544\" y=\"48\" width=\"70\" height=\"126\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">11이</text>\n  <text x=\"579\" y=\"106\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">10묶음!</text>\n  <text x=\"579\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2로 나누면</text>\n  <text x=\"579\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\">55</text>\n</svg>",
+      "figure_caption": "$S_n = \\dfrac{a + l}{2} \\times n$ = <b>(첫항과 끝항의 평균) $\\times$ (항의 개수)</b>",
+      "worked_example": {
+        "title": "등차수열의 합 $S_n$의 최댓값 구하기",
+        "problem": "첫째항이 $25$, 공차가 $-4$인 등차수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합 $S_n$이 최대가 되는 $n$과 그때의 최댓값을 구하시오.",
+        "idea": "항이 양수인 동안은 더할수록 합이 커지고, 음수가 되는 순간부터 합이 줄어든다! $a_n \\gt 0$인 마지막 $n$을 찾자.",
+        "steps": [
+          "일반항: $a_n = 25 + (n-1)(-4) = -4n + 29$.",
+          "$a_n \\gt 0 \\iff -4n + 29 \\gt 0 \\iff n \\lt 7.25$.",
+          "따라서 제$7$항($a_7 = 1$)까지 양수이고 제$8$항($a_8 = -3$)부터 음수이므로 $n = 7$일 때 최대!",
+          "최댓값 $S_7 = \\dfrac{7(a_1 + a_7)}{2} = \\dfrac{7(25 + 1)}{2} = 91$."
+        ],
+        "why": "이차함수 $S_n = -2n^2 + 27n$의 대칭축 $n = 6.75$에서 가장 가까운 자연수 $n = 7$로 확인해도 정확히 일치합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · $S_n$을 이차함수로 읽기",
+        "title": "$S_n = An^2 + Bn$을 보면 1초 만에 $a_n = 2An + (B - A)$로 바꾸는 검산법",
+        "body": "실전 풀이에서 매우 유용한 핵심 통찰입니다! 등차수열의 합 $S_n = \\dfrac{d}{2}n^2 + \\left(a-\\dfrac{d}{2}\\right)n$은 공차 $d \\neq 0$(이차항 계수 $\\neq 0$)일 때 공차 $d \\neq 0$(이차항 계수 $\\neq 0$)일 때 원점 $(0, 0)$을 지나는 이차함수입니다. 따라서 $S_5 = S_9$라는 조건이 나오면 식을 다 전개하지 말고 <b>이차함수의 대칭축이 $n = \\dfrac{5+9}{2} = 7$</b>임을 바로 읽으세요! 그러면 $S_7$이 최대(또는 최소)이고, $S_{14} = S_0 = 0$까지 눈으로 풀립니다!"
+      },
+      "think_break": {
+        "question": "수열 $\\{a_n\\}$의 합이 $S_n = n^2 + 3n + 1$일 때, 이 수열은 첫째항부터 등차수열일까요?",
+        "hint": "상수항 $+1$이 붙어 있네요! $a_1 = S_1$과 $a_n = S_n - S_{n-1}\\;(n \\ge 2)$에 $n=1$을 넣은 값을 비교해 보세요.",
+        "answer": "아니요! 제$2$항부터 등차수열입니다.",
+        "explanation": "$n \\ge 2$일 때 $a_n = S_n - S_{n-1} = 2n + 2$이지만, 진짜 첫째항은 $a_1 = S_1 = 1 + 3 + 1 = 5$입니다. $2(1)+2 = 4 \\neq 5$이므로 제$2$항부터 공차가 $2$인 등차수열입니다!"
+      },
+      "linked_items": {
+        "range": "#56 ~ #95",
+        "label": "등차수열의 합 · 합의 최대·최소 · 부분합 · $S_n$과 $a_n$의 관계"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "등비수열의 일반항과 등비중항 — 한 칸마다 공비 $r$을 곱하는 지수함수!",
+      "tldr": "등비수열은 $a_n = ar^{n-1}$로, 두 항의 비율 $\\dfrac{a_m}{a_k} = r^{m-k}$에서 공비 $r$을 바로 뽑아내고 등비중항 $b^2 = ac$는 부호 $\\pm$를 조심한다.",
+      "concept_html": "<p>이번엔 덧셈 대신 <b>곱셈</b>입니다! $2,\\; 6,\\; 18,\\; 54,\\; \\dots$는 한 칸 갈 때마다 똑같이 <b>$\\times 3$</b>씩 곱해지죠. 이 일정한 배수 $3$을 <b>공비($r$)</b>라고 부릅니다. $n$번째 항 $a_n$은 첫째항 $a$에서 공비 $r$을 $(n-1)$번 곱한 것이므로 <b>$a_n = ar^{n-1}$</b>입니다.</p><div class='formula-box'><div class='cond-tag'>등비수열 일반항 & 등비중항 · $a \\neq 0,\\; r \\neq 0,\\; n \\in \\mathbb{N}$</div>$$a_n = ar^{n-1}, \\qquad \\frac{a_m}{a_k} = r^{m-k}, \\qquad b^2 = ac \\;\\;(a, b, c \\neq 0)$$</div><p><b>등비수열에서 절대 놓치면 안 되는 포인트 2가지!</b></p><ul><li><b>포인트 ① 음수 공비($r \\lt 0$)의 진동</b>: 공비가 음수면 $2,\\; -4,\\; 8,\\; -16,\\; \\dots$처럼 부호가 $+, -$로 번갈아 바뀝니다! 그래서 $r^2 = 4$가 나오면 $r = 2$뿐만 아니라 <b>$r = -2$도 가능한지</b> 반드시 문제 조건(‘모든 항이 양수’ 등)을 확인하세요.</li><li><b>포인트 ② 등비중항의 부호</b>: 세 수 $4, x, 9$가 등비수열이면 $x^2 = 36$이므로 $x = 6$뿐만 아니라 <b>$x = -6$도 가능</b>합니다!</li></ul>",
+      "figure_title": "공비 $r$의 값에 따른 등비수열의 3가지 얼굴 — 폭발 증가 · 절반 감소 · 부호 진동",
+      "svg": "<svg role=\"img\" aria-label=\"공비 r의 값에 따른 등비수열의 3가지 모습: r이 1보다 크면 폭발 증가, 0과 1 사이면 절반씩 감소, 음수이면 플러스와 마이너스를 번갈아 진동함\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Card 1: r > 1 -->\n  <rect x=\"12\" y=\"12\" width=\"196\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"1.4\"/>\n  <text x=\"110\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 공비 ×2 (폭발 증가)</text>\n  <!-- Bars: 2, 4, 8, 16 -->\n  <rect x=\"34\" y=\"126\" width=\"26\" height=\"16\" rx=\"4\" fill=\"#bfdbfe\"/>\n  <rect x=\"74\" y=\"114\" width=\"26\" height=\"28\" rx=\"4\" fill=\"#93c5fd\"/>\n  <rect x=\"114\" y=\"92\" width=\"26\" height=\"50\" rx=\"4\" fill=\"#60a5fa\"/>\n  <rect x=\"154\" y=\"54\" width=\"26\" height=\"88\" rx=\"4\" fill=\"#2563eb\"/>\n  <text x=\"47\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2</text>\n  <text x=\"87\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">4</text>\n  <text x=\"127\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">8</text>\n  <text x=\"167\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">16</text>\n  <text x=\"110\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">한 칸마다 2배씩 점프!</text>\n\n  <!-- Card 2: 0 < r < 1 -->\n  <rect x=\"222\" y=\"12\" width=\"196\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"1.4\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 공비 절반 (차분히 감소)</text>\n  <rect x=\"244\" y=\"54\" width=\"26\" height=\"88\" rx=\"4\" fill=\"#16a34a\"/>\n  <rect x=\"284\" y=\"92\" width=\"26\" height=\"50\" rx=\"4\" fill=\"#4ade80\"/>\n  <rect x=\"324\" y=\"114\" width=\"26\" height=\"28\" rx=\"4\" fill=\"#86efac\"/>\n  <rect x=\"364\" y=\"126\" width=\"26\" height=\"16\" rx=\"4\" fill=\"#bbf7d0\"/>\n  <text x=\"257\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">16</text>\n  <text x=\"297\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">8</text>\n  <text x=\"337\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">4</text>\n  <text x=\"377\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2</text>\n  <text x=\"320\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">0에 가까워지지만 음수는 안 됨!</text>\n\n  <!-- Card 3: r < 0 -->\n  <rect x=\"432\" y=\"12\" width=\"196\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.4\"/>\n  <text x=\"530\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">③ 음수 공비 (부호 교대!)</text>\n  <!-- Zero line -->\n  <line x1=\"448\" y1=\"104\" x2=\"612\" y2=\"104\" stroke=\"#71717a\" stroke-width=\"1.2\"/>\n  <polyline points=\"464,90 504,126 544,74 584,146\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4 2\"/>\n  <circle cx=\"464\" cy=\"90\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"504\" cy=\"126\" r=\"5\" fill=\"#dc2626\"/>\n  <circle cx=\"544\" cy=\"74\" r=\"5\" fill=\"#2563eb\"/>\n  <circle cx=\"584\" cy=\"146\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"464\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">+2</text>\n  <text x=\"504\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">−4</text>\n  <text x=\"544\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">+8</text>\n  <text x=\"584\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">−16</text>\n  <text x=\"530\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">홀·짝수항 부호가 번갈아 진동!</text>\n</svg>",
+      "figure_caption": "$r \\gt 1$: 지수 폭발 &nbsp;·&nbsp; $0 \\lt r \\lt 1$: $0$을 향해 감소 &nbsp;·&nbsp; $r \\lt 0$: $+, -$ 부호 교대 진동!",
+      "worked_example": {
+        "title": "두 항의 비율로 공비 $r$ 바로 뽑기 (부호 조건 체크)",
+        "problem": "모든 항이 양수인 등비수열 $\\{a_n\\}$에서 $a_2 = 6$, $a_5 = 48$일 때, 일반항 $a_n$을 구하시오.",
+        "idea": "등차수열에서 ‘빼기’로 공차를 구했다면, 등비수열에서는 <b>‘나누기’</b>로 공비를 바로 뽑는다!",
+        "steps": [
+          "번호 차이가 $5 - 2 = 3$칸이므로 $\\dfrac{a_5}{a_2} = r^3 = \\dfrac{48}{6} = 8$.",
+          "실수 공비이므로 $r = 2$ (모든 항이 양수 조건 만족).",
+          "$a_2 = a_1 \\cdot 2 = 6 \\implies a_1 = 3$.",
+          "따라서 일반항은 $a_n = 3 \\cdot 2^{n-1}$."
+        ],
+        "why": "만약 $a_2 = 6,\\; a_4 = 24$처럼 짝수 칸 차이라면 $r^2 = 4 \\implies r = \\pm 2$ 두 개가 나오므로 반드시 ‘모든 항이 양수’ 같은 부호 조건을 확인해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 등비수열의 곱 대칭성",
+        "title": "등차는 ‘합’이 대칭, 등비는 ‘곱’이 대칭: $a_1 a_9 = a_2 a_8 = a_5^2$",
+        "body": "등차수열에서 $a_1 + a_9 = 2a_5$였다면, 등비수열에서는 덧셈이 곱셈으로 바뀌어 <b>$a_1 \\cdot a_9 = a_2 \\cdot a_8 = a_5^2$</b>가 됩니다! 또한 두 식 $a_1 + a_2 = 6$, $a_4 + a_5 = 48$이 주어지면 $a_4 + a_5 = r^3(a_1 + a_2)$처럼 <b>통째로 묶어 나누는 기술</b>이 계산을 절반 이하로 줄여 줍니다."
+      },
+      "think_break": {
+        "question": "세 수 $2,\\; x,\\; 18$이 이 순서대로 등비수열을 이룰 때, 가능한 모든 실수 $x$의 합은 얼마일까요?",
+        "hint": "등비중항 $x^2 = 2 \\times 18 = 36$에서 양수만 고르면 함정에 빠집니다!",
+        "answer": "$0$입니다! ($x = 6$ 또는 $x = -6$)",
+        "explanation": "$x^2 = 36$이므로 $x = 6$ (공비 $3$)과 $x = -6$ (공비 $-3$) 둘 다 등비수열을 이룹니다. 따라서 가능한 모든 실수 $x$의 합은 $6 + (-6) = 0$입니다."
+      },
+      "linked_items": {
+        "range": "#96 ~ #120",
+        "label": "등비수열의 일반항 · 등비중항 · 등차·등비 복합 조건"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "등비수열의 합 — 한 칸 밀어 빼는 소거 마법 & $r = 1$ 분리 주의!",
+      "tldr": "등비수열의 합은 $S_n - rS_n$으로 중간 항을 싹 날려 구하며, 분모가 $0$이 되지 않도록 반드시 $r \\neq 1$과 $r = 1$을 나누어 쓴다.",
+      "concept_html": "<p>등비수열의 합 $S_n = a + ar + ar^2 + \\dots + ar^{n-1}$은 가우스처럼 뒤집어 더해도 합이 일정하지 않아요. 그럼 어떻게 중간의 수많은 항들을 한 방에 날려 버릴까요? <b>양변에 공비 $r$을 곱해서 오른쪽으로 한 칸 밀어 쓴 뒤, 위에서 아래를 빼 보세요!</b></p><p>$$\\begin{aligned} S_n &= a + ar + ar^2 + \\dots + ar^{n-1} \\\\ rS_n &= \\phantom{a + {}} ar + ar^2 + \\dots + ar^{n-1} + ar^n \\end{aligned}$$위에서 아래를 빼면 가운데 항들이 <b>도미노처럼 싹 다 지워지고</b>, 딱 두 개만 살아남습니다: <b>$(1 - r)S_n = a(1 - r^n)$</b>! 이제 양변을 $(1 - r)$로 나누면 끝… <b>잠깐! $1 - r = 0$, 즉 $r = 1$이면 $0$으로 나눌 수 없죠!</b> 그래서 등비수열의 합 공식에는 반드시 두 가지 경우를 나눠 적어야 합니다.</p><div class='formula-box'><div class='cond-tag'>등비수열의 합 $S_n$ · 첫째항 $a$, 공비 $r$, 항의 개수 $n \\in \\mathbb{N}$</div>$$S_n = \\begin{cases} \\dfrac{a(1 - r^n)}{1 - r} = \\dfrac{a(r^n - 1)}{r - 1} & (r \\neq 1) \\\\[10pt] na & (r = 1) \\end{cases}$$</div><p><b>꿀팁 하나!</b> $S_n = A \\cdot r^n + B$ 꼴이 첫째항부터 등비수열의 합이 되려면, $S_0 = 0$처럼 <b>계수의 합 $A + B = 0$</b>이어야 합니다! 예를 들어 $S_n = 3 \\cdot 2^n - 3$은 $3 + (-3) = 0$이므로 첫째항부터 등비수열의 합입니다.</p>",
+      "figure_title": "등비수열의 합 유도 — $r$배해서 한 칸 밀어 빼면 맨 앞과 맨 뒤만 살아남는다!",
+      "svg": "<svg role=\"img\" aria-label=\"등비수열의 합 유도 도식: 합 S에 공비 r을 곱해 오른쪽으로 한 칸 밀어 쓴 뒤 위에서 아래를 빼면 가운데 항들이 모두 소거되고 맨 앞 항과 맨 뒤 항만 남음\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"182\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">등비합의 마법 — 공비 r을 곱해 한 칸 밀어 빼면 중간이 싹 지워진다!</text>\n\n  <!-- Row 1: S -->\n  <text x=\"58\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">원래 합</text>\n  <rect x=\"100\" y=\"50\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"138\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">첫째항 (생존)</text>\n\n  <rect x=\"188\" y=\"50\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"226\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">둘째항</text>\n\n  <rect x=\"276\" y=\"50\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"314\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">셋째항</text>\n\n  <text x=\"372\" y=\"71\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <rect x=\"392\" y=\"50\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"430\" y=\"71\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">마지막항</text>\n\n  <!-- Row 2: rS (shifted right by 1 slot) -->\n  <text x=\"58\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">r배 (밀기)</text>\n  <rect x=\"188\" y=\"92\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"226\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">둘째항</text>\n\n  <rect x=\"276\" y=\"92\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"314\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">셋째항</text>\n\n  <text x=\"372\" y=\"113\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#71717a\">⋯</text>\n\n  <rect x=\"392\" y=\"92\" width=\"76\" height=\"32\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"430\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#71717a\">마지막항</text>\n\n  <rect x=\"480\" y=\"92\" width=\"124\" height=\"32\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"542\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">한 칸 더 간 항 (생존)</text>\n\n  <!-- Cancel slashes on middle columns -->\n  <line x1=\"202\" y1=\"52\" x2=\"250\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"290\" y1=\"52\" x2=\"338\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"406\" y1=\"52\" x2=\"454\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"3 2\"/>\n\n  <!-- Bottom result bar -->\n  <line x1=\"36\" y1=\"138\" x2=\"604\" y2=\"138\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <rect x=\"92\" y=\"148\" width=\"464\" height=\"34\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"324\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">위 − 아래: 중간 항 전부 소거! → 맨 앞과 맨 뒤 딱 2개만 남음 (단, r ≠ 1)</text>\n</svg>",
+      "figure_caption": "$(1-r)S_n = a - ar^n$ &nbsp;·&nbsp; 공비 $r \\gt 1$이면 $\\dfrac{a(r^n-1)}{r-1}$, $r \\lt 1$이면 $\\dfrac{a(1-r^n)}{1-r}$이 부호가 깔끔하다!",
+      "worked_example": {
+        "title": "등비수열 부분합($S_5, S_{10}, S_{15}$)의 초고속 풀이",
+        "problem": "모든 항이 실수인 등비수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합 $S_n$에 대하여 $S_5 = 3$, $S_{10} = 15$일 때, $S_{15}$의 값을 구하시오.",
+        "idea": "항을 $5$개씩 묶으면 $(S_5),\\; (S_{10} - S_5),\\; (S_{15} - S_{10})$ 세 덩어리도 공비가 $r^5$인 등비수열을 이룬다!",
+        "steps": [
+          "첫 번째 $5$개 묶음: $S_5 = 3$.",
+          "두 번째 $5$개 묶음: $S_{10} - S_5 = r^5 S_5 = 15 - 3 = 12$이므로 $r^5 = \\dfrac{12}{3} = 4$ ($3$에서 $12$로 <b>$\\times 4$배</b>!).",
+          "세 번째 $5$개 묶음도 똑같이 $\\times 4$배이므로 $S_{15} - S_{10} = 12 \\times 4 = 48$.",
+          "따라서 $S_{15} = S_{10} + 48 = 15 + 48 = 63$."
+        ],
+        "why": "합 공식을 직접 전개해 $r^5 = 4$를 구해 대입해도 똑같이 $3(4^3 - 1)/(4-1) = 63$이 나오지만, $5$개씩 묶음 등비성을 쓰면 3줄 만에 끝납니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · $r = 1$ 케이스 분리 습관",
+        "title": "공비 $r$이 미지수($x$)로 주어지면 $x = 1$일 때와 $x \\neq 1$일 때를 꼭 나눠 써라",
+        "body": "서술형·수능에서 $1 + x + x^2 + \\dots + x^{n-1}$을 계산할 때 $x \\neq 1$이라는 조건이 문제에 없으면 반드시 <b>① $x = 1$일 때 $n$, ② $x \\neq 1$일 때 $\\dfrac{x^n - 1}{x - 1}$</b>로 나누어야 감점이 없습니다! 또한 원리합계(매년 초/말 적립) 문제는 공식 암기보다 <b>‘각 적립금이 만기까지 이자를 몇 번 받는지’</b> 타임라인을 그려 첫째항과 항의 개수만 확인해 등비합에 넣는 것이 훨씬 정확합니다."
+      },
+      "think_break": {
+        "question": "등비수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합이 $S_n = 2 \\cdot 3^n + k$일 때, 첫째항부터 등비수열을 이루도록 하는 상수 $k$는 얼마일까요?",
+        "hint": "등비수열의 합은 $A(r^n - 1) = A r^n - A$ 꼴입니다! $n = 0$을 넣었을 때 $0$이 되어야 해요.",
+        "answer": "$k = -2$입니다!",
+        "explanation": "첫째항부터 등비수열의 합이 되려면 $A + B = 0$, 즉 $2 + k = 0 \\implies k = -2$여야 합니다. 실제로 $S_n = 2(3^n - 1) = \\dfrac{4(3^n - 1)}{3 - 1}$로 첫째항 $4$, 공비 $3$인 등비수열의 합이 됩니다!"
+      },
+      "linked_items": {
+        "range": "#121 ~ #150",
+        "label": "등비수열의 합 · 부분합 · 첫째항부터 등비 조건 · 실생활(좌석·원리합계)"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "$S_n$에 상수항이 있는데 $n=1$을 확인 안 하기",
+      "wrong": "$S_n = n^2 + 2n + 3$일 때 $a_n = S_n - S_{n-1} = 2n + 1$이므로 $a_1 = 3$이다.",
+      "missing_condition": "$a_n = S_n - S_{n-1}$은 오직 $n \\ge 2$에서만 성립! $a_1 = S_1$ 별도 계산 필수",
+      "right": "$a_1 = S_1 = 1 + 2 + 3 = 6$이고, $n \\ge 2$일 때만 $a_n = 2n + 1$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "등비수열의 합에서 $r = 1$인 경우 빼먹기",
+      "wrong": "공비가 $r$인 등비수열의 합은 언제나 $\\dfrac{a(r^n - 1)}{r - 1}$이다.",
+      "missing_condition": "$r = 1$이면 분모 $r - 1 = 0$이 되어 공식 사용 불가!",
+      "right": "$r \\neq 1$일 때 $\\dfrac{a(r^n - 1)}{r - 1}$, $r = 1$일 때 $na$로 반드시 분리한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "등비중항과 짝수 칸 공비에서 음수 해 놓치기",
+      "wrong": "세 수 $3, x, 12$가 등비수열이면 $x = 6$뿐이다.",
+      "missing_condition": "$x^2 = 36$의 실근은 $+6$과 $-6$ 두 개 (부호 조건 확인 필수)",
+      "right": "양수 조건이 없다면 $x = 6$과 $x = -6$ (공비 $-2$) 모두 정답이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "등차수열 일반항",
+      "math": "$a_n = a + (n-1)d = dn + (a-d)$, $\\; a_m - a_k = (m-k)d$",
+      "condition": "$n, m, k \\in \\mathbb{N}$, 공차 $d \\in \\mathbb{R}$",
+      "counterexample": "$a_1$에서 $a_n$까지는 $n$칸이 아니라 $(n-1)$칸!"
+    },
+    {
+      "label": "등차중항 & 대칭 합",
+      "math": "$2b = a + c$, $\\; p+q = r+s \\implies a_p + a_q = a_r + a_s$",
+      "condition": "등차수열의 항들",
+      "counterexample": "항의 개수가 다르면 대칭 합 적용 불가 ($a_1+a_5 \\neq a_6$)"
+    },
+    {
+      "label": "등차수열의 합",
+      "math": "$S_n = \\dfrac{n(a+l)}{2} = \\dfrac{n\\{2a+(n-1)d\\}}{2} = \\dfrac{d}{2}n^2 + \\left(a-\\dfrac{d}{2}\\right)n$",
+      "condition": "$n \\in \\mathbb{N}$, 상수항이 $0$일 때 첫째항부터 등차",
+      "counterexample": "$S_n = n^2 + 3n + 1$은 $n \\ge 2$부터만 등차수열"
+    },
+    {
+      "label": "등비수열 일반항 & 중항",
+      "math": "$a_n = ar^{n-1}$, $\\; \\dfrac{a_m}{a_k} = r^{m-k}$, $\\; b^2 = ac$",
+      "condition": "$a \\neq 0,\\; r \\neq 0,\\; n \\in \\mathbb{N}$ ($a, b, c \\neq 0$)",
+      "counterexample": "$b^2 = 36 \\implies b = \\pm 6$ (음수 공비 주의)"
+    },
+    {
+      "label": "등비수열의 합",
+      "math": "$S_n = \\dfrac{a(r^n-1)}{r-1}\\;(r \\neq 1)$, $\\; S_n = na\\;(r = 1)$",
+      "condition": "$r \\neq 1$ vs $r = 1$ 반드시 분리",
+      "counterexample": "$r = 1$을 분수 공식에 넣으면 $\\frac{0}{0}$ 오류!"
+    },
+    {
+      "label": "합과 일반항의 관계",
+      "math": "$a_1 = S_1$, $\\; a_n = S_n - S_{n-1}\\;(n \\ge 2)$",
+      "condition": "모든 수열에 공통 성립 ($n \\ge 2$ 주의)",
+      "counterexample": "$S_n = 2\\cdot 3^n + 1$은 $2+1 \\neq 0$이라 $n \\ge 2$부터 등비"
+    }
+  ],
+  "linked_basic_set_id": "2561acc9-d9dd-401e-b120-f25f6cc6b6ee",
+  "linked_basic_set_title": "대수 SN기초훈련 08단원 — 등차수열과 등비수열 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 금융과 전설",
+    "title": "왕국을 파산시킨 체스판 쌀알 $2^{64}-1$과 복리의 ‘72의 법칙’",
+    "story": "<p>옛 인도에서 체스를 발명한 현자에게 왕이 원하는 상을 말하라 하자, 현자는 체스판 첫 칸에 쌀 $1$알, 둘째 칸에 $2$알, 셋째 칸에 $4$알씩 $64$번째 칸까지 매일 $2$배씩만 달라고 청했다. 왕은 소박하다며 웃었지만, 등비수열의 합 $1 + 2 + 4 + \\dots + 2^{63} = 2^{64} - 1 \\approx 1.84 \\times 10^{19}$알은 오늘날 전 세계 쌀 생산량을 수천 년 동안 모아도 갚을 수 없는 천문학적인 양이었다.</p><p>이 등비수열의 위력은 현대 금융의 <b>복리</b>에서도 그대로 나타난다. 연이율 $r\\%$의 복리로 투자할 때 $n$년 뒤 자산은 $(1 + \\frac{r}{100})^n$배가 되는데, 원금이 정확히 $2$배가 되는 기간을 구하는 방정식 $(1 + \\frac{r}{100})^n = 2$를 정리하면 놀랍게도 $n \\approx \\frac{72}{r}$라는 간단한 공식이 튀어나온다. 이것이 1494년 루카 파치올리의 저서에도 등장하는 복리의 <b>72의 법칙</b>이다. 연 $6\\%$ 복리면 근삿값으로 약 $\\frac{72}{6} = 12$년(실제 약 $11.90$년), 연 $8\\%$면 약 $9$년(실제 약 $9.01$년)마다 자산이 두 배씩 불어나는 원리가 등비수열 한 줄에 숨어 있다.</p>",
+    "takeaway": "등비수열 $a_1 r^{n-1}$은 초반엔 느려 보여도 시간이 쌓이면 왕국을 삼키고, 금융에서는 ‘72의 법칙’으로 복리의 마법을 만든다."
+  },
+  "math_history": {
+    "era": "1780년대 독일 브라운슈바이크",
+    "mathematician": "카를 프리드리히 가우스",
+    "title": "초등학생 가우스가 $1$부터 $100$까지의 합을 대칭 쌍으로 단숨에 푼 날",
+    "story": "<p>18세기 말 독일 브라운슈바이크의 어느 초등학교 교실, 산수 교사 뷔트너는 학생들이 떠들지 못하도록 시간을 오래 끌 만한 고된 과제를 내주었다. “$1$부터 $100$까지 자연수를 모두 더해서 석판에 적어 내라!” 당시 아이들은 $1+2=3$, $3+3=6$, $6+4=10\\dots$ 하며 땀을 뻘뻘 흘리고 있었지만, 초등학생이던 <b>카를 프리드리히 가우스(Carl Friedrich Gauss)</b>는 불과 몇 초 만에 “다 풀었습니다(Ligget se)!”라며 석판을 교탁 위에 올려놓았다.</p><p>선생님은 장난치는 줄 알고 화를 내려 했지만, 석판에는 딱 한 줄의 정답 <b>$5050$</b>이 적혀 있었다. 가우스는 순서대로 무작정 더하는 대신 수열 전체의 <b>대칭 구조</b>를 본 것이다. 맨 앞과 맨 뒤를 짝지으면 $1+100=101$, $2+99=101$, $\\dots$, $50+51=101$처럼 똑같은 합 $101$이 정확히 $50$쌍 만들어지므로 $101 \\times 50 = 5050$이 된다. 훗날 ‘수학의 왕자’로 불린 가우스의 이 어린 시절 통찰은, 오늘날 모든 학생이 배우고 쓰는 등차수열의 합 공식 $S_n = \\frac{n(a_1 + a_n)}{2}$의 가장 아름다운 증명 그 자체다.</p>",
+    "legacy": "일일이 더하는 노동을 대칭 쌍 하나로 바꾼 가우스의 발상은, 수열에서 ‘규칙과 대칭’을 먼저 보는 수학적 사고의 모범이 되었다."
+  }
+}

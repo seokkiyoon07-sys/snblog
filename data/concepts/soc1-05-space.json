@@ -1,0 +1,242 @@
+{
+  "slug": "soc1-05-space",
+  "subject": "통합사회",
+  "series": "통합사회1",
+  "unit_no": 5,
+  "unit_name": "생활공간과 사회",
+  "subtitle": "산업화·도시화 곡선, 교통·통신과 시공간 수렴·빨대 효과, 우리 지역의 공간과 생태환경 변화",
+  "tagline": "우리가 사는 공간이 바뀌면 삶의 방식도 바뀝니다. 도시화 곡선과 교통·정보화의 빛과 그림자를 읽고, 우리 지역의 지속 가능한 미래를 설계해 봅시다!",
+  "reading_minutes": 17,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능 도시화 곡선 · 교통/GIS 자료 해석",
+  "standards": [
+    "[10통사1-05-01] 산업화, 도시화로 인해 나타난 생활공간과 생활양식의 변화 양상을 조사하고, 이에 따른 문제점을 해결하기 위한 방안을 제안한다.",
+    "[10통사1-05-02] 교통·통신 및 과학기술의 발달과 정보화로 인해 나타난 생활공간과 생활양식의 변화 양상을 조사하고, 이에 따른 문제점을 해결하기 위한 방안을 제안한다.",
+    "[10통사1-05-03] 자신이 거주하는 지역의 공간 변화가 초래한 일상생활 및 생태환경의 변화를 조사하고, 지역 문제를 해결하기 위한 방안을 모색한다."
+  ],
+  "sources": [
+    "2022 개정 교육과정 통합사회1 교과서 (05. 생활공간과 사회)",
+    "국토교통부 도시계획현황(1960~2020) · SN 통합사회 개념서"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "1960년 39.1%였던 도시지역 인구 비율이 2020년 91.8%까지 높아진 이유는?",
+    "body": "국토교통부 도시계획현황 기준으로 우리나라의 <b>도시지역 인구 비율</b>은 1960년 $39.1\\%$에서 2020년 $91.8\\%$로 크게 높아졌습니다(국토교통부 도시지역 인구 비율은 도시화율을 가늠하는 대표 지표입니다). 반세기 만에 산업화가 빠르게 진행되며 국민 대다수가 도시에 거주하는 고밀도 도시 사회로 전환된 것이죠. 게다가 고속철도(KTX)와 초고속 인터넷·과학기술까지 발달하면서 생활권이 넓어지고 지구 반대편과 실시간으로 연결되는 시대가 열렸습니다.<br/><br/>하지만 빛이 강하면 그림자도 짙습니다. 대도시의 주택·교통·환경 문제, 고속철도가 중소도시 상권을 흡수하는 <b>빨대 효과</b>, 서식지 단절과 감염병 확산·자동화에 따른 노동시장 변화, <b>정보 격차</b>, 그리고 개발로 훼손된 <b>우리 지역의 생태환경</b>까지!<br/><br/>통합사회1의 마지막 단원에서는 ① 산업화·도시화 곡선과 생활양식 변화, ② 교통·통신·과학기술 발달과 공간 재편, ③ 도시·정보화 문제의 해법, ④ 우리 지역 조사와 GIS·생태환경 복원까지 깔끔하게 마무리합니다!",
+    "figure_title": "우리나라 도시·촌락 인구 비중과 도시지역 인구 비율 추이 (1960~2020, 국토교통부 도시계획현황)",
+    "svg": "<svg role=\"img\" aria-label=\"1960년 39.1%에서 2020년 91.8%로 높아진 우리나라 도시지역 인구 비율 추이와 도시·촌락 인구 비중 및 초기·가속화·종착 단계를 함께 보여 주는 그래프\" viewBox=\"0 0 640 242\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"10\" width=\"612\" height=\"222\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <!-- Stage background bands -->\n  <rect x=\"74\" y=\"34\" width=\"110\" height=\"150\" fill=\"#f4f4f5\" opacity=\"0.6\"/>\n  <rect x=\"184\" y=\"34\" width=\"202\" height=\"150\" fill=\"#eff4ff\" opacity=\"0.7\"/>\n  <rect x=\"386\" y=\"34\" width=\"216\" height=\"150\" fill=\"#f0fdf4\" opacity=\"0.65\"/>\n  <line x1=\"184\" y1=\"34\" x2=\"184\" y2=\"184\" stroke=\"#93c5fd\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"386\" y1=\"34\" x2=\"386\" y2=\"184\" stroke=\"#86efac\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Axes -->\n  <line x1=\"74\" y1=\"184\" x2=\"604\" y2=\"184\" stroke=\"#52525b\" stroke-width=\"1.4\"/>\n  <line x1=\"74\" y1=\"184\" x2=\"74\" y2=\"32\" stroke=\"#52525b\" stroke-width=\"1.4\"/>\n  <text x=\"34\" y=\"110\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#52525b\" transform=\"rotate(-90 34 110)\">인구 비율 (%)</text>\n\n  <!-- Y ticks: 0, 50, 100 -->\n  <line x1=\"74\" y1=\"109\" x2=\"600\" y2=\"109\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"74\" y1=\"34\" x2=\"600\" y2=\"34\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <text x=\"68\" y=\"188\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">0</text>\n  <text x=\"68\" y=\"113\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">50</text>\n  <text x=\"68\" y=\"38\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">100</text>\n\n  <!-- Urban vs Rural stacked bars (uniform 20-year spacing: 130, 270, 410, 550) -->\n  <!-- 1960 (x=130) -->\n  <rect x=\"113\" y=\"125\" width=\"34\" height=\"59\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <rect x=\"113\" y=\"34\" width=\"34\" height=\"91\" fill=\"#e4e4e7\" stroke=\"#a1a1aa\" stroke-width=\"0.8\"/>\n  <text x=\"130\" y=\"158\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1e3a8a\">39.1</text>\n  <text x=\"130\" y=\"84\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">60.9</text>\n  <text x=\"130\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#111318\">1960</text>\n\n  <!-- 1980 (x=270) -->\n  <rect x=\"253\" y=\"81\" width=\"34\" height=\"103\" fill=\"#60a5fa\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <rect x=\"253\" y=\"34\" width=\"34\" height=\"47\" fill=\"#e4e4e7\" stroke=\"#a1a1aa\" stroke-width=\"0.8\"/>\n  <text x=\"270\" y=\"136\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">68.7</text>\n  <text x=\"270\" y=\"61\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">31.3</text>\n  <text x=\"270\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#111318\">1980</text>\n\n  <!-- 2000 (x=410) -->\n  <rect x=\"393\" y=\"52\" width=\"34\" height=\"132\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"1\"/>\n  <rect x=\"393\" y=\"34\" width=\"34\" height=\"18\" fill=\"#e4e4e7\" stroke=\"#a1a1aa\" stroke-width=\"0.8\"/>\n  <text x=\"410\" y=\"122\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">88.3</text>\n  <text x=\"410\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#111318\">2000</text>\n\n  <!-- 2020 (x=550) -->\n  <rect x=\"533\" y=\"46\" width=\"34\" height=\"138\" fill=\"#1d4ed8\" stroke=\"#1e3a8a\" stroke-width=\"1\"/>\n  <rect x=\"533\" y=\"34\" width=\"34\" height=\"12\" fill=\"#e4e4e7\" stroke=\"#a1a1aa\" stroke-width=\"0.8\"/>\n  <text x=\"550\" y=\"118\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#ffffff\">91.8</text>\n  <text x=\"550\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1d4ed8\">2020</text>\n\n  <!-- Urbanization curve overlay -->\n  <polyline points=\"130,125 270,81 410,52 550,46\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n  <circle cx=\"130\" cy=\"125\" r=\"3.8\" fill=\"#dc2626\"/>\n  <circle cx=\"270\" cy=\"81\" r=\"3.8\" fill=\"#dc2626\"/>\n  <circle cx=\"410\" cy=\"52\" r=\"3.8\" fill=\"#dc2626\"/>\n  <circle cx=\"550\" cy=\"46\" r=\"4.2\" fill=\"#dc2626\"/>\n\n  <!-- Stage labels -->\n  <text x=\"129\" y=\"25\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#52525b\">초기~전환</text>\n  <text x=\"285\" y=\"25\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\">가속화 단계 (이촌향도 급증)</text>\n  <text x=\"494\" y=\"25\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#15803d\">종착 단계 (상승 완만화)</text>\n\n  <!-- Legend & Source -->\n  <rect x=\"78\" y=\"210\" width=\"12\" height=\"10\" fill=\"#3b82f6\"/>\n  <text x=\"95\" y=\"219\" font-size=\"9.5\" fill=\"#111318\">도시지역 인구 비율(%)</text>\n  <rect x=\"206\" y=\"210\" width=\"12\" height=\"10\" fill=\"#e4e4e7\" stroke=\"#a1a1aa\" stroke-width=\"0.6\"/>\n  <text x=\"223\" y=\"219\" font-size=\"9.5\" fill=\"#52525b\">비도시(촌락) 비율(%)</text>\n  <text x=\"602\" y=\"219\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#71717a\">출처: 국토교통부 도시계획현황(1960~2020)</text>\n</svg>",
+    "figure_caption": "도시지역 인구 비율(국토교통부 도시계획현황)은 1960년 39.1%에서 가속화 단계를 거쳐 2020년 91.8%에 이르렀으며, 종착 단계에서는 상승 속도가 완만해진다.",
+    "roadmap": [
+      {
+        "step": "01. 산업화·도시화와 생활 변화",
+        "desc": "도시화 곡선 3단계, 도시 내부 분화, 공동사회→이익사회 변화"
+      },
+      {
+        "step": "02. 교통·통신 발달과 공간 재편",
+        "desc": "시공간 수렴, 빨대 효과, 원격근무·온라인 소비와 정보 격차"
+      },
+      {
+        "step": "03. 도시·정보화 문제 해결",
+        "desc": "주거·교통·환경·도시재생과 디지털 리터러시·정보 윤리"
+      },
+      {
+        "step": "04. 우리 지역 공간과 생태환경",
+        "desc": "지역 조사 5단계, GIS 중첩 분석, 생태 하천·지역 정체성 보전"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "산업화 · 도시화에 따른 생활공간과 생활양식의 변화",
+      "tldr": "산업화·도시화로 녹지는 줄고 고층 빌딩·기능별 도시 분화(도심·주거·공업)가 나타나며, 생활양식은 2·3차 산업 중심의 직업 분화·개인주의·이익사회로 변한다!",
+      "concept_html": "<p><b>도시화율</b>은 전체 인구 중 도시에 거주하는 인구의 비율로 정의합니다.</p><div class='formula-box'><div class='cond-tag'>도시화율 공식 · 핵심 지표</div>$$\\text{도시화율}(\\%) = \\frac{\\text{도시 거주 인구}}{\\text{총인구}} \\times 100$$</div><p>도시화가 진행되면 <b>생활공간</b>과 <b>생활양식</b>이 모두 극적으로 바뀝니다.</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font-size:12.5px;'><thead><tr style='background:#eff4ff;color:#1e3a8a;'><th style='padding:7px 9px;border:1px solid #dbeafe;'>구분</th><th style='padding:7px 9px;border:1px solid #dbeafe;'>산업화·도시화 이전 (전통 농촌)</th><th style='padding:7px 9px;border:1px solid #dbeafe;'>산업화·도시화 이후 (현대 도시)</th></tr></thead><tbody><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;'>생활공간</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>넓은 농경지·녹지, 저층 단독주택, 토지 이용 단순</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>고층 아파트·빌딩(토지 집약적 이용), <b>도시 내부 분화</b>(업무·상업·주거·공업), 녹지 감소·불투수 면적 증가</td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;'>생활양식</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>1차 산업 중심, 대가족, 혈연·지연 기반 <b>공동사회</b>, 동질성 높음</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>2·3차 산업 중심, 직업 분화·전문화, 핵가족·1인 가구, 계약 기반 <b>이익사회</b>, 개인주의·익명성 증가</td></tr></tbody></table>",
+      "figure_title": "산업화 · 도시화로 달라진 공간 구조와 인간관계 변화",
+      "svg": "<svg role=\"img\" aria-label=\"전통 농촌의 공동사회와 1차 산업 공간에서 현대 도시의 이익사회, 직업 분화, 도시 내부 분화 공간으로 변화하는 비교 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s5s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left: Traditional -->\n  <rect x=\"16\" y=\"14\" width=\"266\" height=\"170\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"149\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">전통 농촌 (도시화 이전)</text>\n  <rect x=\"32\" y=\"52\" width=\"234\" height=\"52\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"46\" y=\"72\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">공간: 농경지 · 녹지 · 저층</text>\n  <text x=\"46\" y=\"92\" font-size=\"11\" fill=\"#166534\">1차 산업 중심 · 토지 이용 단순</text>\n  <rect x=\"32\" y=\"114\" width=\"234\" height=\"56\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"46\" y=\"134\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">관계: 공동사회 (혈연·지연)</text>\n  <text x=\"46\" y=\"154\" font-size=\"11\" fill=\"#166534\">높은 유대감 · 동질적 생활양식</text>\n\n  <!-- Center Arrow -->\n  <line x1=\"290\" y1=\"99\" x2=\"348\" y2=\"99\" stroke=\"#2563eb\" stroke-width=\"2.4\" marker-end=\"url(#s5s1-arr)\"/>\n  <text x=\"319\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">산업화</text>\n  <text x=\"319\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">도시화</text>\n\n  <!-- Right: Urban -->\n  <rect x=\"356\" y=\"14\" width=\"268\" height=\"170\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"490\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">현대 도시 (도시화 이후)</text>\n  <rect x=\"372\" y=\"52\" width=\"236\" height=\"52\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"386\" y=\"72\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">공간: 고층·집약 · 기능 분화</text>\n  <text x=\"386\" y=\"92\" font-size=\"11\" fill=\"#1e3a8a\">도심(업무) · 외곽(주거·공업) 분리</text>\n  <rect x=\"372\" y=\"114\" width=\"236\" height=\"56\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"386\" y=\"134\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">관계: 이익사회 (계약·선택)</text>\n  <text x=\"386\" y=\"154\" font-size=\"11\" fill=\"#1e3a8a\">개인주의 · 익명성 · 직업 전문화</text>\n</svg>",
+      "figure_caption": "도시화로 도심(높은 지가 → 업무·상업)과 외곽(주거·공업)이 나뉘는 ‘도시 내부 분화’와, 2차적 인간관계(이익사회)가 확산된다.",
+      "worked_example": {
+        "title": "도시화 곡선에서 ‘종착 단계’와 교외화·역도시화 구분하기",
+        "problem": "도시화 곡선의 종착 단계에 진입한 A국에서는 대도시 도심의 높은 지가와 혼잡을 피해 주변 위성도시(교외)로 이동하는 현상과, 대도시권 밖의 쾌적한 촌락으로 이주하는 현상이 함께 나타나고 있다. 두 현상을 구분하고, 종착 단계의 도시화율 추세를 설명하시오.",
+        "idea": "대도시 주변 위성도시·교외로 확산하면 ‘교외화(도시권 확대)’, 대도시권 밖의 촌락·중소도시로 이주하면 ‘역도시화’로 구분한다!",
+        "steps": [
+          "<b>교외화</b>는 대도시의 인구와 기능이 인접한 교외·위성도시로 퍼져 나가며 대도시권이 확대되는 현상이고, <b>역도시화</b>는 대도시권 밖의 촌락이나 지방 중소도시로 인구가 이동하는 현상이다.",
+          "종착 단계는 도시화율이 이미 높은 수준에 도달해 <b>도시화율 상승 속도가 완만해지는 구간</b>이다.",
+          "단, 종착 단계에서도 ‘도시 인구 비율 자체’는 초기·가속화 단계보다 훨씬 높게 유지된다!"
+        ],
+        "why": "“종착 단계에서는 도시화율이 급격히 하락해 초기 단계 수준으로 돌아간다”는 대표적인 오답 선지입니다! 상승 속도가 완만해지는 구간이지 급락이 아닙니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 주간인구지수 vs 도심 상주인구 감소",
+        "title": "주간인구지수 &gt; 100만으로 ‘상주인구 감소’를 단정하지 마라!",
+        "body": "<b>주간인구지수</b>($\\dfrac{\\text{주간인구}}{\\text{상주인구}} \\times 100 \\gt 100$)는 낮에 외부에서 통근·통학으로 유입되는 인구가 유출보다 많음을 보여 주는 지표입니다. 반면 <b>도심 상주인구가 실제로 줄었는지(도심 공동화 진행 여부)</b>를 판단하려면 <b>서로 다른 시점의 도심 상주인구 변화 자료</b>가 별도로 필요합니다!"
+      },
+      "think_break": {
+        "question": "개발도상국은 선진국보다 산업화·도시화가 늦게 시작되었지만, 현재 도시화 속도는 훨씬 빠르게 나타납니다. 그 결과 나타나는 대표적 도시 문제는 무엇일까요?",
+        "hint": "일자리와 주택·상하수도 같은 기반 시설이 준비되기도 전에 인구가 도시로 쏟아져 들어옵니다!",
+        "answer": "<b>과도시화</b>(불량 주택 지구·슬럼 형성, 실업·빈부격차 심화)입니다!",
+        "explanation": "기반 시설과 산업 일자리 수용 능력을 넘어 인구가 급격히 몰리면서 슬럼가·교통 마비·위생 악화 같은 과도시화 문제가 발생합니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "교통 · 통신 · 과학기술 발달 — 시공간 수렴과 빨대 효과",
+      "tldr": "고속 교통과 인터넷은 물리적 거리를 줄이는 ‘시공간 수렴’을 가져왔지만, 대도시로 상권·인구가 쏠리는 ‘빨대 효과’와 ‘정보 격차’라는 그늘도 낳았다!",
+      "concept_html": "<p>고속철도(KTX), 항공망, 5G·초고속 인터넷과 과학기술의 발달은 우리의 생활공간을 물리적 공간에서 <b>가상(사이버) 공간</b>까지 확장시켰습니다. [10통사1-05-02]에서 반드시 챙겨야 할 공간·사회적 변화와 문제점을 정리해 봅시다!</p><div class='formula-box'><div class='cond-tag'>교통·통신·과학기술 발달의 핵심 변화와 문제</div><ul><li><b>시공간 수렴(압축) 현상</b>: 교통·통신 수단이 빨라지면서 두 지점 사이의 <b>시간 거리와 비용 거리가 단축</b>되어, 생활권이 광역화(통근권 확대, 글로벌 실시간 소통)되는 현상.</li><li><b>빨대 효과(스트로 효과)</b>: 고속철도·고속도로 개통 후 중소도시의 인구·소비·의료·문화 수요가 대도시로 집중되어 오히려 지역 격차가 심화되는 현상!</li><li><b>생태계 교란과 감염병 확산</b>: 도로·철도 건설로 야생동물 <b>서식지 단절(로드킬·생태계 교란)</b>이 발생하므로 <b>생태통로 조성</b>이 필요하며, 고속 교통망과 국제 이동 증가는 <b>감염병의 광역·국제 확산</b> 속도를 높이므로 신속한 방역·검역 협력이 중요해진다.</li><li><b>정보화·자동화의 명암</b>: 전자상거래·원격근무·자동화로 효율성이 높아졌지만, 계층·세대·지역 간 <b>정보 격차(디지털 디바이드)</b>, 사생활 침해, 가짜 뉴스와 함께 <b>자동화에 따른 일자리 대체 및 노동시장 양극화</b>가 대두되어 재교육과 사회안전망 확충이 요구된다.</li></ul></div>",
+      "figure_title": "시공간 수렴(거리 단축) & 고속철도 빨대 효과(대도시 흡수) 구조도",
+      "svg": "<svg role=\"img\" aria-label=\"교통 발달로 서울-부산 시간 거리가 12시간에서 2시간 30분으로 줄어든 시공간 수렴과 고속철도 개통으로 중소도시 수요가 대도시로 흡수되는 빨대 효과 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s5s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"s5s2-arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <!-- Left: Time-Space Convergence -->\n  <rect x=\"16\" y=\"14\" width=\"296\" height=\"178\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"164\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 시공간 수렴 (시간 거리 단축)</text>\n  <!-- Bar 1: Old train -->\n  <text x=\"32\" y=\"68\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">1950년대 기차 (약 10시간)</text>\n  <rect x=\"32\" y=\"76\" width=\"256\" height=\"18\" rx=\"6\" fill=\"#94a3b8\"/>\n  <text x=\"160\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">서울 ─────────── 부산</text>\n  <!-- Bar 2: Highway -->\n  <text x=\"32\" y=\"114\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">1970년대 고속도로 (약 5시간)</text>\n  <rect x=\"32\" y=\"122\" width=\"146\" height=\"18\" rx=\"6\" fill=\"#60a5fa\"/>\n  <text x=\"105\" y=\"135\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">서울 ──── 부산</text>\n  <!-- Bar 3: KTX -->\n  <text x=\"32\" y=\"160\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">현재 KTX (약 2시간 30분)</text>\n  <rect x=\"32\" y=\"168\" width=\"84\" height=\"18\" rx=\"6\" fill=\"#2563eb\"/>\n  <text x=\"74\" y=\"181\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">서울─부산</text>\n\n  <!-- Right: Straw Effect -->\n  <rect x=\"328\" y=\"14\" width=\"296\" height=\"178\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"476\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">② 빨대 효과 (대도시 흡수 현상)</text>\n  <!-- Small town -->\n  <rect x=\"346\" y=\"76\" width=\"90\" height=\"58\" rx=\"10\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"391\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7f1d1d\">중소도시</text>\n  <text x=\"391\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#991b1b\">상권·의료 위축</text>\n  <!-- Straw arrows -->\n  <line x1=\"440\" y1=\"95\" x2=\"496\" y2=\"95\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#s5s2-arr-r)\"/>\n  <line x1=\"440\" y1=\"115\" x2=\"496\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#s5s2-arr-r)\"/>\n  <text x=\"468\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">KTX 개통</text>\n  <!-- Big city -->\n  <circle cx=\"556\" cy=\"105\" r=\"46\" fill=\"#dc2626\" opacity=\"0.14\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"556\" y=\"99\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#991b1b\">대도시</text>\n  <text x=\"556\" y=\"117\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">소비·의료·인구</text>\n  <text x=\"556\" y=\"132\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">블랙홀 흡수!</text>\n  <text x=\"476\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#7f1d1d\">교통망 확충이 지역 격차를 키울 수도 있음!</text>\n</svg>",
+      "figure_caption": "교통망 발달은 접근성을 높이지만, 대도시와 연결된 중소도시의 경제력이 대도시로 빨려 들어가는 ‘빨대 효과’도 일으킨다.",
+      "worked_example": {
+        "title": "고속철도 개통 후 지방 대학병원·백화점 매출 감소 현상 해석",
+        "problem": "지방 중견 도시 D시에 KTX 역이 개통된 이후, D시 주민들이 서울의 대형 병원과 백화점을 당일치기로 이용하면서 D시 지역 상권과 의료 기관 매출이 오히려 감소했다. 이 현상의 명칭과 대응 방안은?",
+        "idea": "고속 교통망을 통해 중소도시의 경제·인구·소비 기능이 대도시로 흡수되는 ‘빨대 효과’다!",
+        "steps": [
+          "고속철도로 시공간 수렴이 일어나면서 대도시 접근성이 높아져 발생한 <b>빨대 효과(스트로 효과)</b>이다.",
+          "단순히 교통망만 깔면 대도시 집중이 심화되므로, 중소도시만의 <b>특화 관광·문화 콘텐츠 육성</b>, 지역 거점 병원·대학 경쟁력 강화, 역세권 복합 개발이 필요하다."
+        ],
+        "why": "“교통이 발달하면 지역 격차가 항상 줄어든다”는 선지는 빨대 효과라는 명백한 반례 때문에 오답입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 핵심 구분 · 물리적 거리 vs 시간 거리",
+        "title": "교통 발달로 줄어드는 건 ‘물리적 거리’가 아니라 ‘시간 거리 · 비용 거리’!",
+        "body": "서울시청에서 부산시청까지의 직선거리(물리적 거리, 약 $325\\text{km}$)는 변하지 않습니다! KTX와 항공기 발달로 짧아지는 것은 <b>시간 거리</b>와 <b>심리적·비용적 거리</b>입니다. 선지에서 ‘물리적 거리가 단축되었다’고 나오면 정확히 거르세요!"
+      },
+      "think_break": {
+        "question": "무인 키오스크와 모바일 뱅킹이 확산되면서 고령층이 은행 업무나 음식 주문을 하기 어려워지는 현상을 무엇이라고 할까요?",
+        "hint": "정보 기기 접근성과 활용 능력 차이로 발생하는 사회적 불평등입니다!",
+        "answer": "<b>정보 격차(디지털 디바이드)</b>입니다!",
+        "explanation": "연령·소득·지역에 따른 디지털 기기 접근성과 활용 능력 차이가 일상생활과 경제·사회적 불평등으로 이어지는 현상입니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "도시화 · 정보화 문제의 해결 방안 — 도시 재생과 디지털 시민성",
+      "tldr": "도시 문제(주택·교통·환경·소외)는 신도시 분산·대중교통·도시 재생·공동체 회복으로, 정보화 문제는 개인정보 보호 법제·디지털 리터러시·정보 윤리로 해결한다!",
+      "concept_html": "<p>산업화·도시화와 정보화가 가져온 문제를 어떻게 해결할지, <b>사회적(제도·공간) 차원</b>과 <b>개인적(윤리·실천) 차원</b>으로 나누어 정리하면 서술형과 객관식을 모두 완벽히 대비할 수 있습니다.</p><div class='formula-box'><div class='cond-tag'>도시화 · 정보화 문제 해결 2트랙 전략</div><ul><li><b>도시 문제 해법</b>: ① <b>주택·과밀</b> → 공공 임대 주택 확충, 신도시·지방 거점 도시 육성, ② <b>교통</b> → 대중교통(지하철·BRT) 확충, ③ <b>노후 도심</b> → 전면 철거 대신 기존 주민과 역사·문화를 살리는 <b>도시 재생 사업</b>, ④ <b>인간 소외</b> → 마을 공동체·공유 공간 회복.</li><li><b>정보화 문제 해법</b>: ① <b>정보 격차</b> → 고령층·취약계층 디지털 교육, 쉬운 UI·보조 인력 배치, ② <b>사생활 침해·사이버 범죄</b> → 개인정보보호법·보안 기술 강화, ③ <b>가짜 뉴스·악플</b> → 정보를 비판적으로 읽고 검증하는 <b>디지털 리터러시</b>와 <b>정보 윤리</b> 함양!</li></ul></div>",
+      "figure_title": "도시화 문제 vs 정보화 문제와 공간·제도·윤리적 해법 매핑",
+      "svg": "<svg role=\"img\" aria-label=\"도시화의 주택, 교통, 노후 도심, 소외 문제 해법과 정보화의 정보 격차, 사생활 침해, 가짜 뉴스 문제 해법을 좌우로 비교한 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Urban solutions -->\n  <rect x=\"16\" y=\"14\" width=\"296\" height=\"174\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"164\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">도시화 문제 해결 방안</text>\n  <rect x=\"30\" y=\"50\" width=\"268\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"42\" y=\"72\" font-size=\"11\" fill=\"#1e3a8a\"><tspan font-weight=\"800\">주거·교통:</tspan> 공공임대주택 · 대중교통 · 기능 분산</text>\n  <rect x=\"30\" y=\"94\" width=\"268\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"42\" y=\"116\" font-size=\"11\" fill=\"#1e3a8a\"><tspan font-weight=\"800\">노후 도심:</tspan> 전면 철거 X → <tspan font-weight=\"800\" fill=\"#2563eb\">도시 재생</tspan> (원주민 공존)</text>\n  <rect x=\"30\" y=\"138\" width=\"268\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"42\" y=\"160\" font-size=\"11\" fill=\"#1e3a8a\"><tspan font-weight=\"800\">환경·소외:</tspan> 도시 숲 · 바람길 · 마을 공동체 회복</text>\n\n  <!-- Right: Info solutions -->\n  <rect x=\"328\" y=\"14\" width=\"296\" height=\"174\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"476\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">정보화 문제 해결 방안</text>\n  <rect x=\"342\" y=\"50\" width=\"268\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"354\" y=\"72\" font-size=\"11\" fill=\"#14532d\"><tspan font-weight=\"800\">정보 격차:</tspan> 취약계층 기기 보급 · 디지털 교육</text>\n  <rect x=\"342\" y=\"94\" width=\"268\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"354\" y=\"116\" font-size=\"11\" fill=\"#14532d\"><tspan font-weight=\"800\">보안·범죄:</tspan> 개인정보보호법 · 보안 기술 강화</text>\n  <rect x=\"342\" y=\"138\" width=\"268\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"354\" y=\"160\" font-size=\"11\" fill=\"#14532d\"><tspan font-weight=\"800\">가짜뉴스:</tspan> <tspan font-weight=\"800\" fill=\"#15803d\">디지털 리터러시</tspan> · 정보 윤리 실천</text>\n</svg>",
+      "figure_caption": "공간·제도적 해법(도시 재생, 개인정보보호법)과 시민의 의식적 해법(공동체 회복, 디지털 리터러시)이 함께 작동해야 한다.",
+      "worked_example": {
+        "title": "재개발(전면 철거) vs 도시 재생 사업 구별하기",
+        "problem": "낡은 주거지를 모두 밀고 고층 아파트를 짓는 전면 철거 재개발 방식과 비교할 때, ‘도시 재생 사업’이 가지는 장점을 두 가지 서술하시오.",
+        "idea": "기존 주민의 재정착(낮은 재정착률 개선)과 지역의 역사·문화적 정체성 보존이 핵심이다!",
+        "steps": [
+          "전면 철거 재개발은 높은 분담금과 주거비 부담으로 기존 원주민이 돌아오지 못하는 <b>낮은 재정착률</b> 문제를 낳고, 마을의 역사·공동체가 해체될 우려가 크다.",
+          "<b>도시 재생 사업</b>은 ① 기존 골목과 역사·문화 자산을 보존하면서 주거 환경을 점진적으로 개선하고, ② 원주민이 계속 살 수 있도록 지역 공동체와 경제를 함께 살린다는 장점이 있다."
+        ],
+        "why": "전면 철거 재개발의 ‘낮은 재정착률’ 문제와, 상권 활성화 뒤 임대료 급등으로 기존 주민·소상공인이 밀려나는 ‘젠트리피케이션(둥지 내몰림)’을 함께 구분해 두면 서술형에 완벽히 대비할 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 젠트리피케이션 주의",
+        "title": "도시 재생이 성공해도 임대료가 폭등하면 ‘젠트리피케이션’이 올 수 있다!",
+        "body": "낙후된 구도심이 핫플레이스로 살아난 뒤 임대료가 급등해 원래 살던 주민과 소상공인이 밀려나는 현상을 <b>젠트리피케이션(둥지 내몰림)</b>이라고 합니다. 이를 막기 위해 상생 협약·공공 임대 상가 같은 제도적 장치가 필요합니다."
+      },
+      "think_break": {
+        "question": "SNS에서 자극적인 가짜 뉴스를 보았을 때 바로 공유하지 않고 출처와 사실을 교차 검증하는 능력을 무엇이라고 할까요?",
+        "hint": "디지털 정보를 올바르게 이해·비판·활용하는 문해력입니다!",
+        "answer": "<b>디지털 리터러시(미디어 리터러시)</b>입니다!",
+        "explanation": "정보 홍수 시대에는 정보를 비판적으로 분석하고 진위를 판별하며 윤리적으로 소통하는 디지털 리터러시가 필수 시민 역량입니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "우리 지역의 공간 변화와 생태환경 — 지역 조사와 GIS 활용",
+      "tldr": "지역 조사는 주제 선정 → 실내 조사 → 야외 조사 → 자료 분석 → 보고서 작성의 5단계로 진행하며, GIS(지리 정보 시스템) 중첩 분석으로 최적 입지와 생태 복원을 설계한다!",
+      "concept_html": "<p>22개정 통합사회1의 마지막 성취기준([10통사1-05-03])은 거창한 세계 이야기가 아니라 <b>‘내가 살고 있는 우리 지역의 공간 변화와 생태환경’</b>을 직접 조사하고 해결책을 찾는 것입니다!</p><div class='formula-box'><div class='cond-tag'>지역 조사 5단계 &amp; GIS(지리 정보 시스템)</div><ol><li><b>주제 및 지역 선정</b>: 우리 동네의 변화(예: 신도시 개발, 하천 복원, 상권 쇠퇴) 선정.</li><li><b>실내 조사 (사전 조사)</b>: 지도, 항공사진, 과거·현재 통계 자료, 문헌, <b>GIS</b> 데이터 수집.</li><li><b>야외 조사 (현지 답사)</b>: 현장 관찰, 사진 촬영, 주민 면담(인터뷰), 설문 조사.</li><li><b>자료 정리 및 분석</b>: 수집한 자료를 표·그래프·주제도(지도)로 시각화하고 원인 분석.</li><li><b>보고서 작성 및 해결 방안 제안</b>: 생태환경 보전과 지역 문제 해결책 도출.</li></ol></div><p>특히 <b>GIS(Geographic Information System, 지리 정보 시스템)</b>는 지형, 도로망, 인구 밀도, 녹지 분포 같은 여러 지리 정보 레이어를 컴퓨터에서 <b>겹쳐(중첩 분석)</b> 학교·병원·생태 공원의 최적 입지를 과학적으로 찾아내는 핵심 도구입니다. 또한 복개했던 하천의 콘크리트를 걷어내는 <b>생태 하천 복원</b>과 <b>도시 숲 조성</b>은 지역의 생태환경과 주민의 삶의 질을 동시에 회복시킵니다.</p>",
+      "figure_title": "GIS 중첩 분석(침수 제외 조건 포함) 후보지 지도 & 지역 조사 5단계",
+      "svg": "<svg role=\"img\" aria-label=\"후보지 A, B, C의 주거지 접근성, 녹지 인접성, 토지 매입 비용 유리성 점수와 침수 위험 구역 제외 조건을 겹쳐 최적 입지를 찾는 GIS 분석 지도와 지역 조사 5단계\" viewBox=\"0 0 640 222\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <pattern id=\"s5s4-flood\" width=\"6\" height=\"6\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n    </pattern>\n  </defs>\n  <!-- Left: GIS Candidate Map + Exclusion -->\n  <rect x=\"14\" y=\"12\" width=\"302\" height=\"198\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"165\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">① E시 어린이 생태 공원 GIS 후보지 분석</text>\n  <!-- Candidate A -->\n  <rect x=\"28\" y=\"46\" width=\"84\" height=\"74\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"70\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">후보지 A</text>\n  <text x=\"70\" y=\"81\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1e3a8a\">접근5·녹지4·비용3</text>\n  <text x=\"70\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#1d4ed8\">합계 12점</text>\n  <text x=\"70\" y=\"112\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#15803d\">침수 안전 ✓</text>\n\n  <!-- Candidate B -->\n  <rect x=\"122\" y=\"46\" width=\"84\" height=\"74\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#71717a\" stroke-width=\"1.2\"/>\n  <text x=\"164\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">후보지 B</text>\n  <text x=\"164\" y=\"81\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">접근3·녹지5·비용2</text>\n  <text x=\"164\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#52525b\">합계 10점</text>\n  <text x=\"164\" y=\"112\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#15803d\">침수 안전 ✓</text>\n\n  <!-- Candidate C (Flood zone - Excluded) -->\n  <rect x=\"216\" y=\"46\" width=\"86\" height=\"74\" rx=\"8\" fill=\"url(#s5s4-flood)\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <rect x=\"220\" y=\"50\" width=\"78\" height=\"66\" rx=\"5\" fill=\"#ffffff\" opacity=\"0.88\"/>\n  <text x=\"259\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">후보지 C</text>\n  <text x=\"259\" y=\"81\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#7f1d1d\">접근4·녹지5·비용5</text>\n  <text x=\"259\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#7f1d1d\">합계 14점</text>\n  <text x=\"259\" y=\"112\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\">침수 위험(제외)</text>\n\n  <!-- Exclusion rule legend -->\n  <rect x=\"28\" y=\"130\" width=\"274\" height=\"68\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"40\" y=\"149\" font-size=\"10.5\" font-weight=\"800\" fill=\"#991b1b\">중첩 분석 규칙 (필수 제외 조건 우선 적용)</text>\n  <text x=\"40\" y=\"167\" font-size=\"10\" fill=\"#7f1d1d\">• 빗금(침수 위험 구역)에 해당하는 후보지는 우선 제외</text>\n  <text x=\"40\" y=\"185\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\">→ C 제외 후 통과 지역(A, B) 중 최고점 = 후보지 A!</text>\n\n  <!-- Right: 5 steps of Regional Survey -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"198\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">② 지역 조사 5단계 절차</text>\n\n  <rect x=\"344\" y=\"48\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"356\" y=\"65\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">1. 주제·지역 선정 (예: 하천 복원 전후 변화)</text>\n\n  <rect x=\"344\" y=\"80\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"356\" y=\"97\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">2. 실내 조사 (항공사진 · 통계 · GIS 자료)</text>\n\n  <rect x=\"344\" y=\"112\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"356\" y=\"129\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">3. 야외 조사 (현지 답사 · 주민 면담 · 설문)</text>\n\n  <rect x=\"344\" y=\"144\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"356\" y=\"161\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">4. 자료 정리·분석 (그래프 · 주제도 제작)</text>\n\n  <rect x=\"344\" y=\"176\" width=\"266\" height=\"26\" rx=\"6\" fill=\"#16a34a\"/>\n  <text x=\"356\" y=\"193\" font-size=\"10.5\" font-weight=\"800\" fill=\"#ffffff\">5. 보고서 작성 및 생태·공간 해결책 제안</text>\n</svg>",
+      "figure_caption": "GIS 중첩 분석에서는 점수 합산과 함께 ‘침수 위험 구역’ 같은 필수 제외 조건을 반드시 겹쳐서 판단해야 한다.",
+      "worked_example": {
+        "title": "침수 제외 조건을 적용한 GIS 중첩 분석 최적 입지 고르기",
+        "problem": "위 도판 ①은 E시 어린이 생태 공원 후보지 A·B·C에 대해 ‘주거지 접근성’, ‘녹지 인접성’, ‘토지 매입 비용 유리성’(각 5점 만점)과 ‘침수 위험 구역’ 레이어를 중첩한 자료이다. 침수 위험 구역은 입지 대상에서 제외할 때, 최적 입지와 그 이유를 서술하시오.",
+        "idea": "단순 합계만 보면 C가 14점으로 가장 높지만, GIS 실전 문항의 핵심 함정은 ‘제외 조건(침수 위험 구역)’을 먼저 걸러내는 것이다!",
+        "steps": [
+          "<b>제외 조건 적용</b>: 후보지 C는 총점이 $4 + 5 + 5 = 14$점으로 가장 높지만, 침수 위험 구역(빗금)에 해당하므로 입지 후보에서 제외된다.",
+          "<b>통과 후보지 점수 비교</b>: 침수 안전 지역인 후보지 A는 $5 + 4 + 3 = 12$점, 후보지 B는 $3 + 5 + 2 = 10$점이다.",
+          "따라서 제외 조건을 통과한 후보지 중 종합 점수가 가장 높은 <b>후보지 A</b>가 최적 입지이다."
+        ],
+        "why": "수능 지리·통합사회 GIS 문항은 이처럼 점수 합산 레이어에 ‘침수 위험·보호 구역’ 같은 제외 조건 레이어를 겹쳐 판단하는 형태로 자주 출제됩니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 실내 조사 vs 야외 조사 순서",
+        "title": "‘실내 조사(지도·통계·문헌)’를 먼저 하고, ‘야외 조사(답사·면담)’를 나간다!",
+        "body": "지역 조사 순서 배열 문제에서 가장 흔한 실수가 야외 조사를 먼저 넣는 것입니다. 항공사진·통계·지도 같은 <b>실내 조사</b>로 사전 지식을 쌓고 설문지를 준비한 뒤 <b>야외 조사</b>에 나가야 체계적인 탐구가 가능합니다!"
+      },
+      "think_break": {
+        "question": "우리 동네 복개 하천을 생태 하천으로 복원한 전후 지도(도로 면적 감소·수변 녹지 확대)와 주민 이용 조사(산책·여가 이용 증가, 수생 생물 종수 증가)를 분석하면, 공간 변화가 일상생활과 생태환경에 미친 어떤 영향을 확인할 수 있을까요?",
+        "hint": "지도에서 확인되는 녹지·수변 공간 확대와 주민 이용 자료·생물 종수 변화를 연결해 보세요!",
+        "answer": "생물 서식지 회복(생태환경 개선), 도시 열섬 완화, 주민의 여가·휴식 공간 확충(일상생활의 질 향상)을 함께 확인할 수 있습니다!",
+        "explanation": "하천 복원 전후 지도(실내 조사)와 주민 이용·생태 조사(야외 조사)를 결합하면, 공간 변화가 생태환경과 일상생활에 미치는 긍정적 효과와 함께 관리·보전 과제까지 균형 있게 파악할 수 있습니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 15분 도시 파리",
+    "title": "집에서 걸어서 15분 안에 모든 일상이 해결된다면? — ‘15분 도시’의 혁신",
+    "story": "<p>자동차 중심으로 설계된 20세기 대도시에서는 출근과 장보기에 하루 두세 시간을 길 위에서 버립니다. 프랑스 파리시와 도시학자 카를로스 모레노 교수는 이 문제를 뒤집는 <b>‘15분 도시(15-Minute City)’</b> 개념을 내놓았습니다. 집에서 걷거나 자전거를 타고 <b>15분 이내 거리</b>에 직장, 학교, 병원, 공원, 시장, 문화 시설이 모두 모여 있도록 도시 공간을 재설계하는 것입니다!</p><p>파리는 차도를 줄여 자전거 도로와 보행자 광장을 만들고, 주말에는 학교 운동장을 동네 공원으로 개방했습니다. 그 결과 자동차 배기가스와 도시 열섬이 줄고, 동네 상권이 살아나며, 이웃끼리 인사하는 공동체가 되살아났습니다. 공간의 설계 하나가 기후위기 대응과 주민의 행복을 동시에 바꾼 멋진 사례죠!</p>",
+    "takeaway": "자동차를 위한 도시에서 ‘사람과 생태계를 위한 도시’로 공간을 바꾸면 삶의 질이 달라진다!"
+  },
+  "math_history": {
+    "era": "1854년 런던 · 현대 GIS의 탄생",
+    "mathematician": "존 스노(John Snow) · 로저 톰린슨(Roger Tomlinson)",
+    "title": "지도 위 점으로 콜레라 원인을 밝힌 의사 존 스노와 GIS의 아버지",
+    "story": "<p>1854년 영국 런던 소호 지역에 치명적인 콜레라가 퍼졌을 때, 당시 의사들은 대부분 “나쁜 공기(독기) 때문에 전염된다”고 믿었습니다. 하지만 의사 <strong>존 스노</strong>는 다른 접근을 택했습니다. 런던 시가지 지도 위에 <strong>콜레라 사망자의 집 위치와 동네 식수 펌프 위치를 점으로 겹쳐 찍어 본 것</strong>입니다!</p><p>지도를 들여다보자 사망자의 다수가 ‘브로드가(Broad Street) 펌프’ 주변에 집중되어 있다는 패턴이 드러났습니다. 사실 당시 환자 발생은 펌프 손잡이를 제거하기 전부터 이미 감소 추세에 있었지만, 스노의 공간 분석과 당국의 펌프 손잡이 제거 조치는 오염된 식수가 발병 원인임을 입증하고 추가 확산을 막는 결정적 계기가 되었습니다. 100여 년 뒤 캐나다의 지리학자 <strong>로저 톰린슨</strong>이 이 ‘지도 중첩 분석’을 컴퓨터 시스템으로 구현하면서 오늘날 내비게이션·도시계획·재난 대응에 쓰이는 <strong>GIS(지리 정보 시스템)</strong>가 탄생했습니다.</p>",
+    "legacy": "공간 데이터를 지도 위에 겹쳐 원인을 찾는 존 스노의 지리적 상상력은 현대 GIS와 스마트 시티 공간 분석의 원조가 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "도시화 ‘종착 단계’에서 도시화율이 급락한다고 착각하기",
+      "wrong": "“역도시화가 나타나는 종착 단계에서는 도시화율이 급격히 하락해 50% 미만으로 떨어진다.”",
+      "missing_condition": "종착 단계는 도시화율이 이미 높은 수준에 도달해 상승 속도가 완만해지는 단계!",
+      "right": "종착 단계에서도 도시 인구 비율 자체는 높게 유지되며, 상승률(기울기)이 완만해진다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "교통 발달로 ‘물리적 거리’가 짧아지고 지역 격차가 항상 해소된다고 보기",
+      "wrong": "“KTX 개통으로 서울과 지방의 물리적 거리가 단축되어 지역 간 격차가 완전히 사라졌다.”",
+      "missing_condition": "줄어드는 건 ‘시간 거리’이며, 대도시로 상권이 쏠리는 ‘빨대 효과’로 격차가 커질 수도 있음!",
+      "right": "교통 발달은 시간 거리를 단축시키지만, 빨대 효과로 인해 중소도시가 위축될 위험도 함께 존재한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "지역 조사에서 ‘야외 조사’를 ‘실내 조사’보다 먼저 배치하기",
+      "wrong": "“현장에 먼저 나가 주민을 면담(야외 조사)한 뒤, 나중에 지도와 통계(실내 조사)를 찾는다.”",
+      "missing_condition": "지도·항공사진·통계 등 실내 조사로 사전 준비를 마친 뒤 야외 조사로 나가는 것이 정석!",
+      "right": "주제 선정 → 실내 조사 → 야외 조사 → 자료 분석 → 보고서 작성의 5단계 순서를 기억하자."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "도시화율·단계",
+      "math": "$\\dfrac{\\text{도시 인구}}{\\text{총인구}} \\times 100(\\%)$",
+      "condition": "도시지역 인구 비율: 1960년 39.1% → 2020년 91.8%",
+      "counterexample": "종착 단계는 급락이 아니라 상승 완만화 · 교외화 vs 역도시화 구분"
+    },
+    {
+      "label": "도시 내부 분화",
+      "math": "도심(업무·상업) vs 외곽(주거·공업)",
+      "condition": "주간인구지수 $\\gt 100$ vs 도심 상주인구 시계열 감소 구분",
+      "counterexample": "주간인구지수만으로 상주인구 감소 단정 불가"
+    },
+    {
+      "label": "교통·과학기술 변화",
+      "math": "시공간 수렴 · 빨대 효과 · 생태/감염병/자동화",
+      "condition": "서식지 단절(생태통로) · 감염병 방역 · 노동시장 재교육",
+      "counterexample": "물리적 거리는 불변! 빨대 효과로 지역 격차 심화 가능"
+    },
+    {
+      "label": "도시·정보화 해법",
+      "math": "도시 재생 / 디지털 리터러시 · 정보 윤리",
+      "condition": "철거 재개발의 낮은 재정착률 vs 젠트리피케이션 구분",
+      "counterexample": "전면 철거 재개발은 원주민 재정착·지역 정체성 훼손 우려"
+    },
+    {
+      "label": "지역 조사 & GIS",
+      "math": "주제 → 실내 → 야외 → 분석 → 보고서",
+      "condition": "GIS 중첩 분석: 점수 합산 + 침수 등 제외 조건 적용",
+      "counterexample": "실내 조사(지도·통계)가 야외 조사(답사)보다 먼저!"
+    }
+  ]
+}

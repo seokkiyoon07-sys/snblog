@@ -1,0 +1,159 @@
+{
+  "slug": "mid-05-circle",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 5,
+  "unit_name": "원의 성질·원주각·접선",
+  "subtitle": "현의 수직이등분선, 원주각=중심각의 반, 내접사각형, 접현각, 방멱 정리까지 수능 기하 핵심",
+  "tagline": "수능 수학 도형 준킬러·킬러에서 가장 많이 쓰이는 중학 기하 1순위가 바로 ‘원주각·내접사각형·접현각’입니다.",
+  "reading_minutes": 14,
+  "difficulty_range": "중학 기하 최핵심 · 수능 삼각함수 활용 직결",
+  "standards": ["[9수02-17]", "[9수02-18]"],
+  "sources": ["중학수학 기하 핵심", "수능 도형 연결 정리"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "원 위의 점 P를 어디로 옮겨도 각도가 절대 안 변한다?",
+    "body": "원 위에 두 점 $A, B$를 고정하고, 나머지 원주 위의 점 $P$를 이리저리 움직여 보세요. 삼각형 $PAB$의 모양은 계속 바뀌지만, 놀랍게도 <b>$\\angle APB$(원주각)의 크기는 언제나 중심각 $\\angle AOB$의 정확히 절반으로 일정</b>합니다!<br/><br/>이 성질 하나에서 ‘지름에 대한 원주각 = $90^\\circ$’, ‘원에 내접하는 사각형의 대각 합 = $180^\\circ$’, ‘접선과 현이 이루는 각(접현각)’이 모두 도미노처럼 증명됩니다.",
+    "figure_title": "원주각의 성질, 내접사각형, 접현각 한눈에 보기",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 202\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"원주각과 중심각, 원에 내접하는 사각형, 접현각 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <circle cx=\"104\" cy=\"98\" r=\"66\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <polyline points=\"57.3,144.7 104,98 150.7,144.7\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.6\"/>\n    <polyline points=\"57.3,144.7 126.6,36.0 150.7,144.7\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.7\"/>\n    <path d=\"M 91.3 110.7 A 18 18 0 0 0 116.7 110.7\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.8\"/>\n    <path d=\"M 115.8 52.8 A 20 20 0 0 0 130.9 55.5\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.8\"/>\n    <circle cx=\"104\" cy=\"98\" r=\"2.8\" fill=\"#1a1917\"/>\n    <text x=\"104.0\" y=\"134.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">$2\\theta$</text>\n    <text x=\"120.7\" y=\"73.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">$\\theta$</text>\n    <text x=\"104\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">원주각 = $\\frac{1}{2}$ 중심각</text>\n\n    <circle cx=\"320\" cy=\"98\" r=\"66\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <polygon points=\"282.1,43.9 374.1,60.1 357.9,152.1 265.9,135.9\" fill=\"#f2f5f8\" stroke=\"#2b4560\" stroke-width=\"1.6\"/>\n    <path d=\"M 279.0 61.7 A 18 18 0 0 0 299.9 47.1\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.8\"/>\n    <path d=\"M 361.0 134.3 A 18 18 0 0 0 340.1 148.9\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"1.8\"/>\n    <text x=\"300.5\" y=\"74.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">$\\alpha$</text>\n    <text x=\"331.5\" y=\"129.9\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#8c3b32\">$180^\\circ-\\alpha$</text>\n    <text x=\"320\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">내접사각형 대각 합 $180^\\circ$</text>\n\n    <circle cx=\"534\" cy=\"92\" r=\"60\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <line x1=\"452\" y1=\"152.0\" x2=\"616\" y2=\"152.0\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <polygon points=\"534.0,152.0 588.4,66.6 495.4,46.0\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.6\"/>\n    <path d=\"M 544.7 135.1 A 20 20 0 0 1 554.0 152.0\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2\"/>\n    <path d=\"M 501.6 63.0 A 18 18 0 0 0 513.0 49.9\" fill=\"none\" stroke=\"#8c3b32\" stroke-width=\"2\"/>\n    <text x=\"569.8\" y=\"139.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">$\\theta$</text>\n    <text x=\"519.5\" y=\"71.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">$\\theta$</text>\n    <text x=\"534\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">접현각 = 내부 원주각</text>\n  </g>\n</svg>",
+    "figure_caption": "원의 세 가지 핵심 각도 정리 — 원주각, 내접사각형, 접현각은 수능 삼각함수 도형 문제의 필수 도구다.",
+    "roadmap": [
+      {
+        "step": "04. 피타고라스와 삼각비",
+        "desc": "직각삼각형과 특수각 삼각비"
+      },
+      {
+        "step": "05. 원의 성질과 원주각 (지금 여기)",
+        "desc": "현·접선, 원주각, 내접사각형, 접현각, 방멱 정리"
+      },
+      {
+        "step": "06~08. 기초 대수·함수",
+        "desc": "제곱근·인수분해, 일차·이차함수 그래프"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "원주각과 중심각, 원에 내접하는 사각형",
+      "tldr": "같은 호에 대한 원주각은 모두 같고 중심각의 절반이다. 특히 네 점이 한 원 위에 있으면 마주 보는 두 각의 합이 180°다.",
+      "concept_html": "<p>원 위의 호 $AB$에 대해 중심각 $\\angle AOB = 2\\theta$이면, 호 밖의 원주 위의 어떤 점 $P$를 잡아도 <b>원주각 $\\angle APB = \\theta$</b>로 일정합니다. 특히 호 $AB$가 반원(지름)이면 중심각이 $180^\\circ$이므로 <b>지름에 대한 원주각은 항상 $90^\\circ$</b>입니다.</p><div class='formula-box'><div class='cond-tag'>네 점이 한 원 위에 있을 조건 (공점원 조건)</div><ul><li><b>원주각 조건</b>: 선분 $AB$의 같은 쪽에 있는 두 점 $P, Q$에 대해 $\\angle APB = \\angle AQB$</li><li><b>내접사각형 조건</b>: 마주 보는 두 내각의 합이 $180^\\circ$ (또는 한 외각 = 내대각)</li><li><b>직각 2개</b>: $\\angle APB = \\angle AQB = 90^\\circ$이면 $AB$를 지름으로 하는 한 원 위에 네 점이 놓인다!</li></ul></div>",
+      "figure_title": "원주각 인터랙티브 체험 (점 P를 직접 움직여 확인)",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 160\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"같은 호 AB에 대한 원주각이 점 P의 위치와 무관하게 일정함을 보여주는 도식\"><circle cx=\"320\" cy=\"80\" r=\"64\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/></svg>",
+      "figure_caption": "호 AB가 고정되어 있으면 점 P가 원주 위 어디로 이동해도 원주각 ∠APB는 중심각의 절반으로 일정하다.",
+      "worked_example": {
+        "title": "직각 2개로 숨은 외접원 찾기 (수능 빈출)",
+        "problem": "사각형 $ABCD$에서 $\\angle ABC = 90^\\circ$, $\\angle ADC = 90^\\circ$이고 $\\angle BAC = 35^\\circ$일 때, $\\angle BDC$의 크기를 구하시오.",
+        "idea": "마주 보는 두 각의 합이 $90^\\circ + 90^\\circ = 180^\\circ$이므로 네 점 $A, B, C, D$는 $AC$를 지름으로 하는 한 원 위에 있다.",
+        "steps": [
+          "$\\angle ABC + \\angle ADC = 180^\\circ$이므로 사각형 $ABCD$는 원에 내접한다.",
+          "같은 호 $BC$에 대한 원주각이므로 $\\angle BDC = \\angle BAC = 35^\\circ$."
+        ],
+        "why": "수능에서는 원을 그려 주지 않고 직각 2개만 숨겨 놓는 경우가 많습니다. 대각 합 $180^\\circ$를 보면 즉시 외접원을 떠올리세요."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "수능 사인법칙의 핵심 파트너 = 내접사각형 대각 합 180°",
+        "body": "내접사각형에서 $\\angle A + \\angle C = \\pi$이므로 $\\sin C = \\sin A$, $\\cos C = -\\cos A$입니다. 두 삼각형에 코사인법칙을 연립할 때 부호만 반대인 $\\cos C = -\\cos A$가 단골로 쓰입니다."
+      },
+      "think_break": {
+        "question": "원에 내접하는 사각형 $ABCD$에서 $\\angle A = 72^\\circ$일 때, 꼭짓점 $C$의 외각의 크기는?",
+        "hint": "내접사각형에서 한 외각의 크기는 그 내대각과 같습니다.",
+        "answer": "$72^\\circ$입니다.",
+        "explanation": "$\\angle C = 180^\\circ - 72^\\circ = 108^\\circ$이고, $C$의 외각은 $180^\\circ - 108^\\circ = 72^\\circ = \\angle A$입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "현·접선의 성질, 접현각과 방멱 정리 (할선·접선)",
+      "tldr": "원의 중심에서 현에 내린 수선은 현을 이등분하고, 원 밖의 점에서 그은 두 접선 길이는 같다. 두 현·할선의 교점에서는 길이의 곱이 같다(방멱 정리).",
+      "concept_html": "<p>원 위의 현과 접선에 관한 3가지 필수 성질입니다.</p><div class='formula-box'><div class='cond-tag'>현·접선 및 방멱 정리</div><ul><li><b>현의 수직이등분</b>: 중심 $O$에서 현 $AB$에 내린 수선의 발 $M$은 $AB$의 중점 ($AM = BM$, $R^2 = OM^2 + AM^2$).</li><li><b>접선 성질</b>: 반지름 $\\perp$ 접선, 원 밖의 점 $P$에서 그은 두 접선 길이 $PA = PB$.</li><li><b>접현각</b>: 접선과 현이 이루는 각 $=$ 그 현을 빗변으로 하는 내부 원주각.</li><li><b>방멱 정리</b>: 두 현/할선 교점 $P$에 대해 $PA \\cdot PB = PC \\cdot PD$ (접선 $PT$이면 $PT^2 = PA \\cdot PB$).</li></ul></div>",
+      "figure_title": "현의 수직이등분선과 방멱 정리 (PA·PB = PC·PD = PT²)",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 186\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"원의 중심에서 현에 내린 수선과 방멱 정리 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <circle cx=\"142\" cy=\"92\" r=\"68\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <line x1=\"85.6\" y1=\"130\" x2=\"198.4\" y2=\"130\" stroke=\"#1a1917\" stroke-width=\"1.8\"/>\n    <line x1=\"142\" y1=\"92\" x2=\"142\" y2=\"130\" stroke=\"#2b4560\" stroke-width=\"1.8\"/>\n    <line x1=\"142\" y1=\"92\" x2=\"198.4\" y2=\"130\" stroke=\"#8c3b32\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n    <rect x=\"142\" y=\"119\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"1.2\"/>\n    <circle cx=\"142\" cy=\"92\" r=\"3\" fill=\"#1a1917\"/>\n    <text x=\"132\" y=\"88\" font-size=\"11\" font-weight=\"700\" fill=\"#1a1917\">$O$</text>\n    <text x=\"176\" y=\"108\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">$R$</text>\n    <text x=\"130\" y=\"114\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">$d$</text>\n    <text x=\"142\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">현의 절반 = $\\sqrt{R^2 - d^2}$</text>\n\n    <line x1=\"280\" y1=\"20\" x2=\"280\" y2=\"174\" stroke=\"#d6d2c9\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n\n    <circle cx=\"492\" cy=\"92\" r=\"60\" fill=\"#faf9f5\" stroke=\"#1a1917\" stroke-width=\"1.6\"/>\n    <circle cx=\"332\" cy=\"132\" r=\"3.5\" fill=\"#1a1917\"/>\n    <text x=\"318\" y=\"136\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$P$</text>\n    <line x1=\"332\" y1=\"132\" x2=\"457.3\" y2=\"43.1\" stroke=\"#8c3b32\" stroke-width=\"1.9\"/>\n    <circle cx=\"457.3\" cy=\"43.1\" r=\"3.5\" fill=\"#8c3b32\"/>\n    <text x=\"457.3\" y=\"33.1\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">$T$ (접점)</text>\n    <line x1=\"332\" y1=\"132\" x2=\"549.5\" y2=\"109.1\" stroke=\"#2b4560\" stroke-width=\"1.8\"/>\n    <circle cx=\"439.3\" cy=\"120.7\" r=\"3.2\" fill=\"#2b4560\"/>\n    <circle cx=\"549.5\" cy=\"109.1\" r=\"3.2\" fill=\"#2b4560\"/>\n    <text x=\"435.3\" y=\"136.7\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">$A$</text>\n    <text x=\"557.5\" y=\"113.1\" font-size=\"11\" font-weight=\"700\" fill=\"#2b4560\">$B$</text>\n    <text x=\"466\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">$PT^2 = PA \\cdot PB$ (방멱 정리)</text>\n  </g>\n</svg>",
+      "figure_caption": "방멱 정리는 원주각·접현각으로 만들어지는 AA 닮음(△PTA ∽ △PBT)의 자연스러운 결과다.",
+      "worked_example": {
+        "title": "접선과 할선의 방멱 정리 적용",
+        "problem": "원 밖의 점 $P$에서 원에 그은 접선의 접점을 $T$, 할선이 원과 만나는 두 점을 $A, B$($PA < PB$)라 하자. $PA = 4, AB = 5$일 때, 접선 길이 $PT$를 구하시오.",
+        "idea": "$PB = PA + AB = 9$임에 주의하고 $PT^2 = PA \\cdot PB$를 적용한다.",
+        "steps": [
+          "$PB = 4 + 5 = 9$.",
+          "방멱 정리에 의해 $PT^2 = PA \\cdot PB = 4 \\times 9 = 36$.",
+          "$PT > 0$이므로 $PT = 6$."
+        ],
+        "why": "$PA \\cdot AB$가 아니라 반드시 교점 $P$에서 출발하는 두 선분 $PA$와 $PB$의 곱이어야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "원에 접선이 보이면 중심에서 접점으로 반지름(수선)을 먼저 그어라",
+        "body": "원의 중심 $O$와 접점 $T$를 이으면 $\\angle OTP = 90^\\circ$인 직각삼각형이 자동 생성됩니다. 이 보조선 하나만 그어도 문제의 절반이 풀립니다."
+      },
+      "think_break": {
+        "question": "반지름이 $5$인 원의 중심에서 거리가 $3$인 현의 길이는?",
+        "hint": "중심에서 현에 수선을 내리면 빗변 $5$, 높이 $3$인 직각삼각형이 생깁니다.",
+        "answer": "$8$입니다.",
+        "explanation": "현의 절반 길이가 $\\sqrt{5^2 - 3^2} = 4$이므로, 전체 현의 길이는 $4 \\times 2 = 8$입니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "방멱 정리에서 $PA \\cdot PB$ 대신 $PA \\cdot AB$로 계산하기",
+      "wrong": "$PA = 4, AB = 5$이므로 $PT^2 = 4 \\times 5 = 20$이다.",
+      "right": "반드시 교점 $P$에서 두 교점까지의 거리 곱인 $PA \\cdot PB = 4 \\times (4+5) = 36$을 써야 한다."
+    },
+    {
+      "num": "02",
+      "title": "중심각이 $180^\\circ$보다 큰 호(우호)의 원주각 착각하기",
+      "wrong": "원주각은 항상 예각이다.",
+      "right": "중심각이 $180^\\circ$보다 크면 원주각은 둔각($90^\\circ$ 초과)이 된다."
+    },
+    {
+      "num": "03",
+      "title": "접현각과 반대쪽 호의 원주각을 착각하기",
+      "wrong": "접선과 현이 이루는 예각이 현의 같은 쪽에 있는 원주각과 같다.",
+      "right": "접선과 현이 이루는 각은 그 각 사이에 끼인 ‘호’에 대한 원주각(반대편 꼭짓점의 각)과 같다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "원주각과 중심각",
+      "math": "원주각 $= \\frac{1}{2}$ 중심각, 지름의 원주각 $= 90^\\circ$",
+      "condition": "같은 호에 대한 각",
+      "counterexample": "다른 호면 호 길이에 비례"
+    },
+    {
+      "label": "내접사각형",
+      "math": "$\\angle A + \\angle C = 180^\\circ$, 외각 $=$ 내대각",
+      "condition": "네 꼭짓점이 한 원 위",
+      "counterexample": "평행사변형 중 원에 내접하는 것은 직사각형뿐"
+    },
+    {
+      "label": "접현각",
+      "math": "$\\angle BAT = \\angle BCA$",
+      "condition": "$AT$가 접선, $AB$가 현",
+      "counterexample": "접선이 아닌 일반 직선에는 성립 안 함"
+    },
+    {
+      "label": "방멱 정리",
+      "math": "$PA \\cdot PB = PC \\cdot PD = PT^2$",
+      "condition": "교점 $P$ 기준 거리 곱",
+      "counterexample": "$PA \\cdot AB$로 쓰면 오답"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "축구 경기장에서 슛 각도가 가장 넓어지는 ‘마법의 원주각 지점’",
+    "story": "측면 공격수가 터치라인을 따라 직선으로 돌파할 때, 어느 지점에서 슛을 차야 골대 양 포스트 $A, B$를 바라보는 <b>슛 각도($\\angle APB$)</b>가 가장 넓을까요?<br/><br/>두 포스트 $A, B$를 지나면서 공격수가 달리는 직선에 <b>접하는 원</b>을 그려 보세요. 그 접점 $T$에서는 원주각이 되지만, 직선 위의 다른 모든 점 $P$는 원 바깥에 있으므로 $\\angle APB < \\angle ATB$가 됩니다! 따라서 <b>원이 직선에 접하는 바로 그 지점 $T$</b>가 수학적으로 슛 각도가 최대인 최적의 슈팅 포인트입니다.",
+    "takeaway": "원주각의 크기 비교와 접선의 성질을 결합하면 움직이는 직선 위에서 시야각이 최대가 되는 지점을 정확히 찾을 수 있다."
+  },
+  "math_history": {
+    "era": "BC 600년경",
+    "mathematician": "탈레스 (Thales of Miletus)",
+    "title": "지름에 대한 원주각 $90^\\circ$를 증명한 최초의 기하 정리",
+    "story": "고대 기록에 따르면 탈레스는 <b>‘원의 지름을 한 변으로 하고 나머지 꼭짓점이 원 위에 있는 삼각형은 언제나 직각삼각형이다’</b>라는 사실을 이등변삼각형의 성질만으로 증명한 뒤, 기쁨에 겨워 신전에 황소 한 마리를 제물로 바쳤다고 전해집니다.",
+    "legacy": "단순한 경험적 관찰이 아니라 논리적 추론으로 도형의 성질을 증명한 ‘탈레스의 정리’는 오늘날 수능 원 문제에서 가장 먼저 찾는 직각 보조선이 되었습니다."
+  }
+}

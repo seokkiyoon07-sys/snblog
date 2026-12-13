@@ -1,0 +1,262 @@
+{
+  "slug": "alg-07-trig-app",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 7,
+  "unit_name": "삼각함수의 활용",
+  "subtitle": "직각삼각형을 탈출하라 — 아무 삼각형이나 변·각·넓이를 꿰뚫는 3대 도구",
+  "tagline": "공식을 억지로 외우지 마세요: 사인법칙은 ‘원주각 이동’, 코사인법칙은 ‘피타고라스 보정’, 넓이는 ‘높이 $b\\sin C$’입니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3·4점 도형 추론",
+  "standards": ["[12대수02-03]"],
+  "sources": [
+    "22개정 대수 교과서 (04. 사인법칙과 코사인법칙)",
+    "SN 실전 핵심 정리 · 2-3 사인법칙 · 코사인법칙 · 수선의 발을 이용한 직각삼각형 분해"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "깨진 원형 접시 조각 하나만 보고도 원래 접시의 반지름을 알아낼 수 있을까?",
+    "body": "실생활 탐구로 자주 등장하는 문제입니다! 동그란 커피잔 받침이 산산조각 나서 <b>테두리 일부만 남은 조각</b>을 주웠어요. 원의 중심은 이미 사라졌는데, 이 조각만 보고 원래 접시의 반지름 $R$을 복원할 수 있을까요?<br/><br/>놀랍게도 <b>테두리 위에 점 $A, B, C$를 찍어 변 $BC$의 길이와 각 $A$ 딱 두 개만 재면</b> 원래 원의 지름 $2R$이 정확하게 계산됩니다! 또한 호수 건너편 두 지점 사이의 거리처럼 줄자를 직접 댈 수 없는 곳도, 한쪽에서 두 변과 사잇각만 재면 건너편 길이를 알 수 있죠. <b>직각이 없는 일반 삼각형의 변·각·넓이를 모두 정복하는 도구, 그것이 사인법칙과 코사인법칙입니다!</b>",
+    "figure_title": "교과서 핵심 아이디어 — 깨진 원형 받침 복원 & 삼각함수 3대 도구",
+    "svg": "<svg role=\"img\" aria-label=\"깨진 원형 커피잔 받침 조각 위의 세 점 A, B, C로 삼각형을 만들면 사인법칙으로 원래 원의 지름과 반지름을 복원할 수 있음을 보여 주는 도식\" viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u07h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left card: Broken piece -->\n  <rect x=\"14\" y=\"14\" width=\"276\" height=\"182\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"152\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 깨진 접시 조각만 남았다!</text>\n  <!-- Dashed original circle -->\n  <circle cx=\"152\" cy=\"116\" r=\"64\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/>\n  <!-- Highlighted remaining arc & piece -->\n  <path d=\"M 96 84 A 64 64 0 0 1 208 84 L 184 110 L 146 98 L 114 114 Z\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <!-- Triangle ABC on the rim -->\n  <polygon points=\"152,52 96,84 208,84\" fill=\"#eff4ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"152\" cy=\"52\" r=\"4\" fill=\"#1d4ed8\"/>\n  <circle cx=\"96\" cy=\"84\" r=\"4\" fill=\"#1d4ed8\"/>\n  <circle cx=\"208\" cy=\"84\" r=\"4\" fill=\"#1d4ed8\"/>\n  <text x=\"152\" y=\"47\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">A</text>\n  <text x=\"84\" y=\"88\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">B</text>\n  <text x=\"220\" y=\"88\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">C</text>\n  <text x=\"152\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">사라진 원래 원의 중심 O?</text>\n  <text x=\"152\" y=\"174\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">각 A와 마주보는 변 BC만 재면 끝!</text>\n\n  <!-- Arrow -->\n  <line x1=\"298\" y1=\"105\" x2=\"342\" y2=\"105\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u07h-arr)\"/>\n  <text x=\"320\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">복원</text>\n\n  <!-- Right card: Recovered circle -->\n  <rect x=\"350\" y=\"14\" width=\"276\" height=\"182\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"488\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 삼각함수로 원래 크기 복원!</text>\n  <circle cx=\"456\" cy=\"116\" r=\"56\" fill=\"#eff4ff\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"456\" cy=\"116\" r=\"3.5\" fill=\"#dc2626\"/>\n  <line x1=\"456\" y1=\"116\" x2=\"512\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"456\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">중심 O</text>\n  <text x=\"484\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">반지름 R</text>\n\n  <!-- Summary badges on right -->\n  <rect x=\"524\" y=\"62\" width=\"90\" height=\"36\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"569\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">사인법칙</text>\n  <text x=\"569\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">외접원 지름</text>\n\n  <rect x=\"524\" y=\"106\" width=\"90\" height=\"36\" rx=\"9\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"569\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">코사인법칙</text>\n  <text x=\"569\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">변과 각 연결</text>\n\n  <rect x=\"524\" y=\"150\" width=\"90\" height=\"34\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"569\" y=\"171\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">넓이 계산</text>\n</svg>",
+    "figure_caption": "변 $BC = 4\\sqrt{3}$, $\\angle A = 60^\\circ$만 알면 사인법칙으로 원래 원의 반지름 $R = \\dfrac{4\\sqrt{3}}{2\\sin 60^\\circ} = 4\\text{ cm}$를 바로 복원!",
+    "roadmap": [
+      {
+        "step": "06. 삼각함수의 그래프",
+        "desc": "단위원과 사인·코사인의 값, 각 변환($\\pi - \\theta$)을 익힘"
+      },
+      {
+        "step": "07. 삼각함수의 활용 (지금 여기)",
+        "desc": "사인법칙 · 코사인법칙 · 삼각형과 사각형의 넓이 완성"
+      },
+      {
+        "step": "08. 등차·등비수열 (다음 단원)",
+        "desc": "도형을 넘어 규칙적으로 나열된 수의 세계로 출발"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "사인법칙 — 원주각을 지름 끝으로 옮기면 직각삼각형이 된다!",
+      "tldr": "삼각형에서 마주보는 ‘한 변과 그 대각’의 비율 $\\dfrac{a}{\\sin A}$는 언제나 외접원의 지름 $2R$로 일정하다.",
+      "concept_html": "<p>잠깐, 왜 일반 삼각형의 변과 각이 갑자기 <b>외접원의 지름 $2R$</b>과 연결될까요? 중학교 때 배운 <b>‘원주각의 성질’</b> 딱 하나만 떠올리면 5초 만에 납득됩니다!</p><p>외접원 위에 삼각형 $ABC$가 있다고 해 봅시다. 변 $BC = a$는 그대로 두고, 꼭짓점 $A$를 원의 둘레를 따라 슬쩍 움직여서 <b>선분 $BA'$가 원의 지름($2R$)이 되도록</b> 점 $A'$를 잡아 보세요. 그러면 호 $BC$에 대한 원주각이므로 $\\angle A' = \\angle A$이고, 지름에 대한 원주각이므로 $\\angle BCA' = 90^\\circ$인 <b>직각삼각형 $BA'C$</b>가 탄생합니다! 이제 직각삼각형에서 사인의 정의를 그대로 읽으면 $$\\sin A = \\sin A' = \\frac{a}{2R} \\quad\\Longleftrightarrow\\quad \\frac{a}{\\sin A} = 2R$$아하! $A$가 직각이거나 둔각이어도 똑같이 성립하며, $B, C$에 대해서도 같은 논리를 쓰면 <b>세 쌍이 모두 같은 지름 $2R$</b>로 묶입니다!</p><div class='formula-box'><div class='cond-tag'>사인법칙 · 삼각형 $ABC$의 외접원 반지름 $R \\gt 0$, $0 \\lt A, B, C \\lt \\pi$</div>$$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R \\qquad\\Longleftrightarrow\\qquad a : b : c = \\sin A : \\sin B : \\sin C$$</div><p><b>언제 사인법칙을 꺼내면 좋을까요?</b> 문제에 다음 3가지 신호 중 하나가 보이면 바로 사인법칙입니다.</p><ul><li><b>신호 ①</b> <b>‘외접원의 반지름 $R$’</b> 또는 원에 내접하는 삼각형이 등장할 때</li><li><b>신호 ②</b> <b>마주보는 대변과 대각 한 쌍</b>($a$와 $A$)이 동시에 주어질 때</li><li><b>신호 ③</b> $a\\sin A = b\\sin B$처럼 <b>변과 사인이 섞인 등식</b>으로 삼각형 모양을 물을 때 ($\\sin A = \\dfrac{a}{2R}$로 변으로 통일!)</li></ul>",
+      "figure_title": "외접원과 원주각 이동 — 일반 삼각형을 지름이 빗변인 직각삼각형으로 바꾸는 마법",
+      "svg": "<svg role=\"img\" aria-label=\"외접원 위에서 꼭짓점 A를 원주각이 같은 점 A 프라임으로 옮겨 지름을 빗변으로 하는 직각삼각형을 만들면 사인법칙이 바로 유도됨\" viewBox=\"0 0 640 216\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u07s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: Circle with inscribed angle shift -->\n  <rect x=\"14\" y=\"12\" width=\"320\" height=\"192\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">원주각 이동: 각 A를 지름 끝으로 옮겨라!</text>\n\n  <!-- Circle center (174, 118), R = 68 -->\n  <circle cx=\"174\" cy=\"118\" r=\"68\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <circle cx=\"174\" cy=\"118\" r=\"3\" fill=\"#111318\"/>\n  <text x=\"162\" y=\"124\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">O</text>\n\n  <!-- Points: B(120, 160), C(228, 160), A(152, 54), A'(228, 76) -> diameter B to A' passes through O(174,118): B=(120,160), opposite A'=(228,76) -->\n  <!-- Original triangle ABC (dashed) -->\n  <polygon points=\"152,54 120,160 228,160\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <!-- Shifted right triangle A'BC (solid highlight) -->\n  <polygon points=\"228,76 120,160 228,160\" fill=\"#eff4ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <!-- Diameter B-A' emphasized -->\n  <line x1=\"120\" y1=\"160\" x2=\"228\" y2=\"76\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <!-- Right angle mark at C(228,160) -->\n  <polyline points=\"216,160 216,148 228,148\" fill=\"none\" stroke=\"#14532d\" stroke-width=\"1.8\"/>\n\n  <!-- Shift arc from A to A' -->\n  <path d=\"M 162 54 Q 196 48 222 68\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#u07s1-arr)\"/>\n  <text x=\"196\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">원주각 동일</text>\n\n  <!-- Point dots & labels -->\n  <circle cx=\"152\" cy=\"54\" r=\"4\" fill=\"#64748b\"/>\n  <text x=\"140\" y=\"54\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#52525b\">A</text>\n  <circle cx=\"228\" cy=\"76\" r=\"4.5\" fill=\"#1d4ed8\"/>\n  <text x=\"242\" y=\"76\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">A′</text>\n  <circle cx=\"120\" cy=\"160\" r=\"4\" fill=\"#1d4ed8\"/>\n  <text x=\"108\" y=\"168\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <circle cx=\"228\" cy=\"160\" r=\"4\" fill=\"#14532d\"/>\n  <text x=\"240\" y=\"168\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">C (90°)</text>\n\n  <text x=\"174\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">대변 a</text>\n  <text x=\"166\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" transform=\"rotate(-38 166 108)\">지름 (2배 반지름)</text>\n\n  <!-- Right: 3-step aha flow -->\n  <rect x=\"350\" y=\"12\" width=\"276\" height=\"192\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"488\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">아하! 3단계 직관 요약</text>\n\n  <rect x=\"366\" y=\"50\" width=\"244\" height=\"40\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#e4e4e7\"/>\n  <text x=\"488\" y=\"67\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">① 호 BC의 원주각은 모두 같다</text>\n  <text x=\"488\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">각 A를 지름 끝 A′으로 쓱 이동!</text>\n\n  <rect x=\"366\" y=\"98\" width=\"244\" height=\"40\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"488\" y=\"115\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">② 지름의 원주각 C는 직각 90°</text>\n  <text x=\"488\" y=\"131\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">빗변이 지름, 높이가 대변 a인 직각삼각형!</text>\n\n  <rect x=\"366\" y=\"146\" width=\"244\" height=\"44\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"488\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">③ 마주보는 (변 ÷ 사인각) = 지름!</text>\n  <text x=\"488\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">세 쌍 모두 같은 외접원의 지름으로 통일</text>\n</svg>",
+      "figure_caption": "호 $BC$의 원주각 이동($A \\to A'$)으로 $\\angle C = 90^\\circ$를 만들면 $\\sin A = \\dfrac{a}{2R} \\implies \\dfrac{a}{\\sin A} = 2R$!",
+      "worked_example": {
+        "title": "대표 예제 — 외접원 반지름과 나머지 변 구하기",
+        "problem": "삼각형 $ABC$에서 $a = 6$, $A = 45^\\circ$, $B = 60^\\circ$일 때, 외접원의 반지름 $R$과 변 $b$의 길이를 구하시오.",
+        "idea": "마주보는 한 쌍($a = 6$, $A = 45^\\circ$)이 정확히 주어졌다! 사인법칙으로 지름 $2R$부터 뽑고, 곧바로 $b = 2R\\sin B$로 연결한다.",
+        "steps": [
+          "사인법칙에 의해 $2R = \\dfrac{a}{\\sin A} = \\dfrac{6}{\\sin 45^\\circ} = \\dfrac{6}{\\frac{\\sqrt{2}}{2}} = 6\\sqrt{2}$.",
+          "따라서 외접원의 반지름은 $R = 3\\sqrt{2}$.",
+          "같은 지름 $2R = 6\\sqrt{2}$를 이용해 $b = 2R\\sin 60^\\circ = 6\\sqrt{2} \\cdot \\dfrac{\\sqrt{3}}{2} = 3\\sqrt{6}$."
+        ],
+        "why": "$2R$을 먼저 구해 두면 어떤 변($b = 2R\\sin B$)이나 어떤 사인값($\\sin C = \\frac{c}{2R}$)도 한 줄 만에 뽑아낼 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 사인법칙의 본질",
+        "title": "세 변의 비 $a : b : c$는 세 각의 비 $A : B : C$가 아니라 ‘사인값의 비’다!",
+        "body": "학생들이 가장 많이 착각하는 함정입니다. 각이 $2$배라고 대변이 $2$배가 되지는 않습니다! 예를 들어 $30^\\circ : 60^\\circ : 90^\\circ = 1 : 2 : 3$이지만, 세 변의 비는 $\\sin 30^\\circ : \\sin 60^\\circ : \\sin 90^\\circ = 1 : \\sqrt{3} : 2$죠. SN 실전 전략에서도 강조하듯, <b>‘원 + 현 + 원주각’</b>이 보이면 반사적으로 $\\text{(현의 길이)} = 2R\\sin(\\text{원주각})$을 떠올리세요."
+      },
+      "think_break": {
+        "question": "삼각형 $ABC$에서 $\\sin A : \\sin B : \\sin C = 3 : 4 : 5$일 때, 이 삼각형은 어떤 삼각형일까요?",
+        "hint": "사인법칙에 의해 $\\sin A : \\sin B : \\sin C = a : b : c$입니다. 세 변의 비가 $3 : 4 : 5$라면?",
+        "answer": "$\\angle C = 90^\\circ$인 직각삼각형입니다!",
+        "explanation": "$a : b : c = 3 : 4 : 5$이므로 $a = 3k,\\; b = 4k,\\; c = 5k\\;(k \\gt 0)$라 두면 $a^2 + b^2 = c^2$이 성립합니다. 따라서 빗변이 $c$인 직각삼각형($\\angle C = 90^\\circ$)입니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #40",
+        "label": "사인법칙 · 외접원 반지름 · 세 변의 비 · 외접원의 넓이"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "코사인법칙 — 피타고라스 정리에 ‘각도 보정항’을 붙였을 뿐!",
+      "tldr": "코사인법칙 $a^2 = b^2 + c^2 - 2bc\\cos A$는 직각($\\cos 90^\\circ = 0$)이 아닌 삼각형에 쓰는 피타고라스 정리의 일반화다.",
+      "concept_html": "<p>호수 측량 이야기를 떠올려 볼까요? 선착장 $A$에서 선박 $B$까지 $3\\text{ km}$, 등대 $C$까지 $5\\text{ km}$, 두 길 사이의 각이 $120^\\circ$입니다. <b>만약 사잇각이 $90^\\circ$였다면?</b> 피타고라스 정리로 $BC^2 = 3^2 + 5^2 = 34$였겠죠. 그런데 각이 $120^\\circ$로 더 벌어졌으니 $BC$는 $\\sqrt{34}$보다 더 길어졌을 겁니다! <b>정확히 얼마나 더 길어졌을까요?</b></p><p>바로 이 ‘벌어지거나 오므라든 양’을 정확히 보정해 주는 항이 <b>$-2bc\\cos A$</b>입니다! 직각($A = 90^\\circ$)이면 $\\cos 90^\\circ = 0$이라 보정항이 사라져 피타고라스 정리가 되고, 예각($A \\lt 90^\\circ$)이면 $\\cos A \\gt 0$이라 $b^2+c^2$에서 <b>덜어내고</b>, 둔각($A \\gt 90^\\circ$)이면 $\\cos A \\lt 0$이라 마이너스×마이너스=플러스가 되어 <b>더해 줍니다!</b></p><div class='formula-box'><div class='cond-tag'>코사인법칙 · 삼각형 $ABC$의 세 변 $a, b, c \\gt 0$, $0 \\lt A, B, C \\lt \\pi$</div>$$a^2 = b^2 + c^2 - 2bc\\cos A \\qquad\\Longleftrightarrow\\qquad \\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$$</div><p><b>두 가지 얼굴을 모두 손에 익히세요!</b></p><ul><li><b>변 구하기 모드</b>: 두 변($b, c$)과 사잇각($A$)을 알 때 $\\implies a^2 = b^2 + c^2 - 2bc\\cos A$</li><li><b>각 구하기 모드</b>: 세 변($a, b, c$)의 길이를 모두 알 때 $\\implies \\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc}$ (구하려는 각 $A$의 <b>대변 $a^2$만 뺀다!</b>)</li></ul>",
+      "figure_title": "피타고라스 보정으로서의 코사인법칙 — 예각(−) · 직각(0) · 둔각(+) 3종 비교",
+      "svg": "<svg role=\"img\" aria-label=\"코사인법칙은 피타고라스 정리의 보정판: 직각일 때 보정항이 0이고, 예각이면 변의 길이가 짧아져 보정항을 빼고, 둔각이면 변의 길이가 길어져 보정항이 플러스로 바뀜\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Card 1: Acute -->\n  <rect x=\"12\" y=\"12\" width=\"196\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#93c5fd\" stroke-width=\"1.4\"/>\n  <text x=\"110\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 예각 (90°보다 작음)</text>\n  <!-- Triangle acute at A -->\n  <polygon points=\"44,126 154,126 112,56\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"154\" y1=\"126\" x2=\"112\" y2=\"56\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <text x=\"36\" y=\"130\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"98\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">변 b</text>\n  <text x=\"68\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">변 c</text>\n  <text x=\"148\" y=\"88\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">짧은 a</text>\n  <rect x=\"24\" y=\"152\" width=\"172\" height=\"32\" rx=\"8\" fill=\"#eff4ff\"/>\n  <text x=\"110\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">피타고라스에서 덜어냄 (−)</text>\n\n  <!-- Card 2: Right -->\n  <rect x=\"222\" y=\"12\" width=\"196\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"1.6\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 직각 (딱 90° 기준)</text>\n  <polygon points=\"262,126 376,126 262,56\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <polyline points=\"262,114 274,114 274,126\" fill=\"none\" stroke=\"#14532d\" stroke-width=\"1.6\"/>\n  <line x1=\"376\" y1=\"126\" x2=\"262\" y2=\"56\" stroke=\"#14532d\" stroke-width=\"2.2\"/>\n  <text x=\"252\" y=\"130\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"318\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">변 b</text>\n  <text x=\"248\" y=\"92\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">변 c</text>\n  <text x=\"334\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">빗변 a</text>\n  <rect x=\"234\" y=\"152\" width=\"172\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\"/>\n  <text x=\"320\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">보정항 0 → 피타고라스!</text>\n\n  <!-- Card 3: Obtuse -->\n  <rect x=\"432\" y=\"12\" width=\"196\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.4\"/>\n  <text x=\"530\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">③ 둔각 (90°보다 큼)</text>\n  <polygon points=\"488,126 594,126 452,60\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <line x1=\"594\" y1=\"126\" x2=\"452\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"2.4\"/>\n  <text x=\"488\" y=\"142\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"546\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">변 b</text>\n  <text x=\"458\" y=\"102\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">변 c</text>\n  <text x=\"538\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">긴 a</text>\n  <rect x=\"444\" y=\"152\" width=\"172\" height=\"32\" rx=\"8\" fill=\"#fef2f2\"/>\n  <text x=\"530\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">코사인 음수 → 더 길어짐 (+)</text>\n</svg>",
+      "figure_caption": "$a^2 = b^2 + c^2 - 2bc\\cos A$ : $A \\lt 90^\\circ$이면 $a^2 \\lt b^2+c^2$, $A = 90^\\circ$이면 $a^2 = b^2+c^2$, $A \\gt 90^\\circ$이면 $a^2 \\gt b^2+c^2$!",
+      "worked_example": {
+        "title": "실생활 예제 — 두 변과 사잇각으로 건너편 거리 구하기",
+        "problem": "선착장 $A$에서 선박 $B$까지 $3\\text{ km}$, 등대 $C$까지 $5\\text{ km}$이고 $\\angle BAC = 120^\\circ$일 때, 선박 $B$와 등대 $C$ 사이의 거리를 구하시오.",
+        "idea": "두 변($c = 3$, $b = 5$)과 그 사잇각($A = 120^\\circ$)이 주어졌으므로 코사인법칙의 ‘변 구하기 모드’를 바로 적용한다. 둔각이므로 $\\cos 120^\\circ = -\\dfrac{1}{2}$ 부호에 주의!",
+        "steps": [
+          "$BC^2 = 3^2 + 5^2 - 2 \\cdot 3 \\cdot 5 \\cdot \\cos 120^\\circ$.",
+          "$\\cos 120^\\circ = -\\dfrac{1}{2}$이므로 $BC^2 = 9 + 25 - 30\\left(-\\dfrac{1}{2}\\right) = 34 + 15 = 49$.",
+          "$BC \\gt 0$이므로 $BC = \\sqrt{49} = 7\\text{ (km)}$."
+        ],
+        "why": "둔각 $120^\\circ$ 때문에 $-2bc\\cos A$가 $+15$로 바뀌어 $3^2 + 5^2 = 34$보다 훨씬 큰 $49$가 되었습니다. $(3, 5, 7, 120^\\circ)$는 수능에도 자주 나오는 깔끔한 정수 조합입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 수선의 발을 이용한 직각삼각형 분해",
+        "title": "특수각($30^\\circ, 45^\\circ, 60^\\circ$)이 보이면 수선의 발을 내려 직각삼각형 2개로 쪼개 보라",
+        "body": "SN 실전 전략 실전 개념에서 특별히 한 챕터를 할애해 강조하는 기술입니다! 두 변과 특수각이 주어졌을 때 코사인법칙을 써도 되지만, <b>특수각을 끼고 수선의 발을 내리면 $1 : \\sqrt{3} : 2$ 또는 $1 : 1 : \\sqrt{2}$ 직각삼각형 두 개</b>로 쪼개져 암산으로도 풀리는 경우가 많습니다. 특히 삼각형의 최대각을 물을 때는 <b>‘가장 긴 변의 대각이 최대각’</b>임을 기억하고 그 변을 빼는 코사인법칙을 쓰세요."
+      },
+      "think_break": {
+        "question": "세 변의 길이가 $a = 7,\\; b = 5,\\; c = 3$인 삼각형에서 가장 큰 각의 크기는 몇 도일까요?",
+        "hint": "가장 긴 변은 $a = 7$이므로 최대각은 $A$입니다. $\\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc}$를 계산해 보세요!",
+        "answer": "$120^\\circ$입니다!",
+        "explanation": "$\\cos A = \\dfrac{5^2 + 3^2 - 7^2}{2 \\cdot 5 \\cdot 3} = \\dfrac{25 + 9 - 49}{30} = \\dfrac{-15}{30} = -\\dfrac{1}{2}$. $0^\\circ \\lt A \\lt 180^\\circ$에서 $\\cos A = -\\dfrac{1}{2}$인 각은 $A = 120^\\circ$입니다."
+      },
+      "linked_items": {
+        "range": "#41 ~ #95",
+        "label": "코사인법칙 · 최대각 · 사인·코사인 연계 · 삼각형 모양 판별"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "삼각형의 넓이 — 밑변 $a$에 높이 $b\\sin C$만 곱하고 반으로!",
+      "tldr": "삼각형 넓이 $S = \\dfrac{1}{2}ab\\sin C$는 초등학교 공식 ‘밑변×높이÷2’에서 높이를 $b\\sin C$로 쓴 것뿐이다.",
+      "concept_html": "<p>초등학교 때부터 써 온 삼각형 넓이 공식은 <b>$\\dfrac{1}{2} \\times (\\text{밑변}) \\times (\\text{높이})$</b> 하나뿐이죠. 고등학교에서도 본질은 똑같습니다! 다만 높이가 직접 안 주어지고, 옆 변 $b$와 끼인각 $C$가 주어질 뿐이에요.</p><p>꼭짓점 $A$에서 밑변 $BC$(길이 $a$)에 수선의 발을 뚝 떨어뜨려 보세요. 오른쪽 그림처럼 직각삼각형에서 높이는 $h = b\\sin C$입니다($C$가 둔각이어도 $\\sin(\\pi - C) = \\sin C$이므로 똑같이 $h = b\\sin C$!). 그래서 <b>$S = \\dfrac{1}{2}ab\\sin C$</b>가 한 줄 만에 완성됩니다!</p><div class='formula-box'><div class='cond-tag'>삼각형 $ABC$의 넓이 $S$ · 세 변 $a, b, c \\gt 0$, 내접원 반지름 $r$, 외접원 반지름 $R$</div>$$S = \\frac{1}{2}ab\\sin C = \\frac{1}{2}bc\\sin A = \\frac{1}{2}ca\\sin B \\qquad\\Big(\\text{연계: } S = \\frac{1}{2}r(a+b+c),\\; S = \\frac{abc}{4R}\\Big)$$</div><p><b>세 변의 길이 $a, b, c$만 알 때는 넓이를 어떻게 구할까요?</b> 교과서 3단계 루틴을 그대로 밟으면 됩니다:</p><ul><li><b>1단계</b>: 코사인법칙으로 한 각의 코사인값($\\cos C$)을 구한다.</li><li><b>2단계</b>: $\\sin C = \\sqrt{1 - \\cos^2 C}$ (삼각형의 내각이므로 $\\sin C \\gt 0$!)로 사인값을 바꾼다.</li><li><b>3단계</b>: $S = \\dfrac{1}{2}ab\\sin C$에 대입해 넓이 완성! (이후 내접원 $r$이 필요하면 $S = \\dfrac{1}{2}r(a+b+c)$로 바로 역산!)</li></ul>",
+      "figure_title": "삼각형 넓이의 두 가지 시선 — 높이 $h = b\\sin C$ 직관과 내접원 3조각 분해",
+      "svg": "<svg role=\"img\" aria-label=\"삼각형 넓이의 두 가지 직관: 왼쪽은 변 b에서 내린 수선의 발로 높이를 구하는 그림, 오른쪽은 내접원 중심에서 꼭짓점을 이어 세 삼각형으로 쪼개는 그림\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left panel: Height = b sin C -->\n  <rect x=\"14\" y=\"12\" width=\"302\" height=\"180\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"165\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 높이만 사인으로 구하면 끝!</text>\n\n  <polygon points=\"56,148 274,148 136,56\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <!-- Altitude h -->\n  <line x1=\"136\" y1=\"56\" x2=\"136\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <polyline points=\"136,136 148,136 148,148\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <!-- Angle C arc -->\n  <path d=\"M 80 148 A 24 24 0 0 0 76 135\" fill=\"none\" stroke=\"#14532d\" stroke-width=\"2\"/>\n  <text x=\"90\" y=\"142\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">C</text>\n\n  <text x=\"44\" y=\"154\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">C</text>\n  <text x=\"284\" y=\"154\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <text x=\"136\" y=\"49\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"86\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">변 b</text>\n  <text x=\"166\" y=\"108\" text-anchor=\"start\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">높이 h</text>\n  <text x=\"165\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">밑변 a</text>\n  <text x=\"165\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">높이 h가 곧 b와 사인 C의 곱!</text>\n\n  <!-- Right panel: Incircle 3 triangles -->\n  <rect x=\"330\" y=\"12\" width=\"296\" height=\"180\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"478\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 내접원 반지름 r과 3조각 넓이</text>\n\n  <!-- Triangle & incircle -->\n  <polygon points=\"376,154 580,154 478,54\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <circle cx=\"478\" cy=\"120\" r=\"34\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <circle cx=\"478\" cy=\"120\" r=\"3.5\" fill=\"#dc2626\"/>\n  <!-- 3 segments to vertices -->\n  <line x1=\"478\" y1=\"120\" x2=\"376\" y2=\"154\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"478\" y1=\"120\" x2=\"580\" y2=\"154\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"478\" y1=\"120\" x2=\"478\" y2=\"54\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <!-- Radius r down -->\n  <line x1=\"478\" y1=\"120\" x2=\"478\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"492\" y=\"142\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">r</text>\n  <text x=\"478\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">밑변 a, b, c에 높이가 모두 r인</text>\n  <text x=\"478\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">작은 삼각형 3개를 합친 넓이!</text>\n</svg>",
+      "figure_caption": "왼쪽: $S = \\dfrac{1}{2}a(b\\sin C)$ &nbsp;·&nbsp; 오른쪽: 내심 $I$에서 세 꼭짓점을 이으면 $S = \\dfrac{1}{2}ar + \\dfrac{1}{2}br + \\dfrac{1}{2}cr = \\dfrac{1}{2}r(a+b+c)$",
+      "worked_example": {
+        "title": "세 변에서 넓이 구하기 → 내접원 반지름 $r$까지 한 번에!",
+        "problem": "세 변의 길이가 $a = 5,\\; b = 6,\\; c = 7$인 삼각형 $ABC$의 넓이 $S$와 내접원의 반지름 $r$을 구하시오.",
+        "idea": "세 변이 주어졌으니 코사인법칙으로 $\\cos A$ 구하기 → $\\sin A$ 변환 → 넓이 $S = \\frac{1}{2}bc\\sin A$ → $S = \\frac{1}{2}r(a+b+c)$로 $r$ 도출!",
+        "steps": [
+          "코사인법칙: $\\cos A = \\dfrac{6^2 + 7^2 - 5^2}{2 \\cdot 6 \\cdot 7} = \\dfrac{36 + 49 - 25}{84} = \\dfrac{60}{84} = \\dfrac{5}{7}$.",
+          "$0 \\lt A \\lt \\pi$이므로 $\\sin A = \\sqrt{1 - \\left(\\dfrac{5}{7}\\right)^2} = \\sqrt{\\dfrac{24}{49}} = \\dfrac{2\\sqrt{6}}{7}$.",
+          "넓이 $S = \\dfrac{1}{2} \\cdot 6 \\cdot 7 \\cdot \\dfrac{2\\sqrt{6}}{7} = 6\\sqrt{6}$.",
+          "$S = \\dfrac{1}{2}r(5+6+7) = 9r = 6\\sqrt{6} \\implies r = \\dfrac{2\\sqrt{6}}{3}$."
+        ],
+        "why": "넓이 $S$를 두 가지 방식($\\frac{1}{2}bc\\sin A$와 $\\frac{1}{2}r(a+b+c)$)으로 표현해 등치시키는 ‘넓이 이중 표현’은 수능 도형 문제의 핵심 무기입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 넓이의 이중 표현과 외접원 연계",
+        "title": "$S = \\dfrac{1}{2}ab\\sin C$에 사인법칙 $\\sin C = \\dfrac{c}{2R}$을 넣으면 $S = \\dfrac{abc}{4R}$이 된다",
+        "body": "세 변과 넓이를 구한 뒤 외접원 반지름 $R$까지 물으면, 사인법칙으로 돌아가도 되지만 $S = \\dfrac{abc}{4R}$도 같은 식에서 나온 결과입니다. 또한 각의 이등분선 길이를 구하는 문제에서도 <b>‘큰 삼각형 넓이 = 왼쪽 작은 삼각형 넓이 + 오른쪽 작은 삼각형 넓이’</b>로 식을 세우면 코사인법칙 없이 한 줄 만에 풀립니다!"
+      },
+      "think_break": {
+        "question": "두 변의 길이가 $4,\\; 6$이고 넓이가 $6\\sqrt{3}$인 삼각형의 사잇각 $\\theta$는 몇 도일까요? (모두 구하세요!)",
+        "hint": "$\\dfrac{1}{2} \\cdot 4 \\cdot 6 \\cdot \\sin\\theta = 6\\sqrt{3}$에서 $\\sin\\theta$ 값을 먼저 구해 보세요. $0^\\circ \\lt \\theta \\lt 180^\\circ$에 해가 몇 개 있을까요?",
+        "answer": "$60^\\circ$ 또는 $120^\\circ$ (두 개!)",
+        "explanation": "$12\\sin\\theta = 6\\sqrt{3} \\implies \\sin\\theta = \\dfrac{\\sqrt{3}}{2}$. 삼각형의 내각 범위 $0^\\circ \\lt \\theta \\lt 180^\\circ$에서 사인값이 $\\dfrac{\\sqrt{3}}{2}$인 각은 예각 $60^\\circ$와 둔각 $120^\\circ$ 두 개 모두 가능합니다!"
+      },
+      "linked_items": {
+        "range": "#96 ~ #125",
+        "label": "삼각형의 넓이 · 세 변에서 넓이 · 내접원·외접원 반지름"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "사각형의 넓이와 원에 내접하는 사각형 — 삼각형 두 개로 쪼개라!",
+      "tldr": "사각형은 대각선으로 삼각형 2개로 쪼개면 끝! 특히 원에 내접하는 사각형은 마주보는 두 각의 합이 $\\pi$($180^\\circ$)라는 성질이 핵심이다.",
+      "concept_html": "<p>사각형 넓이 공식을 따로 외울 필요가 있을까요? <b>없습니다! 삼각형 넓이 공식에서 바로 나옵니다.</b></p><ul><li><b>평행사변형</b>: 대각선 하나를 그으면 합동인 삼각형 2개! 그래서 $\\dfrac{1}{2}$이 사라져 <b>$S = ab\\sin\\theta$</b>.</li><li><b>두 대각선이 $p, q$, 사잇각이 $\\theta$인 볼록사각형</b>: 네 꼭짓점을 지나며 두 대각선에 평행한 선을 그으면 바깥에 변의 길이가 $p, q$인 큰 평행사변형이 생기고, 원래 사각형은 그 넓이의 딱 절반! 그래서 <b>$S = \\dfrac{1}{2}pq\\sin\\theta$</b>.</li></ul><p><b>수능 도형 4점의 단골 손님: 원에 내접하는 사각형 $ABCD$!</b> 마주보는 두 각의 합이 항상 $A + C = \\pi$($180^\\circ$)이므로, 각 변환에 의해 놀라운 성질 2개가 자동으로 따라옵니다:</p><div class='formula-box'><div class='cond-tag'>원에 내접하는 사각형 $ABCD$ · $A + C = \\pi$ ($0 \\lt A, C \\lt \\pi$)</div>$$\\sin C = \\sin(\\pi - A) = \\sin A, \\qquad \\cos C = \\cos(\\pi - A) = -\\cos A$$</div><p>이 성질 덕분에 대각선 $BD$를 그어 $\\triangle ABD$와 $\\triangle CBD$에 코사인법칙을 각각 쓰면, <b>$BD^2$이 같다는 식 하나만으로 $\\cos A$와 $BD$의 길이가 동시에 풀립니다!</b></p>",
+      "figure_title": "원에 내접하는 사각형($A+C=180^\\circ$)과 두 대각선 사각형 넓이 직관 도식",
+      "svg": "<svg role=\"img\" aria-label=\"원에 내접하는 사각형에서는 마주보는 두 각의 합이 180도이고, 일반 사각형은 두 대각선에 평행한 평행사변형을 그려 절반 넓이로 구함\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Cyclic quadrilateral -->\n  <rect x=\"14\" y=\"12\" width=\"300\" height=\"180\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"164\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 원에 내접하는 사각형의 비밀</text>\n\n  <circle cx=\"136\" cy=\"112\" r=\"60\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <!-- Vertices on circle (136,112), r=60: A(94,70), B(84,142), C(178,154), D(190,86) -->\n  <polygon points=\"94,70 84,142 178,154 190,86\" fill=\"#eff4ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <!-- Diagonal BD -->\n  <line x1=\"84\" y1=\"142\" x2=\"190\" y2=\"86\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n\n  <text x=\"84\" y=\"66\" text-anchor=\"end\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">A</text>\n  <text x=\"74\" y=\"148\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">B</text>\n  <text x=\"188\" y=\"164\" text-anchor=\"start\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">C</text>\n  <text x=\"200\" y=\"84\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">D</text>\n\n  <!-- Info box inside right of left panel -->\n  <rect x=\"208\" y=\"62\" width=\"96\" height=\"96\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"256\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">A + C = 180°</text>\n  <text x=\"256\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">사인은 같고</text>\n  <text x=\"256\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">코사인은 반대!</text>\n  <text x=\"256\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">대각선으로 2등분</text>\n\n  <!-- Right: General quad with diagonals -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"180\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 대각선 길이 p, q와 사잇각 θ</text>\n\n  <!-- Outer parallelogram (dashed) -->\n  <polygon points=\"384,56 544,56 574,156 414,156\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <!-- Inner quad -->\n  <polygon points=\"444,56 558,104 494,156 398,108\" fill=\"#fef3c7\" fill-opacity=\"0.7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <!-- Diagonals p and q -->\n  <line x1=\"444\" y1=\"56\" x2=\"494\" y2=\"156\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"398\" y1=\"108\" x2=\"558\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n\n  <text x=\"458\" y=\"84\" text-anchor=\"end\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">p</text>\n  <text x=\"530\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">q</text>\n  <text x=\"488\" y=\"100\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">θ</text>\n  <text x=\"477\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">바깥 평행사변형 넓이의 정확히 절반!</text>\n</svg>",
+      "figure_caption": "원에 내접하는 사각형: $\\cos C = -\\cos A,\\; \\sin C = \\sin A$ &nbsp;·&nbsp; 볼록사각형: $S = \\dfrac{1}{2}pq\\sin\\theta$",
+      "worked_example": {
+        "title": "원에 내접하는 사각형에서 대각선과 넓이 구하기",
+        "problem": "원에 내접하는 사각형 $ABCD$에서 $AB = 2,\\; BC = 3,\\; CD = 4,\\; DA = 3$일 때, $\\cos A$의 값과 사각형 $ABCD$의 넓이를 구하시오.",
+        "idea": "대각선 $BD$를 그어 $\\triangle ABD$와 $\\triangle CBD$로 쪼갠 뒤, 두 삼각형에서 $BD^2$을 코사인법칙으로 각각 써서 같다 놓는다! 이때 $\\cos C = -\\cos A$가 핵심 열쇠다.",
+        "steps": [
+          "$\\triangle ABD$에서 $BD^2 = 2^2 + 3^2 - 2\\cdot 2\\cdot 3\\cos A = 13 - 12\\cos A$.",
+          "$\\triangle CBD$에서 $BD^2 = 3^2 + 4^2 - 2\\cdot 3\\cdot 4\\cos C = 25 + 24\\cos A$ ($\\because \\cos C = -\\cos A$).",
+          "두 식을 같다고 두면 $13 - 12\\cos A = 25 + 24\\cos A \\implies 36\\cos A = -12 \\implies \\cos A = -\\dfrac{1}{3}$.",
+          "$\\sin C = \\sin(\\pi - A) = \\sin A = \\sqrt{1 - \\dfrac{1}{9}} = \\dfrac{2\\sqrt{2}}{3}$이므로 사각형 넓이는 $S = S_{\\triangle ABD} + S_{\\triangle CBD} = \\dfrac{1}{2}(2\\cdot 3 + 3\\cdot 4)\\sin A = 9 \\cdot \\dfrac{2\\sqrt{2}}{3} = 6\\sqrt{2}$."
+        ],
+        "why": "원에 내접하는 사각형은 $\\cos C = -\\cos A$로 미지수 각이 하나로 줄어들고, 넓이에서도 $\\sin C = \\sin A$로 공통인수가 깔끔하게 묶입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 원 위 사각형의 필수 체크리스트",
+        "title": "‘원 위의 네 점’이 나오면 대각선 하나를 긋고 ‘공통 외접원 + 대각 합 $\\pi$’를 먼저 써라",
+        "body": "원에 내접하는 사각형 $ABCD$에서 대각선 $BD$를 그으면, $\\triangle ABD$와 $\\triangle CBD$는 <b>같은 외접원(반지름 $R$)을 공유</b>합니다! 따라서 $\\dfrac{BD}{\\sin A} = 2R$이고 동시에 $\\cos C = -\\cos A$까지 쓸 수 있어, 사인법칙과 코사인법칙이 한 문제 안에서 가장 아름답게 결합하는 무대입니다."
+      },
+      "think_break": {
+        "question": "두 대각선의 길이가 $6,\\; 8$이고 두 대각선이 이루는 각이 $30^\\circ$인 사각형의 넓이는 얼마일까요?",
+        "hint": "바깥 평행사변형 넓이 $6 \\times 8 \\times \\sin 30^\\circ$의 절반($\\frac{1}{2}$)을 잊지 마세요!",
+        "answer": "$12$입니다!",
+        "explanation": "$S = \\dfrac{1}{2} \\cdot 6 \\cdot 8 \\cdot \\sin 30^\\circ = 24 \\cdot \\dfrac{1}{2} = 12$입니다. 평행사변형($ab\\sin\\theta$)과 달리 대각선 공식에는 반드시 $\\dfrac{1}{2}$이 붙습니다!"
+      },
+      "linked_items": {
+        "range": "#126 ~ #150",
+        "label": "평행사변형 · 대각선 사각형 · 원 내접 사각형 · 실생활 측량 활용"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "사인법칙의 우변을 $R$로 착각하기",
+      "wrong": "$\\dfrac{a}{\\sin A} = R$이므로 외접원의 반지름은 $\\dfrac{a}{\\sin A}$이다.",
+      "missing_condition": "지름 $2R$이 기준! 반지름 $R$을 구하려면 $2$로 나눠야 함",
+      "right": "$\\dfrac{a}{\\sin A} = 2R$ (지름)이므로 $R = \\dfrac{a}{2\\sin A}$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "둔각에서 코사인 부호($-$) 놓치기",
+      "wrong": "$\\angle A = 120^\\circ$일 때 $\\cos 120^\\circ = +\\dfrac{1}{2}$로 대입해 $a^2$을 작게 계산함",
+      "missing_condition": "$90^\\circ \\lt A \\lt 180^\\circ$이면 $\\cos A \\lt 0$ (음수!)",
+      "right": "$\\cos 120^\\circ = -\\dfrac{1}{2}$이므로 $-2bc\\cos A$는 양수($+bc$)가 되어 $a^2$이 더 커진다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "넓이에서 사잇각의 둔각 해 누락 & 대각선 $\\frac{1}{2}$ 누락",
+      "wrong": "$\\sin\\theta = \\dfrac{\\sqrt{3}}{2}$이면 $\\theta = 60^\\circ$만 답이고, 대각선 사각형 넓이는 $pq\\sin\\theta$이다.",
+      "missing_condition": "삼각형 내각은 $0^\\circ \\lt \\theta \\lt 180^\\circ$ (둔각 $120^\\circ$ 가능), 대각선 사각형은 절반",
+      "right": "$\\sin\\theta = \\dfrac{\\sqrt{3}}{2}$의 내각 해는 $60^\\circ, 120^\\circ$ 둘 다 가능하며, 대각선 사각형 넓이는 $\\dfrac{1}{2}pq\\sin\\theta$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "사인법칙",
+      "math": "$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C} = 2R$",
+      "condition": "외접원 반지름 $R \\gt 0$, $0 \\lt A, B, C \\lt \\pi$",
+      "counterexample": "우변은 $R$이 아니라 지름 $2R$!"
+    },
+    {
+      "label": "변과 사인의 비",
+      "math": "$a : b : c = \\sin A : \\sin B : \\sin C$",
+      "condition": "삼각형 $ABC$의 세 변과 세 대각",
+      "counterexample": "$a:b:c \\neq A:B:C$ ($30^\\circ:60^\\circ:90^\\circ$의 변 비는 $1:\\sqrt{3}:2$)"
+    },
+    {
+      "label": "코사인법칙 (변 / 각)",
+      "math": "$a^2 = b^2 + c^2 - 2bc\\cos A$, $\\; \\cos A = \\dfrac{b^2+c^2-a^2}{2bc}$",
+      "condition": "세 변 $a, b, c \\gt 0$, $0 \\lt A \\lt \\pi$",
+      "counterexample": "분자에서 빼는 항은 구하려는 각 $A$의 대변 $a^2$"
+    },
+    {
+      "label": "삼각형의 넓이",
+      "math": "$S = \\dfrac{1}{2}ab\\sin C = \\dfrac{1}{2}r(a+b+c) = \\dfrac{abc}{4R}$",
+      "condition": "두 변 $a, b$와 그 끼인각 $C$, 내접원 $r$, 외접원 $R$",
+      "counterexample": "끼인각이 아닌 다른 각을 넣으면 오답!"
+    },
+    {
+      "label": "사각형의 넓이",
+      "math": "평행사변형 $ab\\sin\\theta$, 대각선 볼록사각형 $\\dfrac{1}{2}pq\\sin\\theta$",
+      "condition": "$0 \\lt \\theta \\lt \\pi$ (이웃 변 또는 두 대각선의 사잇각)",
+      "counterexample": "두 대각선 공식에서 $\\dfrac{1}{2}$ 빠뜨리지 않기"
+    },
+    {
+      "label": "원에 내접하는 사각형",
+      "math": "$A + C = \\pi \\implies \\sin C = \\sin A,\\; \\cos C = -\\cos A$",
+      "condition": "네 꼭짓점이 한 원 위에 있을 때",
+      "counterexample": "일반 사각형에서는 $A + C = \\pi$가 성립하지 않음"
+    }
+  ],
+  "linked_basic_set_id": "e6756090-fb94-44a0-930c-3cf8a7cad3a7",
+  "linked_basic_set_title": "대수 SN기초훈련 07단원 — 삼각함수의 활용 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 우주 삼각측량",
+    "title": "자를 대지 않고 별까지의 거리를 재는 법: 연주시차와 삼각측량",
+    "story": "<p>밤하늘의 별이 지구에서 $4.3$광년 떨어져 있다는 사실을 천문학자들은 도대체 어떻게 알았을까? 우주에 줄자를 뻗을 수는 없으니, 천문학자들은 <b>지구의 공전 궤도</b> 자체를 거대한 자로 삼는다. 눈앞에 손가락을 세우고 왼쪽 눈과 오른쪽 눈을 번갈아 감으면 배경에 비해 손가락 위치가 살짝 옮겨 보이는 ‘시차’가 생기는데, 우주에서도 똑같은 원리가 작동한다.</p><p>지구가 태양을 중심으로 공전할 때 $1$월과 $7$월의 위치 차이는 무려 약 $3\\text{억}\\,\\text{km}$(지구-태양 평균 거리 $1\\,\\text{AU}$ 기준, 반년 간격 기선 약 $2\\,\\text{AU}$)다. 이 거대한 밑변 양 끝에서 목표 별을 바라본 각도 차이의 절반을 <b>연주시차 $p$</b>라 하면, 직각삼각형의 삼각비 $\\tan p = \\frac{1\\,\\text{AU}}{d}$와 사인법칙을 통해 별까지의 거리 $d$를 정확히 계산할 수 있다. 고대 그리스의 에라토스테네스가 그림자 각도로 지구 둘레를 잰 지 2200년, 인류는 여전히 같은 삼각형의 법칙으로 은하수 너머 우주의 지도를 그리고 있다.</p>",
+    "takeaway": "직접 닿을 수 없는 별의 거리도, 알고 있는 변 하나와 각도만 있으면 사인법칙·삼각비로 정확히 잴 수 있다."
+  },
+  "math_history": {
+    "era": "2세기 알렉산드리아 · 15세기 페르시아",
+    "mathematician": "클라우디오스 프톨레마이오스 · 잠쉬드 알카시",
+    "title": "직각삼각형의 한계를 깨고 모든 삼각형을 정복한 코사인법칙의 완성",
+    "story": "<p>피타고라스 정리 $c^2 = a^2 + b^2$은 인류 최고의 공식 중 하나지만, 치명적인 약점이 있었다. 바로 <b>직각삼각형에서만 통한다</b>는 점이다. 실제 바다를 항해하거나 산과 별 사이의 거리를 측량할 때 만나는 삼각형은 대부분 예각이나 둔각으로 삐뚤어져 있었다. 고대 그리스의 유클리드와 2세기 천문학자 <b>프톨레마이오스(Ptolemy)</b>는 《알마게스트》에서 수선을 내려 기하학적으로 각 경우를 따로 처리했지만, 삼각비 기호와 음수 코사인 개념이 없던 시절이라 계산이 몹시 복잡하고 통일된 공식으로 묶이지 못했다.</p><p>이 흩어진 조각을 하나의 계산 공식으로 결정적으로 끌어올린 인물이 15세기 페르시아(티무르 제국)의 천문학자이자 수학자 <b>잠쉬드 알카시(Jamshid al-Kashi)</b>였다. 그는 1427년 저서 《산술의 열쇠》에서 예각삼각형과 둔각삼각형을 아우르는 현대 코사인법칙 $c^2 = a^2 + b^2 - 2ab\\cos C$에 해당하는 계산법을 명확히 정립했다. 특히 $C = 90^\\circ$이면 $\\cos 90^\\circ = 0$이 되어 피타고라스 정리가 자연스럽게 특수한 경우로 흡수된다. 그의 공로를 기려 오늘날에도 프랑스 수학 교과서에서는 코사인법칙을 ‘알카시의 정리’라 부른다.</p>",
+    "legacy": "직각의 울타리를 넘어 모든 삼각형에 적용되는 코사인법칙과 사인법칙은 측량·항해·천문학의 만능 계산 엔진이 되었다."
+  }
+}

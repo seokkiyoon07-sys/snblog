@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 01단원 평면좌표">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 01단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 01</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">평면좌표</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">눈대중 도형을 ‘숫자와 식’으로 번역하는 첫 단추 — 거리 · 내분 · 무게중심</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 208" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="c2u01h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+    <marker id="c2u01h-barr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+
+  <!-- Left coordinate grid panel -->
+  <rect x="14" y="12" width="388" height="184" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <!-- Grid lines -->
+  <line x1="66" y1="28" x2="66" y2="174" stroke="#eceae4" stroke-width="1"/>
+  <line x1="118" y1="28" x2="118" y2="174" stroke="#eceae4" stroke-width="1"/>
+  <line x1="170" y1="28" x2="170" y2="174" stroke="#eceae4" stroke-width="1"/>
+  <line x1="222" y1="28" x2="222" y2="174" stroke="#eceae4" stroke-width="1"/>
+  <line x1="274" y1="28" x2="274" y2="174" stroke="#eceae4" stroke-width="1"/>
+  <line x1="326" y1="28" x2="326" y2="174" stroke="#eceae4" stroke-width="1"/>
+  <line x1="46" y1="42" x2="378" y2="42" stroke="#eceae4" stroke-width="1"/>
+  <line x1="46" y1="74" x2="378" y2="74" stroke="#eceae4" stroke-width="1"/>
+  <line x1="46" y1="106" x2="378" y2="106" stroke="#eceae4" stroke-width="1"/>
+  <line x1="46" y1="138" x2="378" y2="138" stroke="#eceae4" stroke-width="1"/>
+  <line x1="46" y1="170" x2="378" y2="170" stroke="#eceae4" stroke-width="1"/>
+
+  <!-- Axes -->
+  <line x1="40" y1="170" x2="384" y2="170" stroke="#6e6a62" stroke-width="1.3" marker-end="url(#c2u01h-arr)"/>
+  <line x1="66" y1="180" x2="66" y2="24" stroke="#6e6a62" stroke-width="1.3" marker-end="url(#c2u01h-arr)"/>
+  <text x="390" y="174" font-size="11.5" font-style="italic" fill="#4f4c46">x</text>
+  <text x="73" y="29" font-size="11.5" font-style="italic" fill="#4f4c46">y</text>
+  <text x="52" y="183" font-size="11" fill="#6e6a62">O</text>
+
+  <!-- Right triangle A(1,1)=(118,138), C(5,1)=(326,138), B(5,4)=(326,42) -->
+  <polygon points="118,138 326,138 326,42" fill="#f2f5f8" fill-opacity="0.8"/>
+  <line x1="118" y1="138" x2="326" y2="138" stroke="#4f4c46" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="326" y1="138" x2="326" y2="42" stroke="#4f4c46" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="118" y1="138" x2="322" y2="44" stroke="#2b4560" stroke-width="2.6" marker-end="url(#c2u01h-barr)"/>
+  <path d="M 314 138 L 314 126 L 326 126" fill="none" stroke="#1a1917" stroke-width="1.3"/>
+
+  <!-- Points -->
+  <circle cx="118" cy="138" r="4.8" fill="#1a1917" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="326" cy="42" r="4.8" fill="#2b4560" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="326" cy="138" r="3.6" fill="#6e6a62" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="108" y="156" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1a1917">A(1, 1)</text>
+  <text x="348" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">B(5, 4)</text>
+
+  <!-- Distance labels -->
+  <text x="222" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4f4c46">가로 4칸</text>
+  <text x="358" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4f4c46">세로 3칸</text>
+  <rect x="166" y="64" width="94" height="24" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.2"/>
+  <text x="213" y="80" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">직선 5칸!</text>
+
+  <!-- Right summary card -->
+  <rect x="416" y="12" width="210" height="184" rx="2" fill="#ffffff" stroke="#c5d3e0" stroke-width="1.4"/>
+  <rect x="430" y="24" width="102" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="481" y="39" text-anchor="middle" font-size="11" font-weight="800" fill="#243b53">데카르트의 혁명</text>
+  <text x="430" y="68" font-size="12.5" font-weight="800" fill="#1a1917">1. 위치 → 숫자 쌍</text>
+  <text x="430" y="86" font-size="11.5" fill="#4f4c46">점 A, B를 좌표로 번역</text>
+  <text x="430" y="114" font-size="12.5" font-weight="800" fill="#1a1917">2. 도형 → 직각삼각형</text>
+  <text x="430" y="132" font-size="11.5" fill="#4f4c46">가로 차(4) · 세로 차(3)</text>
+  <text x="430" y="160" font-size="12.5" font-weight="800" fill="#243b53">3. 눈대중 → 정확한 식</text>
+  <text x="430" y="178" font-size="11.5" fill="#1f3b2e">피타고라스로 바로 5!</text>
+</svg>
+  </g>
+</svg>

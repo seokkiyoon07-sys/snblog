@@ -1,0 +1,67 @@
+{
+  "collectedAt": "2026-11-11T12:55:53.168Z",
+  "districts": [
+    {
+      "id": "gangnam",
+      "name": "서울 강남구",
+      "sgg": "11680",
+      "schools": 79,
+      "academies": 2262
+    },
+    {
+      "id": "yangcheon",
+      "name": "서울 양천구",
+      "sgg": "11470",
+      "schools": 64,
+      "academies": 1548
+    },
+    {
+      "id": "nowon",
+      "name": "서울 노원구",
+      "sgg": "11350",
+      "schools": 93,
+      "academies": 957
+    },
+    {
+      "id": "bundang",
+      "name": "성남 분당구",
+      "sgg": "41135",
+      "schools": 88,
+      "academies": 1481
+    },
+    {
+      "id": "dongan",
+      "name": "안양 동안구",
+      "sgg": "41173",
+      "schools": 50,
+      "academies": 933
+    },
+    {
+      "id": "yeongtong",
+      "name": "수원 영통구",
+      "sgg": "41117",
+      "schools": 64,
+      "academies": 981
+    },
+    {
+      "id": "suji",
+      "name": "용인 수지구",
+      "sgg": "41465",
+      "schools": 58,
+      "academies": 929
+    },
+    {
+      "id": "suseong",
+      "name": "대구 수성구",
+      "sgg": "27260",
+      "schools": 74,
+      "academies": 1786
+    }
+  ],
+  "academyRealms": ["입시.검정 및 보습", "국제화", "독서실"],
+  "sources": [
+    "학교알리미 공시정보 (학교 기본정보, 학년별 학생 수)",
+    "나이스 교육정보 개방 포털 (학원·교습소 정보)",
+    "네이버 클라우드 Maps Geocoding (학원 주소 좌표 변환)"
+  ]
+}

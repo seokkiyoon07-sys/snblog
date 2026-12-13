@@ -1,0 +1,233 @@
+{
+  "slug": "sci1-06-mechanics",
+  "subject": "통합과학",
+  "series": "통합과학1",
+  "unit_no": 6,
+  "unit_name": "역학적 시스템",
+  "subtitle": "떨어지는 사과에서 에어백의 물리학까지 — 자유 낙하 · 수평 투사 · 운동량과 충격량 · 충돌 안전장치",
+  "tagline": "공기 저항이 없으면 깃털과 쇠구슬도 똑같이 떨어지고, 같은 충격량이라도 충돌 시간(Δt)을 길게 늘리면 충격력(F)이 확 줄어듭니다!",
+  "reading_minutes": 18,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능형 자유낙하·수평투사 다중섬광·F-t 그래프 해석",
+  "standards": ["[10통과1-03-03]", "[10통과1-03-04]"],
+  "sources": [
+    "2022 개정 교육과정 통합과학1 교과서 (비상·미래엔·천재·동아)",
+    "SN 통합과학 실전 사고력 · 수능형 실험·자료 분석 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "똑같은 달걀을 시멘트 바닥에 떨어뜨리면 깨지는데, 푹신한 방석에 떨어뜨리면 왜 안 깨질까?",
+    "body": "같은 높이에서 떨어진 두 달걀은 바닥에 닿기 직전 속도가 똑같고, 멈출 때까지 잃는 운동량(<b>충격량 $I$</b>)도 <b>정확히 똑같습니다</b>! 그런데 왜 방석에 떨어진 달걀만 멀쩡할까요?<br/><br/>비밀은 단 하나의 공식 <b>$I = F\\Delta t$</b> 속에 숨어 있습니다! 충격량 $I$가 같을 때, 방석이 푹 꺼지며 <b>충돌 시간($\\Delta t$)을 길게 늘려 주면</b> 달걀이 받는 <b>평균 힘($F$)이 그만큼 작아지기 때문</b>이죠! 자동차의 에어백, 범퍼, 야구 포수의 글러브 뒤로 빼기, 심지어 번지점프의 탄성 줄까지 전부 이 원리입니다. 이번 단원에서 <b>중력장 속 운동(자유 낙하·수평 투사)과 운동량·충격량</b>을 그래프로 완벽하게 마스터해 봅시다!",
+    "figure_title": "같은 충격량(넓이 동일!)에서 충돌 시간(Δt)을 늘리면 평균 힘(F)이 줄어든다!",
+    "svg": "<svg role=\"img\" aria-label=\"딱딱한 바닥의 좁고 높은 F-t 그래프와 푹신한 방석의 넓고 낮은 F-t 그래프 넓이(충격량)가 같음을 비교하는 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"></rect>\n  <text x=\"320\" y=\"36\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">충돌 안전장치의 원리 — F−t 그래프 넓이(충격량 I)는 같지만 최대 힘(F)은 다르다!</text>\n\n  <!-- Axes -->\n  <line x1=\"68\" y1=\"184\" x2=\"386\" y2=\"184\" stroke=\"#52525b\" stroke-width=\"1.5\"></line>\n  <line x1=\"68\" y1=\"54\" x2=\"68\" y2=\"184\" stroke=\"#52525b\" stroke-width=\"1.5\"></line>\n  <text x=\"392\" y=\"211.8\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">시간 (t)</text>\n  <text x=\"48\" y=\"64\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">힘</text>\n  <text x=\"46\" y=\"79\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">(F)</text>\n\n  <!-- Hard surface curve A (tall & narrow) -->\n  <path d=\"M 80 184 Q 112 58 144 184 Z\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#dc2626\" stroke-width=\"2.4\"></path>\n  <line x1=\"80\" y1=\"126\" x2=\"144\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"></line>\n  <text x=\"150\" y=\"72\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">A (시멘트 바닥)</text>\n  <text x=\"150\" y=\"88\" font-size=\"10\" fill=\"#991b1b\">최대 힘·평균 힘(점선) 모두 큼!</text>\n\n  <!-- Soft cushion curve B (wide & low) -->\n  <path d=\"M 80 184 Q 214 108 348 184 Z\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"2.4\"></path>\n  <line x1=\"80\" y1=\"158\" x2=\"348\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"3 2\"></line>\n  <text x=\"294\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">B (방석·에어백)</text>\n  <text x=\"294\" y=\"146\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1e3a8a\">Δt 길어져 최대 힘·평균 힘(점선) ↓</text>\n\n  <!-- Right summary card -->\n  <rect x=\"424\" y=\"56\" width=\"190\" height=\"138\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect>\n  <text x=\"519\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">핵심 공식 (알짜힘 기준)</text>\n  <text x=\"519\" y=\"106\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">Δp = F̄_net × Δt</text>\n  <text x=\"519\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">넓이 S(A) = 넓이 S(B)</text>\n  <text x=\"519\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">운동량 변화(Δp)가 같을 때</text>\n  <text x=\"519\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">Δt ↑ ⇒ 평균 힘·최대 힘 ↓</text>\n</svg>",
+    "figure_caption": "같은 높이에서 떨어진 달걀이 정지할 때, 시멘트 바닥(A)과 방석(B)에서 받는 충격량(그래프 넓이)은 같지만 충돌 시간($\\Delta t$)이 긴 방석 쪽의 평균 힘이 훨씬 작다.",
+    "roadmap": [
+      {
+        "step": "01. 중력과 자유 낙하 운동",
+        "desc": "질량에 무관한 중력 가속도 $g\\approx 9.8\\text{ m/s}^2$, $v=gt$, $h=\\frac{1}{2}gt^2$"
+      },
+      {
+        "step": "02. 수평으로 던진 물체의 운동",
+        "desc": "수평 등속 직선 운동 + 연직 자유 낙하 운동의 독립성과 동시 낙하"
+      },
+      {
+        "step": "03. 관성 · 운동량($p$)과 충격량($I$)",
+        "desc": "관성의 법칙, $p=mv$, $\\Delta p=\\overline{F}_{\\mathrm{net}}\\Delta t$와 $F$-$t$ 그래프 아랫넓이"
+      },
+      {
+        "step": "04. 충돌 시간과 안전장치의 물리",
+        "desc": "에어백·범퍼·포수 글러브($\\Delta t$ 증가) vs 대포·골프 스윙($I$ 증가)"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "중력과 자유 낙하 운동 — 왜 쇠구슬과 깃털이 진공에서 동시에 떨어질까?",
+      "tldr": "공기 저항이 없을 때 자유 낙하하는 물체는 질량에 관계없이 중력 가속도가 $g \\approx 9.8\\,\\mathrm{m/s^2}$로 일정하며, 1초마다 속력이 약 $9.8\\,\\mathrm{m/s}$씩 증가한다! ($v=gt$, $h=\\frac{1}{2}gt^2$)",
+      "concept_html": "<p>볼링공($5\\text{ kg}$)과 깃털($1\\text{ g}$)을 진공 상태에서 같은 높이에서 동시에 놓으면 누가 먼저 땅에 닿을까요? <b>정확히 동시에 닿습니다!</b> 볼링공이 받는 중력($mg$)이 5,000배 더 크지만, 그만큼 무거워서 움직이기 어려운 관성(질량 $m$)도 5,000배 크기 때문에 가속도 $a = \\dfrac{mg}{m} = g$에서 <b>질량 $m$이 약분되어 사라지기 때문</b>이죠!</p><div class='formula-box'><div class='cond-tag'>자유 낙하 운동 핵심 공식 · 초속도 $v_0 = 0$, 공기 저항 무시 ($g \\approx 9.8\\,\\mathrm{m/s^2}$)</div>$$v = gt, \\qquad h = \\frac{1}{2}gt^2$$<ul><li><b>단위 구분 주의!</b> 중력 가속도는 $g \\approx 9.8\\,\\mathrm{m/s^2}$이고, 이는 <b>$1$초마다 속력이 약 $9.8\\,\\mathrm{m/s}$씩 증가</b>함을 뜻한다!</li><li><b>속력-시간($v$-$t$) 그래프</b>: 원점을 지나는 직선! 기울기 $= g$, 아랫넓이 $=$ 낙하 거리 $h$.</li><li><b>비율 완벽 구분</b>: $1\\text{초}, 2\\text{초}, 3\\text{초}$ 시각별 <b>속력비 $= 1 : 2 : 3$</b>, <b>연속 $1$초 구간 낙하 거리비 $= 1 : 3 : 5$</b>, 누적 낙하 거리비 $= 1 : 4 : 9$!</li></ul></div>",
+      "figure_title": "자유 낙하 운동의 v−t 그래프(기울기=g, 넓이=h)와 1초 간격 낙하 거리",
+      "svg": "<svg role=\"img\" aria-label=\"자유 낙하 물체의 v-t 그래프 직선과 1초, 2초, 3초마다 낙하 거리가 1대 4대 9로 증가하는 다중 섬광 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"></rect>\n  <!-- Left: v-t graph -->\n  <text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">자유 낙하 v−t 그래프 (g = 9.8 m/s²)</text>\n  <line x1=\"52\" y1=\"184\" x2=\"306\" y2=\"184\" stroke=\"#52525b\" stroke-width=\"1.4\"></line>\n  <line x1=\"52\" y1=\"52\" x2=\"52\" y2=\"184\" stroke=\"#52525b\" stroke-width=\"1.4\"></line>\n  <text x=\"310\" y=\"188\" font-size=\"11\" fill=\"#52525b\">t(s)</text>\n  <text x=\"34\" y=\"62\" font-size=\"11\" fill=\"#52525b\">v</text>\n  <!-- Shaded triangle area -->\n  <polygon points=\"52,184 262,184 262,64\" fill=\"#2563eb\" fill-opacity=\"0.14\"></polygon>\n  <line x1=\"52\" y1=\"184\" x2=\"262\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"2.6\"></line>\n  <!-- Ticks at 1, 2, 3s -->\n  <line x1=\"122\" y1=\"184\" x2=\"122\" y2=\"144\" stroke=\"#93c5fd\" stroke-dasharray=\"3 2\"></line>\n  <line x1=\"192\" y1=\"184\" x2=\"192\" y2=\"104\" stroke=\"#93c5fd\" stroke-dasharray=\"3 2\"></line>\n  <line x1=\"262\" y1=\"184\" x2=\"262\" y2=\"64\" stroke=\"#93c5fd\" stroke-dasharray=\"3 2\"></line>\n  <text x=\"122\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">1</text>\n  <text x=\"192\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">2</text>\n  <text x=\"262\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">3</text>\n  <text x=\"194\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">넓이 = h = ½gt²</text>\n  <text x=\"134\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">기울기 = g (일정!)</text>\n\n  <!-- Divider -->\n  <line x1=\"340\" y1=\"26\" x2=\"340\" y2=\"206\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"></line>\n\n  <!-- Right: Strobe drop -->\n  <text x=\"488\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">진공 동시 낙하 (질량 무관!)</text>\n  <!-- Ball 1 (1kg) & Ball 2 (5kg) side by side -->\n  <text x=\"394\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">1 kg</text>\n  <text x=\"458\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">5 kg</text>\n  <text x=\"554\" y=\"54\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#52525b\">속력(1:2:3) · 구간(1:3:5)</text>\n\n  <!-- t=0 -->\n  <circle cx=\"394\" cy=\"68\" r=\"6\" fill=\"#2563eb\"></circle><circle cx=\"458\" cy=\"68\" r=\"10\" fill=\"#dc2626\"></circle>\n  <text x=\"554\" y=\"72\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">0s: 0 m/s, 0 m</text>\n  <!-- t=1 -->\n  <circle cx=\"394\" cy=\"84\" r=\"6\" fill=\"#2563eb\"></circle><circle cx=\"458\" cy=\"84\" r=\"10\" fill=\"#dc2626\"></circle>\n  <text x=\"554\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" fill=\"#111318\">1s: 9.8 m/s (+4.9 m)</text>\n  <!-- t=2 -->\n  <circle cx=\"394\" cy=\"126\" r=\"6\" fill=\"#2563eb\"></circle><circle cx=\"458\" cy=\"126\" r=\"10\" fill=\"#dc2626\"></circle>\n  <text x=\"554\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" fill=\"#111318\">2s: 19.6 m/s (+14.7 m)</text>\n  <!-- t=3 -->\n  <circle cx=\"394\" cy=\"194\" r=\"6\" fill=\"#2563eb\"></circle><circle cx=\"458\" cy=\"194\" r=\"10\" fill=\"#dc2626\"></circle>\n  <text x=\"554\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#14532d\">3s: 29.4 m/s (+24.5 m)</text>\n</svg>",
+      "figure_caption": "공기 저항이 없을 때 $1\\text{ kg}$ 공과 $5\\text{ kg}$ 공은 시각별 속력비가 $1:2:3$, 연속 $1$초 구간 낙하 거리비가 $1:3:5$($4.9 : 14.7 : 24.5\\text{ m}$)로 정확히 똑같이 낙하한다.",
+      "worked_example": {
+        "title": "자유 낙하하는 두 물체의 중력·가속도·속력 비교",
+        "problem": "공기 저항을 무시할 때, 질량이 $2\\text{ kg}$인 물체 A와 $6\\text{ kg}$인 물체 B를 바닥으로부터 같은 높이에서 초기 연직 속력 $0$으로 동시에 가만히 놓았다. (단, $g = 10\\,\\mathrm{m/s^2}$이며 두 물체는 $t = 2\\text{ s}$까지 바닥에 닿지 않는다.) 낙하한 지 $2\\text{초}$일 때, A와 B의 (1) 작용하는 중력의 크기 비, (2) 가속도 비, (3) 속력과 낙하 거리를 구하시오.",
+        "idea": "중력의 크기($mg$)는 질량에 비례하지만, 가속도($g$)·속력($gt$)·낙하 거리($\\frac{1}{2}gt^2$)는 질량과 무관하게 같다!",
+        "steps": [
+          "(1) 중력의 크기 $F = mg$: A는 $20\\text{ N}$, B는 $60\\text{ N}$이므로 중력의 크기 비는 <b>$1 : 3$</b>!",
+          "(2) 가속도는 둘 다 $g = 10\\,\\mathrm{m/s^2}$이므로 가속도 비는 <b>$1 : 1$</b>!",
+          "(3) $t = 2\\text{ s}$일 때 속력 $v = gt = 10 \\times 2 =$ <b>$20\\,\\mathrm{m/s}$</b>, 낙하 거리 $h = \\frac{1}{2}(10)(2^2) =$ <b>$20\\text{ m}$</b>로 A, B 모두 같다."
+        ],
+        "why": "‘동시에 떨어지니까 중력의 크기도 같다’고 착각하는 것이 1순위 오답입니다! 중력($mg$)은 무거운 B가 3배 더 큽니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁 · 질량에 비례 vs 무관 구분",
+        "title": "자유 낙하에서 ‘중력($mg$)’만 질량에 비례! 가속도·속력·낙하 시간은 질량 무관!",
+        "body": "질량이 $3$배 큰 물체가 자유 낙하할 때: <b>중력 $3$배, 운동량 $3$배</b>! 하지만 <b>중력 가속도, 같은 시각의 속력, 같은 높이에서 바닥까지 걸리는 시간은 모두 $1 : 1$로 같다!</b>"
+      },
+      "think_break": {
+        "question": "공기 저항을 무시할 때($g = 10\\text{ m/s}^2$), 옥상에서 가만히 놓은 공이 $3\\text{초}$ 만에 땅에 닿았다면 옥상의 높이는 몇 $\\text{m}$인가요?",
+        "hint": "공식 $h = \\frac{1}{2}gt^2$에 $g=10$, $t=3$을 대입해 보세요!",
+        "answer": "$45\\text{ m}$입니다!",
+        "explanation": "$h = \\frac{1}{2} \\times 10 \\times 3^2 = 5 \\times 9 = 45\\text{ m}$입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "수평으로 던진 물체의 운동 — 가로(등속)와 세로(자유 낙하)는 서로 간섭하지 않는다!",
+      "tldr": "수평으로 던진 물체는 수평 방향으로는 힘이 없어 등속 직선 운동($x=v_0 t$), 연직 방향으로는 중력만 받아 자유 낙하 운동($y=\\frac{1}{2}gt^2$)을 동시에 한다! 따라서 자유 낙하 물체와 정확히 동시에 바닥에 닿는다!",
+      "concept_html": "<p>책상 끝에서 공 A는 그냥 톡 떨어뜨리고(자유 낙하), 공 B는 수평 방향으로 힘껏 던졌습니다($v_0$). 누가 먼저 바닥에 닿을까요? 직관과 달리 <b>정확히 동시에 닿습니다!</b></p><p>왜냐하면 수평 방향과 연직(아래) 방향의 운동은 <b>서로 완벽하게 독립</b>이기 때문이죠!</p><div class='formula-box'><div class='cond-tag'>수평 투사 운동의 분해 (공기 저항 무시)</div><ul><li><b>수평 방향 ($x$)</b>: 작용하는 힘 $= 0$ $\\implies$ <b>등속 직선 운동</b> ($v_x = v_0$ 일정, 수평 도달 거리 $R = v_0 t$).</li><li><b>연직 방향 ($y$)</b>: 작용하는 힘 $=$ 중력($mg$, 일정) $\\implies$ <b>자유 낙하 운동</b> ($v_y = gt$, 낙하 높이 $h = \\frac{1}{2}gt^2$).</li><li><b>핵심 결론</b>: 바닥에 닿는 데 걸리는 시간 $t$는 오직 <b>처음 높이 $h$</b>에만 의존하며, 수평 속력 $v_0$가 빠를수록 <b>수평 도달 거리($R = v_0 t$)만 멀어진다</b>!</li></ul></div>",
+      "figure_title": "자유 낙하(A)와 수평 투사(B, C)의 다중 섬광 사진 — 매 순간 같은 높이에 위치!",
+      "svg": "<svg role=\"img\" aria-label=\"같은 높이에서 자유 낙하하는 공 A와 수평으로 던진 공 B, C가 매초 같은 수직 높이에 있으며 동시에 바닥에 닿는 다중 섬광 도식\" viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"208\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">다중 섬광 사진 비교 — 같은 높이에서 출발하면 수평 속력과 무관하게 동시 착지!</text>\n\n  <!-- Floor -->\n  <line x1=\"36\" y1=\"196\" x2=\"604\" y2=\"196\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <!-- Horizontal time guide lines (y=58, 72, 114, 184) -->\n  <line x1=\"56\" y1=\"58\" x2=\"590\" y2=\"58\" stroke=\"#e4e4e7\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"56\" y1=\"74\" x2=\"590\" y2=\"74\" stroke=\"#e4e4e7\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"56\" y1=\"118\" x2=\"590\" y2=\"118\" stroke=\"#e4e4e7\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"56\" y1=\"188\" x2=\"590\" y2=\"188\" stroke=\"#e4e4e7\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Time labels -->\n  <text x=\"42\" y=\"62\" text-anchor=\"end\" font-size=\"10.5\" fill=\"#71717a\">0s</text>\n  <text x=\"42\" y=\"78\" text-anchor=\"end\" font-size=\"10.5\" fill=\"#71717a\">1s</text>\n  <text x=\"42\" y=\"122\" text-anchor=\"end\" font-size=\"10.5\" fill=\"#71717a\">2s</text>\n  <text x=\"42\" y=\"192\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">3s</text>\n\n  <!-- Trajectory A (Free fall at x=76) -->\n  <line x1=\"76\" y1=\"58\" x2=\"76\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n  <circle cx=\"76\" cy=\"58\" r=\"6\" fill=\"#dc2626\"/>\n  <circle cx=\"76\" cy=\"74\" r=\"6\" fill=\"#dc2626\"/>\n  <circle cx=\"76\" cy=\"118\" r=\"6\" fill=\"#dc2626\"/>\n  <circle cx=\"76\" cy=\"188\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"76\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">A (자유 낙하)</text>\n\n  <!-- Trajectory B (v0 = 1 unit: dx = 80/s -> 76, 156, 236, 316) -->\n  <path d=\"M 76 58 Q 196 58 316 188\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"156\" cy=\"74\" r=\"6\" fill=\"#2563eb\"/>\n  <circle cx=\"236\" cy=\"118\" r=\"6\" fill=\"#2563eb\"/>\n  <circle cx=\"316\" cy=\"188\" r=\"6\" fill=\"#2563eb\"/>\n  <text x=\"316\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">B (수평 v₀)</text>\n\n  <!-- Trajectory C (2*v0: dx = 160/s -> 76, 236, 396, 556) -->\n  <path d=\"M 76 58 Q 316 58 556 188\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <circle cx=\"236\" cy=\"74\" r=\"6\" fill=\"#16a34a\"/>\n  <circle cx=\"396\" cy=\"118\" r=\"6\" fill=\"#16a34a\"/>\n  <circle cx=\"556\" cy=\"188\" r=\"6\" fill=\"#16a34a\"/>\n  <text x=\"536\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">C (수평 2v₀ → 거리 2배!)</text>\n\n  <!-- Equal horizontal interval note -->\n  <text x=\"456\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">수평 간격 일정 (등속!)</text>\n</svg>",
+      "figure_caption": "매 $1\\text{초}$마다 A, B, C의 연직 높이는 정확히 같고, B와 C의 수평 간격은 일정하다. 수평 속력이 2배인 C는 같은 시간 동안 수평으로 2배 멀리 날아간다!",
+      "worked_example": {
+        "title": "수평으로 던진 두 공의 수평 도달 거리와 낙하 시간 분석",
+        "problem": "수평 바닥으로부터 높이 $20\\text{ m}$인 절벽 끝에서 공 A는 자유 낙하(초기 연직 속력 $0$)시키고, 공 B는 같은 높이에서 수평 방향으로 $10\\,\\mathrm{m/s}$의 속력(초기 연직 속력 $0$)으로 동시에 던졌다. (단, $g = 10\\,\\mathrm{m/s^2}$, 공기 저항 무시) (1) B가 바닥에 닿는 데 걸리는 시간은 몇 초인가? (2) B의 수평 도달 거리는 몇 $\\text{m}$인가?",
+        "idea": "낙하 시간은 연직 자유 낙하 공식 $h = \\frac{1}{2}gt^2$으로 먼저 구하고, 그 시간 $t$를 수평 등속 공식 $R = v_0 t$에 넣는다!",
+        "steps": [
+          "(1) 연직 방향 자유 낙하: $20 = \\frac{1}{2} \\times 10 \\times t^2 \\implies t^2 = 4 \\implies t =$ <b>$2\\text{ s}$</b> (A와 정확히 동시!).",
+          "(2) 수평 방향 등속 직선 운동: $R = v_0 t = 10\\,\\mathrm{m/s} \\times 2\\text{ s} =$ <b>$20\\text{ m}$</b>."
+        ],
+        "why": "수평 투사 문제는 언제나 ‘연직으로 시간 $t$ 구하기 → 수평으로 거리 $R = v_0 t$ 구하기’ 2단계면 끝납니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 출제 포인트 · 뉴턴의 사고 실험(인공위성)",
+        "title": "지구 곡률만큼 빠르게 수평으로 던지면? → 떨어지면서 지구를 도는 인공위성!",
+        "body": "뉴턴은 높은 산에서 포탄을 점점 더 빠르게 수평으로 쏘는 상상을 했습니다. 속력이 약 $7.9\\text{ km/s}$(제1우주속도)에 도달하면, 포탄이 중력으로 휘어지며 떨어지는 곡선과 둥근 지구의 표면 곡률이 정확히 일치해 땅에 닿지 않고 영원히 지구를 공전하는 <b>인공위성</b>이 됩니다!"
+      },
+      "think_break": {
+        "question": "수평으로 던진 공이 포물선을 그리며 날아가는 동안, 공에 작용하는 알짜힘의 방향은 어느 방향일까요?",
+        "hint": "공이 손을 떠난 뒤에는 수평으로 미는 힘이 더 이상 없습니다! 오직 중력뿐!",
+        "answer": "어느 지점에서나 항상 <b>연직 아래 방향(지구 중심 방향)</b>으로 일정합니다!",
+        "explanation": "수평 방향으로는 힘이 $0$이므로 등속 직선 운동을 하고, 오직 연직 아래 방향의 중력만 계속 작용합니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "관성 · 운동량($p=mv$)과 충격량 — 알짜힘의 충격량은 곧 운동량의 변화량!",
+      "tldr": "물체가 현재 운동 상태를 유지하려는 성질이 관성이다! 운동량 $p=mv$의 변화량은 알짜힘의 충격량 $\\Delta p = \\overline{F}_{\\mathrm{net}}\\Delta t$과 같으며, 알짜힘-시간 그래프의 아랫넓이가 곧 충격량이다.",
+      "concept_html": "<p>버스가 갑자기 급정거하면 서 있던 승객의 몸이 앞으로 쏠립니다. 왜 그럴까요? 물체에 외부 알짜힘이 작용하지 않으면 정지한 물체는 계속 정지해 있고, 운동하던 물체는 계속 같은 속도로 운동하려는 성질—바로 <b>관성(Inertia)</b> 때문입니다! <b>질량이 클수록 관성이 크므로</b>, 같은 속도로 달리는 축구공보다 트럭을 멈추기가 훨씬 어렵죠.</p><p>이처럼 물체의 운동 효과를 나타내려면 속도($v$)에 질량($m$)을 곱한 <b>운동량($p = mv$)</b>을 씁니다!</p><div class='formula-box'><div class='cond-tag'>관성과 운동량·충격량 정리 · 1차원 직선 운동 (방향 부호 $+, -$ 주의!)</div>$$p = mv \\;(\\text{kg}\\cdot\\text{m/s}), \\qquad \\Delta p = \\overline{F}_{\\mathrm{net}}\\Delta t = mv - mv_0$$<p style='margin-top:6px;'>※ <b>알짜힘 vs 접촉력 구분</b>: 운동량 변화량 $\\Delta p$는 물체에 작용한 <b>알짜힘($F_{\\mathrm{net}}$)</b>의 충격량과 같다! 예를 들어 떨어지는 물체가 바닥에 부딪혀 멈출 때 바닥의 <b>접촉력</b>만으로 계산할지, 중력의 충격량까지 포함할지 문제 조건을 꼭 확인하자!</p></div><p><b>방향 부호 주의!</b> 운동량과 충격량은 모두 <b>방향을 가진 물리량</b>입니다! 예를 들어 질량 $2\\text{ kg}$ 공이 오른쪽($+$)으로 $5\\,\\mathrm{m/s}$로 날아가 벽에 부딪힌 뒤 왼쪽($-$)으로 $3\\,\\mathrm{m/s}$로 튕겨 나왔다면? 운동량 변화량은 $2(-3) - 2(+5) = -6 - 10 = -16\\text{ kg}\\cdot\\text{m/s}$! 충격량의 크기는 $4$가 아니라 <b>$16\\text{ N}\\cdot\\text{s}$</b>입니다!</p>",
+      "figure_title": "운동량 변화(Δp) = 충격량(I = F−t 그래프 넓이) 연결 구조",
+      "svg": "<svg role=\"img\" aria-label=\"처음 운동량 p0에 F-t 그래프의 넓이인 충격량 I가 더해져 나중 운동량 p가 되는 관계와 벽 반사 시 방향 부호 주의 도식\" viewBox=\"0 0 640 226\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s6s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"202\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: F-t area -->\n  <rect x=\"24\" y=\"26\" width=\"280\" height=\"174\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.3\"/>\n  <text x=\"164\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">F−t 그래프의 아랫넓이 = 충격량 I</text>\n  <line x1=\"54\" y1=\"162\" x2=\"282\" y2=\"162\" stroke=\"#52525b\" stroke-width=\"1.3\"/>\n  <line x1=\"54\" y1=\"68\" x2=\"54\" y2=\"162\" stroke=\"#52525b\" stroke-width=\"1.3\"/>\n  <text x=\"286\" y=\"166\" font-size=\"10.5\" fill=\"#52525b\">t</text>\n  <text x=\"40\" y=\"76\" font-size=\"10.5\" fill=\"#52525b\">F</text>\n  <rect x=\"74\" y=\"92\" width=\"160\" height=\"70\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"154\" y=\"132\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">넓이 = F × Δt = I</text>\n  <text x=\"164\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">힘이 변해도 넓이는 항상 Δp와 같다!</text>\n\n  <!-- Right: Wall bounce sign trap -->\n  <rect x=\"320\" y=\"26\" width=\"294\" height=\"174\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.3\"/>\n  <text x=\"467\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">벽 충돌 반사 — 방향 부호(+, −) 필수!</text>\n  <!-- Wall -->\n  <rect x=\"562\" y=\"64\" width=\"18\" height=\"84\" fill=\"#71717a\"/>\n  <!-- Before -->\n  <circle cx=\"386\" cy=\"84\" r=\"13\" fill=\"#2563eb\"/><text x=\"386\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">2kg</text>\n  <line x1=\"404\" y1=\"84\" x2=\"486\" y2=\"84\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#s6s3-arr)\"/>\n  <text x=\"446\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">+5 m/s (p₀ = +10)</text>\n  <!-- After -->\n  <circle cx=\"486\" cy=\"126\" r=\"13\" fill=\"#dc2626\"/><text x=\"486\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">2kg</text>\n  <line x1=\"468\" y1=\"126\" x2=\"394\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#s6s3-arr)\"/>\n  <text x=\"434\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">−3 m/s (p = −6)</text>\n  <rect x=\"336\" y=\"160\" width=\"262\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#fecaca\"/>\n  <text x=\"467\" y=\"179\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#991b1b\">|Δp| = |−6 − (+10)| = 16 N·s!</text>\n</svg>",
+      "figure_caption": "충격량은 항상 ‘나중 운동량 $-$ 처음 운동량’이며, 반대 방향으로 튕겨 나올 때는 부호가 반대로 바뀌므로 두 운동량의 크기가 더해진다!",
+      "worked_example": {
+        "title": "삼각형 F-t 그래프에서 나중 속력 구하기",
+        "problem": "마찰이 없는 수평면 위에서 $2\\text{ m/s}$의 속력으로 운동하던 질량 $2\\text{ kg}$의 물체에 운동 방향으로 힘이 $4\\text{초}$ 동안 작용했다. 힘-시간($F$-$t$) 그래프가 밑변 $4\\text{ s}$, 높이 $6\\text{ N}$인 삼각형 모양일 때, $4\\text{초}$ 후 물체의 속력은 몇 $\\text{m/s}$인가?",
+        "idea": "$F$-$t$ 그래프의 넓이(삼각형 넓이)가 곧 충격량 $I = \\Delta p = mv - mv_0$이다!",
+        "steps": [
+          "충격량 $I = \\text{삼각형 넓이} = \\dfrac{1}{2} \\times 4\\text{ s} \\times 6\\text{ N} = 12\\text{ N}\\cdot\\text{s}$.",
+          "처음 운동량 $p_0 = mv_0 = 2 \\times 2 = 4\\text{ kg}\\cdot\\text{m/s}$.",
+          "나중 운동량 $p = p_0 + I = 4 + 12 = 16\\text{ kg}\\cdot\\text{m/s}$.",
+          "따라서 $4\\text{초}$ 후 속력 $v = \\dfrac{p}{m} = \\dfrac{16}{2} =$ <b>$8\\,\\mathrm{m/s}$</b>."
+        ],
+        "why": "힘이 일정하지 않고 삼각형이나 곡선으로 변해도, 충격량은 언제나 $F$-$t$ 그래프의 아랫넓이와 정확히 같습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료분석 팁 · 작용-반작용과 충격량",
+        "title": "트럭과 승용차가 정면충돌하면 누가 더 큰 충격량을 받을까? → 똑같다!",
+        "body": "질량이 다른 두 물체 A, B가 충돌할 때 작용-반작용 법칙에 따라 서로 주고받는 <b>힘의 크기($F$)와 충돌 시간($\\Delta t$)이 정확히 같으므로</b>, 두 물체가 받는 <b>충격량의 크기($I = F\\Delta t$)도 항상 같습니다!</b> 다만 질량이 작은 승용차 쪽의 속도 변화($\\Delta v = I/m$)가 훨씬 커서 피해가 큰 것입니다."
+      },
+      "think_break": {
+        "question": "정지해 있던 질량 $3\\text{ kg}$의 물체에 $6\\text{ N}$의 일정한 힘을 $5\\text{초}$ 동안 가하면, $5\\text{초}$ 후 물체의 속력은 몇 $\\text{m/s}$가 될까요?",
+        "hint": "충격량 $I = F\\Delta t = 6 \\times 5 = 30\\text{ N}\\cdot\\text{s}$가 곧 나중 운동량 $mv$와 같습니다!",
+        "answer": "$10\\text{ m/s}$입니다!",
+        "explanation": "$I = 6 \\times 5 = 30 = mv = 3v$이므로 $v = 10\\text{ m/s}$입니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "일상 속 충격량 활용 2가지 전략 — 안전장치(힘 줄이기) vs 스포츠(충격량 키우기)",
+      "tldr": "안전장치(에어백·범퍼·매트·포수 글러브)는 같은 충격량에서 Δt를 늘려 평균 힘 F를 줄이고, 스포츠·대포(포신 길게·야구 배트 끝까지 휘두르기)는 힘을 주는 시간 Δt를 늘려 충격량 I 자체를 키운다!",
+      "concept_html": "<p>시험에서 가장 자주 헷갈리는 두 가지 상황! 둘 다 <b>‘시간($\\Delta t$)을 길게 한다’</b>는 문구가 나오는데, 목적과 물리적 결과가 완전히 다릅니다!</p><table><thead><tr><th>구분</th><th>전략 ① 충격력($F$) 줄이기 (안전장치)</th><th>전략 ② 충격량($I$) 키우기 (멀리 날리기)</th></tr></thead><tbody><tr><td><b>일정한 물리량</b></td><td><b>충격량($I = \\Delta p$)이 일정!</b> (멈춰야 하므로!)</td><td><b>가하는 힘($F$)이 비슷할 때</b></td></tr><tr><td><b>시간($\\Delta t$)의 역할</b></td><td>충돌 시간 $\\Delta t$를 길게 $\\implies$ <b>평균 힘 $F$ 감소!</b></td><td>힘을 가하는 시간 $\\Delta t$를 길게 $\\implies$ <b>충격량 $I$ 증가 $\\implies$ 나중 속력 $v$ 증가!</b></td></tr><tr><td><b>생활 속 예시</b></td><td>• 자동차 <b>에어백, 범퍼, 안전띠</b><br/>• 체조 <b>매트</b>, 착지 시 <b>무릎 굽히기</b><br/>• 포수가 공 받을 때 <b>글러브 뒤로 빼기</b><br/>• 뽁뽁이(에어캡), 운동화 푹신한 깔창</td><td>• <b>대포의 포신</b>을 길게 만들기<br/>• 야구·골프·테니스에서 공을 친 뒤 <b>끝까지 휘두르기(팔로스루)</b><br/>• 빨대 총을 길게 만들어 불기</td></tr></tbody></table>",
+      "figure_title": "시간(Δt)을 늘리는 두 가지 완전히 다른 물리적 전략 비교",
+      "svg": "<svg role=\"img\" aria-label=\"충격량이 일정할 때 시간을 늘려 힘을 줄이는 안전장치 전략과 힘이 일정할 때 시간을 늘려 충격량을 키우는 스포츠 전략 비교 도식\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"12\" y=\"12\" width=\"616\" height=\"196\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <!-- Left: Safety -->\n  <rect x=\"24\" y=\"26\" width=\"286\" height=\"168\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"167\" y=\"50\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">① 안전장치 (평균 힘 F 줄이기)</text>\n  <rect x=\"44\" y=\"64\" width=\"246\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"167\" y=\"87\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">I (충격량) 일정  →  Δt ↑  ⇒  F ↓</text>\n  <text x=\"167\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">안전띠(관성 제어) · 에어백 · 범퍼</text>\n  <text x=\"167\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">착지 시 무릎 굽히기 · 체조 매트</text>\n  <text x=\"167\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">포수가 글러브를 뒤로 빼며 받기</text>\n\n  <!-- Right: Sports / Cannon -->\n  <rect x=\"330\" y=\"26\" width=\"286\" height=\"168\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"473\" y=\"50\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">② 스포츠·대포 (충격량 I 키우기)</text>\n  <rect x=\"350\" y=\"64\" width=\"246\" height=\"36\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"473\" y=\"87\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">F 유지 · 실제 접촉 구간 Δt ↑ ⇒ I ↑</text>\n  <text x=\"473\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">대포·소총의 포신을 길게 제작</text>\n  <text x=\"473\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">야구·골프: 공과 채의 실제 접촉 시간 유지</text>\n  <text x=\"473\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">긴 빨대 총으로 면봉 불어 날리기</text>\n</svg>",
+      "figure_caption": "같은 ‘시간($\\Delta t$) 늘리기’라도, 멈추는 상황(안전장치)은 충격력을 줄이고, 가속하는 상황(포신·스윙)은 충격량과 나중 속력을 키운다!",
+      "worked_example": {
+        "title": "빨대 총 길이 실험과 에어백 원리 비교 문제",
+        "problem": "같은 세기로 입으로 불어 면봉을 날릴 때, 짧은 빨대 A보다 긴 빨대 B에서 면봉이 훨씬 멀리 날아갔다. (1) 이 현상의 원리를 충격량으로 설명하고, (2) 자동차 에어백의 원리와 같은 점과 다른 점을 서술하시오.",
+        "idea": "둘 다 ‘힘이 작용하는 시간($\\Delta t$)을 늘린다’는 점은 같지만, 빨대 B는 ‘충격량($I$) 증가’, 에어백은 ‘평균 힘($F$) 감소’가 목적이다!",
+        "steps": [
+          "(1) 긴 빨대 B에서는 면봉이 바람의 힘($F$)을 받는 <b>시간($\\Delta t$)이 길어져 충격량($I = F\\Delta t$)이 커지므로</b> 면봉의 운동량과 발사 속력이 커져 더 멀리 날아간다.",
+          "(2) <b>같은 점</b>: 힘이 작용하는 시간($\\Delta t$)을 길게 한다. <b>다른 점</b>: 빨대 B는 충격량($I$) 자체를 키우지만, 에어백은 같은 충격량($I$)에서 탑승자가 받는 평균 힘($F$)을 줄인다."
+        ],
+        "why": "‘에어백은 충격량을 줄여 준다’는 선지는 물리 시험 최다 오답 함정입니다! 에어백은 충격량($I$)이 아니라 <b>충격력(평균 힘 $F$)</b>을 줄여 줍니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 실험분석 팁 · 에어백 오답 함정 1위",
+        "title": "에어백이 줄이는 것은 ‘충격량(I)’이 아니라 ‘충격력(F)’이다!",
+        "body": "선지에 ‘에어백은 탑승자가 받는 <b>충격량</b>을 줄여 준다’라고 나오면 <b>즉시 X</b>! 탑승자가 달리다 정지할 때 운동량 변화량($\\Delta p = I$)은 에어백이 있든 없든 똑같습니다. 에어백이 줄여 주는 것은 오직 <b>평균 힘(충격력 $F$)</b>입니다!"
+      },
+      "think_break": {
+        "question": "높은 곳에서 뛰어내릴 때 무릎을 꼿꼿이 펴고 착지하는 것보다 무릎을 굽히며 착지하는 것이 훨씬 안전한 이유를 $I = F\\Delta t$로 설명해 보세요!",
+        "hint": "바닥에 닿아 완전히 멈출 때까지의 충격량($I$)은 두 경우 모두 같습니다.",
+        "answer": "무릎을 굽히면 정지하는 데 걸리는 <b>충돌 시간($\\Delta t$)이 길어져</b>, 같은 충격량($I$)에서 무릎과 발이 받는 <b>평균 힘($F$)이 작아지기 때문</b>입니다!",
+        "explanation": "체조 매트, 자동차 범퍼, 번지점프 탄성 줄과 같은 $I = F\\Delta t$ 원리(정지시키는 경우)입니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 달 표면에서 벌어진 갈릴레이 실험",
+    "title": "아폴로 15호 우주인이 달에서 망치와 매의 깃털을 동시에 떨어뜨렸다!",
+    "story": "<p>지구에서는 공기 저항 때문에 깃털이 쇠망치보다 훨씬 천천히 떨어집니다. 그래서 갈릴레이의 “모든 물체는 질량에 상관없이 동시에 떨어진다”는 주장은 오랫동안 일상 직관과 싸워야 했죠. 그런데 1971년, 아폴로 15호의 선장 데이비드 스콧이 공기가 거의 없는 <b>달 표면</b>에서 역사적인 생방송 실험을 펼쳤습니다!</p><p>그는 오른손에 1.3kg짜리 지질학 망치를, 왼손에 불과 30g짜리 매의 깃털을 들고 전 세계 시청자 앞에서 동시에 손을 놓았습니다. 결과는? 망치와 깃털은 나란히 떨어져 <b>영상에서 구별할 만한 시간 차이 없이 달 먼지 위에 닿았습니다</b>! 스콧은 환호하며 외쳤죠. <b>“갈릴레이 선생님이 옳았습니다!”</b></p>",
+    "takeaway": "공기 저항만 없애면 1.3kg 망치와 30g 깃털도 똑같은 중력 가속도로 나란히 떨어진다!"
+  },
+  "math_history": {
+    "era": "16~17세기 이탈리아 · 영국",
+    "mathematician": "갈릴레오 갈릴레이(Galileo) · 아이작 뉴턴(Newton)",
+    "title": "2,000년 아리스토텔레스의 상식을 깬 갈릴레이와 우주 법칙을 통합한 뉴턴",
+    "story": "<p>고대 그리스의 아리스토텔레스 이후 무려 2,000년 동안 사람들은 “무거운 물체가 가벼운 물체보다 빨리 떨어진다”고 철석같이 믿었다. 그러나 <strong>갈릴레이</strong>는 정교한 빗면 실험과 사고 실험으로 공기 저항만 없다면 모든 물체가 질량과 무관하게 같은 가속도로 자유 낙하한다는 진실을 밝혀냈다. 또한 수평으로 던진 물체의 포물선 운동이 수평 등속 운동과 연직 자유 낙하의 합임을 최초로 규명했다.</p><p>갈릴레이가 세상을 떠난 해에 태어난 <strong>아이작 뉴턴</strong>은 이를 집대성해 1687년 《프린키피아》에서 운동 법칙과 만유인력 법칙을 완성했다. 그는 사과를 떨어뜨리는 지구의 중력과 달을 궤도에 묶어 두는 힘이 똑같은 하나의 힘임을 증명하며, 인류 역사상 처음으로 하늘과 땅의 물리학을 하나로 통합했다.</p>",
+    "legacy": "갈릴레이의 낙하 법칙과 뉴턴의 운동량·역학 법칙은 자동차 안전 설계부터 인공위성·화성 탐사선 궤도 계산까지 현대 공학의 뼈대가 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "자유 낙하 시 무거운 물체와 가벼운 물체의 ‘중력’도 같다고 착각하기",
+      "wrong": "질량 $1\\text{ kg}$과 $5\\text{ kg}$ 공이 동시에 떨어지므로 두 공에 작용하는 중력의 크기도 같다.",
+      "missing_condition": "중력 가속도($g$)가 같을 뿐, 중력($F=mg$)은 질량에 비례!",
+      "right": "가속도·속력·낙하 시간은 같지만, <b>중력의 크기는 질량이 $5$배인 공이 $5$배 더 크다</b>."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "에어백이 ‘충격량’을 줄여 준다고 답하기",
+      "wrong": "자동차 에어백은 충돌 시 탑승자가 받는 충격량을 작게 만들어 안전하다.",
+      "missing_condition": "충격량($I = \\Delta p$)은 일정! 줄어드는 것은 ‘평균 힘($F$)’!",
+      "right": "에어백은 같은 충격량($I$)에서 충돌 시간($\\Delta t$)을 길게 늘려 <b>평균 힘(충격력 $F$)을 줄여 준다</b>."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "벽에 튕겨 나온 공의 운동량 변화량에서 부호(−)를 빼먹기",
+      "wrong": "$+10$의 운동량으로 벽에 부딪혀 $-6$으로 튕겨 나왔으므로 충격량은 $10 - 6 = 4$이다.",
+      "missing_condition": "운동량은 방향이 있는 물리량! 반대 방향은 음수($-$)!",
+      "right": "$\\Delta p = (-6) - (+10) = -16$이므로 충격량의 크기는 <b>$16\\text{ N}\\cdot\\text{s}$</b>이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "자유 낙하 공식",
+      "math": "$v = gt, \\quad h = \\dfrac{1}{2}gt^2$ ($g \\approx 9.8\\text{ m/s}^2$)",
+      "condition": "공기 저항 무시, $v_0 = 0$",
+      "counterexample": "중력($mg$)은 질량에 비례, 가속도($g$)는 질량 무관!"
+    },
+    {
+      "label": "수평 투사 운동",
+      "math": "수평: $R = v_0 t$ (등속) / 연직: $h = \\dfrac{1}{2}gt^2$ (자유 낙하)",
+      "condition": "수평·연직 운동의 독립성 (항상 중력만 작용)",
+      "counterexample": "수평 속력 $v_0$가 커져도 낙하 시간 $t$는 변하지 않음!"
+    },
+    {
+      "label": "관성 · 운동량과 충격량",
+      "math": "$\\Delta p = \\overline{F}_{\\mathrm{net}}\\Delta t = mv - mv_0$ ($F_{\\mathrm{net}}$-$t$ 넓이)",
+      "condition": "관성(질량 ↑ → 관성 ↑), 방향 부호($+, -$) 및 알짜힘 확인!",
+      "counterexample": "벽에 반사되면 크기가 빼기가 아니라 더해짐!"
+    },
+    {
+      "label": "충돌 안전 vs 스포츠",
+      "math": "안전장치($I$ 일정, $\\Delta t\\uparrow \\implies F\\downarrow$) vs 포신($F$ 일정, $\\Delta t\\uparrow \\implies I\\uparrow$)",
+      "condition": "일정한 물리량이 $I$인지 $F$인지 구분",
+      "counterexample": "에어백은 충격량($I$)이 아니라 충격력($F$)을 줄임!"
+    }
+  ]
+}

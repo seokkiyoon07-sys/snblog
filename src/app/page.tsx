@@ -1,12 +1,22 @@
-import { getFeaturedPosts, getPaginatedPosts } from '@/data/posts';
-import PostCard from '@/components/PostCard';
-import PostUpdateStatus from '@/components/PostUpdateStatus';
-import { withLatestUpdate } from '@/lib/post-updates';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import Image from 'next/image';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BookOpen,
+  NotebookPen,
+  ScrollText,
+  LibraryBig,
+} from 'lucide-react';
 import Pagination from '@/components/Pagination';
-import { formatReadTime } from '@/lib/utils';
-import { Metadata } from 'next';
-import { BASE_URL } from '@/lib/config';
+import ContinueLearning from '@/components/ContinueLearning';
 import TrackedPostLink from '@/components/analytics/TrackedPostLink';
+import { BASE_URL, getCategoryLabel } from '@/lib/config';
+import { listConceptUnits } from '@/lib/concepts';
+import { homeContent, type HomeExperiment } from '@/lib/home-content';
+import { AttentionScene } from '@/components/concepts/illustrations/AttentionScene';
+import styles from './home.module.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -40,19 +50,89 @@ interface HomeProps {
   searchParams: Promise<{ page?: string }>;
 }
 
-export default async function Home({ searchParams }: HomeProps) {
-  // 페이지네이션을 위한 현재 페이지
-  const resolvedSearchParams = await searchParams;
-  const currentPage = parseInt(resolvedSearchParams.page || '1', 10);
+const shortcuts = [
+  { name: '수학 개념서', link: '/problems/concepts', Icon: BookOpen },
+  { name: '수능 문제', link: '/problems', Icon: NotebookPen },
+  { name: '논술', link: '/nonsul', Icon: ScrollText },
+  { name: '고전문학', link: '/originals', Icon: LibraryBig },
+];
 
-  // 서버에서 데이터 패칭 (캐시됨)
-  const { posts: latestPosts, totalPages } = await getPaginatedPosts(
-    currentPage,
-    6
+function LearningSpotlight({ feature }: { feature: HomeExperiment }) {
+  const units = listConceptUnits();
+  const available = units.some(
+    unit => unit.slug === feature.slug && unit.creative_spark
   );
-  const featuredPosts = getFeaturedPosts().map(withLatestUpdate);
+  return (
+    <>
+      <ContinueLearning
+        className={styles.resume}
+        units={units.map(unit => ({ slug: unit.slug, name: unit.unit_name }))}
+      />
+      {available && (
+        <TrackedPostLink
+          postId={feature.slug}
+          href={`/problems/concepts/${feature.slug}#${feature.section}`}
+          prefetch={false}
+          placement="home_experiment"
+          className={styles.hero}
+          data-activity={feature.section}
+        >
+          <div className={styles.picture}>
+            {feature.image ? (
+              <Image
+                src={feature.image}
+                alt=""
+                fill
+                priority
+                sizes="(max-width: 767px) 100vw, (max-width: 1152px) 61vw, 685px"
+              />
+            ) : (
+              <div className={styles.scenes}>
+                <AttentionScene port={false} />
+                <AttentionScene port />
+              </div>
+            )}
+          </div>
+          <div className={styles.copy}>
+            <div className={styles.topic}>
+              직접 해보는 수학 <span>/</span> {feature.topic}
+            </div>
+            <h2>
+              {feature.question[0]}
+              <br />
+              {feature.question[1]}
+            </h2>
+            <p>{feature.hint}</p>
+            <span className={styles.action}>
+              {feature.action} <ArrowRight aria-hidden size={19} />
+            </span>
+          </div>
+        </TrackedPostLink>
+      )}
+      <nav className={styles.shortcuts} aria-label="학습 바로가기">
+        {shortcuts.map(({ name, link, Icon }) => (
+          <Link key={link} href={link} prefetch={false}>
+            <Icon aria-hidden size={22} strokeWidth={1.8} />
+            {name}
+          </Link>
+        ))}
+      </nav>
+    </>
+  );
+}
 
-  // 스키마 마크업 데이터
+export default async function Home({ searchParams }: HomeProps) {
+  const { page } = await searchParams;
+  const {
+    currentPage,
+    totalPages,
+    examLinks,
+    examLabel,
+    experiment,
+    stories,
+    latest,
+    visible,
+  } = homeContent(Number(page));
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': 'Blog',
@@ -65,225 +145,139 @@ export default async function Home({ searchParams }: HomeProps) {
       name: 'SN Academy',
       url: 'https://snacademy.co.kr',
     },
-    blogPost: [
-      ...featuredPosts.map(post => ({
-        '@type': 'BlogPosting',
-        headline: post.title,
-        description: post.excerpt,
-        url: `${BASE_URL}${post.url}`,
-        datePublished: post.date.replace(/\//g, '-'),
-        author: {
-          '@type': 'Organization',
-          name: 'SN Academy',
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'SN Academy',
-        },
-        image: post.thumbnail
-          ? {
-              '@type': 'ImageObject',
-              url: post.thumbnail,
-            }
-          : undefined,
-      })),
-      ...latestPosts.map(post => ({
-        '@type': 'BlogPosting',
-        headline: post.title,
-        description: post.excerpt,
-        url: `${BASE_URL}${post.url}`,
-        datePublished: post.date.replace(/\//g, '-'),
-        author: {
-          '@type': 'Organization',
-          name: 'SN Academy',
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'SN Academy',
-        },
-        image: post.thumbnail
-          ? {
-              '@type': 'ImageObject',
-              url: post.thumbnail,
-            }
-          : undefined,
-      })),
-    ].filter(Boolean),
+    blogPost: visible.map(post => ({
+      '@type': 'BlogPosting',
+      headline: post.title,
+      description: post.excerpt,
+      url: new URL(post.url, BASE_URL).href,
+      datePublished: post.date.replace(/\//g, '-'),
+      author: { '@type': 'Organization', name: post.author },
+      ...(post.thumbnail && { image: new URL(post.thumbnail, BASE_URL).href }),
+    })),
   };
-
   return (
-    <>
-      {/* 스키마 마크업 */}
+    <div className={styles.home}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(blogSchema).replace(/</g, '\\u003c'),
+        }}
       />
-
-      <div className="space-y-6 lg:space-y-8">
-        {/* 고정 글 섹션 */}
-        {featuredPosts.length > 0 && (
-          <section aria-labelledby="featured-heading" className="relative">
-            <h2 id="featured-heading" className="sr-only">
-              추천 글
-            </h2>
-
-            {/* 헤더 섹션 */}
-            <div className="text-center mb-8">
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-full border border-blue-200 dark:border-blue-800 mb-4">
-                <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full animate-pulse"></div>
-                <span className="text-sm font-medium text-blue-700 dark:text-blue-300">
-                  Editor's Pick
-                </span>
-              </div>
-              <h3 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-2">
-                추천 포스트
-              </h3>
-              <p className="text-gray-600 dark:text-gray-400 text-sm md:text-base">
-                SN Academy가 엄선한 특별한 콘텐츠를 만나보세요
-              </p>
-            </div>
-
-            {/* 추천 포스트 그리드 - 동적 레이아웃 */}
-            <div
-              className={`grid gap-6 ${
-                featuredPosts.length === 1
-                  ? 'grid-cols-1 max-w-2xl mx-auto'
-                  : featuredPosts.length === 2
-                    ? 'md:grid-cols-2'
-                    : featuredPosts.length === 3
-                      ? 'md:grid-cols-2 lg:grid-cols-3'
-                      : 'md:grid-cols-2 lg:grid-cols-2'
-              }`}
-            >
-              {featuredPosts.map((post, index) => (
-                <TrackedPostLink
-                  key={post.id}
-                  href={post.url}
-                  postId={post.id}
-                  placement="home_featured"
-                  className="group block"
-                >
-                  <div className="relative overflow-hidden rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
-                    {/* 그라데이션 오버레이 */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-indigo-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-
-                    {/* 순위 배지 */}
-                    <div className="absolute top-4 left-4 z-10">
-                      <div className="flex items-center justify-center w-8 h-8 bg-gradient-to-r from-blue-500 to-indigo-500 text-white text-sm font-bold rounded-full shadow-lg">
-                        {index + 1}
-                      </div>
-                    </div>
-
-                    {/* 썸네일 */}
-                    {post.thumbnail && (
-                      <div className="relative h-48 overflow-hidden">
-                        <img
-                          src={post.thumbnail}
-                          alt={post.title}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
-                      </div>
-                    )}
-
-                    {/* 콘텐츠 */}
-                    <div className="p-6">
-                      <div className="flex flex-wrap items-center gap-2 mb-3">
-                        <PostUpdateStatus
-                          update={post.latestUpdate}
-                          badgeOnly
-                        />
-                        <span className="px-2 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 text-xs font-medium rounded-full">
-                          {post.category}
-                        </span>
-                        <span className="text-gray-500 dark:text-gray-400 text-xs">
-                          {formatReadTime(post.readTime)}
-                        </span>
-                      </div>
-
-                      <h4 className="text-lg font-bold text-gray-900 dark:text-white mb-2 line-clamp-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                        {post.title}
-                      </h4>
-
-                      <p className="text-gray-600 dark:text-gray-400 text-sm line-clamp-3 mb-4">
-                        {post.excerpt}
-                      </p>
-
-                      {post.latestUpdate && (
-                        <div className="mb-4">
-                          <PostUpdateStatus update={post.latestUpdate} />
-                        </div>
-                      )}
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center gap-2">
-                          <div className="w-6 h-6 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center">
-                            <span className="text-white text-xs font-bold">
-                              S
-                            </span>
-                          </div>
-                          <span className="text-sm text-gray-600 dark:text-gray-400">
-                            {post.author}
-                          </span>
-                        </div>
-                        <span className="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-sm font-medium group-hover:text-blue-700 dark:group-hover:text-blue-300 transition-colors">
-                          읽기
-                          <svg
-                            className="w-4 h-4"
-                            fill="none"
-                            stroke="currentColor"
-                            viewBox="0 0 24 24"
-                          >
-                            <path
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                              strokeWidth={2}
-                              d="M9 5l7 7-7 7"
-                            />
-                          </svg>
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </TrackedPostLink>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* 최신 글 섹션 */}
-        <section aria-labelledby="latest-heading">
-          <h2 id="latest-heading" className="sr-only">
-            최신 글
-          </h2>
-          <div className="space-y-4 lg:space-y-6">
-            <div className="flex items-center space-x-2 mb-4">
-              <div
-                className="w-2 h-2 bg-blue-500 rounded-full"
-                aria-hidden="true"
-              ></div>
-              <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
-                최신 글
-              </h3>
-            </div>
-            <div className="space-y-4 lg:space-y-6">
-              {latestPosts.map(post => (
-                <PostCard
-                  key={post.id}
-                  post={post}
-                  analyticsPlacement="home_latest"
-                />
-              ))}
-            </div>
-
-            {/* 페이지네이션 */}
-            <Pagination
-              currentPage={currentPage}
-              totalPages={totalPages}
-              baseUrl="/"
-            />
+      <h1 className="sr-only">SN 블로그</h1>
+      {currentPage === 1 && (
+        <>
+          <div className={styles.utility}>
+            {examLinks.length ? (
+              <nav aria-label={examLabel}>
+                <strong>{examLabel}</strong>
+                {examLinks.map(({ post, label }) => (
+                  <TrackedPostLink
+                    key={post.id}
+                    postId={post.id}
+                    placement="home_exam"
+                    href={post.url}
+                    prefetch={false}
+                  >
+                    {label}
+                    <ArrowUpRight size={15} aria-hidden />
+                  </TrackedPostLink>
+                ))}
+              </nav>
+            ) : (
+              <Link href="/problems">
+                기출 해설 모아보기 <ArrowRight size={16} />
+              </Link>
+            )}
+            <Link className={styles.notice} href="/notice">
+              학원 공지 전체 보기 <ArrowRight size={16} aria-hidden />
+            </Link>
           </div>
-        </section>
-      </div>
-    </>
+          <LearningSpotlight feature={experiment} />
+          {stories.length > 0 && (
+            <section aria-labelledby="stories-heading">
+              <h2 className={styles.heading} id="stories-heading">
+                이번 주에 읽어볼 이야기
+              </h2>
+              <div className={styles.picks}>
+                {stories.map(({ post, label, title, detail, image }) => (
+                  <TrackedPostLink
+                    key={post.id}
+                    href={post.url}
+                    postId={post.id}
+                    placement="home_featured"
+                    prefetch={false}
+                    className={styles.story}
+                  >
+                    <div className={styles.art}>
+                      <Image
+                        src={image}
+                        fill
+                        sizes="(max-width: 650px) 37vw, 236px"
+                        alt=""
+                      />
+                    </div>
+                    <div>
+                      <span className={styles.label}>{label}</span>
+                      <h3>{title}</h3>
+                      <span className={styles.detail}>
+                        {detail}{' '}
+                        {post.category === 'datalab' ? (
+                          <ArrowUpRight size={15} aria-hidden />
+                        ) : (
+                          ' · ' + post.readTime.replace(/분$/, '') + '분'
+                        )}
+                      </span>
+                    </div>
+                  </TrackedPostLink>
+                ))}
+              </div>
+            </section>
+          )}
+        </>
+      )}
+      <section aria-labelledby="latest-heading">
+        <div className={styles.feedTitle}>
+          <h2 className={styles.heading} id="latest-heading">
+            새로 올라온 글
+            {currentPage > 1 && <small> · {currentPage}페이지</small>}
+          </h2>
+          {currentPage > 1 && (
+            <Link href="/">
+              홈으로 <ArrowRight size={16} />
+            </Link>
+          )}
+        </div>
+        <ul className={styles.feed}>
+          {latest.map(post => (
+            <li key={post.id}>
+              <TrackedPostLink
+                postId={post.id}
+                href={post.url}
+                placement="home_latest"
+                prefetch={false}
+              >
+                <span className={styles.label}>
+                  {getCategoryLabel(post.category)}
+                </span>
+                <span>
+                  {post.title}
+                  {post.latestUpdate && (
+                    <small>업데이트 {post.latestUpdate.date}</small>
+                  )}
+                </span>
+                <time dateTime={post.date.replace(/\//g, '-')}>
+                  {post.date.substring(5).replace(/[-/]/g, '.')}
+                </time>
+              </TrackedPostLink>
+            </li>
+          ))}
+        </ul>
+        <Pagination
+          currentPage={currentPage}
+          totalPages={totalPages}
+          baseUrl="/"
+        />
+      </section>
+    </div>
   );
 }

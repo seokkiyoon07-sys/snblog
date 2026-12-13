@@ -1,0 +1,256 @@
+{
+  "slug": "c1-03-complex",
+  "subject": "수학",
+  "series": "공통수학1",
+  "unit_no": 3,
+  "unit_name": "복소수",
+  "subtitle": "제곱해서 −1이 되는 새로운 축의 탄생 — 허수단위 i · 켤레복소수 · 4주기 순환 · 음수의 제곱근",
+  "tagline": "허수는 ‘없는 수’가 아닙니다! 실수 수직선에서 90° 회전해 위로 뻗어 나간 새로운 방향의 수입니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 핵심 ~ 내신·수능 복소수 계산 & 부호 조건",
+  "standards": ["[10공수1-02-01]"],
+  "sources": [
+    "22개정 공통수학1 교과서 (01. 복소수와 그 연산)",
+    "SN 실전 사고력 구성 (복소수 상등 · 주기성 · 음수의 제곱근 조건)"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "제곱해서 $2$가 되는 실수는 $\\pm\\sqrt{2}$인데, 제곱해서 $-1$이 되는 수는 없을까?",
+    "body": "고교 공통수학1은 바로 이 질문으로 복소수 단원을 엽니다! 실수는 양수를 제곱해도 양수, 음수를 제곱해도 양수라서, 실수 수직선 위에는 아무리 찾아도 $x^2 = -1$의 해가 없죠.<br/><br/>그런데 잠깐 생각해 보세요. 실수 $1$에 $-1$을 곱한다는 건 수직선에서 원점을 중심으로 <b>$180^\\circ$ 뒤집는 회전</b>입니다. 그럼 두 번 곱해서 $180^\\circ$ 회전($-1$)이 되는 수는 무엇일까요? 바로 <b>한 번 곱할 때마다 $90^\\circ$ 회전하는 수</b>입니다! 실수축에 수직으로 세운 새로운 축의 눈금, 그 주인공이 바로 <b>허수단위 $i$ ($i^2 = -1$)</b>입니다.<br/><br/>실수 $a$와 허수 $bi$를 합친 <b>복소수 $a + bi$</b>로 수의 세계를 확장하면, 이제 모든 이차방정식이 빠짐없이 해를 갖게 됩니다!",
+    "figure_title": "실수축에서 $90^\\circ$ 회전해 허수축($i$)으로 확장되는 복소수의 직관",
+    "svg": "<svg role=\"img\" aria-label=\"실수축 위의 1에서 90도 회전하면 허수축의 i가 되고, 다시 90도 회전하면 -1이 되는 복소평면 확장 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u3h-arr-b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"u3h-arr-k\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#111318\"/>\n    </marker>\n  </defs>\n  <circle cx=\"205\" cy=\"114\" r=\"68\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"46\" y1=\"114\" x2=\"366\" y2=\"114\" stroke=\"#111318\" stroke-width=\"1.5\" marker-end=\"url(#u3h-arr-k)\"/>\n  <text x=\"364\" y=\"134\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">실수축</text>\n  <line x1=\"205\" y1=\"194\" x2=\"205\" y2=\"20\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#u3h-arr-b)\"/>\n  <text x=\"216\" y=\"28\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">허수축 (i)</text>\n\n  <path d=\"M 273 110 A 68 68 0 0 0 211 46\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" marker-end=\"url(#u3h-arr-b)\"/>\n  <rect x=\"252\" y=\"42\" width=\"74\" height=\"21\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#bfdbfe\" stroke-width=\"1\"/>\n  <text x=\"289\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">× i (90°)</text>\n\n  <path d=\"M 199 46 A 68 68 0 0 0 137 108\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-dasharray=\"5 3\" marker-end=\"url(#u3h-arr-b)\"/>\n  <rect x=\"84\" y=\"42\" width=\"74\" height=\"21\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#bfdbfe\" stroke-width=\"1\"/>\n  <text x=\"121\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">× i (90°)</text>\n\n  <circle cx=\"205\" cy=\"114\" r=\"3.5\" fill=\"#71717a\"/>\n  <text x=\"193\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">0</text>\n  <circle cx=\"273\" cy=\"114\" r=\"4.8\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"273\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <circle cx=\"205\" cy=\"46\" r=\"5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"220\" y=\"50\" font-size=\"12.5\" font-weight=\"800\" font-style=\"italic\" fill=\"#1d4ed8\">i</text>\n  <circle cx=\"137\" cy=\"114\" r=\"4.8\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"137\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">−1</text>\n  <circle cx=\"205\" cy=\"182\" r=\"3.8\" fill=\"#93c5fd\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n  <text x=\"221\" y=\"186\" font-size=\"11.5\" font-style=\"italic\" fill=\"#71717a\">−i</text>\n\n  <rect x=\"392\" y=\"22\" width=\"230\" height=\"48\" rx=\"11\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"408\" y=\"42\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">1 → i (90° 회전)</text>\n  <text x=\"408\" y=\"59\" font-size=\"11\" fill=\"#1e3a8a\">실수 수직선을 수직 축으로 확장</text>\n\n  <rect x=\"392\" y=\"80\" width=\"230\" height=\"48\" rx=\"11\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"408\" y=\"100\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1 → i → −1 (180° 회전)</text>\n  <text x=\"408\" y=\"117\" font-size=\"11\" fill=\"#52525b\">i를 두 번 곱하면 −1로 부호 반전</text>\n\n  <rect x=\"392\" y=\"138\" width=\"230\" height=\"48\" rx=\"11\" fill=\"#fef2f2\" stroke=\"#fecaca\" stroke-width=\"1.2\"/>\n  <text x=\"408\" y=\"158\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">주의 · 크기 비교 불가</text>\n  <text x=\"408\" y=\"175\" font-size=\"11\" fill=\"#991b1b\">허수에서는 대소 관계(&lt;, &gt;) 정의 안 됨</text>\n</svg>",
+    "figure_caption": "$1 \\xrightarrow{\\times i} i \\xrightarrow{\\times i} -1$ : $i$를 두 번 곱하면 $180^\\circ$ 회전해 $-1$이 된다! ($i^2 = -1$)",
+    "roadmap": [
+      {
+        "step": "01~02. 다항식과 인수분해",
+        "desc": "식의 사칙연산과 인수분해의 기초 완성"
+      },
+      {
+        "step": "03. 복소수 (지금 여기)",
+        "desc": "허수단위 $i$, 켤레복소수, $i$의 4주기 순환, 음수의 제곱근"
+      },
+      {
+        "step": "04. 이차방정식",
+        "desc": "$D \\lt 0$인 이차방정식의 두 허근과 복소수 범위 인수분해"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "허수단위 $i$, 복소수의 상등, 켤레복소수 — 실수부와 허수부는 절대 섞이지 않는다!",
+      "tldr": "복소수 $a+bi$ ($a,b\\in\\mathbb{R}$)에서 허수부분은 ‘$bi$’가 아니라 ‘$b$’다! 상등 조건은 반드시 $a, b, c, d$가 실수일 때만 성립한다.",
+      "concept_html": "<p>복소수 $3 + 2i$에서 실수부분은 $3$, 허수부분은 얼마일까요? 많은 학생이 무심코 $2i$라고 쓰지만, <b>허수부분은 $i$를 뺀 실수 $2$</b>입니다! ($a+bi$에서 $a, b$는 모두 실수!)</p><p>또 하나, 두 복소수가 같다($a+bi = c+di$)고 해서 바로 $a=c,\\; b=d$라고 쓰기 전에 꼭 확인할 조건이 있습니다. <b>$a, b, c, d$가 실수인가?</b> 만약 $a=i,\\; b=-1$이면 $a+bi = i - i = 0$이지만 $a, b$가 $0$이 아니죠! 실수 조건이 있을 때만 실수부끼리, 허수부끼리 비교할 수 있습니다.</p><div class='formula-box'><div class='cond-tag'>복소수의 상등과 켤레복소수 · $a, b, c, d \\in \\mathbb{R}$</div>$$a + bi = c + di \\iff a = c \\text{ 이고 } b = d$$$$\\overline{a + bi} = a - bi, \\qquad z + \\overline{z} = 2a \\in \\mathbb{R}, \\qquad z\\overline{z} = a^2 + b^2 \\ge 0$$</div><p><b>켤레복소수 $\\overline{z}$</b>는 허수부분의 부호만 반대로 바꾼 거울상입니다. 그래서 <b>자기 자신과 켤레를 더해도 실수, 곱해도 음이 아닌 실수</b>가 되는 멋진 성질을 갖죠!</p>",
+      "figure_title": "복소수의 가족 분류 & 실수축 거울 대칭 켤레복소수",
+      "svg": "<svg role=\"img\" aria-label=\"복소수의 실수·순허수·그 외 허수 분류와 실수축을 거울로 대칭인 켤레복소수 a+bi, a-bi 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Complex classification -->\n  <rect x=\"14\" y=\"14\" width=\"292\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"160\" y=\"37\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">복소수 a + bi의 가족 지도</text>\n  <rect x=\"30\" y=\"50\" width=\"260\" height=\"36\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"160\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">실수 (b = 0) · 허수부분이 0</text>\n  <rect x=\"30\" y=\"96\" width=\"260\" height=\"36\" rx=\"9\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.3\"/>\n  <text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">순허수 (a = 0, b ≠ 0) · bi만 남음</text>\n  <rect x=\"30\" y=\"142\" width=\"260\" height=\"34\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.2\"/>\n  <text x=\"160\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">순허수가 아닌 허수 (a ≠ 0, b ≠ 0)</text>\n\n  <!-- Right: Conjugate mirror -->\n  <rect x=\"322\" y=\"14\" width=\"304\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"474\" y=\"37\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">켤레복소수 = 실수축 거울 대칭!</text>\n  <!-- Mirror line -->\n  <line x1=\"344\" y1=\"104\" x2=\"606\" y2=\"104\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <text x=\"604\" y=\"98\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">거울 (실수축)</text>\n  <!-- Top point a+bi -->\n  <line x1=\"440\" y1=\"64\" x2=\"440\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"440\" cy=\"64\" r=\"5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"456\" y=\"69\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">a + bi (허수부 +b)</text>\n  <!-- Bottom point a-bi -->\n  <circle cx=\"440\" cy=\"144\" r=\"5\" fill=\"#14532d\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"456\" y=\"149\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">a − bi (허수부 −b)</text>\n  <text x=\"474\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">둘을 더해도 실수(2a), 곱해도 실수!</text>\n</svg>",
+      "figure_caption": "$z = \\overline{z} \\iff z$는 실수 &nbsp;·&nbsp; $\\overline{z} = -z \\iff z$는 순허수 또는 $0$!",
+      "worked_example": {
+        "title": "켤레복소수의 사칙 성질로 복잡한 식 간단히 계산하기",
+        "problem": "두 복소수 $\\alpha = 2 + i$, $\\; \\beta = 1 - 3i$에 대하여 $\\alpha\\overline{\\alpha} + \\alpha\\overline{\\beta} + \\overline{\\alpha}\\beta + \\beta\\overline{\\beta}$의 값을 구하시오.",
+        "idea": "항 4개를 따로 전개하지 말고 먼저 인수분해한 뒤, 켤레의 합 성질 $\\overline{\\alpha} + \\overline{\\beta} = \\overline{\\alpha + \\beta}$를 적용한다!",
+        "steps": [
+          "주어진 식을 인수분해하면 $(\\alpha + \\beta)(\\overline{\\alpha} + \\overline{\\beta}) = (\\alpha + \\beta)\\overline{(\\alpha + \\beta)}$.",
+          "$\\alpha + \\beta = (2 + i) + (1 - 3i) = 3 - 2i$.",
+          "$(\\alpha + \\beta)\\overline{(\\alpha + \\beta)} = (3 - 2i)(3 + 2i) = 3^2 + 2^2 = 13$."
+        ],
+        "why": "켤레 기호(바)는 덧셈·뺄셈·곱셈·나눗셈을 모두 자유롭게 통과하므로, 인수분해 후 한 번에 합치면 계산이 3배 빨라집니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 켤레로 정체 판독하기",
+        "title": "$\\overline{z} = z$이면 실수, $\\overline{z} = -z$이면 순허수 또는 $0$이다",
+        "body": "문제에서 ‘복소수 $z$에 대해 $\\dfrac{z}{1+z^2}$이 실수다’ 같은 조건이 나오면, $z = a+bi$를 대입해 전개하기 전에 먼저 <b>‘(식) $= \\overline{\\text{(식)}}$’</b>으로 식을 세워 보세요! 인수분해 한 번으로 $z\\overline{z} = 1$ 같은 핵심 관계식이 바로 튀어나옵니다."
+      },
+      "think_break": {
+        "question": "복소수 $5 - 4i$의 실수부분과 허수부분의 합은 얼마일까요?",
+        "hint": "허수부분은 $-4i$가 아니라 $i$ 앞의 계수(실수)입니다!",
+        "answer": "$1$입니다! ($5 + (-4) = 1$)",
+        "explanation": "실수부분은 $5$, 허수부분은 $-4$이므로 합은 $5 + (-4) = 1$입니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #30",
+        "label": "실수부분·허수부분 · 복소수의 분류 · 상등 · 켤레복소수 성질"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "복소수의 사칙연산과 실수·순허수 조건 — $i$를 문자처럼, 분모엔 켤레 콤보!",
+      "tldr": "덧셈·뺄셈·곱셈은 $i$를 문자처럼 계산하고 $i^2=-1$만 바꾸면 끝! 나눗셈은 분모에 켤레복소수를 곱해 실수로 만든다.",
+      "concept_html": "<p>복소수의 덧셈, 뺄셈, 곱셈은 정말 쉽습니다. $i$를 그냥 $x$ 같은 문자처럼 전개하다가 <b>$i^2$이 보일 때만 $-1$로 바꿔 주면</b> 끝이거든요! 그럼 나눗셈 $\\dfrac{1}{2+i}$는 어떻게 할까요? 중학교 때 분모에 무리수가 있으면 켤레 무리수를 곱해 유리화했죠? 똑같이 분모·분자에 <b>켤레복소수 $(2-i)$를 곱해 합차 공식으로 $i$를 소멸시키는 ‘분모의 실수화’</b>를 씁니다!</p><div class='formula-box'><div class='cond-tag'>복소수의 나눗셈(실수화) · $c + di \\neq 0$ ($c, d \\in \\mathbb{R}$)</div>$$\\frac{a + bi}{c + di} = \\frac{(a + bi)(c - di)}{(c + di)(c - di)} = \\frac{(ac + bd) + (bc - ad)i}{c^2 + d^2}$$</div><p><b>여기서 시험 1순위 단골 개념!</b> 복소수 $z = a + bi$ ($a, b \\in \\mathbb{R}$)를 제곱한 $z^2$의 값으로 $z$의 정체를 역추적하는 문제입니다.</p><ul><li><b>$z^2$이 음의 실수($z^2 \\lt 0$)</b> $\\iff$ $z$는 <b>순허수</b> ($a = 0$이고 $b \\neq 0$!).</li><li><b>$z^2$이 $0$ 이상의 실수($z^2 \\ge 0$)</b> $\\iff$ $z$는 <b>실수</b> ($b = 0$).</li></ul>",
+      "figure_title": "분모의 실수화(켤레 콤보) & $z^2$ 부호 판별 도식",
+      "svg": "<svg role=\"img\" aria-label=\"분모와 분자에 켤레복소수를 곱해 허수를 없애는 분모의 실수화와 복소수 제곱의 부호로 실수 및 순허수를 판별하는 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u3s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left: Rationalization -->\n  <rect x=\"14\" y=\"14\" width=\"318\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"173\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 나눗셈 = 분모에 켤레 콤보!</text>\n  <rect x=\"30\" y=\"64\" width=\"96\" height=\"62\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"78\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">분모에 허수</text>\n  <text x=\"78\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">a + bi</text>\n\n  <line x1=\"130\" y1=\"95\" x2=\"188\" y2=\"95\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#u3s2-arr)\"/>\n  <text x=\"159\" y=\"85\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">×(a−bi)</text>\n\n  <rect x=\"194\" y=\"64\" width=\"122\" height=\"62\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"255\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">합차로 i 소멸!</text>\n  <text x=\"255\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">양의 실수로!</text>\n  <text x=\"173\" y=\"160\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">분자에도 똑같이 (a − bi)를 곱해 정리</text>\n\n  <!-- Right: z^2 sign test -->\n  <rect x=\"346\" y=\"14\" width=\"280\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"486\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 제곱해서 나오는 부호로 정체 판별</text>\n  <rect x=\"364\" y=\"54\" width=\"244\" height=\"52\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\"/>\n  <text x=\"380\" y=\"76\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">제곱이 0 이상 실수</text>\n  <text x=\"380\" y=\"96\" font-size=\"11.5\" fill=\"#1e3a8a\">→ 원래 z는 ‘실수’ (허수부 = 0)</text>\n\n  <rect x=\"364\" y=\"118\" width=\"244\" height=\"52\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"380\" y=\"140\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">제곱이 음의 실수 (&lt; 0)</text>\n  <text x=\"380\" y=\"160\" font-size=\"11.5\" fill=\"#92400e\">→ 원래 z는 ‘순허수’ (실수부 = 0, 허수부 ≠ 0)</text>\n</svg>",
+      "figure_caption": "$z^2 \\lt 0 \\iff z$가 순허수! 이때 실수부분 $= 0$만 확인하지 말고 <b>허수부분 $\\neq 0$</b>도 반드시 체크하자.",
+      "worked_example": {
+        "title": "$z^2$이 음의 실수가 되도록 하는 실수 $x$ 구하기",
+        "problem": "복소수 $z = (x^2 - 3x + 2) + (x^2 - 4)i$에 대하여 $z^2$이 음의 실수가 되도록 하는 실수 $x$의 값을 구하시오.",
+        "idea": "$z^2 \\lt 0$이 되려면 $z$가 <b>순허수</b>여야 한다! 즉 실수부분 $= 0$이면서 동시에 허수부분 $\\neq 0$인 $x$만 고른다.",
+        "steps": [
+          "실수부분 $= 0$: $x^2 - 3x + 2 = (x - 1)(x - 2) = 0 \\implies x = 1$ 또는 $x = 2$.",
+          "허수부분 $\\neq 0$: $x^2 - 4 = (x - 2)(x + 2) \\neq 0 \\implies x \\neq 2$이고 $x \\neq -2$.",
+          "두 조건을 모두 만족하는 실수는 $x = 1$뿐이다. ($x = 2$이면 $z = 0$이라 $z^2 = 0$으로 탈락!)"
+        ],
+        "why": "순허수 조건에서 허수부분 $\\neq 0$을 빠뜨리면 $z = 0$($z^2 = 0$)이 섞여 들어와 오답이 됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 대입 대신 이차방정식 만들기",
+        "title": "$x = \\dfrac{1 + \\sqrt{3}i}{2}$를 고차식에 대입할 땐 허수 $i$만 혼자 남기고 제곱하라",
+        "body": "$x = \\frac{1 + \\sqrt{3}i}{2}$를 $x^3 + 2x^2 - x + 5$에 직접 대입하면 지옥입니다! 양변에 $2$를 곱하고 $1$을 넘겨 $2x - 1 = \\sqrt{3}i$로 만든 뒤 양변을 제곱하면 $4x^2 - 4x + 1 = -3 \\implies x^2 - x + 1 = 0$이라는 깔끔한 이차식이 나와 차수를 훅훅 낮출 수 있습니다."
+      },
+      "think_break": {
+        "question": "복소수 $z = (a - 3) + (a^2 - 9)i$에 대하여 $z^2$이 음의 실수가 되는 실수 $a$는 존재할까요?",
+        "hint": "실수부분 $a - 3 = 0$에서 나온 $a = 3$을 허수부분 $a^2 - 9$에 넣어 보세요!",
+        "answer": "존재하지 않습니다!",
+        "explanation": "실수부분이 $0$이 되려면 $a = 3$이어야 하는데, $a = 3$이면 허수부분도 $3^2 - 9 = 0$이 되어 $z = 0$($z^2 = 0$)이 됩니다. 따라서 순허수가 되는 실수 $a$는 없습니다!"
+      },
+      "linked_items": {
+        "range": "#31 ~ #85",
+        "label": "복소수 사칙연산 · 분모 실수화 · 실수·순허수·z² 조건"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "$i$의 거듭제곱 순환성과 특수 복소수 — 4칸 시계만 돌리면 끝!",
+      "tldr": "$i^n$은 $i, -1, -i, 1$ 네 값이 4주기로 무한 반복되며, 연속한 4개를 더하면 항상 $0$이다!",
+      "concept_html": "<p>$i^{2026}$을 구하라고 하면 정말 $2026$번 곱할까요? 천만에요! $i$를 한 번, 두 번, 세 번, 네 번만 곱해 보세요. $i^1 = i$, $\\; i^2 = -1$, $\\; i^3 = -i$, $\\; i^4 = 1$! <b>네 번 곱하면 출발점 $(1, 0)$ (곧 $1$)으로 돌아옵니다.</b> 90° 회전을 4번 하면 360° 제자리니까 너무나 당연하죠!</p><div class='formula-box'><div class='cond-tag'>$i$의 4주기 순환과 연속 4개 합 · 자연수 $k, n$</div>$$i^{4k+1} = i, \\quad i^{4k+2} = -1, \\quad i^{4k+3} = -i, \\quad i^{4k} = 1$$$$i^n + i^{n+1} + i^{n+2} + i^{n+3} = 0, \\qquad \\frac{1}{i} = -i$$</div><p><b>수능·내신 단골 ‘특수 복소수 4인방’</b>은 제곱해 보면 놀랍도록 단순해집니다. 미리 친해져 두세요!</p><ul><li>$(1+i)^2 = 2i$, $\\quad (1-i)^2 = -2i$ &nbsp; (실수부가 사라지고 순허수만 남음!)</li><li>$\\dfrac{1+i}{1-i} = i$, $\\quad \\dfrac{1-i}{1+i} = -i$ &nbsp; (분자의 부호가 그대로 결과!)</li><li>$\\left(\\dfrac{1+i}{\\sqrt{2}}\\right)^2 = i$, $\\quad \\left(\\dfrac{-1+\\sqrt{3}i}{2}\\right)^3 = 1$</li></ul>",
+      "figure_title": "$i$의 거듭제곱 4시계 순환 & 연속 4개 합 $= 0$ 도식",
+      "svg": "<svg role=\"img\" aria-label=\"허수단위 i의 거듭제곱이 i, -1, -i, 1 네 값을 4주기로 순환하며 연속한 4개의 합이 항상 0이 되는 시계 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u3s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left clock -->\n  <circle cx=\"176\" cy=\"104\" r=\"66\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <text x=\"176\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">4주기</text>\n  <text x=\"176\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">시계 순환</text>\n\n  <!-- 4 nodes -->\n  <rect x=\"136\" y=\"14\" width=\"80\" height=\"30\" rx=\"10\" fill=\"#2563eb\"/>\n  <text x=\"176\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#ffffff\">1제곱 = i</text>\n\n  <rect x=\"34\" y=\"89\" width=\"84\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <text x=\"76\" y=\"109\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">2제곱 = −1</text>\n\n  <rect x=\"134\" y=\"162\" width=\"84\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"176\" y=\"182\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">3제곱 = −i</text>\n\n  <rect x=\"234\" y=\"89\" width=\"84\" height=\"30\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"276\" y=\"109\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">4제곱 = 1</text>\n\n  <!-- Right explanation cards -->\n  <rect x=\"348\" y=\"18\" width=\"276\" height=\"78\" rx=\"13\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"366\" y=\"42\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 지수를 4로 나눈 나머지만 본다!</text>\n  <text x=\"366\" y=\"64\" font-size=\"11.5\" fill=\"#52525b\">예: 2026 = 4 × 506 + 2 (나머지 2)</text>\n  <text x=\"366\" y=\"82\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">→ 2제곱과 똑같이 −1로 즉시 결정!</text>\n\n  <rect x=\"348\" y=\"108\" width=\"276\" height=\"80\" rx=\"13\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"366\" y=\"132\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">2. 연속한 4개를 더하면 항상 0!</text>\n  <text x=\"366\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">i + (−1) + (−i) + 1 = 0</text>\n  <text x=\"366\" y=\"174\" font-size=\"11\" fill=\"#166534\">마주 보는 쌍끼리(i와 −i, 1과 −1) 상쇄!</text>\n</svg>",
+      "figure_caption": "지수를 $4$로 나눈 나머지만 확인하면 끝! 연속한 $4$개 항은 마주 보는 쌍끼리 상쇄되어 항상 $0$이다.",
+      "worked_example": {
+        "title": "$i$의 거듭제곱 합과 특수 복소수 계산",
+        "problem": "$(1 + i + i^2 + i^3 + \\cdots + i^{50}) + \\left(\\dfrac{1+i}{1-i}\\right)^{2026}$의 값을 구하시오.",
+        "idea": "앞 괄호는 $1$부터 $i^{50}$까지 항이 $51$개! 4개씩 묶어 날리면 몇 개가 남는지 센다. 뒤 괄호는 먼저 실수화해 $i$로 바꾼다.",
+        "steps": [
+          "앞 괄호에서 $i + i^2 + \\cdots + i^{48}$은 $4$개씩 $12$묶음이므로 합이 $0$이다.",
+          "남는 항은 맨 앞 $1$과 맨 뒤 $i^{49} + i^{50} = i + (-1) = i - 1$. 다 더하면 $1 + (i - 1) = i$.",
+          "뒤 괄호의 밑은 $\\dfrac{1+i}{1-i} = \\dfrac{(1+i)^2}{2} = \\dfrac{2i}{2} = i$.",
+          "$2026 = 4 \\times 506 + 2$이므로 $i^{2026} = i^2 = -1$. 따라서 전체 합은 $-1 + i$."
+        ],
+        "why": "$1 + i + i^2 + \\cdots + i^{50}$에서 맨 앞의 $1(=i^0)$을 포함해 항의 개수가 $51$개임을 놓치지 않는 게 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 4개 묶음은 뒤에서부터 묶어도 된다",
+        "title": "$1 + i + i^2 + \\cdots + i^{50}$은 앞 3개($1+i+i^2$)만 남기고 뒤 48개를 날려라",
+        "body": "연속한 4개는 어디서 시작해도 합이 $0$입니다! 항이 $51$개라면 $51 = 4\\times 12 + 3$이므로, 뒤의 $48$개($i^3 \\sim i^{50}$)를 통째로 날리고 계산하기 제일 쉬운 맨 앞 $3$개 $1 + i + i^2 = 1 + i - 1 = i$만 남기면 끝!"
+      },
+      "think_break": {
+        "question": "$\\dfrac{1}{i} + \\dfrac{1}{i^2} + \\dfrac{1}{i^3} + \\dfrac{1}{i^4}$의 값은 얼마일까요?",
+        "hint": "$\\frac{1}{i} = -i$이고, 각 항을 분모 실수화해 보세요. 아니면 통분하지 않고 4개 값을 바로 써 보세요!",
+        "answer": "$0$입니다!",
+        "explanation": "$-i + (-1) + i + 1 = 0$입니다. $i$의 역수 거듭제곱도 연속한 $4$개를 더하면 항상 $0$입니다!"
+      },
+      "linked_items": {
+        "range": "#86 ~ #120",
+        "label": "i의 거듭제곱 순환 · 연속합 · 역수합 · 특수 복소수"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "음수의 제곱근과 부호 규칙 — 왜 마이너스가 밖으로 튀어나올까?",
+      "tldr": "음수의 제곱근 계산은 먼저 $\\sqrt{-a} = \\sqrt{a}\\,i$로 $i$를 꺼낸 뒤 계산하라! 곱셈은 ‘둘 다 음수’, 나눗셈은 ‘분모만 음수’일 때 앞에 ‘$-$’가 붙는다.",
+      "concept_html": "<p>잠깐, $\\sqrt{-2} \\times \\sqrt{-3}$을 무심코 $\\sqrt{(-2)\\times(-3)} = \\sqrt{6}$이라고 계산하면 <b>틀립니다!</b> 왜 그럴까요? $i$를 먼저 꺼내서 정직하게 계산해 보면 바로 알 수 있습니다:</p><p>$$\\sqrt{-2} \\times \\sqrt{-3} = (\\sqrt{2}\\,i)(\\sqrt{3}\\,i) = \\sqrt{6}\\,i^2 = -\\sqrt{6}$$ <b>아하! 루트 안에 있던 음수 두 개에서 $i$가 두 번 나와 $i^2 = -1$이 되기 때문이죠!</b> 나눗셈에서도 분모만 음수일 때 $\\dfrac{\\sqrt{6}}{\\sqrt{-2}} = \\dfrac{\\sqrt{6}}{\\sqrt{2}\\,i} = \\sqrt{3}\\cdot\\dfrac{1}{i} = -\\sqrt{3}\\,i = -\\sqrt{-3}$처럼 분모의 $\\frac{1}{i} = -i$ 때문에 마이너스가 튀어나옵니다.</p><div class='formula-box'><div class='cond-tag'>음수의 제곱근 부호 규칙 · $a, b \\in \\mathbb{R}$</div>$$\\begin{aligned}\\sqrt{a}\\sqrt{b} = -\\sqrt{ab} &\\iff a \\lt 0,\\; b \\lt 0 \\quad (\\text{또는 } a = 0 \\text{ 또는 } b = 0) \\\\\\frac{\\sqrt{a}}{\\sqrt{b}} = -\\sqrt{\\frac{a}{b}} &\\iff a \\gt 0,\\; b \\lt 0 \\quad (\\text{또는 } a = 0,\\; b \\neq 0)\\end{aligned}$$</div><p><b>주의!</b> 문제에서 “$0$이 아닌 두 실수 $a, b$”라는 말이 있으면 $a \\lt 0, b \\lt 0$ (또는 $a \\gt 0, b \\lt 0$)이지만, <b>“$0$이 아닌”이라는 말이 없으면 $0$이 되는 경우까지 꼭 챙겨야</b> 합니다!</p>",
+      "figure_title": "음수의 제곱근 곱셈 · 나눗셈 부호 규칙 & 등호($0$) 함정 체크",
+      "svg": "<svg role=\"img\" aria-label=\"음수의 제곱근 곱셈에서 둘 다 음수일 때만 마이너스가 나오고, 나눗셈에서 분모만 음수이고 분자가 양수일 때만 마이너스가 나오는 부호 규칙 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left card: Multiplication -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1. 제곱근의 곱셈 예외</text>\n  <rect x=\"32\" y=\"52\" width=\"262\" height=\"58\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"163\" y=\"75\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">둘 다 음수 (a &lt; 0, b &lt; 0)</text>\n  <text x=\"163\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">i × i = −1 때문에 앞에 ‘−’ 튀어나옴!</text>\n  <rect x=\"32\" y=\"122\" width=\"262\" height=\"46\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"163\" y=\"142\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">함정 주의: a = 0 또는 b = 0이어도</text>\n  <text x=\"163\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">양변이 0 = −0으로 등호 성립! (등호 체크!)</text>\n\n  <!-- Right card: Division -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">2. 제곱근의 나눗셈 예외</text>\n  <rect x=\"346\" y=\"52\" width=\"262\" height=\"58\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"75\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">분모 음수, 분자 양수 (b &lt; 0, a &gt; 0)</text>\n  <text x=\"477\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">분모의 1/i = −i 때문에 앞에 ‘−’ 튀어나옴!</text>\n  <rect x=\"346\" y=\"122\" width=\"262\" height=\"46\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"477\" y=\"142\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">분모 b는 절대 0 불가 (b &lt; 0 엄격!)</text>\n  <text x=\"477\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">분자 a = 0일 때는 0 = −0으로 성립 가능</text>\n</svg>",
+      "figure_caption": "직접 계산할 땐 공식에 끼워 맞추지 말고 <b>항상 먼저 $\\sqrt{-a} = \\sqrt{a}\\,i$로 $i$를 꺼내서 계산</b>하면 부호 실수가 0건이 된다!",
+      "worked_example": {
+        "title": "음수의 제곱근 부호 조건으로 절댓값 식 정리하기",
+        "problem": "$0$이 아닌 두 실수 $a, b$가 $\\dfrac{\\sqrt{a}}{\\sqrt{b}} = -\\sqrt{\\dfrac{a}{b}}$를 만족할 때, $\\sqrt{a^2} + |b| + \\sqrt{(b - a)^2}$을 간단히 하시오.",
+        "idea": "나눗셈에서 마이너스가 튀어나왔고 $a, b \\neq 0$이므로 $a \\gt 0,\\; b \\lt 0$을 먼저 확정한 뒤, $\\sqrt{A^2} = |A|$로 부호를 판정한다.",
+        "steps": [
+          "$\\dfrac{\\sqrt{a}}{\\sqrt{b}} = -\\sqrt{\\dfrac{a}{b}}$이고 $a, b \\neq 0$이므로 $a \\gt 0$, $\\; b \\lt 0$.",
+          "$b - a$는 (음수) $-$ (양수)이므로 $b - a \\lt 0$이다.",
+          "각 항을 부호에 맞게 벗기면 $\\sqrt{a^2} = |a| = a$, $\\; |b| = -b$, $\\; \\sqrt{(b-a)^2} = |b-a| = -(b-a) = a - b$.",
+          "모두 더하면 $a + (-b) + (a - b) = 2a - 2b$."
+        ],
+        "why": "$\\sqrt{A^2} = A$가 아니라 항상 $|A|$임을 잊지 말고, 부호 조건($a \\gt 0, b \\lt 0$)을 먼저 뽑은 뒤 벗겨야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 숫자 계산은 공식보다 $i$ 꺼내기",
+        "title": "$\\sqrt{-3}\\sqrt{-12} + \\dfrac{\\sqrt{8}}{\\sqrt{-2}}$ 같은 숫자 계산은 먼저 $i$를 꺼내라",
+        "body": "숫자가 주어졌을 때 부호 공식에 끼워 맞추다 실수하기 쉽습니다. $(\\sqrt{3}\\,i)(\\sqrt{12}\\,i) + \\dfrac{\\sqrt{8}}{\\sqrt{2}\\,i} = 6i^2 + \\dfrac{2}{i} = -6 - 2i$처럼 <b>모든 음수 근호에서 $i$를 먼저 꺼내고 계산</b>하는 습관이 가장 정확합니다."
+      },
+      "think_break": {
+        "question": "$\\sqrt{-4}\\sqrt{-9} + \\sqrt{-4}\\sqrt{9}$의 값을 구해 볼까요?",
+        "hint": "$\\sqrt{-4} = 2i$, $\\sqrt{-9} = 3i$, $\\sqrt{9} = 3$으로 $i$를 먼저 꺼내서 곱해 보세요!",
+        "answer": "$-6 + 6i$입니다!",
+        "explanation": "앞 항은 $(2i)(3i) = 6i^2 = -6$, 뒤 항은 $(2i)(3) = 6i$이므로 합은 $-6 + 6i$입니다."
+      },
+      "linked_items": {
+        "range": "#121 ~ #150",
+        "label": "음수의 제곱근 계산 · 부호 조건 · 복소수 조건식 대입 · 참거짓"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "허수부분에 $i$까지 포함해 적기",
+      "wrong": "$3 - 5i$의 허수부분은 $-5i$이다.",
+      "missing_condition": "허수부분은 $i$의 계수인 ‘실수’!",
+      "right": "실수부분은 $3$, 허수부분은 $-5$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "실수 조건 확인 없이 복소수 상등 적용하기",
+      "wrong": "복소수 $a, b$에 대해 $a + bi = 0$이면 $a = 0, b = 0$이다.",
+      "missing_condition": "$a, b$가 ‘실수’라는 조건이 반드시 필요!",
+      "right": "$a=i, b=-1$이면 $a+bi=0$이지만 $a,b \\neq 0$이다. 실수 조건일 때만 성립!"
+    },
+    {
+      "num": "TRAP 03",
+      "title": "$\\sqrt{a}\\sqrt{b} = -\\sqrt{ab}$에서 $a=0$ 또는 $b=0$ 놓치기",
+      "wrong": "실수 $a, b$가 $\\sqrt{a}\\sqrt{b} = -\\sqrt{ab}$를 만족하면 항상 $a \\lt 0, b \\lt 0$이다.",
+      "missing_condition": "‘$0$이 아닌’ 조건이 없으면 $a=0$ 또는 $b=0$도 등식 성립!",
+      "right": "$a \\lt 0, b \\lt 0$ 또는 $a = 0$ 또는 $b = 0$까지 포함해야 정확하다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "복소수의 상등",
+      "math": "$a+bi = c+di \\iff a=c,\\; b=d$",
+      "condition": "$a, b, c, d \\in \\mathbb{R}$ 필수",
+      "counterexample": "$a=i, b=-1$이면 $a+bi=0$"
+    },
+    {
+      "label": "켤레복소수 성질",
+      "math": "$z = \\overline{z}$ (실수), $\\; z + \\overline{z} = 2a$, $\\; z\\overline{z} = a^2+b^2$",
+      "condition": "$z = a+bi$ ($a, b \\in \\mathbb{R}$)",
+      "counterexample": "$\\overline{z}=-z$에는 $z=0$도 포함"
+    },
+    {
+      "label": "$z^2$의 부호와 정체",
+      "math": "$z^2 \\lt 0 \\iff z$는 순허수 ($a=0, b\\neq 0$)",
+      "condition": "$z = a+bi$ ($a, b \\in \\mathbb{R}$)",
+      "counterexample": "$a=0, b=0$이면 $z^2=0$ (음수 아님)"
+    },
+    {
+      "label": "$i$의 4주기 & 특수 복소수",
+      "math": "$i^n+i^{n+1}+i^{n+2}+i^{n+3}=0$, $\\; \\frac{1+i}{1-i}=i$",
+      "condition": "모든 정수 $n$",
+      "counterexample": "$1+i+\\cdots+i^{50}$은 항이 $51$개($1$ 포함!)"
+    },
+    {
+      "label": "음수의 제곱근 부호",
+      "math": "$\\sqrt{a}\\sqrt{b}=-\\sqrt{ab}$ ($a,b\\lt 0$), $\\; \\frac{\\sqrt{a}}{\\sqrt{b}}=-\\sqrt{\\frac{a}{b}}$ ($a\\gt 0, b\\lt 0$)",
+      "condition": "$a \\lt 0, b \\lt 0$ 또는 $a = 0$ 또는 $b = 0$ (나눗셈: $a \\gt 0, b \\lt 0$ 또는 $a = 0, b \\neq 0$)",
+      "counterexample": "$\\sqrt{-2}\\sqrt{-3} = -\\sqrt{6} \\neq \\sqrt{6}$"
+    }
+  ],
+  "linked_basic_set_id": "39488066-9fbc-448e-9fbe-af0e9efae107",
+  "linked_basic_set_title": "공통수학1 SN기초훈련 03단원 — 복소수 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 게임 엔진 & 회전",
+    "title": "게임 캐릭터를 반시계 $90^{\\circ}$ 돌리는 마법의 버튼이 바로 $\\times i$!",
+    "story": "<p>허수 $i = \\sqrt{-1}$를 처음 보면 “존재하지도 않는 상상의 수를 왜 배워?”라는 생각이 들기 쉽습니다. 하지만 2D 게임 개발자에게 복소수는 <b>좌표평면 위의 회전을 단 한 번의 곱셈으로 끝내는 치트키</b>입니다! 캐릭터의 위치 좌표 $(x, y)$를 복소수 $z = x + yi$로 적은 뒤, 여기에 $i$를 곱해 보세요. $i^2 = -1$ 덕분에 $(x + yi)\\cdot i = xi + yi^2 = -y + xi$가 됩니다.</p><p>점 $(x, y)$가 $(-y, x)$로 옮겨졌다는 건 정확히 원점을 중심으로 <b>반시계 방향 $90^{\\circ}$ 회전</b>했다는 뜻입니다! 그래서 $i$를 두 번 곱하면 $i^2 = -1$ ($180^{\\circ}$ 반전), 세 번 곱하면 $i^3 = -i$ ($270^{\\circ}$), 네 번 곱하면 $i^4 = 1$ ($360^{\\circ}$ 원위치)이 되는 것이죠. 한 발 더 나아가 3D 게임 엔진과 우주선 자세 제어에서는 허수 축을 $i, j, k$ 세 개로 늘린 ‘사원수(Quaternion)’로 캐릭터와 카메라를 부드럽게 회전시킵니다.</p>",
+    "takeaway": "$i$를 곱하는 것은 ‘상상 속 계산’이 아니라, 평면을 정확히 $90^{\\circ}$ 돌려 버리는 기하학적 회전 버튼이다!"
+  },
+  "math_history": {
+    "era": "16~18세기 이탈리아 · 스위스",
+    "mathematician": "지롤라모 카르다노(Cardano) · 라파엘 봄벨리(Bombelli) · 레온하르트 오일러(Euler)",
+    "title": "이차방정식이 아니라 삼차방정식 실근을 구하다 튀어나온 ‘정신적 고문’ $\\sqrt{-1}$",
+    "story": "<p>흔히 허수는 $x^2 + 1 = 0$을 풀려고 억지로 만들었다고 생각하지만, 역사적 진실은 정반대다. 16세기 이탈리아의 <strong>카르다노</strong>는 1545년 《아르스 마그나》에서 삼차방정식의 근의 공식을 공개했는데, $x^3 = 15x + 4$처럼 멀쩡히 실근 $x = 4$를 가진 방정식에 공식을 넣었더니 $x = \\sqrt[3]{2 + \\sqrt{-121}} + \\sqrt[3]{2 - \\sqrt{-121}}$처럼 음수의 제곱근이 튀어나와 버렸다. 카르다노조차 음수의 제곱근을 다루는 일을 ‘정신적 고문’이라 부르며 당혹감을 감추지 못했다.</p><p>이 막다른 골목을 뚫은 인물이 엔지니어 출신 수학자 <strong>라파엘 봄벨리</strong>였다. 그는 1572년 $\\sqrt{-1}$도 보통 수처럼 사칙연산 규칙을 따른다고 가정해 계산해 보니 $(2 + \\sqrt{-1})^3 = 2 + 11\\sqrt{-1}$이 되어 허수 부분이 서로 상쇄되고 진짜 실근 $4$가 정확히 튀어나온다는 사실을 증명했다. 이후 1777년 <strong>레온하르트 오일러</strong>가 $\\sqrt{-1}$에 기호 $i$를 붙이고, 가우스가 복소평면으로 그 실체를 시각화하면서 허수는 ‘가짜 수’가 아니라 대수학을 완성하는 필수적인 수 체계로 당당히 자리 잡았다.</p>",
+    "legacy": "삼차방정식의 모순을 풀기 위해 받아들인 허수 단위 $i$는 대수학의 기본정리를 완성했을 뿐 아니라 전기공학·파동·양자역학의 필수 언어가 되었다."
+  }
+}

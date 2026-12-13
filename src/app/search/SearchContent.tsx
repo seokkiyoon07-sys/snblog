@@ -1,15 +1,16 @@
 'use client';
 
-import { useSearchParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { searchPosts } from '@/data/posts';
-import { useState, useEffect, Suspense } from 'react';
+import { useState, useEffect, Suspense, useTransition } from 'react';
 import PostCard from '@/components/PostCard';
 
 function SearchContentInner() {
   const searchParams = useSearchParams();
   const query = searchParams.get('q') || '';
   const [searchQuery, setSearchQuery] = useState(query);
-  const [isSearching, setIsSearching] = useState(false);
+  const [isSearching, startSearch] = useTransition();
+  const router = useRouter();
 
   // 검색 결과 데이터 (동적)
   const searchResults = searchPosts(query);
@@ -21,7 +22,9 @@ function SearchContentInner() {
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      window.location.href = `/search?q=${encodeURIComponent(searchQuery.trim())}`;
+      startSearch(() =>
+        router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`)
+      );
     }
   };
 
@@ -32,7 +35,7 @@ function SearchContentInner() {
         <h2 id="search-heading" className="sr-only">
           검색
         </h2>
-        <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6">
+        <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-3 sm:p-6">
           <form
             onSubmit={handleSearch}
             className="space-y-4"
@@ -40,13 +43,14 @@ function SearchContentInner() {
             aria-label="블로그 검색"
           >
             <div className="flex gap-3">
-              <div className="flex-1 relative">
+              <div className="min-w-0 flex-1 relative">
                 <label htmlFor="search-input" className="sr-only">
                   검색어 입력
                 </label>
                 <input
                   id="search-input"
-                  type="text"
+                  type="search"
+                  enterKeyHint="search"
                   value={searchQuery}
                   onChange={e => setSearchQuery(e.target.value)}
                   placeholder="검색어를 입력하세요..."

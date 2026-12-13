@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="대수 01단원 지수">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">대수 · 01단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 01</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">지수</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">거듭제곱근의 정확한 정의부터 실수 지수의 확장까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 182" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="p-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+  <rect x="48" y="30" width="68" height="110" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/><text x="82.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#243b53">C</text><text x="82.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#1</text><text x="82.0" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#243b53">K</text><rect x="116" y="30" width="68" height="110" fill="#ffffff" stroke="#1a1917" stroke-width="1"/><text x="150.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">D</text><text x="150.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#3</text><rect x="184" y="30" width="68" height="110" fill="#ffffff" stroke="#1a1917" stroke-width="1"/><text x="218.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">E</text><text x="218.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#5</text><rect x="252" y="30" width="68" height="110" fill="#ffffff" stroke="#1a1917" stroke-width="1"/><text x="286.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">F</text><text x="286.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#6</text><rect x="320" y="30" width="68" height="110" fill="#ffffff" stroke="#1a1917" stroke-width="1"/><text x="354.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">G</text><text x="354.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#8</text><rect x="388" y="30" width="68" height="110" fill="#ffffff" stroke="#1a1917" stroke-width="1"/><text x="422.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">A</text><text x="422.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#10</text><rect x="456" y="30" width="68" height="110" fill="#ffffff" stroke="#1a1917" stroke-width="1"/><text x="490.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">B</text><text x="490.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#12</text><rect x="524" y="30" width="68" height="110" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/><text x="558.0" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#243b53">C'</text><text x="558.0" y="132" text-anchor="middle" font-size="11" fill="#6e6a62">#13</text><text x="558.0" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#243b53">2K</text>
+  <rect x="97.0" y="30" width="38" height="66" fill="#1a1917" rx="1.5"/><text x="116.0" y="86" text-anchor="middle" font-size="11" fill="#dedad2">#2</text><rect x="165.0" y="30" width="38" height="66" fill="#1a1917" rx="1.5"/><text x="184.0" y="86" text-anchor="middle" font-size="11" fill="#dedad2">#4</text><rect x="301.0" y="30" width="38" height="66" fill="#1a1917" rx="1.5"/><text x="320.0" y="86" text-anchor="middle" font-size="11" fill="#dedad2">#7</text><rect x="369.0" y="30" width="38" height="66" fill="#1a1917" rx="1.5"/><text x="388.0" y="86" text-anchor="middle" font-size="11" fill="#dedad2">#9</text><rect x="437.0" y="30" width="38" height="66" fill="#1a1917" rx="1.5"/><text x="456.0" y="86" text-anchor="middle" font-size="11" fill="#dedad2">#11</text>
+  <path d="M 82 148 Q 99 162 116 148" fill="none" stroke="#2b4560" stroke-width="1.5" marker-end="url(#p-arr)"/>
+  <path d="M 82 160 L 82 168 L 558 168 L 558 160" fill="none" stroke="#1a1917" stroke-width="1.1"/>
+  <rect x="248" y="158" width="144" height="20" fill="#f7f5f0"/>
+  <text x="320" y="172" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">반음 12번 이동 = 1옥타브</text>
+</svg>
+  </g>
+</svg>

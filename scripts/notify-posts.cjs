@@ -3,8 +3,12 @@ const vm = require('node:vm');
 const ts = require('typescript');
 
 const RECORDS = 'src/data/post-records.ts';
-const TIMELINE = 'content/startup/snargpt-development-2026.html';
-const TIMELINE_ID = 'snargpt-development-2026';
+// Keep in sync with UPDATE_TIMELINE_IDS in src/lib/post-updates.ts.
+const TIMELINES = [
+  { id: 'snargpt-development-2026', file: 'content/startup/snargpt-development-2026.html' },
+  { id: 'korean-generation-notes', file: 'content/ai-problem/korean-generation-notes.html' },
+  { id: 'math-generation-notes', file: 'content/ai-problem/math-generation-notes.html' },
+];
 
 function addedTimelineEntries(before, after) {
   const parse = source => Array.from(source.matchAll(
@@ -121,25 +125,24 @@ async function main() {
   const records = readRevisionRecords(git, after);
   const posts = changedPosts(readRevisionRecords(git, before), records);
   const notifications = posts.map(post => ({ id: post.id, payload: createPayload(post) }));
-  const timelinePost = records.find(post => post.id === TIMELINE_ID && post.published);
-  if (timelinePost && !posts.some(post => post.id === TIMELINE_ID)) {
-    const changedFiles = git(['diff', '--name-only', before, after, '--', TIMELINE]).trim();
-    if (changedFiles) {
-      // Only announce newly added dates, never wording fixes to historical entries.
-      // A newly introduced timeline has no baseline: do not announce the archive.
-      const existed = git(['ls-tree', '--name-only', before, '--', TIMELINE]).trim();
-      const exists = git(['ls-tree', '--name-only', after, '--', TIMELINE]).trim();
-      if (existed && exists) {
-        const entries = addedTimelineEntries(
-          git(['show', `${before}:${TIMELINE}`]),
-          git(['show', `${after}:${TIMELINE}`])
-        );
-        if (entries.length) notifications.push({
-          id: TIMELINE_ID,
-          payload: createUpdatePayload(timelinePost, entries),
-        });
-      }
-    }
+  for (const { id, file } of TIMELINES) {
+    const timelinePost = records.find(post => post.id === id && post.published);
+    if (!timelinePost || posts.some(post => post.id === id)) continue;
+    const changedFiles = git(['diff', '--name-only', before, after, '--', file]).trim();
+    if (!changedFiles) continue;
+    // Only announce newly added dates, never wording fixes to historical entries.
+    // A newly introduced timeline has no baseline: do not announce the archive.
+    const existed = git(['ls-tree', '--name-only', before, '--', file]).trim();
+    const exists = git(['ls-tree', '--name-only', after, '--', file]).trim();
+    if (!existed || !exists) continue;
+    const entries = addedTimelineEntries(
+      git(['show', `${before}:${file}`]),
+      git(['show', `${after}:${file}`])
+    );
+    if (entries.length) notifications.push({
+      id,
+      payload: createUpdatePayload(timelinePost, entries),
+    });
   }
   const send = process.argv.includes('--send');
   const channel = process.argv.find(arg => arg.startsWith('--channel='))?.split('=')[1] || 'all';

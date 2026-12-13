@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학1 05단원 지구시스템과 판 구조론">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학1 · 05단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 05</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">지구시스템과 판 구조론</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">살아 숨 쉬는 행성 지구의 5대 권역과 움직이는 대륙 — 상호작용 · 에너지원과 물질 순환 · …</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 236" preserveAspectRatio="xMidYMid meet">
+  <rect x="12" y="12" width="616" height="212" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"></rect>
+  <text x="320" y="36" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">지구시스템의 5대 권역과 상호작용 예시</text>
+
+  <!-- Connecting lines -->
+  <line x1="168" y1="88" x2="472" y2="88" stroke="#8f8b82" stroke-width="1.6"></line>
+  <line x1="168" y1="88" x2="168" y2="178" stroke="#8f8b82" stroke-width="1.6"></line>
+  <line x1="472" y1="88" x2="472" y2="178" stroke="#8f8b82" stroke-width="1.6"></line>
+  <line x1="168" y1="178" x2="472" y2="178" stroke="#8f8b82" stroke-width="1.6"></line>
+  <line x1="168" y1="88" x2="472" y2="178" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 3"></line>
+  <line x1="472" y1="88" x2="168" y2="178" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 3"></line>
+
+  <!-- Top-left: 기권 -->
+  <rect x="74" y="62" width="144" height="52" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.5"></rect>
+  <text x="146" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#243b53">기권 (대기)</text>
+  <text x="146" y="102" text-anchor="middle" font-size="10.5" fill="#1d3145" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">대류권·성층권·중간권·열권</text>
+
+  <!-- Top-right: 수권 -->
+  <rect x="422" y="62" width="144" height="52" rx="2" fill="#ecfeff" stroke="#0891b2" stroke-width="1.5"></rect>
+  <text x="494" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#0e7490">수권 (바다·빙하)</text>
+  <text x="494" y="102" text-anchor="middle" font-size="10.5" fill="#155e75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">혼합층·수온약층·심해층</text>
+
+  <!-- Bottom-left: 지권 -->
+  <rect x="74" y="152" width="144" height="52" rx="2" fill="#f5f0e3" stroke="#7c5c2b" stroke-width="1.5"></rect>
+  <text x="146" y="174" text-anchor="middle" font-size="13" font-weight="800" fill="#6e5024" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">지권 (땅·내부)</text>
+  <text x="146" y="192" text-anchor="middle" font-size="10.5" fill="#5e441e">지각·맨틀·외핵·내핵</text>
+
+  <!-- Bottom-right: 생물권 -->
+  <rect x="422" y="152" width="144" height="52" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.5"></rect>
+  <text x="494" y="174" text-anchor="middle" font-size="13" font-weight="800" fill="#1f3b2e">생물권</text>
+  <text x="494" y="192" text-anchor="middle" font-size="10.5" fill="#244234">모든 생명체 (광합성·호흡)</text>
+
+  <!-- Center: 외권 -->
+  <ellipse cx="320" cy="133" rx="68" ry="26" fill="#1a1917" stroke="#6366f1" stroke-width="2"></ellipse>
+  <text x="320" y="130" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">외권 (우주)</text>
+  <text x="320" y="146" text-anchor="middle" font-size="10" fill="#c7d2fe" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">태양 에너지 · 자기장</text>
+
+  <!-- Labels on edges -->
+  <text x="320" y="80" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0e7490">태풍 발생 · 증발/강수</text>
+  <text x="320" y="194" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f3b2e">화석 연료 생성 · 석회암</text>
+  <text x="46" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6e5024">화산재</text>
+  <text x="594" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f3b2e">해양생물</text>
+</svg>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학2 02단원 화학 변화와 에너지">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학2 · 02단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 02</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">화학 변화와 에너지</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">산소·전자의 주고받기부터 중화 반응의 온도·지시약 변화와 열 출입까지 — 산화·환원 · 산과 염…</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid meet">
+  <rect x="14" y="14" width="612" height="212" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="320" y="38" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">통합과학2 화학 변화의 3대 핵심 엔진</text>
+
+  <!-- Card 1: Redox -->
+  <rect x="28" y="54" width="186" height="156" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.5"/>
+  <rect x="42" y="66" width="106" height="22" rx="2" fill="#2b4560"/>
+  <text x="95" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1. 산화 · 환원</text>
+  <text x="42" y="110" font-size="11.5" font-weight="800" fill="#1d3145">산소(O) · 전자(e⁻) 이동</text>
+  <text x="42" y="130" font-size="11" fill="#334155">• 산화: 산소 얻음 / 전자 잃음</text>
+  <text x="42" y="148" font-size="11" fill="#334155">• 환원: 산소 잃음 / 전자 얻음</text>
+  <rect x="40" y="162" width="162" height="36" rx="2" fill="#ffffff" stroke="#c5d3e0"/>
+  <text x="121" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#243b53">광합성 · 철의 제련 · 연소</text>
+  <text x="121" y="192" text-anchor="middle" font-size="10.5" fill="#475569">항상 동시에 발생!</text>
+
+  <!-- Card 2: Neutralization -->
+  <rect x="227" y="54" width="186" height="156" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.5"/>
+  <rect x="241" y="66" width="106" height="22" rx="2" fill="#2f5241"/>
+  <text x="294" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2. 산 · 염기 중화</text>
+  <text x="241" y="110" font-size="11.5" font-weight="800" fill="#1f3b2e">H⁺ + OH⁻ → H₂O + 열</text>
+  <text x="241" y="130" font-size="11" fill="#334155">• 알짜 이온 1 : 1 결합</text>
+  <text x="241" y="148" font-size="11" fill="#334155">• 온도·지시약으로 중화 판별</text>
+  <rect x="239" y="162" width="162" height="36" rx="2" fill="#ffffff" stroke="#b2c7bc"/>
+  <text x="320" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#2a4a3a">제산제 · 생선 레몬즙</text>
+  <text x="320" y="192" text-anchor="middle" font-size="10.5" fill="#475569">지시약 색 &amp; 중화열 측정</text>
+
+  <!-- Card 3: Energy -->
+  <rect x="426" y="54" width="186" height="156" rx="2" fill="#faf7ef" stroke="#7c5c2b" stroke-width="1.5"/>
+  <rect x="440" y="66" width="106" height="22" rx="2" fill="#7c5c2b"/>
+  <text x="493" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3. 발열 · 흡열</text>
+  <text x="440" y="110" font-size="11.5" font-weight="800" fill="#5e441e">열에너지 방출 vs 흡수</text>
+  <text x="440" y="130" font-size="11" fill="#334155">• 발열: 주위 온도 ↑ (손난로)</text>
+  <text x="440" y="148" font-size="11" fill="#334155">• 흡열: 주위 온도 ↓ (냉찜질)</text>
+  <rect x="438" y="162" width="162" height="36" rx="2" fill="#ffffff" stroke="#e4d6b8"/>
+  <text x="519" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#6e5024">산화칼슘 수화 · NH₄NO₃ 용해</text>
+  <text x="519" y="192" text-anchor="middle" font-size="10.5" fill="#475569">화학 반응 vs 물리 변화 구분</text>
+</svg>
+  </g>
+</svg>

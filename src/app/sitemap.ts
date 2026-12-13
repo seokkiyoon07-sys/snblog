@@ -7,6 +7,7 @@ import {
   KOREAN_HISTORY_PATH,
   KOREAN_HISTORY_UPDATED,
 } from '@/data/korean-history';
+import { listConceptSlugs } from '@/lib/concepts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = BASE_URL;
@@ -46,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/problems`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/problems/concepts`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.9,
@@ -148,5 +155,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       };
     });
 
-  return [...staticPages, ...pdfPages, ...dynamicPages];
+  // 22개정 수학 개념서 단원 페이지
+  const conceptPages = listConceptSlugs().map(slug => ({
+    url: `${baseUrl}/problems/concepts/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  }));
+
+  return [...staticPages, ...conceptPages, ...pdfPages, ...dynamicPages];
 }

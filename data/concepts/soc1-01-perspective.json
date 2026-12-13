@@ -1,0 +1,243 @@
+{
+  "slug": "soc1-01-perspective",
+  "subject": "통합사회",
+  "series": "통합사회1",
+  "unit_no": 1,
+  "unit_name": "통합적 관점",
+  "subtitle": "하나의 사회 현상을 4개의 렌즈로 입체 해부하기 — 시간적 · 공간적 · 사회적 · 윤리적 관점",
+  "tagline": "사회 현상은 단 하나의 이유로 일어나지 않습니다. 시간 · 공간 · 사회 · 윤리 4개의 렌즈를 겹쳐야 진짜 원인과 해법이 보입니다!",
+  "reading_minutes": 14,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능 통합사회 제시문 · 자료 해석",
+  "standards": [
+    "[10통사1-01-01] 시간적, 공간적, 사회적, 윤리적 관점의 특징을 이해하고, 이를 바탕으로 인간, 사회, 환경의 탐구에 통합적 관점이 요청되는 이유를 파악한다.",
+    "[10통사1-01-02] 사례를 통해 통합적 관점을 적용하여 사회 문제를 탐구한다."
+  ],
+  "sources": [
+    "2022 개정 교육과정 통합사회1 교과서 (01. 통합적 관점)",
+    "SN 통합사회 개념서 · 수능 제시문 키워드 구분 전략"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "아침에 마신 커피 한 잔에 역사 · 지리 · 경제 · 윤리가 다 들어 있다고요?",
+    "body": "편의점이나 카페에서 아무렇지 않게 집어 든 아이스 아메리카노 한 잔을 떠올려 볼까요? 그냥 ‘맛있는 음료’ 같지만, 사실 이 한 잔에는 <b>네 가지 학문의 시선</b>이 겹쳐 있습니다.<br/><br/>① 커피가 에티오피아에서 유럽·한국으로 퍼져 온 흐름을 보면 <b>시간적 관점</b>, ② 남·북회귀선 사이의 열대권인 ‘커피 벨트’(그중 아라비카 품종은 열대 고지대)에서 재배되어 세계로 운송되는 분포를 보면 <b>공간적 관점</b>, ③ 다국적 기업의 유통 구조와 가격 결정 제도를 보면 <b>사회적 관점</b>, ④ 아동 노동 금지와 공정무역의 정당성을 따지면 <b>윤리적 관점</b>이 됩니다.<br/><br/><b>통합사회 전체를 관통하는 가장 중요한 출발점</b>이 바로 이 1단원입니다. 하나의 렌즈만 끼면 눈을 가린 채 코끼리의 한 부분만 만지듯 반쪽짜리 답만 보이지만, 네 렌즈를 함께 쓰면 복잡한 현대 사회 문제의 본질과 해결책이 선명하게 드러납니다!",
+    "figure_title": "커피 한 잔을 4개의 관점 렌즈로 입체 해부하는 통합 프리즘",
+    "svg": "<svg role=\"img\" aria-label=\"커피 한 잔이라는 하나의 사회 현상을 시간적, 공간적, 사회적, 윤리적 4가지 관점으로 분석해 통합적 관점으로 모으는 도식\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s1h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Top-Left: Time -->\n  <rect x=\"18\" y=\"16\" width=\"210\" height=\"84\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"32\" y=\"38\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">① 시간적 관점 (역사)</text>\n  <text x=\"32\" y=\"58\" font-size=\"11.5\" fill=\"#111318\">식민지 플랜테이션의 기원,</text>\n  <text x=\"32\" y=\"76\" font-size=\"11.5\" fill=\"#52525b\">한국의 다방 → 카페 문화 변천</text>\n\n  <!-- Bottom-Left: Space -->\n  <rect x=\"18\" y=\"138\" width=\"210\" height=\"84\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"32\" y=\"160\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">② 공간적 관점 (지리)</text>\n  <text x=\"32\" y=\"180\" font-size=\"11.5\" fill=\"#111318\">열대권 ‘커피 벨트’(아라비카 고지대)</text>\n  <text x=\"32\" y=\"198\" font-size=\"11.5\" fill=\"#52525b\">생산지(저위도) → 소비지(중위도)</text>\n\n  <!-- Top-Right: Social -->\n  <rect x=\"412\" y=\"16\" width=\"210\" height=\"84\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"426\" y=\"38\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">③ 사회적 관점 (사회·경제·법)</text>\n  <text x=\"426\" y=\"58\" font-size=\"11.5\" fill=\"#111318\">다국적 기업 중심의 유통 구조,</text>\n  <text x=\"426\" y=\"76\" font-size=\"11.5\" fill=\"#52525b\">원두 가격 결정 제도와 무역 정책</text>\n\n  <!-- Bottom-Right: Ethical -->\n  <rect x=\"412\" y=\"138\" width=\"210\" height=\"84\" rx=\"12\" fill=\"#fdf2f8\" stroke=\"#db2777\" stroke-width=\"1.4\"/>\n  <text x=\"426\" y=\"160\" font-size=\"11.5\" font-weight=\"800\" fill=\"#be185d\">④ 윤리적 관점 (도덕·가치)</text>\n  <text x=\"426\" y=\"180\" font-size=\"11.5\" fill=\"#111318\">생산자 정당한 대가(공정무역),</text>\n  <text x=\"426\" y=\"198\" font-size=\"11.5\" fill=\"#52525b\">아동 노동 금지와 윤리적 소비</text>\n\n  <!-- Connectors -->\n  <line x1=\"228\" y1=\"68\" x2=\"266\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"1.6\" marker-end=\"url(#s1h-arr)\"/>\n  <line x1=\"228\" y1=\"170\" x2=\"266\" y2=\"144\" stroke=\"#16a34a\" stroke-width=\"1.6\" marker-end=\"url(#s1h-arr)\"/>\n  <line x1=\"412\" y1=\"68\" x2=\"374\" y2=\"96\" stroke=\"#d97706\" stroke-width=\"1.6\" marker-end=\"url(#s1h-arr)\"/>\n  <line x1=\"412\" y1=\"170\" x2=\"374\" y2=\"144\" stroke=\"#db2777\" stroke-width=\"1.6\" marker-end=\"url(#s1h-arr)\"/>\n\n  <!-- Center Integrated Prism -->\n  <circle cx=\"320\" cy=\"120\" r=\"56\" fill=\"#111318\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"320\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#93c5fd\">INTEGRATED</text>\n  <text x=\"320\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#ffffff\">통합적 관점</text>\n  <text x=\"320\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e4e4e7\">커피 한 잔의 진실</text>\n</svg>",
+    "figure_caption": "하나의 대상(커피)도 4가지 관점을 모두 결합해야 ‘왜 그런 현상이 생겼고, 어떻게 해결해야 하는지’ 입체적으로 이해할 수 있다.",
+    "roadmap": [
+      {
+        "step": "01. 시간적 · 공간적 관점",
+        "desc": "‘언제·어떻게 변했나(역사)’와 ‘어디서·왜 분포하나(지리)’의 핵심 질문 잡기"
+      },
+      {
+        "step": "02. 사회적 · 윤리적 관점",
+        "desc": "‘어떤 제도·구조인가(사회)’와 ‘무엇이 옳고 바람직한가(윤리)’ 구별하기"
+      },
+      {
+        "step": "03. 통합적 관점의 필요성",
+        "desc": "단편적 시각의 한계를 넘고 4대 관점을 연결하는 이유 이해하기"
+      },
+      {
+        "step": "04. 실전 사회 문제 탐구",
+        "desc": "저출생·고령화, 기후위기, 공정무역 제시문에 4관점 적용하기"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "시간적 관점과 공간적 관점 — ‘언제의 흐름’ vs ‘어디의 분포’",
+      "tldr": "시간적 관점은 과거→현재→미래의 역사적 맥락과 시대 변화를, 공간적 관점은 위치·장소·자연/인문환경·공간적 상호작용(분포와 이동)을 탐구한다!",
+      "concept_html": "<p>어떤 사회 현상을 이해할 때 가장 먼저 던지는 두 질문이 있습니다. 바로 <b>“언제부터 어떻게 변해 왔을까?”</b>와 <b>“어디에서 어떤 환경 때문에 나타날까?”</b>입니다.</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font-size:13px;'><thead><tr style='background:#eff4ff;color:#1e3a8a;'><th style='padding:8px 10px;text-align:left;border:1px solid #dbeafe;'>구분</th><th style='padding:8px 10px;text-align:left;border:1px solid #dbeafe;'>시간적 관점</th><th style='padding:8px 10px;text-align:left;border:1px solid #dbeafe;'>공간적 관점</th></tr></thead><tbody><tr><td style='padding:8px 10px;border:1px solid #e4e4e7;font-weight:700;'>핵심 초점</td><td style='padding:8px 10px;border:1px solid #e4e4e7;'>시대적 배경, 역사적 맥락, 과거와 현재의 인과·변화</td><td style='padding:8px 10px;border:1px solid #e4e4e7;'>위치, 장소, 분포, 자연·인문환경, 지역 간 상호작용(네트워크)</td></tr><tr><td style='padding:8px 10px;border:1px solid #e4e4e7;font-weight:700;'>대표 질문</td><td style='padding:8px 10px;border:1px solid #e4e4e7;'>“이 제도는 어떤 역사적 사건에서 비롯되었는가?”</td><td style='padding:8px 10px;border:1px solid #e4e4e7;'>“왜 이 현상은 특정 지역에 집중되어 나타나는가?”</td></tr><tr><td style='padding:8px 10px;border:1px solid #e4e4e7;font-weight:700;'>기대 효과</td><td style='padding:8px 10px;border:1px solid #e4e4e7;'>현재를 올바르게 이해하고 미래의 변화 방향 예측</td><td style='padding:8px 10px;border:1px solid #e4e4e7;'>인간과 환경의 관계, 지역 간 격차와 연결성 파악</td></tr></tbody></table><p><b>주의!</b> 공간적 관점은 단순히 “지도를 본다”에서 끝나지 않습니다. 기후·지형 같은 <b>자연환경</b>뿐만 아니라 교통망·산업 단지·인구 분포 같은 <b>인문환경</b>, 그리고 지역·국가·세계 스케일 사이의 <b>이동과 네트워크</b>까지 모두 공간적 관점에 속합니다!</p>",
+      "figure_title": "고령화율 시계열 추이(시간적 관점)와 연령별 순이동 분포(공간적 관점)",
+      "svg": "<svg role=\"img\" aria-label=\"1980년부터 2025년까지 우리나라 65세 이상 고령화율 상승 시계열 그래프와 수도권 유입·비수도권 유출을 보여 주는 청년층 순이동 지도\" viewBox=\"0 0 640 226\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s1s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"></path>\n    </marker>\n    <marker id=\"s1s1-arr-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#15803d\"></path>\n    </marker>\n    <pattern id=\"s1s1-hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45 0 0)\" patternUnits=\"userSpaceOnUse\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#16a34a\" stroke-width=\"1.2\" opacity=\"0.45\"></line>\n    </pattern>\n  </defs>\n  <!-- Left panel: Time series of aging rate -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"202\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect>\n  <text x=\"163\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 시간적 자료: 고령화율 시계열 추이(%)</text>\n  <!-- Axes -->\n  <line x1=\"54\" y1=\"168\" x2=\"294\" y2=\"168\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <line x1=\"54\" y1=\"168\" x2=\"54\" y2=\"50\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <!-- Grid & Y ticks (uniform 4.5 px/%p: y = 168 - 4.5 * v) -->\n  <line x1=\"54\" y1=\"136.5\" x2=\"290\" y2=\"136.5\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"></line>\n  <line x1=\"54\" y1=\"105\" x2=\"290\" y2=\"105\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"></line>\n  <line x1=\"54\" y1=\"78\" x2=\"290\" y2=\"78\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"></line>\n  <text x=\"48\" y=\"172\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">0</text>\n  <text x=\"48\" y=\"140.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">7</text>\n  <text x=\"48\" y=\"109\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">14</text>\n  <text x=\"48\" y=\"82\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">20</text>\n  <text x=\"24\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\" transform=\"rotate(-90 24 110)\">65세 이상 (%)</text>\n  <!-- Threshold label -->\n  <text x=\"60\" y=\"74\" text-anchor=\"start\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">초고령 기준 20%</text>\n  <!-- Polyline: 1980(3.8->151), 2000(7.2->136), 2018(14.3->104), 2025(20.3->77) -->\n  <polyline points=\"72,151 138,136 206,104 274,77\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"></polyline>\n  <circle cx=\"72\" cy=\"151\" r=\"3.8\" fill=\"#2563eb\"></circle>\n  <circle cx=\"138\" cy=\"136\" r=\"3.8\" fill=\"#2563eb\"></circle>\n  <circle cx=\"206\" cy=\"104\" r=\"3.8\" fill=\"#2563eb\"></circle>\n  <circle cx=\"274\" cy=\"77\" r=\"4.2\" fill=\"#dc2626\"></circle>\n  <text x=\"72\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">3.8</text>\n  <text x=\"138\" y=\"129\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">7.2</text>\n  <text x=\"206\" y=\"97\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">14.3</text>\n  <text x=\"274\" y=\"68\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\">20.3</text>\n  <!-- X ticks -->\n  <text x=\"72\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">1980</text>\n  <text x=\"138\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">2000</text>\n  <text x=\"206\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">2018</text>\n  <text x=\"274\" y=\"182\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#111318\">2025</text>\n  <text x=\"163\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">판단 근거: 시기별 세대 진입과 연도 추이</text>\n\n  <!-- Right panel: Spatial migration map -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"202\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">② 공간적 자료: 청년층(20대) 지역 순이동</text>\n  <!-- Schematic region blocks -->\n  <rect x=\"360\" y=\"54\" width=\"110\" height=\"54\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.6\"></rect>\n  <text x=\"415\" y=\"75\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">수도권 (순유입 +)</text>\n  <text x=\"415\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#166534\">고령화율 상대적 낮음</text>\n\n  <rect x=\"498\" y=\"54\" width=\"110\" height=\"54\" rx=\"10\" fill=\"url(#s1s1-hatch)\" stroke=\"#16a34a\" stroke-width=\"1.3\"></rect>\n  <text x=\"553\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#111318\">비수도권 군부</text>\n  <text x=\"553\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">청년 순유출 (−)</text>\n\n  <rect x=\"360\" y=\"126\" width=\"248\" height=\"50\" rx=\"10\" fill=\"#f4f4f5\" stroke=\"#71717a\" stroke-width=\"1.2\"></rect>\n  <text x=\"484\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#111318\">농어촌 지역 (고령화율 30% 이상 다수)</text>\n  <text x=\"484\" y=\"164\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">일자리·교육 시설 격차 → 청년층 수도권 이동</text>\n\n  <!-- Migration arrows -->\n  <line x1=\"496\" y1=\"81\" x2=\"474\" y2=\"81\" stroke=\"#15803d\" stroke-width=\"2\" marker-end=\"url(#s1s1-arr-g)\"></line>\n  <line x1=\"440\" y1=\"126\" x2=\"418\" y2=\"112\" stroke=\"#15803d\" stroke-width=\"2\" marker-end=\"url(#s1s1-arr-g)\"></line>\n  <text x=\"477\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">판단 근거: 지역 간 분포 차이 · 인구 이동 경로</text>\n</svg>",
+      "figure_caption": "① 시계열 추이(언제·어떻게 변했는가)는 시간적 관점의 근거, ② 지역별 순이동과 분포 격차(어디서·왜 다른가)는 공간적 관점의 근거다.",
+      "worked_example": {
+        "title": "고령화 자료에서 시간적 관점과 공간적 관점 가려내기",
+        "problem": "위 도판 ①·②를 바탕으로 ‘우리나라의 고령화 현상’을 탐구하며 갑은 “1980년 3.8%였던 고령화율이 베이비붐 세대의 노년층 진입과 함께 2025년 20.3%로 급등했다”고 분석했고, 을은 “청년층이 일자리를 찾아 수도권으로 순유입되면서 비수도권 농어촌 군부의 고령화율이 수도권보다 훨씬 높게 분포한다”고 분석했다. 갑과 을의 관점과 판단 근거를 밝히시오.",
+        "idea": "갑은 연도별 추이와 세대 변화(도판 ①)를, 을은 수도권과 비수도권 군부 간의 인구 이동 및 분포 격차(도판 ②)를 판단 근거로 삼았다!",
+        "steps": [
+          "갑의 분석: 도판 ①의 시계열(1980년 → 2025년)과 베이비붐 세대 진입이라는 시대적 변화를 근거로 삼았으므로 <b>시간적 관점</b>이다.",
+          "을의 분석: 도판 ②의 수도권 순유입 vs 농어촌 군부 순유출이라는 지역 분포와 이동 경로를 근거로 삼았으므로 <b>공간적 관점</b>이다.",
+          "두 자료를 결합하면 “과거 산업화 이후 지속된 청년층의 수도권 이동(시간+공간)이 오늘날 농어촌 고령화 격차를 키웠다”는 입체적 설명이 가능하다."
+        ],
+        "why": "‘인구’나 ‘고령화’ 같은 동일한 소재라도, 탐구 질문의 초점과 판단 근거가 ‘시대적 추이’면 시간적 관점, ‘지역별 분포·이동’이면 공간적 관점으로 구분해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 시계열 그래프 함정 주의",
+        "title": "‘연도별 변화’는 시간적 관점, ‘지도·지역별 비교’는 공간적 관점!",
+        "body": "자료로 제시된 그래프의 가로축이 <b>연도(1980→2025)</b>라면 시간적 관점의 근거이고, <b>지도의 음영·순이동 화살표·지역별 비교</b>라면 공간적 관점의 근거입니다. 단, 두 지역을 여러 연도에 걸쳐 비교하면 시간적+공간적 관점이 동시에 쓰인 것입니다!"
+      },
+      "think_break": {
+        "question": "“조선 건국 직후 새 왕조의 통치 기반을 다지기 위해 개경에서 한양으로 천도했으며(가), 한양은 북악산·남산의 배산임수 지형과 한강 수운을 갖춘 입지였다(나).” (가)와 (나)는 각각 어떤 관점과 근거에 해당할까요?",
+        "hint": "(가)는 조선 건국과 천도라는 역사적 맥락을, (나)는 배산임수 지형과 한강 수운이라는 입지 조건을 근거로 삼고 있습니다!",
+        "answer": "(가)는 <b>시간적 관점</b>, (나)는 <b>공간적 관점</b>입니다!",
+        "explanation": "(가)는 왕조 교체와 천도라는 시대적·역사적 배경을 근거로 삼은 시간적 관점이고, (나)는 지형과 하천 교통이라는 자연·인문 입지 조건을 근거로 삼은 공간적 관점입니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "사회적 관점과 윤리적 관점 — ‘제도와 구조’ vs ‘가치와 당위’",
+      "tldr": "사회적 관점은 법·제도·정책·사회 구조가 개인과 사회에 미치는 영향을, 윤리적 관점은 도덕적 가치·규범·정의·인권에 비추어 무엇이 바람직한지를 탐구한다!",
+      "concept_html": "<p>시험에서 학생들이 가장 많이 헷갈리는 쌍이 바로 <b>사회적 관점</b>과 <b>윤리적 관점</b>입니다. 둘 다 사람 사는 이야기를 다루기 때문이죠. 하지만 결정적인 기준 하나만 잡으면 완벽하게 갈라집니다: <b>“실제로 어떤 제도·구조가 작동하는가(사실·구조)”</b>는 사회적 관점, <b>“무엇이 옳고 바람직한가(가치·당위)”</b>는 윤리적 관점입니다!</p><div class='formula-box'><div class='cond-tag'>사회적 관점 vs 윤리적 관점 결정적 구별</div><ul><li><b>사회적 관점</b>: 법, 제도, 정책, 경제 체제, 사회 계층, 권력 구조 등 <b>사회 구조와 제도</b>의 영향력을 분석한다. (예: 육아휴직 제도, 최저임금법, 국민연금 재정 구조)</li><li><b>윤리적 관점</b>: 도덕적 가치, 양심, 정의, 인권, 배려, 책임 등 <b>규범적 기준</b>에 따라 행위의 옳고 그름과 바람직한 삶의 방향을 성찰한다. (예: 세대 간 정의, 인간 존엄성, 생명 윤리)</li></ul></div><p>예를 들어 ‘인공지능(AI) 채용’ 문제를 볼까요? AI 채용 도입으로 기업의 채용 비용과 노동 시장 구조가 어떻게 바뀌는지를 분석하면 <b>사회적 관점</b>, 알고리즘 차별이 인간의 존엄성과 공정성이라는 가치에 어긋나는지 성찰하면 <b>윤리적 관점</b>입니다.</p>",
+      "figure_title": "사회적 관점(구조·제도) vs 윤리적 관점(규범·당위) 판별 매트릭스",
+      "svg": "<svg role=\"img\" aria-label=\"사회적 관점의 법과 제도 및 구조 분석과 윤리적 관점의 도덕적 가치와 규범 성찰을 비교 판별하는 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Social -->\n  <rect x=\"16\" y=\"14\" width=\"292\" height=\"178\" rx=\"14\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <rect x=\"32\" y=\"28\" width=\"130\" height=\"24\" rx=\"7\" fill=\"#d97706\"/>\n  <text x=\"97\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">사회적 관점</text>\n  <text x=\"292\" y=\"44\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">구조 · 제도 중심</text>\n  <rect x=\"32\" y=\"64\" width=\"260\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#fcd34d\"/>\n  <text x=\"46\" y=\"83\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">핵심 질문: “어떤 제도가 영향을 주나?”</text>\n  <text x=\"46\" y=\"101\" font-size=\"11\" fill=\"#52525b\">법률 · 정책 · 경제 구조 · 사회 계층 · 권력</text>\n  <rect x=\"32\" y=\"120\" width=\"260\" height=\"56\" rx=\"9\" fill=\"#fffbeb\" stroke=\"#fde68a\"/>\n  <text x=\"46\" y=\"140\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\">제시문 단서</text>\n  <text x=\"46\" y=\"160\" font-size=\"11\" fill=\"#78350f\">“제도적 개선”, “정책 마련”, “사회 구조적 원인”</text>\n\n  <!-- Center VS -->\n  <circle cx=\"320\" cy=\"103\" r=\"17\" fill=\"#111318\"/>\n  <text x=\"320\" y=\"107\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">VS</text>\n\n  <!-- Right: Ethical -->\n  <rect x=\"332\" y=\"14\" width=\"292\" height=\"178\" rx=\"14\" fill=\"#fdf2f8\" stroke=\"#db2777\" stroke-width=\"1.5\"/>\n  <rect x=\"348\" y=\"28\" width=\"130\" height=\"24\" rx=\"7\" fill=\"#db2777\"/>\n  <text x=\"413\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">윤리적 관점</text>\n  <text x=\"608\" y=\"44\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#9d174d\">가치 · 당위 중심</text>\n  <rect x=\"348\" y=\"64\" width=\"260\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#fbcfe8\"/>\n  <text x=\"362\" y=\"83\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">핵심 질문: “무엇이 옳고 바람직한가?”</text>\n  <text x=\"362\" y=\"101\" font-size=\"11\" fill=\"#52525b\">도덕적 가치 · 규범 · 정의 · 인권 · 양심</text>\n  <rect x=\"348\" y=\"120\" width=\"260\" height=\"56\" rx=\"9\" fill=\"#fdf2f8\" stroke=\"#f9a8d4\"/>\n  <text x=\"362\" y=\"140\" font-size=\"11.5\" font-weight=\"700\" fill=\"#be185d\">제시문 단서</text>\n  <text x=\"362\" y=\"160\" font-size=\"11\" fill=\"#831843\">“바람직한가”, “도덕적 책임”, “인권·정의 실현”</text>\n</svg>",
+      "figure_caption": "‘법과 제도를 고치자’는 사회적 관점, ‘인간 존엄성과 정의에 비추어 옳은가’는 윤리적 관점으로 명확히 구별한다.",
+      "worked_example": {
+        "title": "플랫폼 배달 노동자 문제 — 사회적 관점과 윤리적 관점 구분",
+        "problem": "플랫폼 배달 노동자의 사고 급증에 대해 A는 “산재보험 적용을 확대하고 알고리즘 배차 규정을 법제화해야 한다”고 주장했고, B는 “속도와 효율보다 인간의 생명과 안전을 우선시하는 도덕적 책임 의식이 필요하다”고 주장했다. A와 B의 관점을 구분하시오.",
+        "idea": "‘보험 제도·법제화’라는 구조적 장치와 ‘생명 존중·도덕적 책임’이라는 가치 규범의 차이에 주목한다.",
+        "steps": [
+          "A의 주장: 산재보험(사회보장 제도)과 법제화(법·정책)라는 <b>사회적 제도·구조</b>를 통해 문제를 해결하려 하므로 <b>사회적 관점</b>이다.",
+          "B의 주장: 효율보다 생명·안전이라는 <b>도덕적 가치와 규범</b>을 기준으로 바람직한 태도를 강조하므로 <b>윤리적 관점</b>이다.",
+          "결론: 제도적 장치(사회적)와 구성원의 도덕적 성찰(윤리적)이 함께 가야 실질적 해결이 가능하다."
+        ],
+        "why": "‘~해야 한다’는 제안형 문장이라도, 제안의 수단이 ‘법·제도·정책’이면 사회적 관점, ‘가치관·도덕적 책임·양심’이면 윤리적 관점입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 핵심 구분 · ‘법’은 어디로 갈까?",
+        "title": "법·제도·정책은 ‘사회적 관점’, 도덕적 정당성 판단은 ‘윤리적 관점’!",
+        "body": "수험생들이 “법을 지켜야 한다”는 말만 보고 윤리적 관점으로 오해하는 경우가 많습니다. 법 조항·정책 설계·사회 구조 분석은 <b>사회적 관점</b>이고, 그 법이 정의로운지·인권에 부합하는지 도덕적 가치를 따질 때 비로소 <b>윤리적 관점</b>이 됩니다."
+      },
+      "think_break": {
+        "question": "“탄소세 도입이 저소득층의 에너지 비용 부담을 늘리는 역진적 구조를 분석한다.” 이 탐구는 사회적 관점일까요, 윤리적 관점일까요?",
+        "hint": "조세 제도(탄소세)가 소득 계층에 미치는 경제적·구조적 영향을 분석하고 있습니다!",
+        "answer": "<b>사회적 관점</b>입니다!",
+        "explanation": "탄소세라는 조세 정책과 소득 계층별 부담 구조(사회 구조·제도)를 분석하는 것은 사회적 관점에 해당합니다. (만약 “미래 세대에 대한 도덕적 의무”를 논한다면 윤리적 관점!)"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "통합적 관점이 왜 필요한가? — 단편적 시각의 한계 극복",
+      "tldr": "현대 사회 현상은 여러 요인이 복합적으로 얽혀 있어, 한 가지 관점만으로는 원인을 오해하거나 부작용이 큰 반쪽짜리 해법에 그친다!",
+      "concept_html": "<p>고대 인도 우화 ‘코끼리의 일부만 만진 사람들’을 떠올려 볼까요? 눈을 가린 채 코끼리 다리를 만진 사람은 “기둥 같다”, 귀를 만진 사람은 “부채 같다”, 꼬리를 만진 사람은 “밧줄 같다”고 말합니다. 각자 틀린 말을 한 건 아니지만, 누구도 <b>코끼리의 전체 모습</b>은 보지 못했죠.</p><p>현대 사회의 문제(저출생·고령화, 기후위기, AI 윤리, 지역 소멸)는 코끼리보다 훨씬 복잡합니다. 그래서 <b>통합적 관점</b>이 반드시 필요한 이유는 크게 세 가지입니다.</p><div class='formula-box'><div class='cond-tag'>통합적 관점이 요청되는 3가지 이유</div><ol><li><b>현상의 복합성</b>: 하나의 사회 현상은 시간·공간·사회·윤리적 요인이 서로 맞물려 발생한다.</li><li><b>사실과 가치의 균형</b>: 개별 관점의 편협함을 넘어 객관적 사실 파악과 규범적 성찰을 균형 있게 수행할 수 있다.</li><li><b>근본적 문제 해결</b>: 표면적 처방에 그치지 않고, 지속 가능하고 종합적인 해결 방안을 도출할 수 있다.</li></ol></div><p>중요한 점! 통합적 관점은 4가지 개별 관점을 <b>무시하거나 대체하는 것이 아니라</b>, 각 관점의 강점을 살려 <b>서로 유기적으로 연결·종합</b>하는 태도입니다.</p>",
+      "figure_title": "단편적 관점의 한계 vs 4대 관점 통합의 입체적 시야",
+      "svg": "<svg role=\"img\" aria-label=\"단편적 관점 하나만 볼 때 발생하는 부분적 이해의 한계와 4가지 관점을 통합했을 때 얻는 입체적 해결책 비교\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s1s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left: Fragmented -->\n  <rect x=\"16\" y=\"16\" width=\"268\" height=\"170\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"150\" y=\"40\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">단편적 관점 (1개 렌즈)</text>\n  <rect x=\"34\" y=\"56\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"89\" y=\"82\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7f1d1d\">시간만 보면?</text>\n  <rect x=\"156\" y=\"56\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"211\" y=\"82\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#7f1d1d\">제도만 보면?</text>\n  <text x=\"150\" y=\"128\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">코끼리 다리만 만지는 꼴!</text>\n  <text x=\"150\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">→ 부분적 이해 · 부작용 발생</text>\n  <text x=\"150\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">→ 근본적 해결책 도출 실패</text>\n\n  <!-- Arrow -->\n  <line x1=\"292\" y1=\"101\" x2=\"344\" y2=\"101\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#s1s3-arr)\"/>\n  <text x=\"318\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">통합</text>\n\n  <!-- Right: Integrated -->\n  <rect x=\"352\" y=\"16\" width=\"272\" height=\"170\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"488\" y=\"40\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">통합적 관점 (4개 렌즈 결합)</text>\n  <!-- 4 overlapping pills -->\n  <rect x=\"372\" y=\"54\" width=\"108\" height=\"30\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#2563eb\"/>\n  <text x=\"426\" y=\"73\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">시간적 관점</text>\n  <rect x=\"496\" y=\"54\" width=\"108\" height=\"30\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\"/>\n  <text x=\"550\" y=\"73\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">공간적 관점</text>\n  <rect x=\"372\" y=\"92\" width=\"108\" height=\"30\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"426\" y=\"111\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">사회적 관점</text>\n  <rect x=\"496\" y=\"92\" width=\"108\" height=\"30\" rx=\"8\" fill=\"#fce7f3\" stroke=\"#db2777\"/>\n  <text x=\"550\" y=\"111\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9d174d\">윤리적 관점</text>\n  <rect x=\"372\" y=\"134\" width=\"232\" height=\"38\" rx=\"9\" fill=\"#1d4ed8\"/>\n  <text x=\"488\" y=\"157\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">입체적 이해 + 지속 가능한 해결책!</text>\n</svg>",
+      "figure_caption": "개별 관점을 없애는 것이 아니라 4가지 관점을 유기적으로 연결할 때 복잡한 사회 문제의 전체 그림이 완성된다.",
+      "worked_example": {
+        "title": "통합적 관점의 의의에 대한 옳은 선지 고르기",
+        "problem": "다음 중 통합적 관점에 대한 설명으로 옳지 않은 것은? ① 사회 현상을 다각도로 이해하게 해 준다. ② 사실 분석은 사회적 관점의 몫이고 가치 성찰은 윤리적 관점의 몫이므로, 두 관점은 한 탐구 안에서 함께 쓸 수 없다. ③ 사실에 대한 분석과 가치에 대한 성찰을 아우른다. ④ 복잡한 현대 사회 문제의 근본적 해결책을 찾는 데 유용하다.",
+        "idea": "통합적 관점이 사실 분석과 가치 성찰을 분리하는지, 서로 보완·종합하는지 확인한다.",
+        "steps": [
+          "①, ③, ④는 모두 통합적 관점의 정확한 의의이다.",
+          "②번은 사회적 관점(사실·제도 분석)과 윤리적 관점(가치 성찰)을 한 탐구 안에서 함께 쓸 수 없다고 분리했으므로 틀렸다.",
+          "통합적 관점은 4가지 개별 관점을 토대로 사실 분석과 가치 성찰을 상호 보완·종합하는 방식이다. 따라서 정답은 ②."
+        ],
+        "why": "내신·수능 단골 오답 선지 패턴이 바로 “통합적 관점은 개별 관점의 필요성을 부정(배제)한다”입니다. 절대 속지 마세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 단골 오답 선지 패턴",
+        "title": "“개별 관점보다 우월하다 / 개별 관점을 배제한다”는 모두 오답!",
+        "body": "4가지 관점 사이에는 <b>우열(서열)이 없습니다</b>. 또한 통합적 관점은 개별 관점을 버리는 게 아니라 네 관점을 모두 동원해 시너지를 내는 것입니다. 선지에 ‘우월’, ‘배제’, ‘무시’가 나오면 즉시 의심하세요."
+      },
+      "think_break": {
+        "question": "저출생 문제를 해결하기 위해 출산 장려금(현금)만 지급하는 정책은 어떤 한계를 가질까요?",
+        "hint": "경제적 제도(사회적 관점) 하나만 건드렸을 때 놓치는 요소들(수도권 주거 집중, 성평등 가치관, 역사적 가족 변화)을 떠올려 보세요!",
+        "answer": "단편적(사회·경제적) 접근에 그쳐 근본 원인을 해결하지 못합니다!",
+        "explanation": "수도권 집중(공간적), 가족관·성평등 의식(윤리적), 산업화 이후 가족 구조 변화(시간적), 돌봄·노동 제도(사회적)를 함께 고려해야 실효성 있는 해법이 나옵니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "통합적 관점의 실전 탐구 적용 — 저출생 · 기후위기 · 공정무역",
+      "tldr": "실전 탐구는 ① 문제 제기 → ② 4대 관점별 자료 수집·분석 → ③ 통합적 종합 → ④ 실천 방안 도출의 4단계로 진행한다!",
+      "concept_html": "<p>이제 배운 4가지 관점을 실제 수능·내신 단골 주제인 <b>‘저출생·고령화’</b>와 <b>‘기후위기’</b>에 직접 적용해 봅시다. 표 한 번만 머리에 넣으면 어떤 새로운 사례가 나와도 바로 분류할 수 있습니다!</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font-size:12.5px;'><thead><tr style='background:#eff4ff;color:#1e3a8a;'><th style='padding:7px 9px;border:1px solid #dbeafe;'>관점</th><th style='padding:7px 9px;border:1px solid #dbeafe;'>사례 1: 저출생·고령화</th><th style='padding:7px 9px;border:1px solid #dbeafe;'>사례 2: 지구온난화(기후위기)</th></tr></thead><tbody><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;color:#1d4ed8;'>시간적</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>1960~80년대 산아제한 정책과 합계출산율 추이 변화</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>18세기 산업혁명 이후 화석연료 사용과 기온 상승 추이</td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;color:#15803d;'>공간적</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>수도권 인구 집중과 비수도권(농어촌) 지역 소멸 분포</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>선진국 탄소 배출과 태평양 섬나라 해수면 상승 피해 지역</td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;color:#b45309;'>사회적</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>육아휴직·보육 제도, 주거 정책, 국민연금 개혁 논의</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>탄소배출권 거래제, 파리협정 등 국내외 환경 정책·법제</td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;color:#be185d;'>윤리적</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>성평등한 돌봄 문화, 세대 간 연대와 노인 인권 존중</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>기후 정의, 미래 세대와 생태계에 대한 도덕적 책임</td></tr></tbody></table><p>참고로 합계출산율 약 $2.1$명은 사망률이 낮은 사회에서 장기적으로 인구 규모를 유지하는 <b>대체출산율</b>입니다. 해당 연도의 <b>출생아 수에서 사망자 수를 뺀 값이 음수</b>일 때 <b>자연감소</b>가 발생합니다. 한편 전체 인구 중 $65$세 이상 인구 비율인 <b>고령화율</b>($\\dfrac{\\text{65세 이상 인구}}{\\text{총인구}} \\times 100$)은 자연증감과는 별도의 연령 구조 지표이며, $20\\%$ 이상이면 <b>초고령 사회</b>에 해당합니다.</p>",
+      "figure_title": "농어촌 고령화·돌봄 공백 통합 탐구 자료 (접근 시간 · 주민 설문 · 제도 조건)",
+      "svg": "<svg role=\"img\" aria-label=\"읍·면별 돌봄기관 평균 접근 시간 막대그래프와 주민 설문 우선 요구 및 군청 예산 조건을 결합한 통합 탐구 자료\" viewBox=\"0 0 640 222\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Accessibility bar chart -->\n  <rect x=\"14\" y=\"12\" width=\"302\" height=\"198\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect>\n  <text x=\"165\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">① 읍·면별 돌봄기관 대중교통 접근 시간(분)</text>\n  <line x1=\"66\" y1=\"162\" x2=\"294\" y2=\"162\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <line x1=\"66\" y1=\"162\" x2=\"66\" y2=\"50\" stroke=\"#52525b\" stroke-width=\"1.3\"></line>\n  <!-- Y ticks: 0, 20, 40, 60 -->\n  <line x1=\"66\" y1=\"128\" x2=\"290\" y2=\"128\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"></line>\n  <line x1=\"66\" y1=\"94\" x2=\"290\" y2=\"94\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"></line>\n  <line x1=\"66\" y1=\"60\" x2=\"290\" y2=\"60\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"></line>\n  <text x=\"60\" y=\"166\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">0</text>\n  <text x=\"60\" y=\"132\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">20</text>\n  <text x=\"60\" y=\"98\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">40</text>\n  <text x=\"60\" y=\"64\" text-anchor=\"end\" font-size=\"10\" fill=\"#52525b\">60</text>\n  <!-- Bars: A읍(14분), B면(38분), C면(52분) -->\n  <rect x=\"92\" y=\"138\" width=\"44\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1.2\"></rect>\n  <text x=\"114\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">14분</text>\n  <text x=\"114\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#111318\">A읍(중심)</text>\n\n  <rect x=\"164\" y=\"97\" width=\"44\" height=\"65\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.2\"></rect>\n  <text x=\"186\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">38분</text>\n  <text x=\"186\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#111318\">B면</text>\n\n  <rect x=\"236\" y=\"74\" width=\"44\" height=\"88\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.2\"></rect>\n  <text x=\"258\" y=\"69\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"800\" fill=\"#b91c1c\">52분</text>\n  <text x=\"258\" y=\"178\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">C면(산간)</text>\n  <text x=\"165\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">※ C면 65세 이상 비율 44% · 버스 배차 1일 3회</text>\n\n  <!-- Right: Survey & Conditions -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"198\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 주민 의견 조사 및 제도·윤리 조건</text>\n  <rect x=\"342\" y=\"46\" width=\"270\" height=\"48\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"></rect>\n  <text x=\"354\" y=\"64\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a8a\">주민 설문 1순위 (68%)</text>\n  <text x=\"354\" y=\"82\" font-size=\"10.5\" fill=\"#52525b\">“멀리 이동하기 어렵다. 찾아오는 돌봄·셔틀 필요”</text>\n\n  <rect x=\"342\" y=\"102\" width=\"270\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fcd34d\"></rect>\n  <text x=\"354\" y=\"120\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">사회적 조건 (군청 예산·제도)</text>\n  <text x=\"354\" y=\"137\" font-size=\"10.5\" fill=\"#52525b\">대형 센터 신축 예산 부족 → 순회 버스·방문 돌봄 가능</text>\n\n  <rect x=\"342\" y=\"154\" width=\"270\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#f9a8d4\"></rect>\n  <text x=\"354\" y=\"172\" font-size=\"11\" font-weight=\"800\" fill=\"#be185d\">윤리적 기준 (노인 인권·형평성)</text>\n  <text x=\"354\" y=\"189\" font-size=\"10.5\" fill=\"#52525b\">거주지와 무관한 기본 돌봄 보장 · 지역 공동체 연대</text>\n</svg>",
+      "figure_caption": "공간적 접근 시간 격차(①), 주민 요구·예산 제도·인권 기준(②)을 결합해야 현실적이고 정의로운 해결 방안이 나온다.",
+      "worked_example": {
+        "title": "지역 고령화·돌봄 공백 자료에 통합적 관점 적용하기",
+        "problem": "위 도판 ①·②는 초고령 농어촌 지역인 ○○군의 돌봄 실태 자료이다. 이 자료를 근거로 [10통사1-01-02]의 취지에 맞게 시간·공간·사회·윤리적 관점을 결합한 해결 방안을 제안하시오.",
+        "idea": "단순히 ‘대형 센터를 A읍에 하나 더 짓자’는 해법은 C면 접근 시간(52분)과 예산 조건, 주민 설문(68%)에 모두 어긋난다!",
+        "steps": [
+          "<b>시간·공간적 진단</b>: 고령화 심화 추세 속에서 C면은 65세 이상 비율이 44%이고 돌봄기관 접근 시간이 52분(A읍의 약 3.7배)으로 공간적 접근 격차가 뚜렷하다.",
+          "<b>사회적 조건 결합</b>: 대형 센터 신축 예산이 부족하므로, 기존 읍·면 복지관을 거점으로 <b>이동형 방문 돌봄 제도와 수요 응답형 순회 셔틀</b>을 운영하는 제도 개선이 타당하다.",
+          "<b>윤리적 가치 반영</b>: 주민 설문(68%)의 요구를 반영해 외곽 산간 지역 어르신도 동등하게 돌봄을 받을 수 있도록 형평성과 노인 인권을 보장하고, 이웃 돌봄 공동체 문화를 확산한다."
+        ],
+        "why": "22개정 통합사회에서는 4관점을 단순히 분류하는 데서 나아가, 제시된 그래프·설문·제도 조건을 근거로 실현 가능한 통합 해결 방안을 도출하는 역량이 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 질문 초점·판단 근거 판별법",
+        "title": "단어 하나가 아니라 ‘질문의 초점’과 ‘판단 근거’를 확인하라!",
+        "body": "제시문에 ‘인구’나 ‘법’ 같은 단어가 보인다고 기계적으로 찍으면 함정에 걸립니다. 탐구 질문의 초점과 판단 근거가 <b>① 시대 변화·역사적 인과</b>면 시간적, <b>② 분포·입지·이동·접근 격차</b>면 공간적, <b>③ 제도·정책·예산·사회 구조</b>면 사회적, <b>④ 인권·형평성·도덕적 책임</b>이면 윤리적 관점으로 판별하세요!"
+      },
+      "think_break": {
+        "question": "‘공정무역 초콜릿’을 조사할 때 “카카오 농장이 적도 부근 서아프리카에 집중된 이유”는 어떤 관점일까요?",
+        "hint": "적도 부근 기후 조건과 서아프리카라는 지역적 분포를 묻고 있습니다!",
+        "answer": "<b>공간적 관점</b>입니다!",
+        "explanation": "작물 재배에 알맞은 자연환경(열대 기후)과 생산 지역의 공간적 분포를 탐구하므로 공간적 관점에 해당합니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 새벽배송 속 통합사회",
+    "title": "밤 11시에 주문한 우유가 아침 6시에 문 앞에 — ‘새벽배송’을 4개의 렌즈로 보면?",
+    "story": "<p>밤늦게 스마트폰으로 식재료를 주문하면 다음 날 아침 현관 앞에 신선하게 도착하는 <b>새벽배송</b>. 이 익숙한 서비스에도 네 가지 관점이 고스란히 겹쳐 있습니다. 맞벌이·1인 가구가 늘어나며 오프라인 재래시장에서 온라인·당일·새벽 장보기로 소비 문화가 바뀌어 온 흐름은 <b>시간적 관점</b>입니다. 수도권·대도시 외곽에 대형 물류센터가 집중되고 냉장 배송망(콜드체인)이 뻗어 있는 반면, 비수도권 농어촌에서는 서비스 이용이 어려운 배송 격차는 <b>공간적 관점</b>이죠.</p><p>여기에 플랫폼 유통 기업의 경쟁 구조, 야간근로 수당과 택배 노동자 보호 법·제도를 분석하면 <b>사회적 관점</b>, 소비자의 편리함과 야간 노동자의 건강권·일회용 보냉 포장재 폐기물에 대한 책임을 성찰하면 <b>윤리적 관점</b>이 됩니다. 결국 통합적 관점은 교과서 속 암기 개념이 아니라, 일상 속 서비스 뒤에 숨은 연결고리를 입체적으로 읽어 내는 ‘현실 해독기’입니다!</p>",
+    "takeaway": "일상 속 익숙한 서비스 하나라도 4개의 렌즈로 바라보면, 뉴스와 세상이 입체적으로 읽히기 시작한다!"
+  },
+  "math_history": {
+    "era": "고대 그리스 · 19~20세기 사회과학",
+    "mathematician": "아리스토텔레스 · 에드워드 윌슨(E. O. Wilson)",
+    "title": "지식을 쪼개던 시대에서 다시 잇는 ‘통섭(Consilience)’의 시대로",
+    "story": "<p>고대 그리스의 철학자 <strong>아리스토텔레스</strong>는 윤리학·정치학·자연학 등 여러 영역을 폭넓게 저술하며, 인간 개인의 삶과 공동체(폴리스)의 문제를 서로 연결된 탐구 대상으로 다루었습니다. 그러나 근대 이후 학문이 빠르게 발전하면서 역사학·지리학·사회학·윤리학이 각자의 전문 영역으로 세분화되었습니다.</p><p>전문화는 깊은 지식을 낳았지만, 기후위기나 저출생·고령화처럼 여러 요인이 얽힌 복합 문제 앞에서는 한 가지 시각만으로 한계가 드러났습니다. 생물학자 <strong>에드워드 윌슨</strong>은 1998년 저서 《통섭(Consilience)》에서 인문·사회·자연과학의 지식을 서로 연결해 통합적으로 이해하려는 시도를 제시했습니다. 고등학교에 ‘통합사회’ 교과가 도입된 취지 역시 학문 간 경계를 넘어 사회 현상을 입체적으로 탐구하는 역량을 기르는 데 있습니다.</p>",
+    "legacy": "개별 학문의 깊이를 존중하되 경계를 넘어 연결하는 ‘통합적 관점’은 21세기 복합 위기 시대의 필수 시민 역량이 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "법·정책 제안을 윤리적 관점으로 착각하기",
+      "wrong": "“환경 보호를 위해 일회용품 규제 법안을 제정해야 한다”를 윤리적 관점으로 분류한다.",
+      "missing_condition": "수단이 ‘법·제도·정책’이면 사회적 관점! 도덕적 가치·책임 판단일 때만 윤리적 관점!",
+      "right": "법안·규제·제도 마련은 ‘사회적 관점’, 자연과 미래 세대에 대한 도덕적 의무 강조가 ‘윤리적 관점’이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "사실 분석과 가치 성찰(개별 관점)을 배타적으로 분리하기",
+      "wrong": "“사실 분석은 사회적 관점, 가치 성찰은 윤리적 관점의 몫이므로 한 탐구에서 함께 쓸 수 없다”를 옳은 선지로 고른다.",
+      "missing_condition": "통합적 관점은 개별 관점을 분리·배제하는 게 아니라 서로 연결·종합하는 것!",
+      "right": "4가지 개별 관점을 기초로 삼아 사실 분석과 가치 성찰을 상호 보완적으로 결합하는 것이 통합적 관점이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "공간적 관점을 자연환경(기후·지형)으로만 좁혀 보기",
+      "wrong": "“수도권과 비수도권의 의료 기관 분포 차이”를 자연환경이 아니므로 사회적 관점이라고만 단정한다.",
+      "missing_condition": "공간적 관점에는 자연환경뿐 아니라 인문환경(교통·인구·시설 분포·지역 격차)도 포함!",
+      "right": "지역별 분포·입지·공간적 상호작용(이동·네트워크)은 모두 공간적 관점의 핵심 영역이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "시간적 관점",
+      "math": "과거 $\\to$ 현재 $\\to$ 미래 (역사적 맥락)",
+      "condition": "시대 배경 · 변천 · 연도 · 기원",
+      "counterexample": "단순 지역 비교(지도)는 공간적 관점"
+    },
+    {
+      "label": "공간적 관점",
+      "math": "위치 · 분포 · 환경 · 네트워크",
+      "condition": "자연환경 + 인문환경 + 지역 격차",
+      "counterexample": "자연환경만이 아니라 교통·인구 분포도 포함"
+    },
+    {
+      "label": "사회적 관점",
+      "math": "사회 구조 · 법 · 제도 · 정책",
+      "condition": "제도적 원인 · 권력/경제 구조 분석",
+      "counterexample": "‘~법 제정’은 윤리적이 아니라 사회적 관점"
+    },
+    {
+      "label": "윤리적 관점",
+      "math": "도덕적 가치 · 규범 · 정의 · 인권",
+      "condition": "옳고 그름 · 바람직한 방향 성찰",
+      "counterexample": "사실 분석이 아닌 ‘가치 판단·당위’ 중심"
+    },
+    {
+      "label": "통합적 관점",
+      "math": "시간 $+$ 공간 $+$ 사회 $+$ 윤리 종합",
+      "condition": "개별 관점 간 우열 없음 · 상호 보완",
+      "counterexample": "개별 관점 배제·무시 표현은 오답"
+    }
+  ]
+}

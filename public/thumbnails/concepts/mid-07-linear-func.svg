@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="중학수학 07단원 일차함수와 직선의 기울기·절편">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">중학수학 · 07단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 07</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="42" font-weight="700" letter-spacing="-0.6" fill="#141413">일차함수와 직선의 기울기·절편</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">기울기 m = y x의 기하적 의미, 평행·일치 조건, 두 직선의 교점과 연립방정식</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 202" preserveAspectRatio="xMidYMid meet">
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <!-- Left: Slope & intercept -->
+    <line x1="34" y1="146" x2="282" y2="146" stroke="#57534e" stroke-width="1.3"/>
+    <line x1="96" y1="24" x2="96" y2="178" stroke="#57534e" stroke-width="1.3"/>
+    <line x1="46" y1="162" x2="268" y2="38" stroke="#2b4560" stroke-width="2.2"/>
+    <!-- Slope triangle -->
+    <polyline points="136,112 216,112 216,67" fill="none" stroke="#8c3b32" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <circle cx="96" cy="134" r="3.8" fill="#2f5241" stroke="#fff" stroke-width="1.2"/>
+    <text x="66" y="132" font-size="11" font-weight="700" fill="#2f5241">(0, b)</text>
+    <text x="176" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8c3b32">Δx</text>
+    <text x="232" y="94" font-size="11.5" font-weight="700" fill="#8c3b32">Δy</text>
+    <text x="158" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">기울기 a = Δy / Δx</text>
+
+    <line x1="316" y1="24" x2="316" y2="188" stroke="#d6d2c9" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Right: Intersection = Solution -->
+    <line x1="348" y1="146" x2="606" y2="146" stroke="#57534e" stroke-width="1.3"/>
+    <line x1="402" y1="24" x2="402" y2="178" stroke="#57534e" stroke-width="1.3"/>
+    <line x1="364" y1="156" x2="586" y2="44" stroke="#2b4560" stroke-width="2"/>
+    <line x1="368" y1="42" x2="584" y2="158" stroke="#8c3b32" stroke-width="2"/>
+    <circle cx="482" cy="97" r="4.5" fill="#1a1917" stroke="#fff" stroke-width="1.4"/>
+    <line x1="482" y1="97" x2="482" y2="146" stroke="#9a968e" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="482" y1="97" x2="402" y2="97" stroke="#9a968e" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="494" y="88" font-size="11.5" font-weight="700" fill="#1a1917">교점 (p, q)</text>
+    <text x="478" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">그래프의 교점 = 연립방정식의 해</text>
+  </g>
+</svg>
+  </g>
+</svg>

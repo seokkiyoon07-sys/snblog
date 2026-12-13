@@ -1,0 +1,250 @@
+{
+  "slug": "soc2-03-market",
+  "subject": "통합사회",
+  "series": "통합사회2",
+  "unit_no": 3,
+  "unit_name": "시장경제와 지속가능발전",
+  "subtitle": "보이지 않는 손이 멈출 때부터 비교우위·금융 설계까지 — 자본주의 전개 · 시장 실패 · 기회비용 · 국제 분업 · 생애주기 자산 관리",
+  "tagline": "경제학의 모든 원리는 ‘희소성 앞에서 가장 똑똑한 선택을 하는 법’으로 통합니다. 기회비용·비교우위·위험 분산만 꿰뚫으면 통합사회 경제 파트는 100% 정복입니다!",
+  "reading_minutes": 18,
+  "difficulty_range": "교과서 핵심 ~ 수능 고난도 계산(기회비용·비교우위·금융 포트폴리오)",
+  "standards": [
+    "[10통사2-03-01] 자본주의의 역사적 전개 과정과 그 특징을 조사하고, 시장과 정부의 관계를 중심으로 다양한 삶의 방식을 비교 평가한다.",
+    "[10통사2-03-02] 합리적 선택의 의미와 그 한계를 파악하고, 지속가능발전을 위해 요청되는 정부, 기업가, 노동자, 소비자의 바람직한 역할과 책임에 관해 탐구한다.",
+    "[10통사2-03-03] 금융 자산의 특징과 자산 관리의 원칙을 토대로 금융 생활을 설계하고, 경제적, 사회적 환경의 변화가 금융과 관련한 의사 결정에 미치는 영향을 탐구한다.",
+    "[10통사2-03-04] 자원, 노동, 자본의 지역 분포에 따른 국제 분업과 무역의 필요성을 이해하고, 지속가능발전에 기여하는 국제무역의 방안을 탐색한다."
+  ],
+  "sources": [
+    "2022 개정 교육과정 통합사회2 교과서 (Ⅲ. 시장경제와 지속가능발전)",
+    "애덤 스미스 《국부론》 · 데이비드 리카도 《정치경제학 및 과세의 원리》 · 케인스 《일반이론》 기반 SN 재구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "왜 자본주의는 100년마다 ‘작은 정부’와 ‘큰 정부’ 사이를 오갈까?",
+    "body": "우리가 매일 편의점에서 물건을 사고, 알바로 돈을 벌고, 해외 직구로 스마트폰을 사는 이 모든 활동이 바로 <b>시장경제(자본주의)</b>입니다. 애덤 스미스가 말한 ‘보이지 않는 손(가격 기구)’은 놀라울 만큼 효율적이지만, 1929년 대공황과 2008년 글로벌 금융위기처럼 시장 혼자서 해결하지 못하는 <b>시장 실패</b>도 반복되었습니다.<br/><br/>이 단원은 통합사회2에서 계산 문제와 자료 해석이 가장 많이 나오는 핵심 승부처입니다! 자본주의 4단계 역사, 시장 실패 3대 유형과 정부 역할, <b>기회비용과 매몰비용</b> 계산, 리카도의 <b>비교우위</b> 표 풀이, 그리고 <b>예금·주식·채권</b>과 생애주기 금융 설계까지 빠짐없이 마스터해 봅시다.",
+    "figure_title": "자본주의의 역사적 전개 4단계 (상업 → 산업 → 수정 → 신자유주의)",
+    "svg": "<svg role=\"img\" aria-label=\"상업 자본주의, 산업 자본주의, 수정 자본주의, 신자유주의로 이어지는 자본주의 역사적 전개 타임라인\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"10\" y=\"10\" width=\"620\" height=\"220\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">자본주의의 진자 운동 — “시장이냐, 정부냐?”</text>\n\n  <!-- Step 1 -->\n  <rect x=\"24\" y=\"52\" width=\"134\" height=\"158\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/>\n  <text x=\"91\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">16~18세기</text>\n  <text x=\"91\" y=\"94\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">상업 자본주의</text>\n  <rect x=\"38\" y=\"106\" width=\"106\" height=\"24\" rx=\"6\" fill=\"#e2e8f0\"/>\n  <text x=\"91\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">중상주의 (보호)</text>\n  <text x=\"91\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">신항로 개척·무역</text>\n  <text x=\"91\" y=\"170\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">절대왕정 상업 보호</text>\n  <text x=\"91\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">유통 과정 이윤</text>\n\n  <line x1=\"160\" y1=\"130\" x2=\"174\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s3h-arr)\"/>\n\n  <!-- Step 2 -->\n  <rect x=\"178\" y=\"52\" width=\"134\" height=\"158\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"245\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">18세기 말~</text>\n  <text x=\"245\" y=\"94\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">산업 자본주의</text>\n  <rect x=\"192\" y=\"106\" width=\"106\" height=\"24\" rx=\"6\" fill=\"#2563eb\"/>\n  <text x=\"245\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#ffffff\">작은 정부 (시장)</text>\n  <text x=\"245\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">애덤 스미스</text>\n  <text x=\"245\" y=\"170\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">보이지 않는 손</text>\n  <text x=\"245\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">→ 1929 대공황!</text>\n\n  <line x1=\"314\" y1=\"130\" x2=\"328\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s3h-arr)\"/>\n\n  <!-- Step 3 -->\n  <rect x=\"332\" y=\"52\" width=\"134\" height=\"158\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"399\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">1930~1970년대</text>\n  <text x=\"399\" y=\"94\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">수정 자본주의</text>\n  <rect x=\"346\" y=\"106\" width=\"106\" height=\"24\" rx=\"6\" fill=\"#16a34a\"/>\n  <text x=\"399\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#ffffff\">큰 정부 (개입)</text>\n  <text x=\"399\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">케인스 · 뉴딜 정책</text>\n  <text x=\"399\" y=\"170\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">공공사업 · 복지 확대</text>\n  <text x=\"399\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">→ 1970 스태그플레이션!</text>\n\n  <line x1=\"468\" y1=\"130\" x2=\"482\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#s3h-arr)\"/>\n\n  <!-- Step 4 -->\n  <rect x=\"486\" y=\"52\" width=\"130\" height=\"158\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"551\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">1980년대~</text>\n  <text x=\"551\" y=\"94\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">신자유주의</text>\n  <rect x=\"498\" y=\"106\" width=\"106\" height=\"24\" rx=\"6\" fill=\"#d97706\"/>\n  <text x=\"551\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#ffffff\">다시 작은 정부</text>\n  <text x=\"551\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">하이에크·프리드먼</text>\n  <text x=\"551\" y=\"170\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">규제완화·민영화·감세</text>\n  <text x=\"551\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">→ 2008 금융위기</text>\n</svg>",
+    "figure_caption": "자본주의는 대공황(시장 실패)을 겪으며 수정 자본주의(큰 정부)로, 스태그플레이션(정부 실패)을 겪으며 신자유주의(작은 정부)로 진화해 왔다.",
+    "roadmap": [
+      {
+        "step": "01. 자본주의 전개와 시장 실패",
+        "desc": "상업·산업·수정·신자유주의 & 독과점·외부효과·공공재"
+      },
+      {
+        "step": "02. 합리적 선택과 기회비용",
+        "desc": "명시적+암묵적 비용, 매몰비용 제외, 경제 주체의 역할"
+      },
+      {
+        "step": "03. 국제 분업과 비교우위",
+        "desc": "절대우위 vs 비교우위, 기회비용 표 계산, 교역 조건"
+      },
+      {
+        "step": "04. 금융 자산과 생애주기 설계",
+        "desc": "예금·채권·주식의 안전·수익·유동성 & 분산 투자"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "자본주의의 전개, 경제체제 비교, 그리고 시장 실패와 정부 역할",
+      "tldr": "시장경제·계획경제·혼합경제는 가격 형성과 자원 배분 방식이 다르다. 시장 실패(독과점·외부효과·공공재 부족)가 발생하면 정부가 규제·조세·보조금·직접 공급으로 개입한다!",
+      "concept_html": "<p>자본주의는 사유재산권과 시장 가격 기구를 바탕으로 <b>상업 자본주의(중상주의) → 산업 자본주의(애덤 스미스, 작은 정부) → 수정 자본주의(케인스, 대공황 극복, 큰 정부) → 신자유주의(1970년대 석유파동·스태그플레이션 극복, 규제 완화·민영화)</b>로 전개되어 왔습니다.</p><p>시장과 정부의 관계를 기준으로 <b>경제체제 3유형</b>을 먼저 비교해 둡시다!</p><table class='cmp-table'><thead><tr><th>구분</th><th>시장경제 체제</th><th>계획경제 체제</th><th>혼합경제 체제</th></tr></thead><tbody><tr><td><b>가격 형성</b></td><td>시장 수요·공급에 의한 자유 가격 결정</td><td>국가의 중앙 계획·통제에 의한 결정</td><td>시장 가격 원칙 + 필요 시 정부 보완</td></tr><tr><td><b>자원 배분</b></td><td>개인·기업의 자유로운 선택과 경쟁</td><td>국가의 생산·분배 계획</td><td>시장 기능 중심 + 정부의 시장 실패 교정</td></tr><tr><td><b>장점과 한계</b></td><td>효율성·창의성↑ / 빈부격차·시장 실패 우려</td><td>형평성·기본 생계 추구 / 유인 저하·비효율</td><td>효율성과 형평성 조화 추구 (현대 대부분 국가)</td></tr></tbody></table><p>시장경제는 기본적으로 효율적이지만, 다음과 같은 <b>시장 실패</b>가 발생할 때는 정부의 교정 역할이 필수적입니다:</p><ul><li><b>불완전 경쟁(독과점)</b>: 소수 기업이 시장을 지배해 가격을 올리고 생산량을 줄임 → 정부는 <b>공정거래법</b>으로 담합과 독과점을 규제합니다.</li><li><b>외부효과</b>: 거래 당사자가 아닌 제3자에게 의도치 않은 이익(<b>외부경제</b>: 예방접종, 양봉업)이나 손해(<b>외부불경제</b>: 공장 매연, 층간소음)를 주고도 대가를 주고받지 않는 현상. 외부경제는 사회 최적 수준보다 <b>과소 생산·소비</b>되므로 <b>보조금·세금 감면</b>을, 외부불경제는 <b>과다 생산·소비</b>되므로 <b>조세(환경세)·벌금·규제</b>를 부과합니다.</li><li><b>공공재 부족</b>: 국방·치안·가로등처럼 여러 사람이 함께 써도 줄지 않고(<b>비경합성</b>), 돈을 안 낸 사람을 배제할 수 없는(<b>비배제성</b>) 재화는 <b>무임승차 문제</b> 때문에 민간이 충분히 공급하지 않습니다 → 정부가 세금으로 직접 공급합니다.</li></ul>",
+      "figure_title": "시장 실패 3대 유형과 정부의 교정 수단 매칭",
+      "svg": "<svg role=\"img\" aria-label=\"시장 실패 3대 유형(독과점, 외부효과, 공공재 부족)과 정부의 교정 정책 매칭 다이어그램\" viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#16a34a\"/>\n    </marker>\n  </defs>\n  <text x=\"166\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">시장 실패 3대 유형 (자원 배분 비효율)</text>\n  <text x=\"488\" y=\"26\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">정부의 교정 수단</text>\n\n  <!-- Row 1: 독과점 -->\n  <rect x=\"14\" y=\"40\" width=\"304\" height=\"54\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.2\"/>\n  <text x=\"28\" y=\"61\" font-size=\"12\" font-weight=\"800\" fill=\"#b91c1c\">1. 불완전 경쟁 (독과점 · 담합)</text>\n  <text x=\"28\" y=\"81\" font-size=\"11\" fill=\"#7f1d1d\">소수 기업이 가격 인상·공급 축소 → 소비자 피해</text>\n  <line x1=\"322\" y1=\"67\" x2=\"352\" y2=\"67\" stroke=\"#16a34a\" stroke-width=\"1.8\" marker-end=\"url(#s3s1-arr)\"/>\n  <rect x=\"358\" y=\"40\" width=\"268\" height=\"54\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.2\"/>\n  <text x=\"372\" y=\"61\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">공정 거래 정책 · 규제</text>\n  <text x=\"372\" y=\"81\" font-size=\"11\" fill=\"#166534\">독과점 규제, 담합 과징금, 공정 경쟁 촉진</text>\n\n  <!-- Row 2: 외부효과 -->\n  <rect x=\"14\" y=\"106\" width=\"304\" height=\"54\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#fcd34d\" stroke-width=\"1.2\"/>\n  <text x=\"28\" y=\"127\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">2. 외부효과 (외부경제 · 외부불경제)</text>\n  <text x=\"28\" y=\"147\" font-size=\"11\" fill=\"#92400e\">예방접종(과소 생산·소비) / 환경오염(과다 생산)</text>\n  <line x1=\"322\" y1=\"133\" x2=\"352\" y2=\"133\" stroke=\"#16a34a\" stroke-width=\"1.8\" marker-end=\"url(#s3s1-arr)\"/>\n  <rect x=\"358\" y=\"106\" width=\"268\" height=\"54\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.2\"/>\n  <text x=\"372\" y=\"127\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">유인 제공 (보조금 / 조세·벌금)</text>\n  <text x=\"372\" y=\"147\" font-size=\"11\" fill=\"#166534\">외부경제→보조금·세금감면 / 불경제→환경세</text>\n\n  <!-- Row 3: 공공재 -->\n  <rect x=\"14\" y=\"172\" width=\"304\" height=\"54\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#93c5fd\" stroke-width=\"1.2\"/>\n  <text x=\"28\" y=\"193\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">3. 공공재 부족 (비경합성 + 비배제성)</text>\n  <text x=\"28\" y=\"213\" font-size=\"11\" fill=\"#1e3a8a\">국방·치안·가로등 → 무임승차로 민간 생산 부족</text>\n  <line x1=\"322\" y1=\"199\" x2=\"352\" y2=\"199\" stroke=\"#16a34a\" stroke-width=\"1.8\" marker-end=\"url(#s3s1-arr)\"/>\n  <rect x=\"358\" y=\"172\" width=\"268\" height=\"54\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.2\"/>\n  <text x=\"372\" y=\"193\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">정부의 직접 생산 · 공급</text>\n  <text x=\"372\" y=\"213\" font-size=\"11\" fill=\"#166534\">조세를 재원으로 국방·치안·도로 등 직접 공급</text>\n</svg>",
+      "figure_caption": "외부경제는 ‘과소’이므로 보조금으로 늘리고, 외부불경제는 ‘과다’이므로 세금·규제로 줄이는 것이 핵심 방향이다.",
+      "worked_example": {
+        "title": "외부효과 유형 판별과 정부 정책 연결하기",
+        "problem": "다음 (가), (나) 사례가 어떤 시장 실패에 해당하는지 밝히고, 시장 거래량과 사회적 최적 수준을 비교한 뒤 적절한 정부 대책을 제시하시오.<br/>(가) 독감 예방접종을 맞으면 본인뿐 아니라 주변 사람들의 감염 위험도 낮아진다.<br/>(나) 제지 공장이 폐수 정화 비용을 아끼기 위해 하천에 오염 물질을 무단 방류하여 하류 어민들이 피해를 본다.",
+        "idea": "(가)는 제3자에게 이익을 주는 <b>소비의 외부경제</b>, (나)는 제3자에게 피해를 주는 <b>생산의 외부불경제</b>!",
+        "steps": [
+          "(가)는 <b>외부경제(긍정적 외부효과)</b>로, 사회적 편익이 사적 편익보다 크므로 시장에서는 사회 최적 수준보다 <b>과소 소비</b>된다.",
+          "(가)의 정부 대책: 무료 예방접종 지원, 보조금 지급, 세금 감면 등을 통해 소비를 늘린다.",
+          "(나)는 <b>외부불경제(부정적 외부효과)</b>로, 사회적 비용이 사적 비용보다 크므로 시장에서는 사회 최적 수준보다 <b>과다 생산</b>된다.",
+          "(나)의 정부 대책: 오염 배출 부과금(환경세)·과태료·배출권 거래제 등으로 사적 비용에 환경 비용을 반영해 생산량 감축을 유도하거나, 정화 시설 설치 의무화로 단위 생산당 오염 배출 자체를 저감한다."
+        ],
+        "why": "외부효과 문제는 ‘과소 vs 과다’ 방향을 거꾸로 고르는 실수가 가장 잦습니다. 좋은 일(외부경제)은 시장에 맡기면 너무 적게(과소), 나쁜 일(외부불경제)은 너무 많이(과다) 일어난다고 기억하세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 공공재 vs 공유자원 구별법",
+        "title": "공공재는 ‘비경합 + 비배제’, 공유자원은 ‘경합 + 비배제’!",
+        "body": "국방·가로등(공공재)은 내가 써도 남이 쓸 양이 안 줄지만(비경합), 공해상의 물고기나 무료 공용 목초지(<b>공유자원</b>)는 내가 잡으면 남이 잡을 물고기가 줄어듭니다(경합성!). 그래서 공유자원은 남획으로 고갈되는 <b>‘공유지의 비극’</b>이 발생합니다."
+      },
+      "think_break": {
+        "question": "1970년대 석유 파동으로 경기 침체(실업 증가)와 물가 상승(인플레이션)이 동시에 찾아온 현상을 무엇이라 하며, 이로 인해 어떤 사상이 대두되었을까요?",
+        "hint": "Stagnation(침체) + Inflation(물가 상승)의 합성어입니다!",
+        "answer": "스태그플레이션(Stagflation)이며, 수정 자본주의의 한계(정부 실패)가 드러나면서 ‘신자유주의’가 대두되었습니다.",
+        "explanation": "수정 자본주의의 케인스 처방(정부 지출 확대)을 쓰면 물가가 더 오르고, 긴축하면 실업이 더 늘어나는 딜레마에 빠지면서 시장 기능을 다시 강조하는 신자유주의로 전환되었습니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "합리적 선택과 기회비용 · 매몰비용",
+      "tldr": "기회비용 = 명시적 비용 + 암묵적 비용(포기한 대안 중 가장 큰 가치 딱 1개)! 이미 회수 불가능한 매몰비용은 선택에서 제외하라.",
+      "concept_html": "<p>자원은 한정되어 있는데 인간의 욕구는 무한한 상태, 즉 <b>희소성</b> 때문에 우리는 매 순간 선택을 해야 합니다. 이때 <b>합리적 선택</b>이란 최소 비용으로 최대 편익을 얻는 것, 즉 <b>순편익(편익 − 기회비용)이 가장 큰 대안</b>을 고르는 것입니다.</p><div class='formula-box'><div class='cond-tag'>합리적 선택 핵심 공식 · 매몰비용 제외!</div>$$\\text{기회비용} = \\text{명시적 비용} + \\text{암묵적 비용}$$$$\\text{순편익} = \\text{편익} - \\text{기회비용} \\gt 0$$</div><ul><li><b>명시적 비용</b>: 그 선택을 위해 실제로 화폐를 지출하는 비용 (예: 입장료, 등록금).</li><li><b>암묵적 비용</b>: 그 선택을 함으로써 포기한 다른 대안들 중 <b>가장 가치가 큰 단 1개</b>의 가치 (예: 포기한 아르바이트 급여).</li><li><b>매몰비용(Sunk Cost)</b>: 이미 지출해서 어떤 선택을 하든 되돌려 받을 수 없는 비용 (예: 환불 불가 티켓). 합리적 선택을 할 때는 <b>절대 고려하면 안 됩니다!</b></li></ul><p>한편 개인의 합리적 선택이 언제나 사회 전체의 바람직한 결과로 이어지지는 않으므로(합리적 선택의 한계), 지속가능발전을 위해 <b>경제 주체별 역할과 책임</b>이 함께 요구됩니다.</p><table class='cmp-table'><thead><tr><th>경제 주체</th><th>바람직한 역할과 책임</th></tr></thead><tbody><tr><td><b>정부</b></td><td>공정 경쟁 질서 확립, 시장 실패 교정, 공공재 공급, 사회 안전망 구축</td></tr><tr><td><b>기업가</b></td><td>혁신과 도전의 <b>기업가 정신</b> 발휘, 투명 경영 및 사회적 책임(CSR·ESG) 실천</td></tr><tr><td><b>노동자</b></td><td>성실한 근로와 역량 개발, <b>노동 3권(단결권·단체교섭권·단체행동권)</b>을 통한 정당한 권익 보호</td></tr><tr><td><b>소비자</b></td><td>합리적 소비를 넘어 인권·환경·공정무역을 고려하는 <b>윤리적 소비</b>와 <b>소비자 주권</b> 실천</td></tr></tbody></table>",
+      "figure_title": "기회비용(명시적+암묵적) 구성과 매몰비용 제외 원칙",
+      "svg": "<svg role=\"img\" aria-label=\"명시적 비용과 암묵적 비용을 더한 기회비용 구조와 매몰비용 제외 원칙 시각화\" viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Opportunity Cost breakdown -->\n  <rect x=\"14\" y=\"14\" width=\"372\" height=\"202\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"200\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">기회비용 = 명시적 비용 + 암묵적 비용</text>\n\n  <!-- Stacked bar visual -->\n  <rect x=\"32\" y=\"56\" width=\"164\" height=\"54\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"114\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">명시적 비용</text>\n  <text x=\"114\" y=\"97\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">실제 지출한 화폐 (티켓값)</text>\n\n  <text x=\"206\" y=\"88\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111318\">+</text>\n\n  <rect x=\"216\" y=\"56\" width=\"154\" height=\"54\" rx=\"9\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.3\"/>\n  <text x=\"293\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#6d28d9\">암묵적 비용</text>\n  <text x=\"293\" y=\"97\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">포기한 최선 대안 가치</text>\n\n  <!-- Bracket / Result -->\n  <rect x=\"32\" y=\"126\" width=\"338\" height=\"36\" rx=\"9\" fill=\"#111318\"/>\n  <text x=\"201\" y=\"149\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">합리적 선택: 편익 − 기회비용 최대 (동률 시 무차별)</text>\n\n  <text x=\"201\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">※ 포기한 대안이 여러 개면 ‘전부 더하는 게 아니라’</text>\n  <text x=\"201\" y=\"203\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">가장 가치 큰 딱 1개만 암묵적 비용!</text>\n\n  <!-- Right: Sunk Cost Warning -->\n  <rect x=\"400\" y=\"14\" width=\"226\" height=\"202\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"513\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">매몰비용 (Sunk Cost)</text>\n  <rect x=\"418\" y=\"52\" width=\"190\" height=\"50\" rx=\"9\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"513\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#991b1b\">이미 지출해 회수 불가!</text>\n  <text x=\"513\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">예: 환불 불가 영화표·가입비</text>\n\n  <rect x=\"418\" y=\"114\" width=\"190\" height=\"86\" rx=\"9\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.3\"/>\n  <text x=\"513\" y=\"138\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">선택 시 고려 금지 (X)</text>\n  <text x=\"513\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">“표값이 아까워서 재미없는</text>\n  <text x=\"513\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">영화를 끝까지 본다” = 비합리!</text>\n  <text x=\"513\" y=\"193\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">앞으로의 편익·비용만 비교</text>\n</svg>",
+      "figure_caption": "포기한 대안이 2개 이상일 때 모두 더하지 말고 최선 대안 1개만 암묵적 비용으로 계산하며, 매몰비용은 의사결정에서 과감히 잊어야 한다.",
+      "worked_example": {
+        "title": "기회비용과 순편익 계산하기 (수능·내신 1순위 계산형)",
+        "problem": "주말 오후 2시간 동안 갑에게는 세 가지 선택지가 있다(<b>단, 영화표는 아직 구매하지 않았다</b>). 갑이 ‘영화 관람’을 선택했을 때의 명시적 비용, 암묵적 비용, 기회비용, 순편익을 모두 구하시오.<br/>• ① 영화 관람: 티켓값 $15{,}000$원, 기대 편익 $40{,}000$원<br/>• ② 카페 아르바이트: 시급 $10{,}000$원 $\\times 2$시간 $= 20{,}000$원 (비용 $0$원)<br/>• ③ 과외 아르바이트: $2$시간 급여 $30{,}000$원 (교통비 $2{,}000$원 지출)",
+        "idea": "영화 관람을 고르면 ②(순가치 $20{,}000$원)와 ③(순가치 $30{,}000 - 2{,}000 = 28{,}000$원)을 포기한다. 둘 중 <b>더 큰 가치 1개</b>가 암묵적 비용!",
+        "steps": [
+          "<b>명시적 비용</b>: 영화 티켓값 $= 15{,}000$원.",
+          "<b>포기한 대안들의 순가치 비교</b>: ② 카페 알바 $= 20{,}000$원, ③ 과외 알바 $= 30{,}000 - 2{,}000 = 28{,}000$원.",
+          "<b>암묵적 비용</b>: 포기한 대안 중 가장 가치가 큰 ③의 순가치 $= 28{,}000$원 (둘을 합해 $48{,}000$원이라 하면 오답!).",
+          "<b>기회비용</b>: $15{,}000 + 28{,}000 = 43{,}000$원.",
+          "<b>순편익</b>: $40{,}000 - 43{,}000 = -3{,}000$원 $\\lt 0$이므로 영화 관람은 합리적 선택이 아니다! (과외 알바가 최선)"
+        ],
+        "why": "포기한 대안이 여러 개일 때 ‘가장 큰 1개’만 뽑고, 그 대안에 드는 교통비 등 명시적 비용이 있다면 뺀 순가치를 비교하는 것이 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · ‘환불 불가’ vs ‘환불 가능’ 티켓 함정",
+        "title": "티켓이 ‘환불 불가’면 매몰비용(0원 취급), ‘전액 환불 가능’이면 기회비용에 포함!",
+        "body": "이미 산 $15{,}000$원짜리 영화표가 <b>환불 불가</b>라면, 영화를 보든 안 보든 $15{,}000$원은 날아간 돈(매몰비용)이므로 앞으로의 선택에서 제외합니다. 하지만 <b>환불 가능</b>하다면, 영화를 보는 순간 $15{,}000$원을 돌려받을 기회를 포기하므로 기회비용에 포함됩니다!"
+      },
+      "think_break": {
+        "question": "대학 등록금 $400$만 원을 내고 1학기를 다닌 학생이, 진로가 안 맞아 자퇴하고 창업할지 고민 중입니다. 이미 낸 등록금 $400$만 원이 아까워서 계속 다녀야 할까요?",
+        "hint": "이미 지나간 1학기 등록금은 자퇴하든 다니든 되돌려 받을 수 있을까요?",
+        "answer": "아니요! 이미 낸 1학기 등록금은 회수할 수 없는 ‘매몰비용’이므로 고민할 때 제외하고, 앞으로의 학업과 창업의 미래 편익·비용만 비교해야 합니다.",
+        "explanation": "매몰비용에 집착해 잘못된 선택을 계속 이어 가는 심리적 함정을 ‘매몰비용의 오류(콩코드 효과)’라고 합니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "국제 분업과 비교우위 — 왜 둘 다 잘하는 나라도 무역을 할까?",
+      "tldr": "두 나라의 생산비 구조가 다를 때 각자 ‘기회비용이 더 작은 재화(비교우위)’에 특화해 교역하면 두 나라 모두 이익을 얻는다!",
+      "concept_html": "<p>각 나라는 천연자원, 노동력, 자본·기술의 분포가 다르기 때문에 국제 분업과 무역을 합니다. 여기서 경제학자 <b>데이비드 리카도</b>의 <b>비교우위론</b>은 “두 나라의 생산비 구조가 다를 때(심지어 한 나라가 모든 재화에 절대우위를 가질 때에도) 왜 특화해 무역하면 모두 이익일까?”라는 의문을 완벽히 풀어 줍니다!</p><div class='formula-box'><div class='cond-tag'>비교우위 판별 공식 · X재 1단위 생산의 기회비용</div>$$\\text{X재 1단위 기회비용} = \\frac{\\text{포기하는 Y재 생산량}}{\\text{얻는 X재 생산량}} = \\frac{\\text{X재 1단위 생산 비용(시간)}}{\\text{Y재 1단위 생산 비용(시간)}}$$</div><p><b>공식 헷갈림 방지 팁!</b> 표에 <b>‘최대 생산량’</b>이 주어지면 <b>상대 재화 ÷ 내 재화</b>로, <b>‘1단위 생산 비용(또는 노동시간)’</b>이 주어지면 <b>내 재화 ÷ 상대 재화</b>로 계산합니다! 그렇게 구한 기회비용이 <b>더 작은 나라</b>가 그 재화에 <b>비교우위</b>를 가집니다.</p><p>특화 후 교역이 성립하려면 <b>교환 비율(교역 조건)</b>이 반드시 <b>두 나라의 기회비용 사이</b>에 있어야 합니다. 그래야 수출국은 자기 나라에서 포기한 것보다 더 많이 받고, 수입국은 직접 만드는 것보다 더 싸게 살 수 있기 때문입니다!</p>",
+      "figure_title": "갑국과 을국의 비교우위 특화 및 교역 조건 범위 도식 (노동투입량 표 기준 통일)",
+      "svg": "<svg role=\"img\" aria-label=\"갑국과 을국의 X재·Y재 1단위 생산 노동투입량 표를 통한 비교우위 특화(갑국 X재, 을국 Y재)와 교역 조건 범위(0.5 초과 2 미만) 시각화\" viewBox=\"0 0 640 242\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s3s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"12\" y=\"10\" width=\"616\" height=\"222\" rx=\"15\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">비교우위 3단계 공식 — 1단위 생산 노동투입량(명) 기준 통일</text>\n\n  <!-- Box 1: 갑국 -->\n  <rect x=\"26\" y=\"50\" width=\"184\" height=\"108\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"118\" y=\"72\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">갑국 (1단위 노동투입)</text>\n  <text x=\"118\" y=\"92\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#111318\">X재 2명  |  Y재 4명</text>\n  <line x1=\"40\" y1=\"102\" x2=\"196\" y2=\"102\" stroke=\"#bfdbfe\"/>\n  <text x=\"118\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">X재 기회비용 = Y재 0.5개 ★</text>\n  <text x=\"118\" y=\"143\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#52525b\">Y재 기회비용 = X재 2개</text>\n\n  <!-- Center Trade Arrows -->\n  <rect x=\"226\" y=\"64\" width=\"188\" height=\"80\" rx=\"11\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"320\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">상호 특화 &amp; 교환</text>\n  <text x=\"320\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">갑국: X재 특화·수출 →</text>\n  <text x=\"320\" y=\"129\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\">← 을국: Y재 특화·수출</text>\n\n  <!-- Box 2: 을국 -->\n  <rect x=\"430\" y=\"50\" width=\"184\" height=\"108\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"522\" y=\"72\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">을국 (1단위 노동투입)</text>\n  <text x=\"522\" y=\"92\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#111318\">X재 6명  |  Y재 3명</text>\n  <line x1=\"444\" y1=\"102\" x2=\"600\" y2=\"102\" stroke=\"#fde68a\"/>\n  <text x=\"522\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#52525b\">X재 기회비용 = Y재 2개</text>\n  <text x=\"522\" y=\"143\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">Y재 기회비용 = X재 0.5개 ★</text>\n\n  <!-- Bottom: Terms of Trade -->\n  <rect x=\"26\" y=\"170\" width=\"588\" height=\"50\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"191\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">양국 모두 이득을 보는 교역 조건 (X재 1단위당 Y재 교환 비율 p)</text>\n  <text x=\"320\" y=\"210\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">0.5 (갑국 기회비용)  &lt;  p  &lt;  2 (을국 기회비용)  ※ 경계(0.5·2)에서는 한 나라 이득 = 0</text>\n</svg>",
+      "figure_caption": "갑국은 X재 기회비용(Y재 0.5개)이 을국(Y재 2개)보다 작아 X재에 특화하고, 을국은 Y재 기회비용(X재 0.5개)이 갑국(X재 2개)보다 작아 Y재에 특화한다. 교역 조건이 $0.5 \\lt p \\lt 2$일 때 양국 모두 이익을 얻는다.",
+      "worked_example": {
+        "title": "‘1단위 생산 비용’ 표에서 비교우위와 교역 이득 구하기 (수능 핵심)",
+        "problem": "다음 표는 위 도판과 동일한 조건으로, 갑국과 을국이 X재와 Y재 각 1단위를 생산하는 데 필요한 <b>노동자 수(명)</b>를 나타낸다. 두 나라의 비교우위 재화와 양국이 모두 이익을 얻는 X재 1단위 교환 비율($p$)의 범위를 구하시오.<br/><table class='cmp-table'><thead><tr><th>구분</th><th>X재 1단위</th><th>Y재 1단위</th></tr></thead><tbody><tr><td>갑국</td><td>2명</td><td>4명</td></tr><tr><td>을국</td><td>6명</td><td>3명</td></tr></tbody></table>",
+        "idea": "표가 ‘생산량’이 아니라 <b>‘투입 비용(노동자 수)’</b>이므로 <b>내 재화 ÷ 상대 재화</b>로 기회비용을 구한다!",
+        "steps": [
+          "<b>갑국 기회비용</b>: X재 1단위 $= \\dfrac{2}{4} = \\text{Y재 } 0.5\\text{단위}$, Y재 1단위 $= \\dfrac{4}{2} = \\text{X재 } 2\\text{단위}$.",
+          "<b>을국 기회비용</b>: X재 1단위 $= \\dfrac{6}{3} = \\text{Y재 } 2\\text{단위}$, Y재 1단위 $= \\dfrac{3}{6} = \\text{X재 } 0.5\\text{단위}$.",
+          "<b>비교우위 판별</b>: X재 기회비용은 갑국($0.5$) $\\lt$ 을국($2$)이므로 <b>갑국이 X재 특화</b>! Y재 기회비용은 을국($0.5$) $\\lt$ 갑국($2$)이므로 <b>을국이 Y재 특화</b>!",
+          "<b>교역 조건 범위</b>: X재 1단위당 Y재 교환 비율 $p$가 <b>$0.5 \\lt p \\lt 2$</b>일 때 양국 모두 교역 이득을 얻는다(예: $p = 1$). 경계값인 $p = 0.5$ 또는 $p = 2$에서는 한 나라의 교역 이득이 $0$이 된다."
+        ],
+        "why": "표 제목이 ‘최대 생산량’인지 ‘1단위 생산 비용(시간·인원)’인지 맨 먼저 동그라미 치세요! 분자·분모가 정반대이기 때문에 표 제목 확인이 비교우위 풀이의 전부입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 2×2 표 크로스 곱셈 검산법",
+        "title": "생산량 표든 비용 표든 한 나라가 ‘두 재화 모두’ 비교우위를 가질 수는 없다!",
+        "body": "기회비용은 서로 역수 관계($\\text{X재 기회비용} \\times \\text{Y재 기회비용} = 1$)이므로, 갑국이 X재에 비교우위가 있으면 을국은 자동으로 Y재에 비교우위가 됩니다! 만약 계산했는데 한 나라가 두 재화 모두 비교우위로 나왔다면 계산 실수이니 즉시 검산하세요. (단, 두 나라 기회비용이 완전히 같으면 비교우위 없음!)"
+      },
+      "think_break": {
+        "question": "자유무역이 확대되면 소비자 선택의 폭이 넓어지고 경제가 성장하지만, 국내에서 어떤 부작용도 함께 나타날 수 있을까요?",
+        "hint": "비교열위(경쟁력이 약한) 산업의 기업과 노동자, 그리고 해외 경기 변동의 영향을 생각해 보세요!",
+        "answer": "경쟁력이 약한 국내 산업(예: 일부 농축산업·중소 제조업)이 위축되어 실업이 발생할 수 있고, 해외 경제 위기가 국내로 빠르게 전염될 수 있습니다.",
+        "explanation": "그래서 국가는 FTA 등 자유무역을 추진할 때 피해 산업 지원과 재교육 정책 같은 보완 대책을 함께 마련합니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "금융 자산의 특징과 생애 주기별 자산 관리",
+      "tldr": "안전성(원금 보장)과 수익성(높은 이익)은 상충 관계! 청년→중장년→노년 생애주기에 맞춰 예금·채권·주식을 분산 투자하라.",
+      "concept_html": "<p>우리는 평생 돈을 벌 수 있는 기간(생산연령기)은 한정되어 있지만, 소비는 태어나서 죽을 때까지 평생 계속됩니다. 그래서 소득이 소비보다 많은 중·장년기에 저축과 투자를 통해 노년기를 대비하는 <b>생애 주기별 금융 설계</b>가 필수적입니다!</p><p>금융 자산을 고를 때는 세 가지 기준을 봅니다: ① 원금이 손실되지 않을 정도인 <b>안전성</b>, ② 가격 상승이나 이자·배당으로 이익을 낼 정도인 <b>수익성</b>, ③ 필요할 때 손해 없이 빠르게 현금으로 바꿀 수 있는 정도인 <b>유동성(환금성)</b>.</p><table class='cmp-table'><thead><tr><th>금융 자산</th><th>특징 및 수익 원천</th><th>안전성</th><th>수익성</th><th>유동성</th><th>예금자보호법</th></tr></thead><tbody><tr><td><b>예금 (요구불·정기)</b></td><td>은행에 맡기고 <b>이자 수익</b></td><td><b>매우 높음</b></td><td>낮음</td><td>요구불 높음 / 정기 낮음</td><td><b>적용 O</b> (<b>2025년 9월 1일부터</b> 동일 금융회사별 1인당 원금과 소정의 이자를 합해 <b>1억 원</b> 한도)</td></tr><tr><td><b>채권 (국공채·회사채)</b></td><td>정부·기업에 돈을 빌려주고 받는 증서 (<b>이자 + 시세 차익</b>)</td><td>중간~높음</td><td>중간</td><td>중간</td><td>적용 X</td></tr><tr><td><b>주식</b></td><td>주식회사의 지분 증서 (<b>배당금 + 시세 차익</b>, 의결권)</td><td><b>낮음</b> (원금 손실 위험)</td><td><b>높음</b></td><td>높음 (상장주식 기준)</td><td>적용 X</td></tr></tbody></table><p>안전성과 수익성은 대체로 <b>상충(Trade-off) 관계</b>에 있으므로, “달걀을 한 바구니에 담지 말라”는 격언처럼 여러 자산에 나누어 담는 <b>분산 투자(포트폴리오)</b>가 자산 관리의 기본 원칙입니다!</p>",
+      "figure_title": "예금·채권·주식 특성 비교 & 생애 주기별 소득·소비 곡선",
+      "svg": "<svg role=\"img\" aria-label=\"예금, 채권, 주식의 안전성·수익성·유동성 비교와 생애 주기별 소득 및 소비 곡선\" viewBox=\"0 0 640 244\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Financial Assets bars -->\n  <rect x=\"14\" y=\"12\" width=\"296\" height=\"220\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"162\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">금융 자산 3종 (안전·수익·유동성)</text>\n\n  <!-- 예금 -->\n  <text x=\"26\" y=\"64\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">예금</text>\n  <text x=\"66\" y=\"56\" font-size=\"10.5\" fill=\"#52525b\">안전</text>\n  <rect x=\"96\" y=\"47\" width=\"150\" height=\"9\" rx=\"3\" fill=\"#2563eb\"/>\n  <text x=\"66\" y=\"70\" font-size=\"10.5\" fill=\"#52525b\">수익</text>\n  <rect x=\"96\" y=\"61\" width=\"46\" height=\"9\" rx=\"3\" fill=\"#93c5fd\"/>\n  <text x=\"66\" y=\"84\" font-size=\"10.5\" fill=\"#52525b\">유동</text>\n  <rect x=\"96\" y=\"75\" width=\"142\" height=\"9\" rx=\"3\" fill=\"#16a34a\"/>\n  <text x=\"298\" y=\"68\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#15803d\">1억 보호</text>\n\n  <!-- 채권 -->\n  <text x=\"26\" y=\"126\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">채권</text>\n  <text x=\"66\" y=\"116\" font-size=\"10.5\" fill=\"#52525b\">안전</text>\n  <rect x=\"96\" y=\"107\" width=\"110\" height=\"9\" rx=\"3\" fill=\"#16a34a\"/>\n  <text x=\"66\" y=\"130\" font-size=\"10.5\" fill=\"#52525b\">수익</text>\n  <rect x=\"96\" y=\"121\" width=\"96\" height=\"9\" rx=\"3\" fill=\"#86efac\"/>\n  <text x=\"66\" y=\"144\" font-size=\"10.5\" fill=\"#52525b\">유동</text>\n  <rect x=\"96\" y=\"135\" width=\"96\" height=\"9\" rx=\"3\" fill=\"#64748b\"/>\n  <text x=\"298\" y=\"128\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#52525b\">이자+차익</text>\n\n  <!-- 주식 -->\n  <text x=\"26\" y=\"186\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">주식</text>\n  <text x=\"66\" y=\"176\" font-size=\"10.5\" fill=\"#52525b\">안전</text>\n  <rect x=\"96\" y=\"167\" width=\"44\" height=\"9\" rx=\"3\" fill=\"#fca5a5\"/>\n  <text x=\"66\" y=\"190\" font-size=\"10.5\" fill=\"#52525b\">수익</text>\n  <rect x=\"96\" y=\"181\" width=\"150\" height=\"9\" rx=\"3\" fill=\"#dc2626\"/>\n  <text x=\"66\" y=\"204\" font-size=\"10.5\" fill=\"#52525b\">유동</text>\n  <rect x=\"96\" y=\"195\" width=\"124\" height=\"9\" rx=\"3\" fill=\"#64748b\"/>\n  <text x=\"298\" y=\"186\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">배당+차익</text>\n  <text x=\"162\" y=\"223\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#52525b\">※ 요구불예금 유동성↑ / 정기예금은 만기 시 이자↑</text>\n\n  <!-- Right: Life Cycle Curve -->\n  <rect x=\"326\" y=\"12\" width=\"300\" height=\"220\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"1.3\"/>\n  <text x=\"476\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">생애 주기별 소득 vs 소비 곡선</text>\n\n  <!-- Axes -->\n  <line x1=\"358\" y1=\"50\" x2=\"358\" y2=\"190\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <line x1=\"358\" y1=\"190\" x2=\"606\" y2=\"190\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n\n  <!-- Income curve (hump) -->\n  <path d=\"M 366 186 Q 408 166 436 106 Q 478 52 522 106 Q 550 158 594 182\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <!-- Consumption curve (steady gentle wave) -->\n  <path d=\"M 366 156 Q 436 134 486 124 Q 544 130 594 144\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Region labels -->\n  <text x=\"478\" y=\"98\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">저축(+) 구간</text>\n  <text x=\"394\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">적자</text>\n  <text x=\"572\" y=\"162\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">적자(은퇴)</text>\n\n  <!-- Legend & X axis -->\n  <text x=\"394\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">청년기</text>\n  <text x=\"478\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">중·장년기</text>\n  <text x=\"568\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">노년기</text>\n  <text x=\"476\" y=\"223\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">파란 실선: 소득  |  빨간 점선: 소비</text>\n</svg>",
+      "figure_caption": "소득이 소비를 웃도는 중·장년기의 흑자(저축)로 은퇴 후 노년기의 적자를 메워야 하며, 은퇴가 가까워질수록 안전 자산 비중을 높인다.",
+      "worked_example": {
+        "title": "생애 주기별 금융 포트폴리오 분석하기",
+        "problem": "다음 투자자 갑과 을의 금융 자산 보유 비중을 보고 옳은 분석을 고르시오. (단, 갑과 을의 총금융자산 규모는 주어지지 않았다.)<br/>• 갑(29세, 미혼 직장인): 주식 60%, 채권 20%, 요구불예금 20%<br/>• 을(63세, 은퇴 예정자): 정기예금 55%, 국공채 30%, 주식 15%<br/>① 갑은 을보다 안전성을 중시하고 원금 손실 위험이 낮다.<br/>② 예금자보호 대상 상품의 ‘비중’은 을(55%)이 갑(20%)보다 높지만, 실제 ‘보호 금액’은 총자산 규모와 금융회사별 1억 원 한도에 따라 달라진다.<br/>③ 이자 수익을 기대할 수 있는 자산 비중은 갑이 을보다 크다.<br/>④ 배당 수익과 시세 차익을 기대할 수 있는 자산 비중은 을이 갑보다 크다.",
+        "idea": "갑은 <b>주식 비중(60%)</b>이 높고, 을은 안전 자산(예금+국공채 = <b>85%</b>) 비중이 높다! 특히 <b>상품 비중 vs 실제 보호 금액</b> 구분에 주목!",
+        "steps": [
+          "<b>① (X)</b>: 갑은 주식 비중이 60%로 을(15%)보다 높으므로 수익성을 더 중시하며 원금 손실 위험도 더 크다.",
+          "<b>② (O — 정답)</b>: 예금자보호법 적용 상품(예금)의 <b>비중</b>은 을(55%)이 갑(20%)보다 크다. 다만 실제 보호받는 <b>금액</b>은 각자의 총자산 규모와 동일 금융회사별 1인당 1억 원(2025.9.1. 시행) 한도에 따라 달라지므로 비중만으로 금액의 대소를 단정할 수 없다.",
+          "<b>③ (X)</b>: 이자 수익을 기대할 수 있는 자산(예금+채권) 비중은 을(85%)이 갑(40%)보다 크다.",
+          "<b>④ (X)</b>: 배당 수익을 기대할 수 있는 주식 비중은 갑(60%)이 을(15%)보다 크며, 시세 차익을 기대할 수 있는 자산(주식+채권) 비중도 갑(80%)이 을(45%)보다 크다."
+        ],
+        "why": "정답은 <b>②</b>입니다! 금융 자산 문제에서는 ‘비중 vs 실제 금액 구분’, ‘이자 수익 = 예금+채권’, ‘시세 차익 = 채권+주식’, ‘배당 = 주식’, ‘예금자보호 = 예금만(동일 금융회사별 1인당 원금+이자 1억 원)’을 함께 확인하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 채권의 ‘시세 차익’ 함정 주의!",
+        "title": "시세 차익은 주식만 있는 게 아니라 ‘채권’에도 있다!",
+        "body": "많은 학생이 “채권은 이자만, 주식은 시세 차익만”이라고 오해합니다. 하지만 채권도 시장에서 사고팔 수 있어 <b>이자 수익 + 시세 차익</b>이 모두 가능하며(금리가 내리면 채권 가격 상승!), 주식도 <b>배당 수익 + 시세 차익</b>이 모두 가능합니다."
+      },
+      "think_break": {
+        "question": "정기예금과 요구불예금(입출금 통장) 중 ‘유동성’이 더 높은 것은 무엇이고, ‘수익성(이자율)’이 더 높은 것은 무엇일까요?",
+        "hint": "언제든 수수료나 손해 없이 바로 현금으로 꺼내 쓸 수 있는 통장을 떠올려 보세요!",
+        "answer": "유동성은 ‘요구불예금’이 더 높고, 수익성(이자율)은 만기까지 묶어 두는 ‘정기예금’이 더 높습니다!",
+        "explanation": "요구불예금은 언제든 인출할 수 있어 유동성이 가장 높지만 이자가 거의 없고, 정기예금은 일정 기간 돈을 맡기는 대가로 더 높은 이자를 줍니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 행동경제학과 합리적 선택",
+    "title": "뷔페에서 배가 터질 때까지 먹는 이유 — ‘매몰비용의 오류’",
+    "story": "<p>4만 원짜리 뷔페에 가서 이미 배가 기분 좋게 부른 상태입니다. 한 접시 더 먹으면 속이 더부룩해질 게 뻔한데도, 우리는 흔히 “4만 원이나 냈는데 본전은 뽑아야지!”라며 억지로 두 접시를 더 먹습니다. 경제학자의 눈으로 보면 이건 교과서적인 <b>매몰비용의 오류</b>입니다.</p><p>입장할 때 결제한 4만 원은 내가 한 접시를 더 먹든 말든 이미 환불받을 수 없는 매몰비용이죠. 배부른 상태에서 억지로 한 접시를 더 먹는 행위는 추가 편익이 음수(복통·불쾌감)이므로, 합리적 선택이라면 4만 원을 잊고 기분 좋을 때 수저를 내려놓는 것이 정답입니다! 우리의 일상 속 ‘아까워서 못 버리는’ 수많은 선택이 사실은 미래의 행복을 깎아 먹고 있는 셈이죠.</p>",
+    "takeaway": "합리적 선택은 과거에 쓴 돈(매몰비용)을 지키는 게 아니라, 지금 이 순간부터의 미래 편익을 극대화하는 것이다!"
+  },
+  "math_history": {
+    "era": "18~20세기 영국",
+    "mathematician": "애덤 스미스(Smith) · 데이비드 리카도(Ricardo) · 존 메이너드 케인스(Keynes)",
+    "title": "보이지 않는 손에서 대공황 구원투수까지 — 현대 경제를 세운 영국의 세 거장",
+    "story": "<p>1776년 스코틀랜드의 도덕철학자 <strong>애덤 스미스</strong>는 《국부론》에서 “우리가 저녁 식사를 기대할 수 있는 것은 정육점 주인의 자비심이 아니라 그의 이기심 덕분”이라는 유명한 문장으로 시장 가격 기구(보이지 않는 손)의 원리를 밝혀냈다. 뒤이어 주식 중개인 출신의 천재 경제학자 <strong>데이비드 리카도</strong>는 1817년 《정치경제학 및 과세의 원리》에서 포르투갈(포도주)과 영국(모직물)의 예를 들어 ‘비교우위론’을 증명하며 자유무역의 이론적 토대를 완성했다.</p><p>한편 <strong>존 메이너드 케인스</strong>는 이미 1923년 《화폐개혁론》에서 “장기적으로 우리는 모두 죽는다”며 현실의 단기 위기 대응을 강조한 바 있다. 1929년 세계 대공황이 터져 실업자가 거리에 넘쳐나자 1933년 미국 루스벨트 대통령은 대규모 공공사업을 포함한 <b>뉴딜 정책</b>을 시작했고, 케인스는 1936년 《고용, 이자 및 화폐의 일반이론》을 출간하여 정부의 적극적 재정 지출과 유효수요 창출이라는 수정 자본주의·현대 거시경제학의 이론적 토대를 확립했다.</p>",
+    "legacy": "스미스의 시장 효율성, 리카도의 비교우위, 케인스의 정부 역할론은 오늘날까지도 모든 국가 경제 정책을 설계하는 세 개의 핵심 나침반이다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "암묵적 비용을 ‘포기한 대안 전부 합산’으로 계산하기",
+      "wrong": "A를 선택해 B(2만 원)와 C(3만 원)를 포기했으니 암묵적 비용은 5만 원이다.",
+      "missing_condition": "같은 시간에 B와 C를 동시에 할 수 없으므로 최선 대안 1개만!",
+      "right": "포기한 대안 중 가장 가치가 큰 C(3만 원) 하나만 암묵적 비용이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "비교우위 표에서 ‘생산량’과 ‘생산 비용’ 공식을 뒤바꾸기",
+      "wrong": "X재 1단위 생산 시간이 2시간, Y재가 4시간일 때 X재 기회비용을 4÷2 = 2로 계산한다.",
+      "missing_condition": "시간·인원(비용) 표는 ‘내 재화 ÷ 상대 재화’, 생산량 표는 ‘상대 ÷ 내 재화’!",
+      "right": "X재 1단위(2시간)를 만들 시간에 Y재(4시간)는 0.5개 만들 수 있으므로 X재 기회비용은 Y재 0.5개다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "외부경제와 외부불경제의 과소·과다 방향 거꾸로 고르기",
+      "wrong": "예방접종(외부경제)은 사회 최적 수준보다 과다 소비되므로 세금을 매긴다.",
+      "missing_condition": "외부경제는 ‘과소’ → 보조금 장려, 외부불경제는 ‘과다’ → 조세·규제 억제!",
+      "right": "외부경제는 사회적 편익이 반영되지 않아 과소 소비·생산되므로 보조금으로 장려해야 한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "자본주의 전개",
+      "math": "상업 $\\to$ 산업(작은정부) $\\to$ 수정(큰정부) $\\to$ 신자유주의(작은정부)",
+      "condition": "대공황(수정), 1970 스태그플레이션(신자유주의)",
+      "counterexample": "신자유주의는 규제 완화·민영화·복지 축소·노동시장 유연화 강조"
+    },
+    {
+      "label": "시장 실패 3유형",
+      "math": "독과점(규제) · 외부효과(보조금/세금) · 공공재(직접 공급)",
+      "condition": "공공재 = 비경합성 + 비배제성 (무임승차)",
+      "counterexample": "공유자원은 경합성 + 비배제성(공유지의 비극)"
+    },
+    {
+      "label": "기회비용과 순편익",
+      "math": "$\\text{기회비용} = \\text{명시적 비용} + \\text{암묵적 비용}$, $\\; \\text{순편익} = \\text{편익} - \\text{기회비용}$",
+      "condition": "매몰비용(회수 불가)은 선택 시 제외!",
+      "counterexample": "포기한 대안 중 가장 큰 가치 딱 1개만 암묵적 비용"
+    },
+    {
+      "label": "비교우위와 교역 조건",
+      "math": "기회비용 작은 재화 특화, 교환 비율은 양국 기회비용 사이",
+      "condition": "절대우위가 없는 재화라도 비교우위가 있으면 교역 이익 발생",
+      "counterexample": "두 나라 기회비용이 완전히 같으면 비교우위·교역 이익 없음"
+    },
+    {
+      "label": "금융 자산 3종",
+      "math": "예금(안전↑·1억 보호) · 채권(이자+차익) · 주식(수익↑·배당+차익)",
+      "condition": "2025.9.1.부터 동일 금융회사별 1인당 원금+이자 1억 원 한도",
+      "counterexample": "채권도 시세 차익 발생, 상품 비중과 실제 보호 금액은 별개!"
+    }
+  ]
+}

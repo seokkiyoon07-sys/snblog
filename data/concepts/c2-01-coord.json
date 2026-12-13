@@ -1,0 +1,265 @@
+{
+  "slug": "c2-01-coord",
+  "subject": "수학",
+  "series": "공통수학2",
+  "unit_no": 1,
+  "unit_name": "평면좌표",
+  "subtitle": "눈대중 도형을 ‘숫자와 식’으로 번역하는 첫 단추 — 거리 · 내분 · 무게중심",
+  "tagline": "공식 외우기 전에 딱 하나만 기억하세요: 좌표평면의 모든 거리는 결국 ‘피타고라스 직각삼각형’입니다.",
+  "reading_minutes": 14,
+  "difficulty_range": "교과서 직관 ~ 내신·수능 기하 해석 기초",
+  "standards": ["[10공수2-01-01]"],
+  "sources": [
+    "22개정 공통수학2 교과서 (Ⅰ. 도형의 방정식 · 01. 선분의 내분)",
+    "SN 수학 개념서 1:1 과외 에디션 · 해석기하 핵심 발상"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "가로 4칸, 세로 3칸 떨어진 곳까지 드론이 직선으로 날아가면 몇 칸일까?",
+    "body": "지도 앱에서 출발지 $A(1, 1)$에서 목적지 $B(5, 4)$까지 걸어가려면 골목을 따라 가로로 $4$칸, 세로로 $3$칸 총 $7$칸을 가야 하죠. <b>그런데 드론이 두 지점을 직선으로 바로 날아가면 거리가 얼마일까요?</b><br/><br/>교과서 도입에서 소개하듯, 17세기 수학자 <b>데카르트</b>는 도형 위에 $x$축과 $y$축을 깔아 점의 위치를 순서쌍 $(x, y)$로 바꾸는 혁명을 일으켰습니다. 좌표만 적으면 자와 컴퍼스 없이도 <b>가로 차 $4$, 세로 차 $3$짜리 직각삼각형</b>이 머릿속에 바로 그려지고, 피타고라스 정리로 직선거리 $\\sqrt{4^2 + 3^2} = 5$가 딱 떨어지죠! <b>이렇게 눈으로 보던 도형을 숫자와 식으로 번역하는 첫 단원이 바로 평면좌표입니다.</b>",
+    "figure_title": "데카르트의 해석기하 아이디어 — 좌표 위의 두 점은 언제나 직각삼각형의 빗변이다",
+    "svg": "<svg role=\"img\" aria-label=\"좌표격자 위 두 점 A(1,1)과 B(5,4) 사이를 격자 따라 가면 7칸이지만 피타고라스 직선거리로 가면 5칸임을 보여 주는 해석기하 도입 도식\" viewBox=\"0 0 640 208\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c2u01h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <marker id=\"c2u01h-barr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left coordinate grid panel -->\n  <rect x=\"14\" y=\"12\" width=\"388\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <!-- Grid lines -->\n  <line x1=\"66\" y1=\"28\" x2=\"66\" y2=\"174\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"118\" y1=\"28\" x2=\"118\" y2=\"174\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"170\" y1=\"28\" x2=\"170\" y2=\"174\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"222\" y1=\"28\" x2=\"222\" y2=\"174\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"274\" y1=\"28\" x2=\"274\" y2=\"174\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"326\" y1=\"28\" x2=\"326\" y2=\"174\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"46\" y1=\"42\" x2=\"378\" y2=\"42\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"46\" y1=\"74\" x2=\"378\" y2=\"74\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"46\" y1=\"106\" x2=\"378\" y2=\"106\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"46\" y1=\"138\" x2=\"378\" y2=\"138\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n  <line x1=\"46\" y1=\"170\" x2=\"378\" y2=\"170\" stroke=\"#eceae4\" stroke-width=\"1\"/>\n\n  <!-- Axes -->\n  <line x1=\"40\" y1=\"170\" x2=\"384\" y2=\"170\" stroke=\"#71717a\" stroke-width=\"1.3\" marker-end=\"url(#c2u01h-arr)\"/>\n  <line x1=\"66\" y1=\"180\" x2=\"66\" y2=\"24\" stroke=\"#71717a\" stroke-width=\"1.3\" marker-end=\"url(#c2u01h-arr)\"/>\n  <text x=\"390\" y=\"174\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text>\n  <text x=\"73\" y=\"29\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text>\n  <text x=\"52\" y=\"183\" font-size=\"11\" fill=\"#71717a\">O</text>\n\n  <!-- Right triangle A(1,1)=(118,138), C(5,1)=(326,138), B(5,4)=(326,42) -->\n  <polygon points=\"118,138 326,138 326,42\" fill=\"#eff4ff\" fill-opacity=\"0.8\"/>\n  <line x1=\"118\" y1=\"138\" x2=\"326\" y2=\"138\" stroke=\"#52525b\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"326\" y1=\"138\" x2=\"326\" y2=\"42\" stroke=\"#52525b\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"118\" y1=\"138\" x2=\"322\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"2.6\" marker-end=\"url(#c2u01h-barr)\"/>\n  <path d=\"M 314 138 L 314 126 L 326 126\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n\n  <!-- Points -->\n  <circle cx=\"118\" cy=\"138\" r=\"4.8\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"326\" cy=\"42\" r=\"4.8\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"326\" cy=\"138\" r=\"3.6\" fill=\"#71717a\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n  <text x=\"108\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A(1, 1)</text>\n  <text x=\"348\" y=\"38\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">B(5, 4)</text>\n\n  <!-- Distance labels -->\n  <text x=\"222\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">가로 4칸</text>\n  <text x=\"358\" y=\"94\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">세로 3칸</text>\n  <rect x=\"166\" y=\"64\" width=\"94\" height=\"24\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"/>\n  <text x=\"213\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">직선 5칸!</text>\n\n  <!-- Right summary card -->\n  <rect x=\"416\" y=\"12\" width=\"210\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"430\" y=\"24\" width=\"102\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"481\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">데카르트의 혁명</text>\n  <text x=\"430\" y=\"68\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1. 위치 → 숫자 쌍</text>\n  <text x=\"430\" y=\"86\" font-size=\"11.5\" fill=\"#52525b\">점 A, B를 좌표로 번역</text>\n  <text x=\"430\" y=\"114\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">2. 도형 → 직각삼각형</text>\n  <text x=\"430\" y=\"132\" font-size=\"11.5\" fill=\"#52525b\">가로 차(4) · 세로 차(3)</text>\n  <text x=\"430\" y=\"160\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">3. 눈대중 → 정확한 식</text>\n  <text x=\"430\" y=\"178\" font-size=\"11.5\" fill=\"#14532d\">피타고라스로 바로 5!</text>\n</svg>",
+    "figure_caption": "$A(1, 1)$과 $B(5, 4)$의 가로 차 $|5 - 1| = 4$, 세로 차 $|4 - 1| = 3 \\implies \\overline{AB} = \\sqrt{4^2 + 3^2} = 5$",
+    "roadmap": [
+      {
+        "step": "01. 평면좌표 (지금 여기)",
+        "desc": "두 점 사이의 거리, 선분의 내분·중점, 삼각형 무게중심"
+      },
+      {
+        "step": "02. 직선 & 03. 원",
+        "desc": "직선과 원을 일차·이차 방정식으로 표현하고 위치 관계 판별"
+      },
+      {
+        "step": "04. 도형의 이동",
+        "desc": "평행이동·대칭이동으로 도형을 자유롭게 옮기고 최단거리 해석"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "두 점 사이의 거리 — 수직선에서 좌표평면으로",
+      "tldr": "수직선 거리는 절댓값 $|x_2 - x_1|$, 좌표평면 거리는 가로 차와 세로 차로 만든 직각삼각형의 빗변이다.",
+      "concept_html": "<p>먼저 아주 쉬운 질문부터 해 볼까요? 수직선 위에 두 점 $A(-2)$와 $B(3)$이 있습니다. 두 점 사이 거리는 얼마죠? 큰 수 $3$에서 작은 수 $-2$를 빼면 $3 - (-2) = 5$입니다. <b>잠깐, 만약 문자로 $A(x_1),\\; B(x_2)$라고 주어져서 누가 더 큰지 모르면 어떻게 할까요?</b> 그럴 때를 위해 절댓값을 씌워 $\\overline{AB} = |x_2 - x_1|$이라고 적으면 누가 크든 언제나 양수 거리가 나옵니다!</p><p>이제 무대를 2차원 좌표평면으로 넓혀 봅시다. 두 점 $A(x_1, y_1)$과 $B(x_2, y_2)$를 이으면 비스듬한 선분이 생기죠. 여기서 $A$에서 가로로, $B$에서 세로로 선을 그어 만나는 점 $C(x_2, y_1)$를 찍어 보세요. <b>아하!</b> 밑변이 $|x_2 - x_1|$, 높이가 $|y_2 - y_1|$인 직각삼각형이 완성됩니다. 피타고라스 정리에 의해 제곱하면 절댓값도 자연스럽게 사라지죠!</p><div class='formula-box'><div class='cond-tag'>두 점 사이의 거리 · 좌표평면 위 임의의 두 점 $A(x_1, y_1),\\; B(x_2, y_2)$</div>$$\\overline{AB} = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\qquad \\Big(\\text{특히 원점 } O(0, 0)\\text{과의 거리: } \\overline{OA} = \\sqrt{x_1^2 + y_1^2}\\Big)$$</div><p><b>실전 계산 팁!</b> 문제에서 “$\\overline{PA} = \\overline{PB}$”처럼 두 거리가 같다고 나오면, 루트를 달고 씨름하지 말고 <b>처음부터 양변을 제곱해 $\\overline{PA}^2 = \\overline{PB}^2$</b>으로 식을 세우세요. 제곱하면 $x^2, y^2$ 항이 깔끔하게 사라져 일차방정식이 됩니다!</p>",
+      "figure_title": "1차원 수직선 거리 $|x_2 - x_1|$에서 2차원 좌표평면 피타고라스 거리로의 확장",
+      "svg": "<svg role=\"img\" aria-label=\"1차원 수직선 두 점 거리에서 2차원 좌표평면 피타고라스 거리로 확장되는 비교 도식\" viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c2u01s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left card: 1D Number line -->\n  <rect x=\"14\" y=\"14\" width=\"278\" height=\"172\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <rect x=\"28\" y=\"26\" width=\"112\" height=\"22\" rx=\"11\" fill=\"#f4f4f5\"/>\n  <text x=\"84\" y=\"41\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#111318\">1단계 · 수직선 (1D)</text>\n\n  <line x1=\"36\" y1=\"108\" x2=\"270\" y2=\"108\" stroke=\"#52525b\" stroke-width=\"1.6\"/>\n  <line x1=\"84\" y1=\"108\" x2=\"226\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"3.2\"/>\n  <circle cx=\"84\" cy=\"108\" r=\"5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"226\" cy=\"108\" r=\"5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"84\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A(−2)</text>\n  <text x=\"226\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">B(3)</text>\n  <path d=\"M 84 96 Q 155 64 226 96\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-dasharray=\"4 2\"/>\n  <text x=\"155\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">거리 = |3 − (−2)| = 5</text>\n  <text x=\"153\" y=\"166\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#52525b\">누가 큰지 몰라도 절댓값이면 끝!</text>\n\n  <!-- Center arrow -->\n  <line x1=\"298\" y1=\"100\" x2=\"338\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#c2u01s1-arr)\"/>\n  <text x=\"318\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">확장</text>\n\n  <!-- Right card: 2D Plane -->\n  <rect x=\"348\" y=\"14\" width=\"278\" height=\"172\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"362\" y=\"26\" width=\"126\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"425\" y=\"41\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">2단계 · 좌표평면 (2D)</text>\n\n  <polygon points=\"392,142 554,142 554,68\" fill=\"#eff4ff\" fill-opacity=\"0.8\"/>\n  <line x1=\"392\" y1=\"142\" x2=\"554\" y2=\"142\" stroke=\"#111318\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"554\" y1=\"142\" x2=\"554\" y2=\"68\" stroke=\"#111318\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"392\" y1=\"142\" x2=\"554\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"2.6\"/>\n  <path d=\"M 542 142 L 542 130 L 554 130\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.2\"/>\n\n  <circle cx=\"392\" cy=\"142\" r=\"4.6\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"554\" cy=\"68\" r=\"4.6\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"382\" y=\"159\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A(x₁, y₁)</text>\n  <text x=\"574\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">B(x₂, y₂)</text>\n  <text x=\"473\" y=\"160\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">|x₂ − x₁|</text>\n  <text x=\"588\" y=\"109\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">|y₂ − y₁|</text>\n  <text x=\"454\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">빗변 AB</text>\n</svg>",
+      "figure_caption": "수직선에서는 $|x_2 - x_1|$, 평면에서는 가로 차 $|x_2 - x_1|$와 세로 차 $|y_2 - y_1|$의 피타고라스 빗변!",
+      "worked_example": {
+        "title": "축 위에서 두 점까지 같은 거리에 있는 점 구하기",
+        "problem": "두 점 $A(1, 2),\\; B(5, 4)$에서 같은 거리에 있는 $x$축 위의 점 $P$의 좌표를 구하시오.",
+        "idea": "$x$축 위의 점은 $y$좌표가 $0$이므로 $P(a, 0)$으로 둔다. $\\overline{PA} = \\overline{PB}$는 루트를 없애기 위해 $\\overline{PA}^2 = \\overline{PB}^2$으로 바로 푼다.",
+        "steps": [
+          "점 $P$의 좌표를 $(a, 0)$으로 놓는다.",
+          "$\\overline{PA}^2 = (a - 1)^2 + (0 - 2)^2 = a^2 - 2a + 5$.",
+          "$\\overline{PB}^2 = (a - 5)^2 + (0 - 4)^2 = a^2 - 10a + 41$.",
+          "$a^2 - 2a + 5 = a^2 - 10a + 41 \\implies 8a = 36 \\implies a = \\dfrac{9}{2}$. 따라서 $P\\left(\\dfrac{9}{2}, 0\\right)$."
+        ],
+        "why": "거리는 음이 아닌 수이므로 $\\overline{PA} = \\overline{PB} \\iff \\overline{PA}^2 = \\overline{PB}^2$이 정확히 동치입니다. 양변의 $a^2$이 바로 소거되어 계산 실수가 줄어듭니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "$\\sqrt{(x-a)^2 + (y-b)^2}$ 꼴의 식이 보이면 ‘두 점 사이의 거리’로 거꾸로 읽어라",
+        "body": "대수 문제처럼 보이는 $\\sqrt{a^2 + b^2} + \\sqrt{(a-3)^2 + (b-4)^2}$의 최솟값을 구할 때, 식으로만 전개하면 막힙니다. 이걸 좌표평면 위 <b>점 $P(a, b)$에서 원점 $O(0, 0)$과 점 $A(3, 4)$까지의 거리 합</b>으로 번역하면, 점 $P$가 선분 $OA$ 위에 놓일 때 최솟값이 $\\overline{OA} = 5$라는 게 그림으로 단번에 보입니다!"
+      },
+      "think_break": {
+        "question": "두 점 $A(-1, 3)$과 $B(2, -1)$ 사이의 거리를 암산해 볼까요?",
+        "hint": "가로 차 $|2 - (-1)|$과 세로 차 $|-1 - 3|$을 각각 먼저 구해 보세요. 익숙한 피타고라스 수가 나오나요?",
+        "answer": "정답은 $5$입니다!",
+        "explanation": "가로 차는 $|2 - (-1)| = 3$, 세로 차는 $|-1 - 3| = 4$입니다. 따라서 $\\overline{AB} = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$! (3-4-5 직각삼각형)"
+      },
+      "linked_items": {
+        "range": "#1 ~ #45",
+        "label": "수직선·좌표평면 두 점 사이의 거리 · 같은 거리에 있는 점"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "삼각형의 모양 판별, 외심과 [확장·교육과정 외] 파푸스의 중선정리",
+      "tldr": "세 변의 제곱 길이를 비교하면 삼각형의 모양이 드러나고, 중점을 원점에 두면 파푸스의 중선정리가 3줄 만에 증명된다.",
+      "concept_html": "<p>세 점 $A, B, C$가 주어졌을 때 “삼각형 $ABC$는 어떤 삼각형인가?”라는 질문이 정말 자주 나옵니다. 이때는 세 변의 길이를 루트까지 계산할 필요 없이 <b>제곱한 값 $\\overline{AB}^2,\\; \\overline{BC}^2,\\; \\overline{CA}^2$</b>만 나란히 적어 보세요. 두 값이 같으면 <b>이등변삼각형</b>, 가장 긴 변의 제곱이 나머지 두 변의 제곱 합과 같으면 <b>직각삼각형</b>입니다! (만약 둘 다 만족하면? <b>직각이등변삼각형</b>까지 꼭 적어야 감점을 피합니다!)</p><p><b>잠깐, 중선과 관련된 유명한 공식인 ‘파푸스의 중선정리’는 왜 그렇게 생겼을까요?</b> 기하로만 증명하려면 보조선이 복잡하지만, 좌표축을 똑똑하게 깔면 놀라울 만큼 쉽습니다. 아래 그림처럼 밑변 $BC$의 중점 $M$을 원점 $(0, 0)$에 두고 $B(-c, 0),\\; C(c, 0),\\; A(a, b)$로 놓아 보세요. $\\overline{AB}^2 + \\overline{AC}^2 = \\{(a+c)^2 + b^2\\} + \\{(a-c)^2 + b^2\\} = 2(a^2 + b^2 + c^2)$이 되어 중간항 $\\pm 2ac$가 싹 사라집니다!</p><div class='formula-box'><div class='cond-tag'>파푸스의 중선정리 · $\\triangle ABC$에서 변 $BC$의 중점이 $M$일 때</div>$$\\overline{AB}^2 + \\overline{AC}^2 = 2\\left(\\overline{AM}^2 + \\overline{BM}^2\\right)$$</div><p><b>또 하나!</b> 삼각형의 <b>외심 $P$</b>는 세 꼭짓점까지의 거리가 모두 같은 점이므로 $\\overline{PA}^2 = \\overline{PB}^2 = \\overline{PC}^2$ 연립방정식으로 구합니다. 특히 <b>직각삼각형의 외심은 빗변의 중점</b>이라는 중등 기하 성질을 기억하면 계산을 절반으로 줄일 수 있어요!</p>",
+      "figure_title": "파푸스의 중선정리 좌표 배치 — 중점 $M$을 원점에 두면 $\\pm 2ac$가 완벽하게 상쇄된다",
+      "svg": "<svg role=\"img\" aria-label=\"파푸스의 중선정리 증명 좌표 세팅: 밑변 BC의 중점 M을 원점에 두고 B(-c,0), C(c,0), A(a,b)로 배치한 삼각형\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c2u01s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n\n  <!-- Left geometric figure -->\n  <rect x=\"14\" y=\"12\" width=\"386\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <!-- Axes centered at M(206, 152) -->\n  <line x1=\"36\" y1=\"152\" x2=\"380\" y2=\"152\" stroke=\"#71717a\" stroke-width=\"1.3\" marker-end=\"url(#c2u01s2-arr)\"/>\n  <line x1=\"206\" y1=\"180\" x2=\"206\" y2=\"26\" stroke=\"#71717a\" stroke-width=\"1.3\" marker-end=\"url(#c2u01s2-arr)\"/>\n  <text x=\"386\" y=\"156\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text>\n  <text x=\"213\" y=\"32\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text>\n\n  <!-- Triangle A(254, 54), B(94, 152), C(318, 152), M(206, 152) -->\n  <polygon points=\"254,54 94,152 318,152\" fill=\"#eff4ff\" fill-opacity=\"0.55\" stroke=\"none\"/>\n  <line x1=\"254\" y1=\"54\" x2=\"94\" y2=\"152\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"254\" y1=\"54\" x2=\"318\" y2=\"152\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"94\" y1=\"152\" x2=\"318\" y2=\"152\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <!-- Median AM -->\n  <line x1=\"254\" y1=\"54\" x2=\"206\" y2=\"152\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Equal tick marks on BM and MC -->\n  <line x1=\"150\" y1=\"146\" x2=\"150\" y2=\"158\" stroke=\"#14532d\" stroke-width=\"2\"/>\n  <line x1=\"262\" y1=\"146\" x2=\"262\" y2=\"158\" stroke=\"#14532d\" stroke-width=\"2\"/>\n\n  <!-- Points -->\n  <circle cx=\"254\" cy=\"54\" r=\"4.6\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"94\" cy=\"152\" r=\"4.6\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"318\" cy=\"152\" r=\"4.6\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"206\" cy=\"152\" r=\"4.8\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n\n  <text x=\"276\" y=\"48\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A(a, b)</text>\n  <text x=\"94\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">B(−c, 0)</text>\n  <text x=\"206\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">M(0, 0)</text>\n  <text x=\"318\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">C(c, 0)</text>\n  <text x=\"218\" y=\"106\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">중선 AM</text>\n\n  <!-- Right explanation panel -->\n  <rect x=\"414\" y=\"12\" width=\"212\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"428\" y=\"24\" width=\"128\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"492\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">좌표축 배치의 마법</text>\n  <text x=\"428\" y=\"68\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">중점 M을 원점에 두면?</text>\n  <text x=\"428\" y=\"90\" font-size=\"11.5\" fill=\"#52525b\">B(−c, 0)와 C(c, 0)의</text>\n  <text x=\"428\" y=\"108\" font-size=\"11.5\" fill=\"#52525b\">±2ac 항이 서로 상쇄!</text>\n  <rect x=\"428\" y=\"124\" width=\"184\" height=\"54\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"520\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">양쪽 제곱합 = 2 × (</text>\n  <text x=\"520\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">중선 제곱 + 반쪽 제곱)</text>\n</svg>",
+      "figure_caption": "$\\overline{AM}^2 = a^2 + b^2,\\; \\overline{BM}^2 = c^2 \\implies \\overline{AB}^2 + \\overline{AC}^2 = 2(\\overline{AM}^2 + \\overline{BM}^2)$",
+      "worked_example": {
+        "title": "파푸스의 중선정리로 제곱합의 최솟값 구하기",
+        "problem": "두 정점 $A(-1, 2),\\; B(3, 4)$와 $x$축 위의 동점 $P$에 대하여 $\\overline{PA}^2 + \\overline{PB}^2$의 최솟값을 구하시오.",
+        "idea": "직접 $P(a, 0)$을 대입해 이차함수로 풀 수도 있지만, 선분 $AB$의 중점 $M$을 잡으면 파푸스의 중선정리에 의해 $\\overline{PA}^2 + \\overline{PB}^2 = 2(\\overline{PM}^2 + \\overline{AM}^2)$으로 바뀐다!",
+        "steps": [
+          "선분 $AB$의 중점 $M$은 $M\\left(\\dfrac{-1+3}{2}, \\dfrac{2+4}{2}\\right) = (1, 3)$.",
+          "$\\overline{AM}^2 = (1 - (-1))^2 + (3 - 2)^2 = 4 + 1 = 5$ (고정값!).",
+          "파푸스의 중선정리: $\\overline{PA}^2 + \\overline{PB}^2 = 2(\\overline{PM}^2 + 5)$.",
+          "$P$가 $x$축 위를 움직일 때 $\\overline{PM}$이 최소가 되는 순간은 $M(1, 3)$에서 $x$축에 수선을 내린 $P(1, 0)$일 때이고, 이때 $\\overline{PM} = 3$.",
+          "따라서 최솟값은 $2(3^2 + 5) = 28$."
+        ],
+        "why": "이차함수 완전제곱식 없이도 기하적으로 ‘중점 $M$에서 가장 가까운 점 $P$’가 곧 최솟값 지점임을 한눈에 파악할 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "거리의 제곱합 $\\overline{PA}^2 + \\overline{PB}^2 + \\overline{PC}^2$의 최솟값은 언제나 무게중심 $G$!",
+        "body": "두 점의 제곱합 $\\overline{PA}^2 + \\overline{PB}^2$은 <b>중점 $M$</b>에서 최소이고, 세 점의 제곱합 $\\overline{PA}^2 + \\overline{PB}^2 + \\overline{PC}^2$은 <b>무게중심 $G$</b>에서 최소입니다! 좌표를 완전제곱식으로 묶어 보면 $3\\left(x - \\frac{x_1+x_2+x_3}{3}\\right)^2 + \\cdots$ 꼴이 되기 때문이죠. 단, 점 $P$가 특정 직선(예: $x$축) 위로 제한되어 있다면 무게중심(또는 중점)에서 그 직선에 내린 <b>수선의 발</b>이 최솟값 위치입니다."
+      },
+      "think_break": {
+        "question": "세 점 $A(0, 0),\\; B(4, 0),\\; C(2, 2)$로 이루어진 삼각형 $ABC$는 어떤 삼각형일까요?",
+        "hint": "세 변의 제곱 길이 $\\overline{AB}^2,\\; \\overline{BC}^2,\\; \\overline{CA}^2$을 모두 구해서 비교해 보세요!",
+        "answer": "$\\angle C = 90^\\circ$인 직각이등변삼각형입니다!",
+        "explanation": "$\\overline{AB}^2 = 16,\\; \\overline{BC}^2 = (2-4)^2 + 2^2 = 8,\\; \\overline{CA}^2 = 2^2 + 2^2 = 8$입니다. $\\overline{BC} = \\overline{CA}$이면서 $\\overline{BC}^2 + \\overline{CA}^2 = 8 + 8 = 16 = \\overline{AB}^2$이므로 직각이등변삼각형!"
+      },
+      "linked_items": {
+        "range": "#46 ~ #75",
+        "label": "삼각형의 모양 판별 · 외심 · 파푸스의 중선정리 · 제곱합 최솟값"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "선분의 내분점과 중점 (연장선 위의 점 및 [확장·교육과정 외] 외분점)",
+      "tldr": "선분 $AB$를 $m:n$으로 내분하는 점은 비율을 ‘반대쪽 점’에 크로스 곱셈해 $\\dfrac{mx_2 + nx_1}{m+n}$으로 구한다.",
+      "concept_html": "<p>수직선 위의 두 점 $A(1)$과 $B(4)$ 사이를 $2 : 1$로 나누는 내분점 $P$를 찾아봅시다. 전체 길이가 $3$이니까 $A$에서 $2$칸, $B$에서 $1$칸 떨어진 곳은 당연히 <b>$P(3)$</b>이죠! <b>여기서 잠깐! $P(3)$은 $A(1)$보다 $B(4)$에 훨씬 가깝죠?</b> 바로 이것 때문에 내분점 공식에서 비율 $2$는 $A$가 아니라 <b>반대쪽 점 $B(4)$</b>에 곱하고, 비율 $1$은 <b>반대쪽 점 $A(1)$</b>에 곱합니다!</p><p>직접 확인해 볼까요? $\\dfrac{2 \\times 4 + 1 \\times 1}{2 + 1} = \\dfrac{9}{3} = 3$! 정확히 일치하죠? <b>아하!</b> 내분점 공식은 <b>가중평균(무게가 큰 쪽으로 당겨지는 평균)</b>이며, 비율이 $1 : 1$이면 딱 한가운데인 <b>중점</b> $\\dfrac{x_1 + x_2}{2}$이 됩니다.</p><div class='formula-box'><div class='cond-tag'>선분 $AB$의 내분점 · 중점 · [확장·교육과정 외] 외분점 · $m \\gt 0,\\; n \\gt 0$</div>$$\\begin{aligned}\\text{내분점 } P &: \\left(\\frac{mx_2 + nx_1}{m + n},\\; \\frac{my_2 + ny_1}{m + n}\\right) &\\qquad \\text{중점 } M &: \\left(\\frac{x_1 + x_2}{2},\\; \\frac{y_1 + y_2}{2}\\right) \\\\\\text{외분점 } Q &: \\left(\\frac{mx_2 - nx_1}{m - n},\\; \\frac{my_2 - ny_1}{m - n}\\right) \\;\\;(m \\neq n) &\\qquad &\\text{(22개정에서는 연장선 비례로 해석!)}\\end{aligned}$$</div><p><b>22개정 교육과정 포인트!</b> 22개정 공통수학2 교과서에서는 ‘외분점’ 용어를 공식으로 외우기보다, 연장선 위의 점 $Q$가 $\\overline{AQ} : \\overline{BQ} = 2 : 1$일 때 <b>“$B$가 선분 $AQ$의 중점($1:1$ 내분점)이다!”</b>처럼 <b>내분점으로 거꾸로 해석</b>하는 방법을 강조합니다. 내분·외분 공식과 그림 해석 둘 다 알면 완벽합니다!</p>",
+      "figure_title": "선분 $AB$의 내분점 $P(2:1)$, 중점 $M(1:1)$, 연장선 위 점 $Q(2:1)$ ([확장·교육과정 외] 외분점) 위치 비교",
+      "svg": "<svg role=\"img\" aria-label=\"선분 AB 위의 내분점 P, 중점 M과 연장선 위의 외분점 Q의 위치 및 크로스 곱셈 원리 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"10\" width=\"612\" height=\"185\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n\n  <!-- Main number line -->\n  <line x1=\"38\" y1=\"112\" x2=\"602\" y2=\"112\" stroke=\"#a1a1aa\" stroke-width=\"1.8\"/>\n  <!-- Highlighted segment AB (A=1 -> x=96, M=2.5 -> x=216, P=3 -> x=256, B=4 -> x=336, Q=7 -> x=576) -->\n  <line x1=\"96\" y1=\"112\" x2=\"336\" y2=\"112\" stroke=\"#111318\" stroke-width=\"3.6\"/>\n\n  <!-- Internal arcs above -->\n  <path d=\"M 96 104 Q 176 58 256 104\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <path d=\"M 256 104 Q 296 74 336 104\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"176\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">내분 비 2</text>\n  <text x=\"296\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">내분 비 1</text>\n\n  <!-- External arcs below -->\n  <path d=\"M 96 122 Q 336 184 576 122\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <path d=\"M 336 122 Q 456 156 576 122\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <text x=\"256\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">외분 거리비 2 (A→Q)</text>\n  <text x=\"456\" y=\"156\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">외분 거리비 1 (B→Q)</text>\n\n  <!-- Points -->\n  <circle cx=\"96\" cy=\"112\" r=\"5.2\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"216\" cy=\"112\" r=\"4.6\" fill=\"#14532d\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"256\" cy=\"112\" r=\"5.4\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"336\" cy=\"112\" r=\"5.2\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <circle cx=\"576\" cy=\"112\" r=\"5.4\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n\n  <!-- Point labels cleanly separated -->\n  <text x=\"96\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A(1)</text>\n  <text x=\"216\" y=\"135\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">중점 M(2.5)</text>\n  <text x=\"256\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">내분점 P(3)</text>\n  <text x=\"336\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">B(4)</text>\n  <text x=\"576\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">외분점 Q(7)</text>\n\n  <!-- Tip pill top right -->\n  <rect x=\"400\" y=\"24\" width=\"212\" height=\"48\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"506\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">기억법: 비율은 반대쪽 점에!</text>\n  <text x=\"506\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3f3f46\">P가 B에 가까우니 B에 2를 곱함</text>\n</svg>",
+      "figure_caption": "내분점 $P$는 선분 $AB$ 안쪽($+$), 외분점 $Q$는 선분 $AB$ 바깥쪽 연장선($-$)! 비율은 항상 <b>반대쪽 점</b>에 곱한다.",
+      "worked_example": {
+        "title": "크로스 곱셈으로 좌표평면 내분점 구하기",
+        "problem": "두 점 $A(-2, 5),\\; B(4, -1)$을 이은 선분 $AB$를 $2 : 1$로 내분하는 점 $P$와, 선분 $AB$의 연장선 위에서 $\\overline{AQ} = 2\\overline{BQ}$를 만족하는 점 $Q$의 좌표를 각각 구하시오.",
+        "idea": "순서가 ‘선분 $AB$’이므로 $A$가 시작점, $B$가 끝점이다. 비율 $2$는 끝점 $B$에, 비율 $1$은 시작점 $A$에 크로스 곱셈한다!",
+        "steps": [
+          "내분점 $P$: $x = \\dfrac{2(4) + 1(-2)}{2 + 1} = \\dfrac{6}{3} = 2$, $\\; y = \\dfrac{2(-1) + 1(5)}{2 + 1} = \\dfrac{3}{3} = 1 \\implies P(2, 1)$.",
+          "연장선 위의 점 $Q$: $\\overline{AQ} : \\overline{BQ} = 2 : 1$이고 $Q$가 $B$ 쪽 연장선 위에 있으므로, <b>$B$가 선분 $AQ$의 중점</b>이다!",
+          "$Q(a, b)$라 두면 중점 조건에서 $\\dfrac{-2 + a}{2} = 4 \\implies a = 10$, $\\; \\dfrac{5 + b}{2} = -1 \\implies b = -7$.",
+          "([확장·교육과정 외] 참고 검산 — 외분점 공식: $\\dfrac{2(4) - 1(-2)}{2 - 1} = 10,\\; \\dfrac{2(-1) - 1(5)}{2 - 1} = -7$과 정확히 일치!) 따라서 $Q(10, -7)$."
+        ],
+        "why": "“선분 $AB$를 $2:1$로 내분”과 “선분 $BA$를 $2:1$로 내분”은 시작점과 끝점이 반대여서 전혀 다른 점이 됩니다. 문제의 점 순서를 먼저 밑줄 그으세요!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "$t : (1 - t)$ 내분 표현은 선분 위를 움직이는 모든 점을 한 문자로 잡는 기술이다",
+        "body": "내분점 공식에서 분모 $m + n = 1$이 되도록 비율을 $t : (1 - t)$ ($0 \\lt t \\lt 1$)로 잡으면, 선분 $AB$ 위의 임의의 내분점이 <b>$P = (1 - t)A + tB$</b>로 분모 없이 깔끔하게 써집니다! 예를 들어 $t = 0$이면 $A$, $t = \\frac{1}{2}$이면 중점, $t = 1$이면 $B$가 되며, ‘내분점이 제1사분면에 있을 조건’처럼 부등식 문제에서 계산이 압도적으로 편해집니다."
+      },
+      "think_break": {
+        "question": "두 점 $A(2, 0)$과 $B(8, 6)$에 대해, 선분 $AB$를 $1 : 2$로 내분하는 점의 $x$좌표는 $4$일까요, $6$일까요?",
+        "hint": "$A$에서 $1$, $B$에서 $2$ 떨어져 있으므로 $A(2)$에 더 가까워야 합니다!",
+        "answer": "정답은 $4$입니다!",
+        "explanation": "크로스 곱셈을 적용하면 $\\dfrac{1 \\times 8 + 2 \\times 2}{1 + 2} = \\dfrac{12}{3} = 4$입니다. $6$은 $1$과 $2$를 같은 쪽 점에 잘못 곱했을 때 나오는 대표적인 오답입니다!"
+      },
+      "linked_items": {
+        "range": "#76 ~ #120",
+        "label": "선분의 내분점 · 중점 · 외분점 · 연장선 위의 점 · 사분면 조건"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "평행사변형과 삼각형의 무게중심",
+      "tldr": "평행사변형은 ‘두 대각선의 중점이 일치’, 삼각형의 무게중심은 ‘세 꼭짓점 좌표의 평균’이다.",
+      "concept_html": "<p>평행사변형 $ABCD$에서 꼭짓점 $A, B, C$의 좌표만 주고 나머지 꼭짓점 $D$를 찾으라고 하면 어떻게 풀까요? 평행 조건과 길이 조건을 다 연립하면 시간이 오래 걸리지만, 중학교 때 배운 성질 딱 하나만 떠올리면 5초 만에 끝납니다! <b>“평행사변형의 두 대각선은 서로 다른 것을 이등분한다.”</b> 즉, 대각선 $AC$의 중점과 대각선 $BD$의 중점이 <b>완전히 같은 점</b>입니다!</p><p>양변의 분모 $2$를 날려 버리면 아주 예쁜 식이 남습니다: <b>$x_A + x_C = x_B + x_D$, $\\; y_A + y_C = y_B + y_D$</b>! 마주 보는 두 꼭짓점끼리 더한 값이 서로 같다는 뜻이죠. (마름모는 여기에 ‘이웃한 두 변의 길이가 같다: $\\overline{AB}^2 = \\overline{BC}^2$’만 추가하면 끝!)</p><p>이제 삼각형의 <b>무게중심 $G$</b>를 봅시다. 무게중심은 꼭짓점 $A$와 마주 보는 변 $BC$의 중점 $M$을 이은 중선 $AM$을 <b>$2 : 1$로 내분</b>하는 점이죠. 중점 $M\\left(\\dfrac{x_2+x_3}{2}, \\dfrac{y_2+y_3}{2}\\right)$과 $A(x_1, y_1)$에 $2 : 1$ 내분 공식을 그대로 넣어 보면 분모 $2$가 싹 약분되며 세 좌표의 평균이 튀어나옵니다!</p><div class='formula-box'><div class='cond-tag'>평행사변형 중점 일치 & 삼각형 무게중심 · 세 꼭짓점 $A(x_1, y_1),\\; B(x_2, y_2),\\; C(x_3, y_3)$</div>$$\\begin{aligned}\\text{평행사변형 } ABCD &: \\; x_A + x_C = x_B + x_D,\\quad y_A + y_C = y_B + y_D \\\\\\text{무게중심 } G &: \\; G\\left(\\frac{x_1 + x_2 + x_3}{3},\\; \\frac{y_1 + y_2 + y_3}{3}\\right)\\end{aligned}$$</div><p><b>교과서 핵심 탐구!</b> 삼각형 $ABC$의 세 변 $AB, BC, CA$를 <b>똑같은 비율 $m : n$으로 차례대로 내분</b>한 세 점 $L, M, N$으로 새 삼각형을 만들면, <b>$\\triangle LMN$의 무게중심은 원래 $\\triangle ABC$의 무게중심 $G$와 정확히 일치</b>합니다! (직접 세 좌표를 더해 $3$으로 나눠 보면 $m+n$이 약분되어 그대로 $G$가 됩니다!)</p>",
+      "figure_title": "평행사변형의 대각선 중점 일치($A+C=B+D$)와 삼각형 무게중심 $G$($2:1$ 내분)",
+      "svg": "<svg role=\"img\" aria-label=\"평행사변형의 두 대각선 중점이 일치하는 성질과 삼각형 무게중심 G가 중선을 2대1로 내분하는 도식\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left panel: Parallelogram -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <rect x=\"28\" y=\"24\" width=\"154\" height=\"22\" rx=\"11\" fill=\"#eff4ff\"/>\n  <text x=\"105\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">1. 평행사변형 대각선 중점</text>\n\n  <!-- Parallelogram A(74,154), B(212,154), C(262,76), D(124,76), center M(168,115) -->\n  <polygon points=\"74,154 212,154 262,76 124,76\" fill=\"#eff4ff\" fill-opacity=\"0.55\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <line x1=\"74\" y1=\"154\" x2=\"262\" y2=\"76\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"212\" y1=\"154\" x2=\"124\" y2=\"76\" stroke=\"#14532d\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"168\" cy=\"115\" r=\"5\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"60\" y=\"164\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"218\" y=\"164\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <text x=\"268\" y=\"76\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">C</text>\n  <text x=\"108\" y=\"76\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">D</text>\n  <text x=\"168\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">중점 M 일치!</text>\n  <text x=\"163\" y=\"182\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">A + C = B + D (마주보는 합 같다)</text>\n\n  <!-- Right panel: Centroid -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"181\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <rect x=\"342\" y=\"24\" width=\"154\" height=\"22\" rx=\"11\" fill=\"#f0fdf4\"/>\n  <text x=\"419\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">2. 삼각형 무게중심 G</text>\n\n  <!-- Triangle A(478,56), B(374,154), C(582,154), M(478,154), G(478,121) -->\n  <polygon points=\"478,56 374,154 582,154\" fill=\"#f0fdf4\" fill-opacity=\"0.6\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <line x1=\"478\" y1=\"56\" x2=\"478\" y2=\"154\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"478\" cy=\"56\" r=\"4.2\" fill=\"#111318\"/>\n  <circle cx=\"374\" cy=\"154\" r=\"4.2\" fill=\"#111318\"/>\n  <circle cx=\"582\" cy=\"154\" r=\"4.2\" fill=\"#111318\"/>\n  <circle cx=\"478\" cy=\"154\" r=\"4.2\" fill=\"#52525b\"/>\n  <circle cx=\"478\" cy=\"121\" r=\"5.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n\n  <text x=\"490\" y=\"60\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"360\" y=\"160\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">B</text>\n  <text x=\"588\" y=\"160\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">C</text>\n  <text x=\"492\" y=\"126\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">G</text>\n  <text x=\"464\" y=\"96\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <text x=\"464\" y=\"143\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">1</text>\n  <text x=\"477\" y=\"182\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">세 꼭짓점 좌표의 평균!</text>\n</svg>",
+      "figure_caption": "평행사변형은 <b>마주 보는 꼭짓점의 합이 같고</b>, 무게중심은 <b>세 꼭짓점 좌표의 평균</b>이다.",
+      "worked_example": {
+        "title": "평행사변형의 네 번째 꼭짓점과 무게중심 연결",
+        "problem": "세 점 $A(-1, 2),\\; B(2, -1),\\; C(6, 3)$을 꼭짓점으로 하는 평행사변형 $ABCD$의 꼭짓점 $D$의 좌표와, $\\triangle ABC$의 무게중심 $G$의 좌표를 각각 구하시오.",
+        "idea": "꼭짓점 이름 순서가 $A\\to B\\to C\\to D$이므로 대각선은 $AC$와 $BD$이다. 마주 보는 꼭짓점 합($A + C = B + D$)으로 $D$를 바로 구한다.",
+        "steps": [
+          "대각선 $AC$와 $BD$의 중점이 같으므로 $x_A + x_C = x_B + x_D \\implies -1 + 6 = 2 + x_D \\implies x_D = 3$.",
+          "$y_A + y_C = y_B + y_D \\implies 2 + 3 = -1 + y_D \\implies y_D = 6$. 따라서 $D(3, 6)$.",
+          "$\\triangle ABC$의 무게중심 $G$: $x_G = \\dfrac{-1 + 2 + 6}{3} = \\dfrac{7}{3}$, $\\; y_G = \\dfrac{2 + (-1) + 3}{3} = \\dfrac{4}{3}$.",
+          "따라서 $D(3, 6),\\; G\\left(\\dfrac{7}{3}, \\dfrac{4}{3}\\right)$."
+        ],
+        "why": "‘평행사변형 $ABCD$’처럼 순서가 고정되면 $D$는 1개뿐이지만, ‘세 점 $A, B, C$와 한 점 $D$를 꼭짓점으로 하는 평행사변형’처럼 순서가 없으면 대각선 후보가 3가지여서 $D$가 3개 나옵니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 시선",
+        "title": "각의 이등분선 정리는 내분점 문제의 단골 변장술이다",
+        "body": "삼각형 $ABC$에서 $\\angle A$의 이등분선이 변 $BC$와 만나는 점 $D$를 구하라고 하면, 중학교 때 배운 <b>$\\overline{AB} : \\overline{AC} = \\overline{BD} : \\overline{DC}$</b>를 바로 꺼내세요! 두 변의 길이 $\\overline{AB}$와 $\\overline{AC}$를 거리 공식으로 구한 뒤, 변 $BC$를 그 길이의 비로 <b>내분하는 점</b>이 바로 $D$입니다."
+      },
+      "think_break": {
+        "question": "삼각형 $ABC$의 무게중심이 $G(2, 1)$일 때, 세 변 $AB, BC, CA$의 중점을 이어 만든 $\\triangle PQR$의 무게중심은 어디일까요?",
+        "hint": "세 변을 모두 같은 비율 $1 : 1$로 내분한 점들입니다!",
+        "answer": "똑같이 $(2, 1)$입니다!",
+        "explanation": "세 변을 같은 비율 $m : n$으로 순환 내분한 점들의 무게중심은 항상 원래 삼각형의 무게중심과 같습니다. 중점은 $1 : 1$ 내분점이므로 계산할 필요 없이 바로 $(2, 1)$!"
+      },
+      "linked_items": {
+        "range": "#121 ~ #150",
+        "label": "평행사변형·마름모 · 무게중심 · 각의 이등분선 · 실생활 최단거리"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "내분점 크로스 곱셈 순서 거꾸로 쓰기",
+      "wrong": "선분 $AB$를 $2 : 1$로 내분하는 점은 $\\dfrac{2x_1 + 1x_2}{3}$이다.",
+      "missing_condition": "비율 $m$은 끝점 $B(x_2)$에, $n$은 시작점 $A(x_1)$에 크로스 곱셈!",
+      "right": "$A$에서 $2$, $B$에서 $1$ 떨어져 $B$에 더 가까우므로 $\\dfrac{2x_2 + 1x_1}{3}$이 맞다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "평행사변형 꼭짓점 순서 여부 놓치기",
+      "wrong": "세 점 $A, B, C$와 점 $D$로 만드는 평행사변형의 $D$는 항상 $1$개뿐이다.",
+      "missing_condition": "‘평행사변형 $ABCD$’(순서 고정, 1개) vs ‘네 점을 꼭짓점으로 하는 평행사변형’(순서 자유, 3개) 구별",
+      "right": "이름 순서가 없으면 $AB, BC, CA$ 각각이 대각선인 3가지 경우($(x_A+x_B-x_C, y_A+y_B-y_C)$ 등 3가지)를 모두 구해야 한다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "삼각형 모양 판별에서 ‘직각이등변’ 누락",
+      "wrong": "두 변의 길이가 같으니까 바로 이등변삼각형이라고 답한다.",
+      "missing_condition": "피타고라스 성립 여부($a^2 + b^2 = c^2$)까지 반드시 추가 확인",
+      "right": "세 변의 제곱을 모두 비교해 이등변과 직각 조건을 동시에 만족하면 ‘어느 각이 $90^\\circ$인 직각이등변삼각형’까지 정확히 적는다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "수직선 두 점 거리",
+      "math": "$\\overline{AB} = |x_2 - x_1|$",
+      "condition": "수직선 위 임의의 두 실수 $x_1, x_2$",
+      "counterexample": "$A(-2), B(3)$일 때 $|-2-3| = 5$ (음수 거리 금지)"
+    },
+    {
+      "label": "좌표평면 두 점 거리",
+      "math": "$\\overline{AB} = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+      "condition": "거리 비교 시 $\\overline{PA}^2 = \\overline{PB}^2$ 사용",
+      "counterexample": "루트 안의 $(x_2-x_1)^2 + (y_2-y_1)^2$을 $|x_2-x_1|+|y_2-y_1|$로 쪼개기 금지"
+    },
+    {
+      "label": "파푸스의 중선정리",
+      "math": "$\\overline{AB}^2 + \\overline{AC}^2 = 2(\\overline{AM}^2 + \\overline{BM}^2)$",
+      "condition": "$M$은 변 $BC$의 중점",
+      "counterexample": "$M$이 중점이 아닌 일반 내분점이면 성립하지 않음"
+    },
+    {
+      "label": "선분 $AB$의 $m:n$ 내분점",
+      "math": "$P\\left(\\dfrac{mx_2 + nx_1}{m+n},\\; \\dfrac{my_2 + ny_1}{m+n}\\right)$",
+      "condition": "$m \\gt 0,\\; n \\gt 0$ (크로스 곱셈!)",
+      "counterexample": "선분 $AB$와 선분 $BA$의 $2:1$ 내분점은 서로 다른 점"
+    },
+    {
+      "label": "평행사변형 $ABCD$",
+      "math": "$x_A + x_C = x_B + x_D,\\; y_A + y_C = y_B + y_D$",
+      "condition": "두 대각선 $AC, BD$의 중점이 일치",
+      "counterexample": "마름모는 여기에 이웃한 두 변 $\\overline{AB} = \\overline{BC}$ 조건 추가"
+    },
+    {
+      "label": "삼각형 무게중심 $G$",
+      "math": "$G\\left(\\dfrac{x_1+x_2+x_3}{3},\\; \\dfrac{y_1+y_2+y_3}{3}\\right)$",
+      "condition": "중선을 $2:1$로 내분하는 점",
+      "counterexample": "세 변을 같은 비 $m:n$으로 순환 내분한 삼각형의 무게중심도 $G$로 동일"
+    }
+  ],
+  "linked_basic_set_id": "9c484cb9-20f7-481f-abb0-c834a4e4697b",
+  "linked_basic_set_title": "공통수학2 SN기초훈련 01단원 — 평면좌표 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 비유클리드 거리",
+    "title": "[확장·교육과정 외] 바둑판 도시에서는 ‘원’이 마름모로 보인다? — 택시 기하학",
+    "story": "<p>평면좌표에서 두 점 $(x_1, y_1)$과 $(x_2, y_2)$ 사이의 거리는 피타고라스 정리로 $\\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$이라 배웠습니다. 그런데 뉴욕 맨해튼이나 서울 강남처럼 바둑판 도로가 깔린 도시에서 택시를 타고 이동할 때, 건물을 뚫고 대각선으로 날아갈 수는 없죠! 택시가 실제로 달려야 하는 거리는 가로 이동량과 세로 이동량을 더한 <b>맨해튼 거리(택시 거리)</b> $d_T = |x_2 - x_1| + |y_2 - y_1|$입니다.</p><p>재밌는 일이 여기서 벌어집니다. “원점에서 거리가 $2$인 모든 점의 모임”을 보통 거리로 그리면 둥근 원 $x^2+y^2=4$가 되지만, 택시 거리 $|x| + |y| = 2$로 그리면 꼭짓점이 $(2,0), (0,2), (-2,0), (0,-2)$인 <b>정사각형(마름모)</b>이 튀어나옵니다! 거리의 정의를 딱 한 줄 바꿨을 뿐인데 기하학 세계의 ‘원’ 모양이 완전히 바뀌고, 이 맨해튼 거리는 실제로 배달 앱 경로 탐색과 AI 데이터 거리 측정($L_1$ 노름)에 핵심적으로 쓰입니다.</p>",
+    "takeaway": "‘거리를 어떻게 정의하느냐’에 따라 원의 모양마저 바뀐다 — 좌표 위의 거리 공식은 기하학 세계의 규칙이다!"
+  },
+  "math_history": {
+    "era": "17세기 프랑스",
+    "mathematician": "르네 데카르트(René Descartes)",
+    "title": "침대 위에서 천장의 파리를 보다 떠올린 발상 — 대수와 기하의 대통합",
+    "story": "<p>고대 그리스 이후 2천 년 가까이 도형을 다루는 ‘기하학’과 방정식을 다루는 ‘대수학’은 완전히 남남처럼 따로 발전했다. 기하학 문제를 풀려면 번뜩이는 영감으로 기막힌 보조선을 그어야 했고, 보조선을 못 찾으면 며칠을 끙끙대도 답이 나오지 않았다. 몸이 약해 아침마다 침대에 누워 사색하는 습관이 있던 <strong>르네 데카르트</strong>가 천장 위를 기어 다니는 파리의 위치를 ‘두 벽면에서 떨어진 거리 $(x, y)$’로 표현할 수 있겠다고 깨달았다는 일화는 좌표평면의 본질을 가장 잘 보여 준다.</p><p>데카르트는 1637년 《방법서설》의 부록 《기하학》에서 평면 위의 모든 점을 순서쌍 $(x, y)$로 바꾸는 좌표 체계를 발표했다. 그러자 놀라운 일이 벌어졌다. 두 점 사이의 거리는 피타고라스 정리 한 줄 $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$로, 선분의 내분점과 중점은 간단한 비례식 계산으로 바뀌어, 천재적인 보조선 없이도 누구나 대수 계산만으로 도형을 정복할 수 있게 된 것이다. 수와 도형을 하나로 묶은 이 발명은 근대 과학 혁명의 가장 강력한 촉매제가 되었다.</p>",
+    "legacy": "좌표평면은 기하학과 대수학의 장벽을 허물어 미적분학·물리학·컴퓨터 화면의 픽셀 좌표계까지 인류 문명 전반의 표준 지도가 되었다."
+  }
+}

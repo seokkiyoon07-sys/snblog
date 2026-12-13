@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학2 04단원 태양 에너지와 전기 에너지">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학2 · 04단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 04</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="42" font-weight="700" letter-spacing="-0.6" fill="#141413">태양 에너지와 전기 에너지</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">태양의 수소 핵융합에서 자석–코일 전자기 유도 · 에너지 효율 · 지속 가능한 신재생 에너지까지</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="s4h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+  <rect x="14" y="14" width="612" height="212" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="320" y="38" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">태양에서 지속 가능한 전기 문명까지 — 에너지 전환 4단계</text>
+
+  <!-- Step 1: Sun -->
+  <rect x="26" y="58" width="132" height="144" rx="2" fill="#faf7ef" stroke="#8f6c36" stroke-width="1.5"/>
+  <circle cx="92" cy="96" r="22" fill="#e4d6b8" stroke="#7c5c2b" stroke-width="2"/>
+  <text x="92" y="100" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5e441e">태양</text>
+  <text x="92" y="140" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6e5024">수소 핵융합</text>
+  <text x="92" y="158" text-anchor="middle" font-size="10.5" fill="#78350f">수소→헬륨(다단계)</text>
+  <text x="92" y="176" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8c3b32">질량 감소 → 에너지</text>
+
+  <line x1="162" y1="130" x2="178" y2="130" stroke="#2b4560" stroke-width="2" marker-end="url(#s4h-arr)"/>
+
+  <!-- Step 2: Electromagnetic Induction -->
+  <rect x="182" y="58" width="132" height="144" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.5"/>
+  <rect x="204" y="76" width="88" height="38" rx="2" fill="#ffffff" stroke="#2b4560"/>
+  <text x="248" y="99" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">발전기</text>
+  <text x="248" y="140" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1d3145">전자기 유도</text>
+  <text x="248" y="158" text-anchor="middle" font-size="10.5" fill="#334155">자석·코일 상대 운동</text>
+  <text x="248" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2b4560">검류계 유도 전류</text>
+
+  <line x1="318" y1="130" x2="334" y2="130" stroke="#2b4560" stroke-width="2" marker-end="url(#s4h-arr)"/>
+
+  <!-- Step 3: Energy Efficiency -->
+  <rect x="338" y="58" width="132" height="144" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.5"/>
+  <rect x="360" y="76" width="88" height="38" rx="2" fill="#ffffff" stroke="#8c3b32"/>
+  <text x="404" y="99" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7a3129">에너지 효율</text>
+  <text x="404" y="140" text-anchor="middle" font-size="11" font-weight="800" fill="#6b2a23">유용한 출력 / 입력</text>
+  <text x="404" y="158" text-anchor="middle" font-size="10.5" fill="#7f1d1d">일부는 주위 열 전달</text>
+  <text x="404" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8c3b32">고효율 기기 절약</text>
+
+  <line x1="474" y1="130" x2="490" y2="130" stroke="#2b4560" stroke-width="2" marker-end="url(#s4h-arr)"/>
+
+  <!-- Step 4: Power Generation & Renewables -->
+  <rect x="494" y="58" width="120" height="144" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.5"/>
+  <rect x="512" y="76" width="84" height="38" rx="2" fill="#ffffff" stroke="#2f5241"/>
+  <text x="554" y="99" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2a4a3a">미래 발전</text>
+  <text x="554" y="140" text-anchor="middle" font-size="11" font-weight="800" fill="#1f3b2e">화력·핵·수력·풍력</text>
+  <text x="554" y="158" text-anchor="middle" font-size="10.5" fill="#244234">태양광 (광기전)</text>
+  <text x="554" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a4a3a">수소 연료전지</text>
+</svg>
+  </g>
+</svg>

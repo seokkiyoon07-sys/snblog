@@ -414,6 +414,51 @@ details div {
   background: #eff4f1;
   font-size: 12px;
 }
+/* 개발노트 상단 소개: 우리는 / 무엇을 / 왜 / 어떻게 */
+.sn-note-about {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 32px;
+}
+.sn-note-about section {
+  padding: 18px 20px;
+  border: 1px solid var(--update-border);
+  border-radius: 10px;
+  background: #fff;
+}
+.sn-note-about h3 {
+  margin: 0 0 8px;
+  color: var(--update-accent);
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+.sn-note-about p,
+.sn-note-about ol {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.sn-note-about ol {
+  padding-left: 18px;
+  list-style: decimal;
+}
+.sn-note-about strong {
+  font-weight: 700;
+}
+.sn-note-about a {
+  color: var(--update-accent);
+  font-weight: 600;
+}
+.sn-note-about .sn-note-wide {
+  grid-column: 1 / -1;
+}
+.sn-note-about .sn-note-todo {
+  border-style: dashed;
+  border-color: #d9b45a;
+  background: #fffaf0;
+}
 .sn-update-month {
   margin-bottom: 40px;
   scroll-margin-top: 90px;
@@ -578,8 +623,13 @@ details div {
   --update-accent: #9adac2;
   color: #edf5f0;
 }
-.dark .sn-update-card {
+.dark .sn-update-card,
+.dark .sn-note-about section {
   background: #192721;
+}
+.dark .sn-note-about .sn-note-todo {
+  border-color: #8a6d2c;
+  background: #2c2617;
 }
 .dark .sn-update-note,
 .dark .sn-update-months a {
@@ -594,6 +644,9 @@ details div {
   color: #f0d59e;
 }
 @media (max-width: 600px) {
+  .sn-note-about {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .sn-update-entry {
     display: block;
     padding-left: 15px;

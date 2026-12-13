@@ -14,7 +14,10 @@ import ArticleContent from '@/components/ArticleContent';
 import FreshnessNotice from '@/components/FreshnessNotice';
 import SNarGPTGuidePost from '@/components/special-posts/SNarGPTGuidePost';
 import { PROSE_CLASSES } from '@/lib/constants';
-import { withLatestUpdate } from '@/lib/post-updates';
+import {
+  isUpdateTimeline as isTimelinePost,
+  withLatestUpdate,
+} from '@/lib/post-updates';
 import PostUpdateStatus from '@/components/PostUpdateStatus';
 
 interface PostPageProps {
@@ -132,7 +135,7 @@ export default async function PostPage({ params }: PostPageProps) {
     : null;
 
   const renderedContent = isSnargptGuide ? '' : renderMarkdown(content);
-  const isUpdateTimeline = post.id === 'snargpt-development-2026';
+  const isUpdateTimeline = isTimelinePost(post.id);
   const latestUpdate = withLatestUpdate(post).latestUpdate;
 
   return (
@@ -245,14 +248,21 @@ export default async function PostPage({ params }: PostPageProps) {
           </div>
 
           {/* 썸네일 (YouTube 영상이 없을 때만) */}
-          {post.thumbnail && !post.youtubeUrl && !isUpdateTimeline && (
-            <div className="mb-12">
+          {post.thumbnail && !post.youtubeUrl && (
+            <div
+              className={isUpdateTimeline ? 'mx-auto mb-4 max-w-3xl' : 'mb-12'}
+            >
+              {/* 타임라인 글은 썸네일을 자르지 않고 원래 비율로 보여준다 */}
               <Image
                 src={post.thumbnail}
                 alt={post.title}
-                width={800}
-                height={400}
-                className="w-full h-64 md:h-80 lg:h-96 object-cover rounded-2xl shadow-2xl"
+                width={isUpdateTimeline ? 1200 : 800}
+                height={isUpdateTimeline ? 630 : 400}
+                className={
+                  isUpdateTimeline
+                    ? 'w-full h-auto rounded-2xl shadow-lg'
+                    : 'w-full h-64 md:h-80 lg:h-96 object-cover rounded-2xl shadow-2xl'
+                }
                 priority
               />
             </div>

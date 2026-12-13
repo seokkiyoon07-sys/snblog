@@ -1,0 +1,68 @@
+.garden {
+  margin: 1.25rem 0;
+  border-radius: 17px;
+  overflow: hidden;
+  background: #082b30;
+  color: #f1ffe9;
+  word-break: keep-all;
+  font-size: 15px;
+  line-height: 1.55;
+  container-type: inline-size;
+}
+.garden header,
+.garden figcaption > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+.garden header {
+  padding: 15px 20px;
+  font-size: 18px;
+}
+.garden b {
+  font-size: 23px;
+  font-variant-numeric: tabular-nums;
+  color: #d9f497;
+}
+.garden svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.garden figcaption {
+  padding: 18px 20px;
+}
+.garden p {
+  margin-top: 14px;
+}
+.garden button {
+  flex: 1;
+  background: #184047;
+  border: 1px solid #42655f;
+  padding: 9px 0;
+  border-radius: 9px;
+  font-weight: 600;
+}
+.garden button:hover {
+  border-color: #f2ffba;
+}
+.garden button[aria-pressed='true'] {
+  color: #062621;
+  background: #d4f393;
+}
+@container (max-width:480px) {
+  .garden header,
+  .garden figcaption {
+    padding: 10px 12px;
+  }
+  .garden figcaption > div {
+    gap: 4px;
+  }
+  .garden figcaption {
+    font-size: 13px;
+  }
+  .garden p {
+    min-height: 3em;
+  }
+}

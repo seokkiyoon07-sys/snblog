@@ -1,0 +1,251 @@
+{
+  "slug": "calc-02-continuity",
+  "subject": "수학",
+  "series": "미적분",
+  "unit_no": 2,
+  "unit_name": "함수의 연속",
+  "subtitle": "연속은 ‘펜을 떼지 않고 그린다’의 수학적 번역 — 극한값과 함숫값이 딱 만나는 순간",
+  "tagline": "공식 외우기 전에 딱 한 문장만 기억하세요: 연속이란 ‘다가가던 목적지(극한값)’와 ‘실제 도착한 점(함숫값)’이 똑같은 것입니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·4점 기초",
+  "standards": ["[12미적Ⅰ01-03]", "[12미적Ⅰ01-04]"],
+  "sources": [
+    "22개정 교육과정 미적분Ⅰ (Ⅰ-2. 함수의 연속)",
+    "22개정 교육과정 핵심 정리 · 1-2 함수의 연속 · 곱의 연속성 · 사잇값 정리"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "강 남쪽에서 출발해 북쪽으로 갔는데, 다리를 한 번도 안 건널 수 있을까?",
+    "body": "지금 내가 한강 남쪽(높이 음수)에 서 있고, 한 시간 뒤에 한강 북쪽(높이 양수)에 도착해 있다고 합시다. 순간이동(점프)을 하지 않고 땅 위를 <b>끊김 없이 걸어갔다면</b>, 가는 길 어딘가에서 <b>강물(높이 $0$)을 적어도 한 번은 반드시 건넜겠죠?</b><br/><br/>수학에서 방정식 $f(x) = 0$의 실근을 찾을 때가 딱 이 상황입니다! $f(1) = -2$ (음수)이고 $f(2) = 3$ (양수)일 때, 함수 $f(x)$가 끊김 없이 이어져 있다면($\\text{연속}$) 굳이 방정식을 풀지 않아도 $1$과 $2$ 사이에 <b>실근 $c$가 적어도 하나 존재한다</b>고 확신할 수 있습니다. <b>끊김 없이 이어진 함수의 비밀, ‘연속’을 지금 3관문으로 정복해 봅시다!</b>",
+    "figure_title": "사잇값 정리의 직관 — 연속 곡선은 강($x$축)을 반드시 건너지만, 끊긴 곡선은 건너뛸 수 있다",
+    "svg": "<svg role=\"img\" aria-label=\"강을 상징하는 x축을 반드시 건너야 하는 연속 곡선과 건너뛰어 교점이 생기지 않는 불연속 점프 곡선 비교\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u02h-arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"12\" y=\"10\" width=\"298\" height=\"186\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"161\" y=\"33\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">연속 곡선 · 강을 반드시 건넌다</text>\n  <rect x=\"28\" y=\"98\" width=\"266\" height=\"22\" rx=\"4\" fill=\"#eff4ff\"/>\n  <line x1=\"28\" y1=\"109\" x2=\"294\" y2=\"109\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <text x=\"288\" y=\"105\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">강 (x축)</text>\n  <path d=\"M 52 162 C 102 158, 122 126, 158 109 C 194 92, 218 62, 268 56\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>\n  <circle cx=\"52\" cy=\"162\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"60\" y=\"176\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">출발 (음수)</text>\n  <circle cx=\"268\" cy=\"56\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"268\" y=\"48\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">도착 (양수)</text>\n  <circle cx=\"158\" cy=\"109\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.8\"/>\n  <rect x=\"116\" y=\"128\" width=\"128\" height=\"24\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"/>\n  <text x=\"180\" y=\"144\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">교점 c 반드시 존재</text>\n\n  <rect x=\"330\" y=\"10\" width=\"298\" height=\"186\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"479\" y=\"33\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">끊긴 곡선 · 강을 건너뛸 수 있다</text>\n  <rect x=\"346\" y=\"98\" width=\"266\" height=\"22\" rx=\"4\" fill=\"#eff4ff\"/>\n  <line x1=\"346\" y1=\"109\" x2=\"612\" y2=\"109\" stroke=\"#71717a\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"606\" y=\"105\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">강 (x축)</text>\n  <path d=\"M 370 162 C 410 156, 440 144, 476 138\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n  <path d=\"M 476 80 C 514 72, 548 62, 586 56\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n  <line x1=\"476\" y1=\"131\" x2=\"476\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\" marker-end=\"url(#u02h-arr-r)\"/>\n  <text x=\"488\" y=\"114\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">불연속 점프</text>\n  <circle cx=\"370\" cy=\"162\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"378\" y=\"176\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">출발 (음수)</text>\n  <circle cx=\"586\" cy=\"56\" r=\"4.5\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"586\" y=\"48\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">도착 (양수)</text>\n  <circle cx=\"476\" cy=\"138\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <circle cx=\"476\" cy=\"80\" r=\"4.5\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <rect x=\"422\" y=\"154\" width=\"164\" height=\"24\" rx=\"7\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.1\"/>\n  <text x=\"504\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">교점 없음 (정리 미성립)</text>\n</svg>",
+    "figure_caption": "닫힌구간 $[a, b]$에서 연속이고 $f(a)f(b) \\lt 0$이면, $f(c) = 0$인 실근 $c \\in (a, b)$가 적어도 하나 존재!",
+    "roadmap": [
+      {
+        "step": "01. 함수의 극한 (지난 단원)",
+        "desc": "좌극한과 우극한이 만나는 목적지($\\lim f(x)$)를 계산"
+      },
+      {
+        "step": "02. 함수의 연속 (지금 여기)",
+        "desc": "목적지와 실제 점의 일치, 구멍 메우기, 곱의 연속, 사잇값 정리"
+      },
+      {
+        "step": "03. 미분계수와 도함수",
+        "desc": "연속 위에 ‘부드러움(미분가능성)’을 한 층 더 쌓아 올림"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "한 점에서의 연속 — 3관문을 모두 통과해야 ‘이어졌다’!",
+      "tldr": "함수 $f(x)$가 $x=a$에서 연속이려면 ① 함숫값 $f(a)$ 존재, ② 극한값 $\\lim_{x\\to a} f(x)$ 존재, ③ 둘이 일치($\\lim_{x\\to a} f(x) = f(a)$)해야 한다.",
+      "concept_html": "<p>잠깐, 그래프가 $x=a$에서 <b>끊어지는 방법</b>은 몇 가지나 있을까요? 직접 그려 보면 딱 3가지뿐입니다! ① $x=a$에 구멍이 뽕 뚫려 함숫값이 없거나, ② 계단처럼 뚝 끊겨 좌·우극한이 다르거나, ③ 구멍은 있는데 점이 엉뚱한 데 찍혀 있거나!</p><p>아하! 이 3가지 실패를 모두 막아 주면 비로소 $x=a$에서 그래프가 매끄럽게 이어집니다. 결국 실전에서는 <b>“좌극한 $=$ 우극한 $=$ 함숫값”</b> 세 개를 나란히 구해서 다 같은지 확인하면 끝이에요!</p><div class='formula-box'><div class='cond-tag'>함수 $f(x)$가 $x=a$에서 연속일 필요충분조건</div>$$\\lim_{x\\to a-} f(x) = \\lim_{x\\to a+} f(x) = f(a)$$<p style='margin:6px 0 0;font-size:13px;'>① $f(a)$ 정의됨 &nbsp;·&nbsp; ② $\\lim_{x\\to a} f(x)$ 존재 &nbsp;·&nbsp; ③ $\\lim_{x\\to a} f(x) = f(a)$</p></div><p><b>참고로 기본 함수들은 어디서 연속일까요?</b> 다항함수는 <b>실수 전체</b>에서 연속이고, 유리함수 $\\dfrac{P(x)}{Q(x)}$는 <b>분모 $Q(x) \\neq 0$인 곳</b>에서, 무리함수 $\\sqrt{g(x)}$는 <b>근호 안 $g(x) \\ge 0$인 곳</b>에서 연속입니다.</p>",
+      "figure_title": "불연속이 생기는 3가지 탈락 사례 vs 3관문을 모두 통과한 연속 그래프",
+      "svg": "<svg role=\"img\" aria-label=\"불연속이 생기는 3가지 실패 사례인 구멍 뚫림, 계단 점프, 함숫값 어긋남과 세 조건을 모두 통과한 연속 그래프 비교\" viewBox=\"0 0 640 196\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Card 1: Hole (no f(a)) -->\n  <rect x=\"10\" y=\"14\" width=\"146\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.3\"/>\n  <text x=\"83\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">실패 ① 구멍</text>\n  <line x1=\"28\" y1=\"112\" x2=\"138\" y2=\"66\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <circle cx=\"83\" cy=\"89\" r=\"5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"83\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">f(a) 정의 안 됨</text>\n  <text x=\"83\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">1단계 탈락</text>\n\n  <!-- Card 2: Jump (no limit) -->\n  <rect x=\"168\" y=\"14\" width=\"146\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.3\"/>\n  <text x=\"241\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">실패 ② 점프</text>\n  <line x1=\"184\" y1=\"114\" x2=\"241\" y2=\"104\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <line x1=\"241\" y1=\"68\" x2=\"298\" y2=\"58\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <circle cx=\"241\" cy=\"104\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <circle cx=\"241\" cy=\"68\" r=\"4.5\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"241\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">좌극한 ≠ 우극한</text>\n  <text x=\"241\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">2단계 탈락</text>\n\n  <!-- Card 3: Mismatch -->\n  <rect x=\"326\" y=\"14\" width=\"146\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.3\"/>\n  <text x=\"399\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">실패 ③ 어긋남</text>\n  <line x1=\"344\" y1=\"108\" x2=\"454\" y2=\"68\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n  <circle cx=\"399\" cy=\"88\" r=\"5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"399\" cy=\"118\" r=\"4.5\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"399\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">극한값 ≠ 함숫값</text>\n  <text x=\"399\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">3단계 탈락</text>\n\n  <!-- Card 4: Continuous! -->\n  <rect x=\"484\" y=\"14\" width=\"146\" height=\"168\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n  <text x=\"557\" y=\"35\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">성공 ✓ 연속!</text>\n  <line x1=\"502\" y1=\"112\" x2=\"612\" y2=\"66\" stroke=\"#111318\" stroke-width=\"2.4\"/>\n  <circle cx=\"557\" cy=\"89\" r=\"5.5\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.8\"/>\n  <text x=\"557\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">좌 = 우 = 함숫값</text>\n  <text x=\"557\" y=\"166\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">3관문 모두 통과!</text>\n</svg>",
+      "figure_caption": "① 구멍($f(a)$ 없음) · ② 점프(극한 없음) · ③ 어긋남($\\lim f(x) \\neq f(a)$)을 모두 피해야 연속!",
+      "worked_example": {
+        "title": "분수형 구간별 함수의 연속 조건과 미정계수",
+        "problem": "함수 $f(x) = \\begin{cases} \\dfrac{x^2 + ax - 6}{x - 2} & (x \\neq 2) \\\\ b & (x = 2) \\end{cases}$가 $x=2$에서 연속일 때, 상수 $a, b$의 값을 구하시오.",
+        "idea": "$x=2$에서 연속이려면 $\\lim_{x\\to 2} f(x) = f(2) = b$여야 한다! $\\frac{0}{0}$ 꼴 미정계수 원리로 $a$를 먼저 구하고, 약분 후 극한값으로 $b$를 구한다.",
+        "steps": [
+          "$\\lim_{x\\to 2} \\dfrac{x^2 + ax - 6}{x - 2} = b$가 유한한 값으로 존재해야 한다.",
+          "분모 $x - 2 \\to 0$이므로 분자도 $4 + 2a - 6 = 0 \\implies a = 1$.",
+          "분자를 인수분해하면 $x^2 + x - 6 = (x - 2)(x + 3)$.",
+          "약분 후 극한을 구하면 $b = \\lim_{x\\to 2} (x + 3) = 5$. 따라서 $a = 1,\\; b = 5$."
+        ],
+        "why": "분수식의 $x=2$ 구멍을 함숫값 $b$가 정확히 같은 높이($5$)에서 메워 주어야 연속이 완성됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 연속 확인 루틴",
+        "title": "연속 문제도 결국 ‘좌극한 · 우극한 · 함숫값’ 3줄 쓰기다",
+        "body": "실전에서는 구간별 함수의 연속을 조사할 때 머릿속으로 넘기지 말고 ① $f(a-)$, ② $f(a+)$, ③ $f(a)$ 세 값을 세로로 적는 습관을 강조합니다. 특히 경계점이 여러 개면 <b>각 경계점마다</b> 3개가 일치하는지 빠짐없이 체크하세요."
+      },
+      "think_break": {
+        "question": "함수 $f(x) = \\begin{cases} \\dfrac{x^2 - 9}{x - 3} & (x \\neq 3) \\\\ 5 & (x = 3) \\end{cases}$은 $x=3$에서 연속일까요, 불연속일까요?",
+        "hint": "$x \\neq 3$일 때 $\\dfrac{x^2-9}{x-3}$을 약분해 극한값을 구한 뒤, $f(3)=5$와 비교해 보세요!",
+        "answer": "불연속입니다! (3단계 탈락: 어긋남)",
+        "explanation": "$\\lim_{x\\to 3} \\dfrac{(x-3)(x+3)}{x-3} = 6$이지만, 실제 함숫값은 $f(3) = 5$입니다. 극한값($6$)과 함숫값($5$)이 다르므로 불연속이며, $f(3) = 6$으로 고쳐야 연속이 됩니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #50",
+        "label": "구간 기호 · 다항/분수/무리함수의 연속 · 구간별 및 분수형 함수의 연속 조건"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "$(x-a)f(x) = g(x)$ 구조 — $0$으로 못 나누니 ‘극한으로 구멍 메우기’!",
+      "tldr": "연속함수 $f(x)$가 $(x-a)f(x)=g(x)$를 만족하면, $x\\neq a$에서 나눈 뒤 $f(a) = \\lim_{x\\to a}\\dfrac{g(x)}{x-a}$로 함숫값을 구한다.",
+      "concept_html": "<p>수능·내신에서 정말 자주 나오는 함정 문제가 있습니다. “모든 실수에서 연속인 함수 $f(x)$가 $(x-2)f(x) = x^2 - 4$를 만족할 때, $f(2)$를 구하시오.”<br/>잠깐, 양변에 바로 $x = 2$를 대입하면 어떻게 되죠? <b>$0 \\cdot f(2) = 0$</b>! $f(2)$가 사라져 버려 아무것도 알 수 없습니다.</p><p>그럼 어떡할까요? <b>$x \\neq 2$일 때만</b> 양변을 $(x-2)$로 나누어 $f(x) = \\dfrac{x^2 - 4}{x - 2} = x + 2$를 얻은 뒤, 문제에 숨어 있던 보물 같은 조건 <b>“$f(x)$는 연속이다”</b>를 꺼내 쓰는 겁니다! 연속이니까 $f(2)$는 당연히 극한값 $\\lim_{x\\to 2} f(x) = 4$와 같아야 하죠!</p><div class='formula-box'><div class='cond-tag'>$(x-a)f(x) = g(x)$ 꼴 연속함수 해법</div>$$\\text{① } g(a) = 0 \\text{ (미정계수 조건)} \\qquad \\text{② } f(a) = \\lim_{x\\to a} \\frac{g(x)}{x-a} \\text{ (연속 조건으로 구멍 메우기!)}$$</div>",
+      "figure_title": "$(x-2)f(x) = x^2 - 4$에서 $x=2$의 빈 구멍을 연속 조건($f(2) = \\lim_{x\\to 2} f(x) = 4$)으로 메우는 직관",
+      "svg": "<svg role=\"img\" aria-label=\"(x-2)f(x)=x²-4에서 x=2의 빈 구멍을 극한값 4로 메워 연속함수를 완성하는 그래프\" viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u02s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <clipPath id=\"u02s2-clip\"><rect x=\"46\" y=\"26\" width=\"558\" height=\"154\"/></clipPath>\n  </defs>\n  <line x1=\"68.3\" y1=\"26\" x2=\"68.3\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"179.9\" y1=\"26\" x2=\"179.9\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"291.5\" y1=\"26\" x2=\"291.5\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"403.1\" y1=\"26\" x2=\"403.1\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"514.7\" y1=\"26\" x2=\"514.7\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"180.0\" x2=\"604\" y2=\"180.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"154.3\" x2=\"604\" y2=\"154.3\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"128.7\" x2=\"604\" y2=\"128.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"103.0\" x2=\"604\" y2=\"103.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"77.3\" x2=\"604\" y2=\"77.3\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"51.7\" x2=\"604\" y2=\"51.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"26.0\" x2=\"604\" y2=\"26.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"180.0\" x2=\"614\" y2=\"180.0\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#u02s2-arr)\"/><text x=\"619\" y=\"184.0\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text><line x1=\"179.9\" y1=\"188\" x2=\"179.9\" y2=\"16\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#u02s2-arr)\"/><text x=\"186.9\" y=\"20\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text><text x=\"166.9\" y=\"194.0\" font-size=\"11\" fill=\"#71717a\">O</text><line x1=\"46\" y1=\"77.3\" x2=\"604\" y2=\"77.3\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><text x=\"600\" y=\"72.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">4</text><line x1=\"403.1\" y1=\"26\" x2=\"403.1\" y2=\"180\" stroke=\"#71717a\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"408.1\" y=\"40\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">x=2</text><path d=\"M 46.0,159.5 L 48.9,158.8 L 51.8,158.1 L 54.8,157.5 L 57.7,156.8 L 60.6,156.1 L 63.5,155.4 L 66.4,154.8 L 69.4,154.1 L 72.3,153.4 L 75.2,152.8 L 78.1,152.1 L 81.0,151.4 L 84.0,150.7 L 86.9,150.1 L 89.8,149.4 L 92.7,148.7 L 95.6,148.0 L 98.6,147.4 L 101.5,146.7 L 104.4,146.0 L 107.3,145.4 L 110.2,144.7 L 113.2,144.0 L 116.1,143.3 L 119.0,142.7 L 121.9,142.0 L 124.8,141.3 L 127.8,140.7 L 130.7,140.0 L 133.6,139.3 L 136.5,138.6 L 139.4,138.0 L 142.4,137.3 L 145.3,136.6 L 148.2,136.0 L 151.1,135.3 L 154.0,134.6 L 157.0,133.9 L 159.9,133.3 L 162.8,132.6 L 165.7,131.9 L 168.6,131.3 L 171.6,130.6 L 174.5,129.9 L 177.4,129.2 L 180.3,128.6 L 183.2,127.9 L 186.2,127.2 L 189.1,126.6 L 192.0,125.9 L 194.9,125.2 L 197.9,124.5 L 200.8,123.9 L 203.7,123.2 L 206.6,122.5 L 209.5,121.9 L 212.5,121.2 L 215.4,120.5 L 218.3,119.8 L 221.2,119.2 L 224.1,118.5 L 227.1,117.8 L 230.0,117.2 L 232.9,116.5 L 235.8,115.8 L 238.7,115.1 L 241.7,114.5 L 244.6,113.8 L 247.5,113.1 L 250.4,112.5 L 253.3,111.8 L 256.3,111.1 L 259.2,110.4 L 262.1,109.8 L 265.0,109.1 L 267.9,108.4 L 270.9,107.8 L 273.8,107.1 L 276.7,106.4 L 279.6,105.7 L 282.5,105.1 L 285.5,104.4 L 288.4,103.7 L 291.3,103.1 L 294.2,102.4 L 297.1,101.7 L 300.1,101.0 L 303.0,100.4 L 305.9,99.7 L 308.8,99.0 L 311.7,98.4 L 314.7,97.7 L 317.6,97.0 L 320.5,96.3 L 323.4,95.7 L 326.3,95.0 L 329.3,94.3 L 332.2,93.6 L 335.1,93.0 L 338.0,92.3 L 340.9,91.6 L 343.9,91.0 L 346.8,90.3 L 349.7,89.6 L 352.6,88.9 L 355.5,88.3 L 358.5,87.6 L 361.4,86.9 L 364.3,86.3 L 367.2,85.6 L 370.1,84.9 L 373.1,84.2 L 376.0,83.6 L 378.9,82.9 L 381.8,82.2 L 384.7,81.6 L 387.7,80.9 L 390.6,80.2 L 393.5,79.5 L 396.4,78.9\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.3\" clip-path=\"url(#u02s2-clip)\"/><path d=\"M 409.8,75.8 L 411.2,75.5 L 412.7,75.1 L 414.1,74.8 L 415.5,74.5 L 417.0,74.1 L 418.4,73.8 L 419.8,73.5 L 421.3,73.2 L 422.7,72.8 L 424.1,72.5 L 425.6,72.2 L 427.0,71.8 L 428.4,71.5 L 429.9,71.2 L 431.3,70.9 L 432.7,70.5 L 434.2,70.2 L 435.6,69.9 L 437.0,69.5 L 438.5,69.2 L 439.9,68.9 L 441.3,68.5 L 442.8,68.2 L 444.2,67.9 L 445.6,67.6 L 447.1,67.2 L 448.5,66.9 L 449.9,66.6 L 451.3,66.2 L 452.8,65.9 L 454.2,65.6 L 455.6,65.3 L 457.1,64.9 L 458.5,64.6 L 459.9,64.3 L 461.4,63.9 L 462.8,63.6 L 464.2,63.3 L 465.7,62.9 L 467.1,62.6 L 468.5,62.3 L 470.0,62.0 L 471.4,61.6 L 472.8,61.3 L 474.3,61.0 L 475.7,60.6 L 477.1,60.3 L 478.6,60.0 L 480.0,59.7 L 481.4,59.3 L 482.9,59.0 L 484.3,58.7 L 485.7,58.3 L 487.2,58.0 L 488.6,57.7 L 490.0,57.3 L 491.5,57.0 L 492.9,56.7 L 494.3,56.4 L 495.7,56.0 L 497.2,55.7 L 498.6,55.4 L 500.0,55.0 L 501.5,54.7 L 502.9,54.4 L 504.3,54.1 L 505.8,53.7 L 507.2,53.4 L 508.6,53.1 L 510.1,52.7 L 511.5,52.4 L 512.9,52.1 L 514.4,51.7 L 515.8,51.4 L 517.2,51.1 L 518.7,50.8 L 520.1,50.4 L 521.5,50.1 L 523.0,49.8 L 524.4,49.4 L 525.8,49.1 L 527.3,48.8 L 528.7,48.5 L 530.1,48.1 L 531.6,47.8 L 533.0,47.5 L 534.4,47.1 L 535.8,46.8 L 537.3,46.5 L 538.7,46.1 L 540.1,45.8 L 541.6,45.5 L 543.0,45.2 L 544.4,44.8 L 545.9,44.5 L 547.3,44.2 L 548.7,43.8 L 550.2,43.5 L 551.6,43.2 L 553.0,42.9 L 554.5,42.5 L 555.9,42.2 L 557.3,41.9 L 558.8,41.5 L 560.2,41.2 L 561.6,40.9 L 563.1,40.5 L 564.5,40.2 L 565.9,39.9 L 567.4,39.6 L 568.8,39.2 L 570.2,38.9 L 571.7,38.6 L 573.1,38.2 L 574.5,37.9 L 576.0,37.6 L 577.4,37.3 L 578.8,36.9 L 580.2,36.6 L 581.7,36.3\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.3\" clip-path=\"url(#u02s2-clip)\"/><circle cx=\"403.1\" cy=\"77.3\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"258.1\" y=\"65.3\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">f(2) = 극한값 4로 메움!</text><text x=\"79.5\" y=\"56.8\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">(x−2)f(x) = x²−4</text>\n</svg>",
+      "figure_caption": "$x=2$를 직접 대입하면 $0\\cdot f(2)=0$이지만, 연속함수이므로 구멍 높이인 극한값 $4$가 곧 $f(2)$!",
+      "worked_example": {
+        "title": "$(x-1)f(x) = x^3 + ax + b$ 꼴 연속함수",
+        "problem": "모든 실수 $x$에서 연속인 함수 $f(x)$가 $(x-1)f(x) = x^3 - 3x + a$를 만족할 때, 상수 $a$와 $f(1)$의 값을 구하시오.",
+        "idea": "먼저 양변에 $x=1$을 대입해 $a$를 구하고, $x\\neq 1$에서 나눈 뒤 $f(1) = \\lim_{x\\to 1} f(x)$로 구멍을 메운다.",
+        "steps": [
+          "양변에 $x = 1$을 대입하면 $0 = 1 - 3 + a \\implies a = 2$.",
+          "$x \\neq 1$일 때 양변을 $x - 1$로 나누면 $f(x) = \\dfrac{x^3 - 3x + 2}{x - 1}$.",
+          "분자를 조립제법으로 인수분해하면 $x^3 - 3x + 2 = (x - 1)(x^2 + x - 2)$.",
+          "$f(x)$가 연속이므로 $f(1) = \\lim_{x\\to 1} (x^2 + x - 2) = 1 + 1 - 2 = 0$."
+        ],
+        "why": "양변을 $(x-1)$로 나눌 수 있는 영역은 오직 $x\\neq 1$뿐이며, 빠져 있는 한 점 $f(1)$은 연속성 덕분에 극한값으로 자동 복원됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 0으로 나누기 금지와 연속성",
+        "title": "앞에 $(x-a)$가 곱해진 식을 보면 자동으로 ‘$x=a$ 대입 + $x\\neq a$ 나누기’ 두 단계!",
+        "body": "수능 실전에서 가장 중요한 기본기 중 하나입니다. $(x-a)f(x) = g(x)$에서 함부로 $x-a$를 지워 버리지 말고, 반드시 <b>① $x=a$ 대입으로 $g(a)=0$ 확보</b> $\\to$ <b>② $x\\neq a$에서 나눈 뒤 극한으로 $f(a)$ 결정</b> 순서를 지키세요."
+      },
+      "think_break": {
+        "question": "실수 전체에서 연속인 함수 $f(x)$가 $(x-3)f(x) = x^2 - 9$를 만족할 때, $f(3)$의 값은 얼마일까요?",
+        "hint": "$x \\neq 3$일 때 $f(x)$를 약분해 간단히 만든 뒤, $x \\to 3$ 극한을 구해 보세요!",
+        "answer": "$f(3) = 6$입니다!",
+        "explanation": "$x \\neq 3$에서 $f(x) = \\dfrac{(x-3)(x+3)}{x-3} = x + 3$. $f(x)$가 $x=3$에서 연속이므로 $f(3) = \\lim_{x\\to 3}(x+3) = 6$입니다."
+      },
+      "linked_items": {
+        "range": "#51 ~ #70",
+        "label": "(x-a)f(x)=g(x) 꼴 연속함수 · 실수 전체 연속 조건 · 절댓값 포함 연속"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "연속함수의 성질 & 수능 1순위 ‘불연속 × 연속 = 연속’의 마법",
+      "tldr": "연속함수끼리의 사칙연산(분모 $\\neq 0$)은 연속이고, 불연속함수 $f(x)$와 연속함수 $g(x)$의 곱이 $x=a$에서 연속이 되려면 $g(a) = 0$이 점프를 봉합해야 한다.",
+      "concept_html": "<p>두 함수 $f(x), g(x)$가 모두 $x=a$에서 연속이면, 극한의 성질 덕분에 $f\\pm g$, $fg$, 그리고 $g(a)\\neq 0$일 때 $\\dfrac{f}{g}$도 모두 $x=a$에서 연속입니다.</p><p><b>그런데 여기서 수능 킬러·준킬러의 단골 소재가 등장합니다!</b> 만약 $f(x)$가 $x=a$에서 좌극한은 $2$, 우극한은 $-1$로 <b>뚝 끊겨(불연속)</b> 있는데, 여기에 연속인 다항함수 $g(x)$를 곱했더니 <b>$f(x)g(x)$가 갑자기 연속이 되어 버렸다</b>고 합시다. 잠깐, 대체 어떤 숫자를 곱해야 $2$와 $-1$이 똑같은 숫자가 될까요?</p><p><b>아하! 오직 숫자 $0$뿐입니다!</b> $2 \\times 0 = 0$, $(-1) \\times 0 = 0$! 즉, $g(x)$가 불연속점 $x=a$에서 <b>$g(a) = 0$</b>이라는 ‘$0$의 접착제’를 발라 주면, 끊어져 있던 두 끝이 $0$에서 딱 달라붙어 연속이 됩니다!</p><div class='formula-box'><div class='cond-tag'>수능 1순위 · 불연속 $f(x)$ × 연속 $g(x)$ 의 연속 조건</div><p style='margin:0;'>$f(x)$가 $x=a$에서 유한한 좌·우극한을 가지며 불연속이고, $g(x)$가 $x=a$에서 연속일 때:</p>$$f(x)g(x)\\text{가 } x=a\\text{에서 연속} \\;\\Longleftrightarrow\\; g(a) = 0 \\quad (\\text{즉, } g(x)\\text{가 } (x-a)\\text{를 인수로 가짐!})$$</div>",
+      "figure_title": "‘불연속 × 연속 = 연속’의 마법 — 불연속점 $x=a$에서 $g(a)=0$이 좌·우극한을 모두 $0$으로 눌러 봉합!",
+      "svg": "<svg role=\"img\" aria-label=\"x=a에서 좌극한 2와 우극한 -1로 끊긴 불연속 함수 f(x)에 g(a)=0인 연속함수를 곱하면 좌극한과 우극한, 함숫값이 모두 0으로 일치해 연속이 되는 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u02s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left: Discontinuous f(x) -->\n  <rect x=\"14\" y=\"16\" width=\"186\" height=\"166\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.4\"/>\n  <text x=\"107\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">불연속 f(x)</text>\n  <text x=\"107\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">(x = a에서 점프!)</text>\n  <rect x=\"30\" y=\"76\" width=\"154\" height=\"28\" rx=\"7\" fill=\"#fef2f2\"/>\n  <text x=\"107\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">좌극한 = 2</text>\n  <rect x=\"30\" y=\"112\" width=\"154\" height=\"28\" rx=\"7\" fill=\"#fef2f2\"/>\n  <text x=\"107\" y=\"131\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">우극한 = −1</text>\n  <text x=\"107\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">서로 달라서 끊김!</text>\n\n  <!-- Multiply sign -->\n  <text x=\"218\" y=\"106\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#2563eb\">×</text>\n\n  <!-- Center: Continuous g(x) with g(a)=0 -->\n  <rect x=\"236\" y=\"34\" width=\"156\" height=\"130\" rx=\"16\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n  <text x=\"314\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">연속함수 g(x)</text>\n  <text x=\"314\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#111318\">g(a) = 0</text>\n  <text x=\"314\" y=\"124\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">“0의 접착제”</text>\n  <text x=\"314\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">인수 (x − a) 보유!</text>\n\n  <!-- Arrow -->\n  <line x1=\"398\" y1=\"99\" x2=\"432\" y2=\"99\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#u02s3-arr)\"/>\n\n  <!-- Right: Continuous product -->\n  <rect x=\"440\" y=\"16\" width=\"186\" height=\"166\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"533\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">곱 f(x)g(x) 연속!</text>\n  <text x=\"533\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">(x = a에서 봉합 완료)</text>\n  <rect x=\"456\" y=\"76\" width=\"154\" height=\"28\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bbf7d0\"/>\n  <text x=\"533\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">좌: 2 × 0 = 0</text>\n  <rect x=\"456\" y=\"112\" width=\"154\" height=\"28\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bbf7d0\"/>\n  <text x=\"533\" y=\"131\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">우: (−1) × 0 = 0</text>\n  <text x=\"533\" y=\"166\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">모두 0으로 딱 일치!</text>\n</svg>",
+      "figure_caption": "$2 \\times g(a) = (-1) \\times g(a) \\implies 3g(a) = 0 \\implies g(a) = 0$! (단, $f(x)$가 $\\infty$로 발산하면 따로 극한 확인 필수)",
+      "worked_example": {
+        "title": "불연속함수와 이차함수의 곱이 실수 전체에서 연속일 조건",
+        "problem": "함수 $f(x) = \\begin{cases} x + 2 & (x \\lt 1) \\\\ x - 3 & (x \\ge 1) \\end{cases}$에 대하여, $g(x) = x^2 + ax + 3$일 때 함수 $f(x)g(x)$가 실수 전체에서 연속이 되도록 하는 상수 $a$의 값을 구하시오.",
+        "idea": "$f(x)$는 $x=1$에서만 불연속(좌극한 $3$, 우극한 $-2$)이고 $g(x)$는 다항함수라 실수 전체에서 연속이다. 곱이 연속이 되려면 $g(1)=0$이어야 한다!",
+        "steps": [
+          "$x=1$에서 $f(x)$의 좌극한은 $1+2=3$, 우극한 및 함숫값은 $1-3=-2$로 불연속이다.",
+          "$f(x)g(x)$가 $x=1$에서 연속이려면 좌극한 $3g(1)$과 우극한 $-2g(1)$이 같아야 한다.",
+          "$3g(1) = -2g(1) \\implies 5g(1) = 0 \\implies g(1) = 0$.",
+          "$g(1) = 1 + a + 3 = 0$이므로 $a = -4$."
+        ],
+        "why": "불연속점이 $k$개($x=a_1, \\dots, a_k$)라면, 곱해지는 다항함수 $g(x)$는 그 $k$개 점에서 모두 $0$이 되어야 합니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 불연속 후보점만 핀포인트 타격",
+        "title": "곱함수 $f(x)g(x)$의 연속은 ‘불연속 후보점’에서만 확인하면 끝난다",
+        "body": "실수 전체를 다 조사할 필요가 없습니다! 두 함수가 모두 연속인 곳은 곱해도 자동으로 연속이기 때문입니다. 따라서 <b>어느 한쪽이라도 불연속인 후보점 $x=a$</b>만 찾아서 $g(a)=0$ 조건을 걸면 됩니다. (주의: $f(x)$가 $\\frac{1}{x-a}$처럼 무한대로 발산할 때는 $g(a)=0$만으로는 부족할 수 있으니 반드시 극한을 직접 확인하세요!)"
+      },
+      "think_break": {
+        "question": "실수 전체에서 정의된 함수 $f(x)$가 $x=-1$과 $x=2$ 두 곳에서만 좌·우극한이 유한하면서 서로 다른 불연속일 때, 최고차항 계수가 $1$인 이차함수 $g(x)$에 대해 $f(x)g(x)$가 실수 전체에서 연속이라면 $g(x)$는 무엇일까요?",
+        "hint": "$g(x)$가 불연속점 두 곳($-1$과 $2$)에서 모두 $0$이 되어야 합니다!",
+        "answer": "$g(x) = (x + 1)(x - 2) = x^2 - x - 2$입니다!",
+        "explanation": "$g(-1) = 0$이고 $g(2) = 0$이어야 두 불연속점을 모두 봉합할 수 있습니다. 최고차항 계수가 $1$인 이차함수이므로 $g(x) = (x+1)(x-2)$로 단번에 결정됩니다."
+      },
+      "linked_items": {
+        "range": "#71 ~ #100",
+        "label": "연속함수의 성질 · 불연속과 다항함수의 곱의 연속 · 주기함수의 연속"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "최대·최소 정리와 사잇값 정리 — “적어도 하나 존재”의 신호탄!",
+      "tldr": "닫힌구간 $[a, b]$에서 연속이면 반드시 최댓값·최솟값을 갖고, $f(a)f(b) \\lt 0$이면 열린구간 $(a, b)$에 실근 $f(c)=0$이 적어도 하나 존재한다.",
+      "concept_html": "<p>연속함수가 <b>닫힌구간 $[a, b]$</b>라는 울타리 안에 들어오면 아주 강력한 두 가지 보장이 생깁니다.</p><p><b>첫째, 최대·최소 정리!</b> 양 끝점 $a, b$가 막혀 있고 중간에 끊어짐도 없으니, 그래프에서 <b>가장 높은 점(최댓값)</b>과 <b>가장 낮은 점(최솟값)</b>이 반드시 존재합니다. (잠깐, 열린구간 $(0, 1)$에서 $f(x)=x$는 왜 최댓값이 없을까요? $1$에 한없이 가까워지지만 $1$이 구간에 빠져 있기 때문입니다! 그래서 <b>‘닫힌구간’</b>과 <b>‘연속’</b> 두 조건이 모두 필수예요.)</p><p><b>둘째, 사잇값 정리!</b> 도입부에서 본 ‘강 건너기’ 원리 그대로, $f(a)$와 $f(b)$의 부호가 반대($f(a)f(b) \\lt 0$)이면 $x$축과 만나는 점 $c$가 $(a, b)$ 안에 적어도 하나 있습니다.</p><div class='formula-box'><div class='cond-tag'>닫힌구간 $[a, b]$에서 연속인 함수 $f(x)$의 두 정리</div><ul><li><b>최대·최소 정리</b>: $[a, b]$에서 반드시 최댓값과 최솟값을 갖는다.</li><li><b>사잇값 정리 (실근 판별)</b>: $f(a)f(b) \\lt 0 \\implies$ 열린구간 $(a, b)$에 $f(c) = 0$인 $c$가 <b>적어도 하나</b> 존재한다.</li></ul></div>",
+      "figure_title": "닫힌구간 $[a, b]$에서의 최댓값 $M$·최솟값 $m$과 사잇값 $y=k$의 교점 $c$ 존재",
+      "svg": "<svg role=\"img\" aria-label=\"닫힌구간 [a, b]에서 연속함수가 최댓값 M과 최솟값 m을 갖고, f(a)와 f(b) 사이의 값 k와 만나는 점 c가 존재하는 그래프\" viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"u02s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <clipPath id=\"u02s4-clip\"><rect x=\"46\" y=\"26\" width=\"558\" height=\"154\"/></clipPath>\n  </defs>\n  <line x1=\"74.6\" y1=\"26\" x2=\"74.6\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"217.7\" y1=\"26\" x2=\"217.7\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"360.8\" y1=\"26\" x2=\"360.8\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"503.8\" y1=\"26\" x2=\"503.8\" y2=\"180\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"166.6\" x2=\"604\" y2=\"166.6\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"133.1\" x2=\"604\" y2=\"133.1\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"99.7\" x2=\"604\" y2=\"99.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"66.2\" x2=\"604\" y2=\"66.2\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"32.7\" x2=\"604\" y2=\"32.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"166.6\" x2=\"614\" y2=\"166.6\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#u02s4-arr)\"/><text x=\"619\" y=\"170.6\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text><line x1=\"74.6\" y1=\"188\" x2=\"74.6\" y2=\"16\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#u02s4-arr)\"/><text x=\"81.6\" y=\"20\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text><text x=\"61.6\" y=\"180.6\" font-size=\"11\" fill=\"#71717a\">O</text><line x1=\"46\" y1=\"106.0\" x2=\"604\" y2=\"106.0\" stroke=\"#14532d\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><text x=\"600\" y=\"101.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">y=k</text><line x1=\"103.2\" y1=\"26\" x2=\"103.2\" y2=\"180\" stroke=\"#a1a1aa\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"108.2\" y=\"40\" font-size=\"11\" font-weight=\"700\" fill=\"#a1a1aa\">a</text><line x1=\"532.5\" y1=\"26\" x2=\"532.5\" y2=\"180\" stroke=\"#a1a1aa\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"537.5\" y=\"40\" font-size=\"11\" font-weight=\"700\" fill=\"#a1a1aa\">b</text><path d=\"M 103.2,113.7 L 106.8,112.5 L 110.4,111.5 L 114.0,110.5 L 117.5,109.6 L 121.1,108.8 L 124.7,108.0 L 128.3,107.3 L 131.8,106.6 L 135.4,106.1 L 139.0,105.5 L 142.6,105.1 L 146.2,104.7 L 149.7,104.3 L 153.3,104.0 L 156.9,103.8 L 160.5,103.6 L 164.0,103.5 L 167.6,103.4 L 171.2,103.3 L 174.8,103.3 L 178.3,103.4 L 181.9,103.5 L 185.5,103.6 L 189.1,103.8 L 192.7,104.0 L 196.2,104.3 L 199.8,104.6 L 203.4,104.9 L 207.0,105.3 L 210.5,105.7 L 214.1,106.1 L 217.7,106.6 L 221.3,107.0 L 224.8,107.6 L 228.4,108.1 L 232.0,108.7 L 235.6,109.2 L 239.2,109.8 L 242.7,110.5 L 246.3,111.1 L 249.9,111.8 L 253.5,112.4 L 257.0,113.1 L 260.6,113.8 L 264.2,114.5 L 267.8,115.3 L 271.3,116.0 L 274.9,116.7 L 278.5,117.5 L 282.1,118.2 L 285.7,119.0 L 289.2,119.7 L 292.8,120.5 L 296.4,121.2 L 300.0,122.0 L 303.5,122.7 L 307.1,123.5 L 310.7,124.2 L 314.3,124.9 L 317.8,125.6 L 321.4,126.3 L 325.0,127.0 L 328.6,127.7 L 332.2,128.4 L 335.7,129.0 L 339.3,129.6 L 342.9,130.2 L 346.5,130.8 L 350.0,131.4 L 353.6,131.9 L 357.2,132.4 L 360.8,132.9 L 364.3,133.4 L 367.9,133.8 L 371.5,134.2 L 375.1,134.6 L 378.7,134.9 L 382.2,135.2 L 385.8,135.4 L 389.4,135.7 L 393.0,135.8 L 396.5,136.0 L 400.1,136.1 L 403.7,136.1 L 407.3,136.1 L 410.8,136.1 L 414.4,136.0 L 418.0,135.9 L 421.6,135.7 L 425.2,135.4 L 428.7,135.2 L 432.3,134.8 L 435.9,134.4 L 439.5,133.9 L 443.0,133.4 L 446.6,132.8 L 450.2,132.2 L 453.8,131.5 L 457.3,130.7 L 460.9,129.9 L 464.5,129.0 L 468.1,128.0 L 471.7,126.9 L 475.2,125.8 L 478.8,124.6 L 482.4,123.3 L 486.0,122.0 L 489.5,120.6 L 493.1,119.1 L 496.7,117.5 L 500.3,115.8 L 503.8,114.1 L 507.4,112.3 L 511.0,110.3 L 514.6,108.3 L 518.2,106.2 L 521.7,104.1 L 525.3,101.8 L 528.9,99.4 L 532.5,96.9\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.4\" clip-path=\"url(#u02s4-clip)\"/><circle cx=\"103.2\" cy=\"113.7\" r=\"4.2\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"111.2\" y=\"107.7\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">f(a)</text><circle cx=\"532.5\" cy=\"96.9\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"470.5\" y=\"86.9\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">f(b)=M</text><circle cx=\"406.1\" cy=\"136.1\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"380.1\" y=\"154.1\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">최솟값 m</text><circle cx=\"518.5\" cy=\"106.0\" r=\"4.2\" fill=\"#14532d\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"525.0\" y=\"119.5\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">f(c)=k</text>\n</svg>",
+      "figure_caption": "닫힌구간 $[a, b]$ + 연속이면 최댓값 $M$·최솟값 $m$이 존재하고, $f(a)$와 $f(b)$ 사이의 어떤 높이 $k$도 반드시 지나간다.",
+      "worked_example": {
+        "title": "사잇값 정리로 방정식의 실근이 존재하는 구간 찾기",
+        "problem": "방정식 $x^3 + 2x - 5 = 0$이 열린구간 $(1, 2)$에서 적어도 하나의 실근을 가짐을 보이시오.",
+        "idea": "좌변을 연속함수 $f(x) = x^3 + 2x - 5$로 두고, 구간의 양 끝점 $x=1$과 $x=2$에서의 함숫값 부호가 반대($f(1)f(2) \\lt 0$)임을 확인한다.",
+        "steps": [
+          "$f(x) = x^3 + 2x - 5$는 다항함수이므로 닫힌구간 $[1, 2]$에서 연속이다.",
+          "$f(1) = 1 + 2 - 5 = -2 \\lt 0$, $f(2) = 8 + 4 - 5 = 7 \\gt 0$.",
+          "$f(1)f(2) = (-2)(7) = -14 \\lt 0$이므로, 사잇값 정리에 의해 $f(c) = 0$인 $c$가 열린구간 $(1, 2)$에 적어도 하나 존재한다."
+        ],
+        "why": "복잡한 삼차방정식의 근을 직접 구하지 않고도, 양 끝점의 부호 변화만으로 실근의 위치를 정확히 가둘 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · ‘적어도 하나’ 자동 반응",
+        "title": "문제에 ‘적어도 하나 존재’가 보이면 사잇값 정리(또는 평균값 정리)를 떠올려라!",
+        "body": "수능에서 바로 떠올려야 하는 실전 반응입니다. $g(x) = h(x)$ 꼴 방정식의 실근 존재를 물으면, 먼저 <b>한쪽으로 넘겨 새 함수 $F(x) = g(x) - h(x)$</b>를 만든 뒤 주어진 점들에서 $F(x)$의 부호가 몇 번 바뀌는지 세면 최소 실근 개수가 바로 나옵니다!"
+      },
+      "think_break": {
+        "question": "연속함수 $f(x)$에 대해 $f(0)=2,\\; f(1)=-1,\\; f(2)=3,\\; f(3)=-2$일 때, 방정식 $f(x)=0$은 열린구간 $(0, 3)$에서 최소 몇 개의 실근을 가질까요?",
+        "hint": "구간 $(0,1)$, $(1,2)$, $(2,3)$ 각각에서 함숫값의 부호가 몇 번 바뀌는지 세어 보세요!",
+        "answer": "최소 $3$개의 실근을 가집니다!",
+        "explanation": "$f(0)\\gt 0 \\to f(1)\\lt 0$ (1개), $f(1)\\lt 0 \\to f(2)\\gt 0$ (1개), $f(2)\\gt 0 \\to f(3)\\lt 0$ (1개). 부호가 총 3번 바뀌므로 사잇값 정리에 의해 $(0, 3)$에 최소 $3$개의 실근이 존재합니다."
+      },
+      "linked_items": {
+        "range": "#101 ~ #150",
+        "label": "닫힌구간 최대·최소 · 사잇값 정리 · 합성함수의 연속 종합"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "극한값 존재를 곧바로 연속으로 착각",
+      "wrong": "$\\lim_{x\\to a} f(x) = 3$이 존재하므로 $f(x)$는 $x=a$에서 연속이다.",
+      "missing_condition": "함숫값 $f(a)$ 존재 및 $f(a) = 3$ 일치 확인",
+      "right": "구멍이 뚫렸거나 $f(a) \\neq 3$이면 불연속! 반드시 $\\lim_{x\\to a} f(x) = f(a)$까지 확인하라."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "나눗셈 연속성에서 분모 $0$ 누락",
+      "wrong": "$f(x), g(x)$가 연속이면 $\\dfrac{f(x)}{g(x)}$도 실수 전체에서 연속이다.",
+      "missing_condition": "분모 $g(x) \\neq 0$ 조건",
+      "right": "분모가 $0$이 되는 점에서는 정의조차 되지 않으므로 반드시 $g(x) \\neq 0$을 체크하라."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "열린구간에서 최대·최소 정리 오용",
+      "wrong": "연속함수 $f(x) = x$는 열린구간 $(0, 1)$에서 최댓값을 갖는다.",
+      "missing_condition": "닫힌구간 $[a, b]$ 조건",
+      "right": "열린구간이나 불연속 함수에서는 최댓값·최솟값이 없을 수 있다. 닫힌구간 $+$ 연속을 함께 확인하라."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "한 점 연속 조건",
+      "math": "$\\lim_{x\\to a-} f(x) = \\lim_{x\\to a+} f(x) = f(a)$",
+      "condition": "좌극한, 우극한, 함숫값 모두 유한 & 일치",
+      "counterexample": "구멍 뚫림 · 계단 점프 · 함숫값 어긋남"
+    },
+    {
+      "label": "$(x-a)f(x)=g(x)$",
+      "math": "$g(a)=0$ 이고 $f(a) = \\lim_{x\\to a}\\frac{g(x)}{x-a}$",
+      "condition": "$f(x)$가 $x=a$에서 연속일 때",
+      "counterexample": "$x=a$를 바로 대입하면 $0\\cdot f(a)=0$으로 무용지물"
+    },
+    {
+      "label": "불연속 × 연속",
+      "math": "$f(x)$ 불연속, $g(x)$ 연속 $\\implies f(x)g(x)$ 연속 $\\iff g(a)=0$",
+      "condition": "$f(a)$가 정의되고 $x=a$에서의 좌·우극한이 모두 유한할 때",
+      "counterexample": "$f(x)=\\frac{1}{x},\\; g(x)=x$는 $x=0$에서 정의 확인 필요"
+    },
+    {
+      "label": "사잇값 정리",
+      "math": "$f(a)f(b)\\lt 0 \\implies f(c)=0$인 $c\\in(a,b)$ 적어도 하나 존재",
+      "condition": "닫힌구간 $[a, b]$에서 연속",
+      "counterexample": "구간 안에서 불연속 점프 시 교점 없을 수 있음"
+    }
+  ],
+  "linked_basic_set_id": "d04f7dc6-2303-4a6f-a96b-2aba1c1b4801",
+  "linked_basic_set_title": "미적분 SN기초훈련 02단원 — 함수의 연속 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 위상수학의 마법",
+    "title": "지금 이 순간, 지구 정반대편과 기온이 똑같은 두 지점이 반드시 존재한다!",
+    "story": "<p>놀랍게도 일기예보를 보지 않고도 100% 확신할 수 있는 사실이 하나 있다. 지금 이 순간 적도 위 어딘가에는, 지구 정반대편(대척점)과 <b>기온이 소수점 끝자리까지 정확히 똑같은</b> 두 지점이 반드시 존재한다! 우연이 아니라, ‘기온은 위치에 따라 끊어지지 않고 연속적으로 변한다’는 성질과 <b>사잇값 정리</b>만으로 완벽히 증명되는 수학적 필연이다.</p><p>적도 위 각도 $\\theta$인 지점의 기온을 $T(\\theta)$라 하고, 정반대편($\\theta + \\pi$)과의 기온 차이를 $f(\\theta) = T(\\theta) - T(\\theta + \\pi)$라고 정의해 보자. 만약 $f(0) = 0$이면 출발점이 곧 정답이다. 만약 $f(0) \\gt 0$이라면 반 바퀴 돌았을 때는 두 지점이 서로 뒤바뀌므로 $f(\\pi) = T(\\pi) - T(2\\pi) = T(\\pi) - T(0) = -f(0) \\lt 0$이 된다. 연속함수 $f(\\theta)$가 양수에서 음수로 바뀌었으니 사잇값 정리에 따라 그 사이 어딘가에 반드시 $f(c) = 0$, 즉 $T(c) = T(c + \\pi)$인 지점 $c$가 존재한다! (이 아이디어를 2차원으로 확장하면 ‘기온과 기압이 동시에 똑같은 대척점 쌍도 지구에 항상 존재한다’는 유명한 보르수크-울람 정리가 된다.)</p>",
+    "takeaway": "연속함수가 부호를 바꾸면 반드시 $0$을 지나야 한다 — 사잇값 정리는 복잡한 측정 없이도 해의 존재를 단번에 보증한다."
+  },
+  "math_history": {
+    "era": "1817년 보헤미아(프라하)",
+    "mathematician": "베르나르트 볼차노",
+    "title": "“연필을 떼지 않고 그린다”는 막연한 직관을 엄밀한 증명으로 바꾼 볼차노",
+    "story": "<p>연속함수가 음수에서 양수로 변하면 그 사이에서 반드시 $0$을 지난다는 <b>사잇값 정리</b>는 얼핏 보면 너무 당연해 보인다. 실제로 18세기까지 거의 모든 수학자는 “연필을 종이에서 떼지 않고 $x$축 아래에서 위로 선을 그으면 당연히 $x$축을 한 번은 건널 수밖에 없다”는 기하학적 직관으로만 이 사실을 넘어가곤 했다. 하지만 그림 직관에만 기대면, 유리수만 있는 수직선에서는 $x^2 - 2 = 0$처럼 부호가 바뀌어도 근($\\sqrt{2}$)이 존재하지 않는 치명적 빈틈을 설명할 수 없었다.</p><p>이 당연해 보이는 명제에 최초로 엄밀한 반기를 든 인물이 프라하의 철학자이자 수학자 <b>베르나르트 볼차노(Bernard Bolzano)</b>였다. 그는 1817년 발표한 논문에서 그림이나 운동에 기대지 않고, 오직 수와 극한만으로 <b>연속성</b>을 정확히 정의한 뒤 사잇값 정리를 순수하게 해석적으로 증명해 냈다. 당시 학계는 그의 깊은 통찰을 제때 알아보지 못해 수십 년간 묻혀 있었지만, 훗날 재발견되면서 볼차노는 현대 실해석학의 선구자로 우뚝 섰다. ‘연필을 떼지 않는다’는 감각을 $\\lim_{x \\to a} f(x) = f(a)$라는 한 줄의 논리로 바꾼 대사건이었다.</p>",
+    "legacy": "직관적인 그림 설명을 걷어내고 극한으로 연속성을 정의한 볼차노의 업적은, 사잇값 정리와 실수의 완비성을 현대 수학의 핵심으로 끌어올렸다."
+  }
+}

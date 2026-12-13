@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import Script from 'next/script';
+import 'katex/dist/katex.min.css';
 import SuneungNotice from './SuneungNotice';
 import SuneungNotice2027 from './SuneungNotice2027';
 import AdmissionGuide2026 from './posts/2026AdmissionGuide';
@@ -77,9 +77,6 @@ export default function BlogLayout({ post, lead, footer }: BlogLayoutProps) {
 
   const [modalImage, setModalImage] = useState<string | null>(null);
   const [showProblemModal, setShowProblemModal] = useState(false);
-  const [katexLoaded, setKatexLoaded] = useState(
-    () => typeof window !== 'undefined' && !!(window as any).katex
-  );
 
   // 이미지 클릭 + 문제 바로보기 클릭 이벤트 핸들러
   useEffect(() => {
@@ -137,121 +134,99 @@ export default function BlogLayout({ post, lead, footer }: BlogLayoutProps) {
         currentRef.removeEventListener('click', handleContentClick);
       }
     };
-  }, [post.content || '']);
+  }, [post.content]);
 
   useEffect(() => {
-    // 탭 전환 함수들을 전역으로 등록 (즉시 실행)
-    const initFunctions = () => {
-      if (typeof window !== 'undefined') {
-        // AI 분석표 탭 전환 함수
-        (window as any).showTab = function (
-          tabName: string,
-          event: MouseEvent
-        ) {
-          const tabs = document.querySelectorAll('.tab-content');
-          const buttons = document.querySelectorAll('.tab-button');
+    // HTML 본문에서 호출하는 탭과 툴팁을 현재 글에만 연결합니다.
+    const controls = window as Window & {
+      showTab?: (name: string, event: MouseEvent) => void;
+      showSubject?: (id: string, event: MouseEvent) => void;
+      toggleTooltip?: (id: string, event: Event) => void;
+    };
+    // AI 분석표 탭 전환 함수
+    controls.showTab = function (tabName: string, event: MouseEvent) {
+      const tabs = document.querySelectorAll('.tab-content');
+      const buttons = document.querySelectorAll('.tab-button');
 
-          tabs.forEach(tab => ((tab as HTMLElement).style.display = 'none'));
-          buttons.forEach(btn => btn.classList.remove('active-tab'));
+      tabs.forEach(tab => ((tab as HTMLElement).style.display = 'none'));
+      buttons.forEach(btn => btn.classList.remove('active-tab'));
 
-          const targetTab = document.getElementById(tabName);
-          if (targetTab) {
-            targetTab.style.display = 'block';
-          }
-          (event.target as HTMLElement).classList.add('active-tab');
-        };
+      const targetTab = document.getElementById(tabName);
+      if (targetTab) {
+        targetTab.style.display = 'block';
+      }
+      (event.target as HTMLElement).classList.add('active-tab');
+    };
 
-        // 유사 문제 과목별 탭 전환 함수
-        (window as any).showSubject = function (
-          subjectId: string,
-          event: MouseEvent
-        ) {
-          const contents = document.querySelectorAll('.subject-content');
-          const buttons = document.querySelectorAll('.subject-tab');
+    // 유사 문제 과목별 탭 전환 함수
+    controls.showSubject = function (subjectId: string, event: MouseEvent) {
+      const contents = document.querySelectorAll('.subject-content');
+      const buttons = document.querySelectorAll('.subject-tab');
 
-          contents.forEach(content => content.classList.remove('active'));
-          buttons.forEach(btn => btn.classList.remove('active'));
+      contents.forEach(content => content.classList.remove('active'));
+      buttons.forEach(btn => btn.classList.remove('active'));
 
-          const targetContent = document.getElementById(subjectId);
-          if (targetContent) {
-            targetContent.classList.add('active');
-          }
-          (event.target as HTMLElement).classList.add('active');
-        };
+      const targetContent = document.getElementById(subjectId);
+      if (targetContent) {
+        targetContent.classList.add('active');
+      }
+      (event.target as HTMLElement).classList.add('active');
+    };
 
-        // 툴팁 토글 함수
-        (window as any).toggleTooltip = function (
-          tooltipId: string,
-          event: Event
-        ) {
-          event.stopPropagation();
-          const tooltip = document.getElementById(tooltipId);
-          if (tooltip) {
-            const isVisible = tooltip.style.display === 'block';
-            // 모든 툴팁 숨기기
-            document.querySelectorAll('.info-tooltip').forEach(t => {
-              (t as HTMLElement).style.display = 'none';
-            });
-            // 클릭한 툴팁만 토글
-            tooltip.style.display = isVisible ? 'none' : 'block';
-          }
-        };
-
-        // 문서 클릭 시 모든 툴팁 닫기
-        document.addEventListener('click', () => {
-          document.querySelectorAll('.info-tooltip').forEach(t => {
-            (t as HTMLElement).style.display = 'none';
-          });
+    // 툴팁 토글 함수
+    controls.toggleTooltip = function (tooltipId: string, event: Event) {
+      event.stopPropagation();
+      const tooltip = document.getElementById(tooltipId);
+      if (tooltip) {
+        const isVisible = tooltip.style.display === 'block';
+        // 모든 툴팁 숨기기
+        document.querySelectorAll('.info-tooltip').forEach(t => {
+          (t as HTMLElement).style.display = 'none';
         });
+        // 클릭한 툴팁만 토글
+        tooltip.style.display = isVisible ? 'none' : 'block';
       }
     };
 
-    // 즉시 실행
-    initFunctions();
-
-    // DOM이 완전히 로드된 후에도 한 번 더 실행
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initFunctions);
-      return () =>
-        document.removeEventListener('DOMContentLoaded', initFunctions);
-    }
+    // 문서 클릭 시 모든 툴팁 닫기
+    const hideTooltips = () => {
+      document.querySelectorAll('.info-tooltip').forEach(t => {
+        (t as HTMLElement).style.display = 'none';
+      });
+    };
+    document.addEventListener('click', hideTooltips);
+    return () => {
+      document.removeEventListener('click', hideTooltips);
+      delete controls.showTab;
+      delete controls.showSubject;
+      delete controls.toggleTooltip;
+    };
   }, [post.id]);
 
   // KaTeX 렌더링
   useEffect(() => {
-    const renderKaTeX = () => {
-      if (
-        typeof window !== 'undefined' &&
-        (window as any).renderMathInElement &&
-        contentRef.current
-      ) {
-        (window as any).renderMathInElement(contentRef.current, {
-          delimiters: [
-            { left: '\\[', right: '\\]', display: true },
-            { left: '\\(', right: '\\)', display: false },
-            { left: '$$', right: '$$', display: true },
-            { left: '$', right: '$', display: false },
-          ],
-          throwOnError: false,
-        });
-      }
+    const root = contentRef.current;
+    const html = post.content ?? '';
+    if (!root || !['$', '\\[', '\\('].some(token => html.includes(token)))
+      return;
+
+    let cancelled = false;
+    import('katex/contrib/auto-render').then(({ default: renderMath }) => {
+      if (cancelled) return;
+      renderMath(root, {
+        delimiters: [
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '$$', right: '$$', display: true },
+          { left: '$', right: '$', display: false },
+        ],
+        throwOnError: false,
+      });
+    });
+    return () => {
+      cancelled = true;
     };
-
-    // KaTeX가 로드된 후 렌더링
-    if ((window as any).renderMathInElement) {
-      renderKaTeX();
-    } else {
-      // KaTeX가 로드될 때까지 대기
-      const checkKaTeX = setInterval(() => {
-        if ((window as any).renderMathInElement) {
-          clearInterval(checkKaTeX);
-          renderKaTeX();
-        }
-      }, 100);
-
-      return () => clearInterval(checkKaTeX);
-    }
-  }, [post.content || '']);
+  }, [post.content]);
 
   // 특별한 컴포넌트가 필요한 경우
   const freshness = (
@@ -346,22 +321,6 @@ export default function BlogLayout({ post, lead, footer }: BlogLayoutProps) {
   // 기본 마크다운 렌더링
   return (
     <>
-      <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
-        crossOrigin="anonymous"
-      />
-      <Script
-        src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
-        strategy="afterInteractive"
-        onReady={() => setKatexLoaded(true)}
-      />
-      {katexLoaded && (
-        <Script
-          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
-          strategy="afterInteractive"
-        />
-      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -137,3 +137,5 @@ data/students.csv
 
 # Private local-only files (robot vacuum webhook messages, logs, scripts)
 /private/
+.codex-worktrees/
+scripts/cache/

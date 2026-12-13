@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="공통수학2 10단원 무리식과 무리함수">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">공통수학2 · 10단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 10</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">무리식과 무리함수</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">옆으로 누운 포물선의 반쪽 — 시작점 (p, q)과 4방향 화살표로 끝내는 무리함수</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 205" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u10h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+    <clipPath id="u10h-clip"><rect x="46" y="26" width="558" height="149"/></clipPath>
+  </defs>
+  <line x1="86.4" y1="26" x2="86.4" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="167.3" y1="26" x2="167.3" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="248.2" y1="26" x2="248.2" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="329.0" y1="26" x2="329.0" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="409.9" y1="26" x2="409.9" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="490.8" y1="26" x2="490.8" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="571.7" y1="26" x2="571.7" y2="175" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="169.7" x2="604" y2="169.7" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="143.1" x2="604" y2="143.1" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="116.5" x2="604" y2="116.5" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="89.9" x2="604" y2="89.9" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="63.2" x2="604" y2="63.2" stroke="#eceae4" stroke-width="0.9"/><line x1="46" y1="36.6" x2="604" y2="36.6" stroke="#eceae4" stroke-width="0.9"/><line x1="38" y1="116.5" x2="614" y2="116.5" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u10h-arr)"/><text x="619" y="120.5" font-size="11.5" font-style="italic" fill="#4f4c46">x</text><line x1="86.4" y1="183" x2="86.4" y2="16" stroke="#6e6a62" stroke-width="1.2" marker-end="url(#u10h-arr)"/><text x="93.4" y="20" font-size="11.5" font-style="italic" fill="#4f4c46">y</text><text x="73.4" y="130.5" font-size="11" fill="#6e6a62">O</text><line x1="46" y1="103.2" x2="604" y2="103.2" stroke="#6e6a62" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M 167.3,103.2 L 170.8,97.6 L 174.3,95.3 L 177.8,93.6 L 181.3,92.1 L 184.8,90.8 L 188.3,89.6 L 191.8,88.5 L 195.3,87.5 L 198.8,86.5 L 202.3,85.6 L 205.9,84.8 L 209.4,84.0 L 212.9,83.2 L 216.4,82.4 L 219.9,81.7 L 223.4,81.0 L 226.9,80.3 L 230.4,79.7 L 233.9,79.0 L 237.4,78.4 L 240.9,77.8 L 244.4,77.2 L 247.9,76.6 L 251.4,76.0 L 254.9,75.5 L 258.4,74.9 L 261.9,74.4 L 265.4,73.9 L 268.9,73.3 L 272.4,72.8 L 275.9,72.3 L 279.4,71.8 L 282.9,71.3 L 286.5,70.9 L 290.0,70.4 L 293.5,69.9 L 297.0,69.5 L 300.5,69.0 L 304.0,68.6 L 307.5,68.1 L 311.0,67.7 L 314.5,67.3 L 318.0,66.8 L 321.5,66.4 L 325.0,66.0 L 328.5,65.6 L 332.0,65.2 L 335.5,64.8 L 339.0,64.4 L 342.5,64.0 L 346.0,63.6 L 349.5,63.2 L 353.0,62.8 L 356.5,62.5 L 360.0,62.1 L 363.5,61.7 L 367.1,61.3 L 370.6,61.0 L 374.1,60.6 L 377.6,60.3 L 381.1,59.9 L 384.6,59.5 L 388.1,59.2 L 391.6,58.9 L 395.1,58.5 L 398.6,58.2 L 402.1,57.8 L 405.6,57.5 L 409.1,57.2 L 412.6,56.8 L 416.1,56.5 L 419.6,56.2 L 423.1,55.8 L 426.6,55.5 L 430.1,55.2 L 433.6,54.9 L 437.1,54.6 L 440.6,54.2 L 444.1,53.9 L 447.7,53.6 L 451.2,53.3 L 454.7,53.0 L 458.2,52.7 L 461.7,52.4 L 465.2,52.1 L 468.7,51.8 L 472.2,51.5 L 475.7,51.2 L 479.2,50.9 L 482.7,50.6 L 486.2,50.3 L 489.7,50.0 L 493.2,49.7 L 496.7,49.5 L 500.2,49.2 L 503.7,48.9 L 507.2,48.6 L 510.7,48.3 L 514.2,48.1 L 517.7,47.8 L 521.2,47.5 L 524.7,47.2 L 528.3,46.9 L 531.8,46.7 L 535.3,46.4 L 538.8,46.1 L 542.3,45.9 L 545.8,45.6 L 549.3,45.3 L 552.8,45.1 L 556.3,44.8 L 559.8,44.5 L 563.3,44.3 L 566.8,44.0 L 570.3,43.8 L 573.8,43.5 L 577.3,43.3 L 580.8,43.0 L 584.3,42.7 L 587.8,42.5" fill="none" stroke="#2b4560" stroke-width="2.6" clip-path="url(#u10h-clip)"/><path d="M 167.3,103.2 L 170.8,108.7 L 174.3,111.0 L 177.8,112.8 L 181.3,114.2 L 184.8,115.5 L 188.3,116.7 L 191.8,117.8 L 195.3,118.8 L 198.8,119.8 L 202.3,120.7 L 205.9,121.5 L 209.4,122.3 L 212.9,123.1 L 216.4,123.9 L 219.9,124.6 L 223.4,125.3 L 226.9,126.0 L 230.4,126.7 L 233.9,127.3 L 237.4,127.9 L 240.9,128.5 L 244.4,129.1 L 247.9,129.7 L 251.4,130.3 L 254.9,130.9 L 258.4,131.4 L 261.9,131.9 L 265.4,132.5 L 268.9,133.0 L 272.4,133.5 L 275.9,134.0 L 279.4,134.5 L 282.9,135.0 L 286.5,135.5 L 290.0,135.9 L 293.5,136.4 L 297.0,136.9 L 300.5,137.3 L 304.0,137.8 L 307.5,138.2 L 311.0,138.6 L 314.5,139.1 L 318.0,139.5 L 321.5,139.9 L 325.0,140.3 L 328.5,140.7 L 332.0,141.1 L 335.5,141.5 L 339.0,141.9 L 342.5,142.3 L 346.0,142.7 L 349.5,143.1 L 353.0,143.5 L 356.5,143.9 L 360.0,144.2 L 363.5,144.6 L 367.1,145.0 L 370.6,145.3 L 374.1,145.7 L 377.6,146.1 L 381.1,146.4 L 384.6,146.8 L 388.1,147.1 L 391.6,147.5 L 395.1,147.8 L 398.6,148.2 L 402.1,148.5 L 405.6,148.8 L 409.1,149.2 L 412.6,149.5 L 416.1,149.8 L 419.6,150.2 L 423.1,150.5 L 426.6,150.8 L 430.1,151.1 L 433.6,151.4 L 437.1,151.8 L 440.6,152.1 L 444.1,152.4 L 447.7,152.7 L 451.2,153.0 L 454.7,153.3 L 458.2,153.6 L 461.7,153.9 L 465.2,154.2 L 468.7,154.5 L 472.2,154.8 L 475.7,155.1 L 479.2,155.4 L 482.7,155.7 L 486.2,156.0 L 489.7,156.3 L 493.2,156.6 L 496.7,156.9 L 500.2,157.1 L 503.7,157.4 L 507.2,157.7 L 510.7,158.0 L 514.2,158.3 L 517.7,158.5 L 521.2,158.8 L 524.7,159.1 L 528.3,159.4 L 531.8,159.6 L 535.3,159.9 L 538.8,160.2 L 542.3,160.5 L 545.8,160.7 L 549.3,161.0 L 552.8,161.3 L 556.3,161.5 L 559.8,161.8 L 563.3,162.0 L 566.8,162.3 L 570.3,162.6 L 573.8,162.8 L 577.3,163.1 L 580.8,163.3 L 584.3,163.6 L 587.8,163.8" fill="none" stroke="#9a968e" stroke-width="1.4" stroke-dasharray="4 4" clip-path="url(#u10h-clip)"/><circle cx="167.3" cy="103.2" r="4.2" fill="#8c3b32" stroke="#ffffff" stroke-width="1.5"/><text x="155.3" y="89.2" font-size="11" font-weight="700" fill="#8c3b32">시작점 (1, 0.5)</text><text x="296.7" y="48.6" font-size="11.5" font-weight="700" fill="#2b4560">위쪽 반쪽 곡선 (무리함수)</text><text x="296.7" y="157.7" font-size="11.5" font-weight="700" fill="#6e6a62">제외된 아래쪽 반쪽</text>
+</svg>
+  </g>
+</svg>

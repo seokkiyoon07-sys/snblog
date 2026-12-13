@@ -1,0 +1,256 @@
+{
+  "slug": "c1-06-higher-eq",
+  "subject": "수학",
+  "series": "공통수학1",
+  "unit_no": 6,
+  "unit_name": "여러 가지 방정식",
+  "subtitle": "삼차·사차방정식의 ‘차수 낮추기’ 직관부터 허근 ω 시계, 연립이차방정식까지",
+  "tagline": "공식부터 외우지 마세요! 고차방정식의 본질은 딱 하나 — 덩치 큰 식을 일차·이차 조각으로 쪼개는 것입니다.",
+  "reading_minutes": 16,
+  "difficulty_range": "교과서 직관 ~ 내신 고난도 · 모의고사 3~4점 기초",
+  "standards": ["[10공수1-02-07]", "[10공수1-02-08]"],
+  "sources": [
+    "22개정 공통수학1 교과서 (삼차방정식과 사차방정식 · 연립이차방정식)",
+    "SN 1:1 과외 개념서 사고력 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "종이 네 귀퉁이를 잘라 부피가 48인 상자를 만들려면, 왜 삼차방정식이 튀어나올까?",
+    "body": "가로 $10\\,\\text{cm}$, 세로 $8\\,\\text{cm}$인 직사각형 종이의 네 귀퉁이에서 한 변이 $x\\,\\text{cm}$인 정사각형을 잘라 내어 접어 볼까요? 밑면의 가로는 $(10-2x)$, 세로는 $(8-2x)$, 높이는 $x$가 됩니다. 이 상자의 부피가 정확히 $48\\,\\text{cm}^3$이 되게 하려면 $x(10-2x)(8-2x) = 48$ ($0 \\lt x \\lt 4$)이라는 <b>삼차방정식</b>을 풀어야 해요(해는 $x = 1\\,\\text{cm}$ 또는 $x = 2\\,\\text{cm}$).<br/><br/>잠깐, 이차방정식에는 만능 근의 공식이 있는데 삼차·사차방정식은 어떻게 풀까요? 고교 과정에서는 복잡한 3·4차 근의 공식을 외우지 않습니다! 대신 <b>덩치 큰 식을 우리가 이미 잘 아는 일차식과 이차식의 곱으로 쪼개는(차수 낮추기) 전략</b>을 쓰죠. 나아가 원과 직선이 동시에 만나는 교점을 찾는 <b>연립이차방정식</b>까지 연결하면 도형과 식을 한눈에 꿰뚫을 수 있습니다.",
+    "figure_title": "상자 부피 삼차방정식 $x(10-2x)(8-2x)=48$과 원·직선 교점(연립이차방정식)",
+    "svg": "<svg role=\"img\" aria-label=\"가로 10, 세로 8 종이의 네 귀퉁이를 잘라 상자를 만드는 삼차방정식 모형과 원과 직선이 두 교점에서 만나는 연립이차방정식 모형\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c06h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n\n  <!-- Left panel: Box net -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <rect x=\"58\" y=\"21\" width=\"210\" height=\"22\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">고차방정식 · 상자 부피 맞추기</text>\n\n  <text x=\"163\" y=\"57\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">가로 10 cm</text>\n  <text x=\"46\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">세로</text>\n  <text x=\"46\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">8 cm</text>\n\n  <rect x=\"78\" y=\"64\" width=\"170\" height=\"92\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.5\"/>\n  <!-- 4 corner cut-outs -->\n  <rect x=\"78\" y=\"64\" width=\"24\" height=\"24\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"224\" y=\"64\" width=\"24\" height=\"24\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"78\" y=\"132\" width=\"24\" height=\"24\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"224\" y=\"132\" width=\"24\" height=\"24\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <text x=\"90\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">접기</text>\n\n  <!-- Inner base -->\n  <rect x=\"102\" y=\"88\" width=\"122\" height=\"44\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"163\" y=\"107\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">밑면 가로 × 세로</text>\n  <text x=\"163\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">높이까지 곱하면 3차!</text>\n  <text x=\"163\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">목표 부피 48 → 삼차방정식</text>\n\n  <!-- Right panel: Circle & Line intersection -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <rect x=\"372\" y=\"21\" width=\"210\" height=\"22\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">연립이차방정식 · 교점 찾기</text>\n\n  <line x1=\"364\" y1=\"112\" x2=\"584\" y2=\"112\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c06h-arr)\"/>\n  <line x1=\"466\" y1=\"162\" x2=\"466\" y2=\"54\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#c06h-arr)\"/>\n  <text x=\"592\" y=\"116\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">가로</text>\n  <text x=\"474\" y=\"58\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">세로</text>\n\n  <circle cx=\"466\" cy=\"112\" r=\"39\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.1\"/>\n  <line x1=\"448\" y1=\"50\" x2=\"544\" y2=\"146\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <circle cx=\"475\" cy=\"74\" r=\"4.8\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <circle cx=\"504\" cy=\"103\" r=\"4.8\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.4\"/>\n  <text x=\"506\" y=\"72\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">교점 1</text>\n  <text x=\"532\" y=\"102\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">교점 2</text>\n  <text x=\"477\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">두 도형이 동시에 만나는 점 = 실수 해</text>\n</svg>",
+    "figure_caption": "고차방정식은 인수분해로 일차·이차식까지 차수를 낮추어 풀고, 연립이차방정식은 두 도형이 동시에 만나는 교점의 좌표로 해석한다.",
+    "roadmap": [
+      {
+        "step": "01. 고차·연립방정식 (지금 여기)",
+        "desc": "차수 낮추기·근과 계수·허근 $\\omega$·연립이차방정식 정복"
+      },
+      {
+        "step": "02. 일차·이차부등식 (07~08단원)",
+        "desc": "방정식의 근(경계점)을 기준으로 부등식의 해 구간을 판정"
+      },
+      {
+        "step": "03. 도형의 방정식 (공통수학2)",
+        "desc": "연립이차방정식을 원·직선·포물선의 교점 기하로 확장"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "삼차·사차방정식의 해법 — 덩치 큰 식을 1차·2차로 쪼개라!",
+      "tldr": "고차방정식은 무작정 전개하지 말고, 인수정리·복이차식·치환 3대 도구(및 확장 상반식)로 일차·이차식의 곱으로 쪼개면 끝난다.",
+      "concept_html": "<p>잠깐, $x^3 - 2x^2 - x + 2 = 0$을 보고 막막한가요? 숫자 $x = 1$을 슬쩍 넣어 보세요. $1 - 2 - 1 + 2 = 0$! <b>아하! $x = 1$이 근이니까 이 식은 반드시 $(x-1)$을 인수로 품고 있겠네요!</b> 조립제법으로 $(x-1)$을 뽑아내면 $(x-1)(x^2 - x - 2) = (x-1)(x-2)(x+1) = 0$으로 순식간에 끝납니다.</p><p>그럼 $x^4 + x^2 + 1 = 0$처럼 정수 근이 안 보이는 사차방정식은 어떡할까요? 식의 생김새에 따라 <b>3대 핵심 분해 도구(+ 확장 1가지)</b> 중 하나를 고르면 됩니다.</p><div class='formula-box'><div class='cond-tag'>인수정리 유리근 후보 · 정수 계수 다항식 $P(x)=a_n x^n + \\dots + a_0$ ($a_n \\neq 0,\\; a_0 \\neq 0$)</div>$$P\\!\\left(\\frac{q}{p}\\right)=0 \\;\\;(\\text{서로소인 정수 } p, q) \\implies p\\text{는 }a_n\\text{의 약수},\\; q\\text{는 }a_0\\text{의 약수}$$</div><ul><li><b>복이차식 $ax^4 + bx^2 + c = 0$ ($a \\neq 0$)</b>: 먼저 $x^2 = t$로 치환해 인수분해되는지 봅니다. 안 되면 최고차항과 상수항을 묶어 <b>$(x^2 + k)^2 - (mx)^2 = 0$</b> 꼴(합차 공식!)로 바꿉니다.</li><li><b>공통부분 치환</b>: 괄호 4개의 곱은 상수항의 합(또는 곱)이 같도록 둘씩 짝지어 전개하면 공통부분이 짠 하고 나타납니다.</li><li><b>[확장·교육과정 외] 상반방정식 $ax^4 + bx^3 + cx^2 + bx + a = 0$ ($a \\neq 0$)</b>: 계수가 거울처럼 좌우 대칭! $x = 0$이 근이 아니므로 양변을 $x^2$으로 나누고 $x + \\dfrac{1}{x} = t$로 치환합니다.</li></ul>",
+      "figure_title": "삼차·사차방정식 ‘차수 낮추기’ 3단계 분해 흐름도",
+      "svg": "<svg role=\"img\" aria-label=\"삼차·사차방정식을 인수정리, 복이차식, 치환, 상반식 필터를 거쳐 일차식과 이차식의 곱으로 쪼개어 해를 구하는 차수 낮추기 흐름도\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c06s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Step 1: High degree block -->\n  <rect x=\"14\" y=\"42\" width=\"144\" height=\"118\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.4\"/>\n  <text x=\"86\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">STEP 1 · 출발</text>\n  <text x=\"86\" y=\"100\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#111318\">삼차 · 사차식</text>\n  <text x=\"86\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">근의 공식 없이</text>\n  <text x=\"86\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">바로 풀기 막막!</text>\n\n  <line x1=\"162\" y1=\"101\" x2=\"196\" y2=\"101\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#c06s1-arr)\"/>\n\n  <!-- Step 2: 4 routing filters -->\n  <rect x=\"202\" y=\"14\" width=\"224\" height=\"174\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"314\" y=\"37\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">STEP 2 · 4대 분해 도구</text>\n\n  <rect x=\"216\" y=\"48\" width=\"196\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"314\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">① 인수정리 · 조립제법 (약수 대입)</text>\n\n  <rect x=\"216\" y=\"82\" width=\"196\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"314\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">② 복이차식 (치환 또는 합차 변형)</text>\n\n  <rect x=\"216\" y=\"116\" width=\"196\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"314\" y=\"134\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">③ 공통부분 치환 (둘씩 짝짓기)</text>\n\n  <rect x=\"216\" y=\"150\" width=\"196\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"314\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">④ 좌우 대칭 상반식 (가운데로 나누기)</text>\n\n  <line x1=\"430\" y1=\"101\" x2=\"464\" y2=\"101\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#c06s1-arr)\"/>\n\n  <!-- Step 3: Factored output -->\n  <rect x=\"470\" y=\"34\" width=\"156\" height=\"134\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"548\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">STEP 3 · 완성!</text>\n  <rect x=\"488\" y=\"76\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"548\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">(일차식) = 0</text>\n  <text x=\"548\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">또는</text>\n  <rect x=\"488\" y=\"124\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"548\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">(이차식) = 0</text>\n</svg>",
+      "figure_caption": "복잡한 삼차·사차식도 3대 핵심 도구(인수정리 · 복이차식 · 치환)와 확장(상반식)를 통과하면 익숙한 일차식·이차식 조각으로 분해된다.",
+      "worked_example": {
+        "title": "$A^2 - B^2$ 합차 변형으로 푸는 복이차방정식",
+        "problem": "사차방정식 $x^4 + x^2 + 1 = 0$의 모든 복소수 근을 구하시오.",
+        "idea": "$x^2 = t$로 두면 $t^2 + t + 1 = 0$이라 유리수 인수분해가 안 된다. 양끝 $x^4$과 $1$을 살려 완전제곱식 빼기 제곱($A^2 - B^2$) 꼴로 바꾸자!",
+        "steps": [
+          "가운데 항을 $2x^2 - x^2$으로 쪼개면 $x^4 + x^2 + 1 = (x^4 + 2x^2 + 1) - x^2 = (x^2 + 1)^2 - x^2$.",
+          "합차 공식으로 인수분해하면 $(x^2 + x + 1)(x^2 - x + 1) = 0$.",
+          "각 이차방정식에 근의 공식을 쓰면 $x = \\dfrac{-1 \\pm \\sqrt{3}i}{2}$ 또는 $x = \\dfrac{1 \\pm \\sqrt{3}i}{2}$."
+        ],
+        "why": "만약 $(x^2 - 1)^2 + 3x^2$으로 묶으면 뒤가 더하기($+3x^2$)가 되어 합차 공식이 막힙니다. 항상 <b>‘빼기 완전제곱($-B^2$)’</b>이 되도록 부호를 선택하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 미정계수 소거법",
+        "title": "미정계수 $k$가 섞인 삼차식은 ‘$k$가 사라지는 $x$’부터 대입하라",
+        "body": "$x^3 + (k-2)x^2 - kx - 2 = 0$처럼 문자 $k$가 들어 있으면 당황하기 쉽죠. 이때 $k$가 있는 항만 묶어 $k(x^2 - x) + (x^3 - 2x^2 - 2) = 0$으로 보세요. $k$를 죽이는 값 $x = 0$ 또는 $x = 1$을 먼저 넣어 보면, 대부분 $k$와 무관한 고정 실근 하나가 바로 걸려 일차식 $\\times$ 이차식으로 깔끔하게 쪼개집니다!"
+      },
+      "think_break": {
+        "question": "사차방정식 $x^4 - 5x^2 + 4 = 0$과 $x^4 + 5x^2 + 4 = 0$의 <b>실근</b>은 각각 몇 개일까요?",
+        "hint": "$x^2 = t$로 치환했을 때, $x$가 실수이려면 $t = x^2$의 부호가 어때야 할까요?",
+        "answer": "앞의 방정식은 $4$개($\\pm 1,\\; \\pm 2$), 뒤의 방정식은 $0$개입니다!",
+        "explanation": "$(x^2-1)(x^2-4)=0$은 $x^2=1$ 또는 $x^2=4$이므로 실근이 $4$개입니다. 반면 $(x^2+1)(x^2+4)=0$은 $x^2=-1$ 또는 $x^2=-4$이므로 실근은 하나도 없고 네 개의 허근($\\pm i,\\; \\pm 2i$)만 가집니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #35",
+        "label": "삼·사차방정식 인수분해 · 복이차방정식 · 치환 · 상반방정식"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "[확장·교육과정 외] 삼차방정식의 근과 계수 · 켤레근 · 중근 함정 피하기",
+      "tldr": "세 근의 합·둘씩 곱의 합·세 근의 곱은 계수비로 즉시 읽고, 삼차방정식의 중근은 ‘이차식 자체 중근’과 ‘일차식 근과 겹침’ 두 가지를 모두 따진다.",
+      "concept_html": "<p>이차방정식 $ax^2 + bx + c = 0$에서 두 근의 합이 $-\\frac{b}{a}$, 곱이 $\\frac{c}{a}$였던 기억나죠? <b>잠깐, 삼차방정식에서는 어떨까요?</b> 세 근이 $\\alpha, \\beta, \\gamma$인 삼차식 $a(x-\\alpha)(x-\\beta)(x-\\gamma)$를 전개해 보면 부호가 <b>$-, +, -$</b>로 번갈아 나타나는 아름다운 규칙이 보입니다!</p><div class='formula-box'><div class='cond-tag'>삼차방정식의 근과 계수의 관계 · $ax^3 + bx^2 + cx + d = 0$ ($a \\neq 0$, 세 근 $\\alpha, \\beta, \\gamma$)</div>$$\\alpha + \\beta + \\gamma = -\\frac{b}{a}, \\qquad \\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = \\frac{c}{a}, \\qquad \\alpha\\beta\\gamma = -\\frac{d}{a}$$</div><p><b>켤레근의 성질</b>도 계수 조건만 챙기면 거저먹기입니다. <b>유리수 계수</b>에서 $p + q\\sqrt{m}$이 근이면 $p - q\\sqrt{m}$도 근, <b>실수 계수</b>에서 $p + qi$가 근이면 $p - qi$도 반드시 근이 됩니다.</p><p><b>여기서 내신 오답률 1위 질문!</b> 삼차방정식 $(x - 2)(x^2 - 2x + k) = 0$이 중근을 가지려면 $k$는 얼마일까요? 보통 뒤의 이차식 판별식 $D/4 = 1 - k = 0 \\implies k = 1$만 적고 끝내는데, <b>하나가 더 있습니다!</b> 뒤의 이차식이 앞의 근 $x = 2$를 똑같이 근으로 가져 버리면 $(x-2)^2 \\cdot (\\cdots) = 0$이 되어 중근이 생기죠! ($4 - 4 + k = 0 \\implies k = 0$)</p><div class='formula-box'><div class='cond-tag'>삼차방정식 $(x-p)(ax^2+bx+c)=0$ ($a \\neq 0$)의 중근 조건 · 두 경우 모두 체크!</div>$$\\text{Case 1: } D = b^2 - 4ac = 0 \\quad\\text{또는}\\quad \\text{Case 2: } ap^2 + bp + c = 0$$</div>",
+      "figure_title": "삼차함수 $y=x^3-3x$ (서로 다른 세 실근) vs $y=x^3-3x+2=(x-1)^2(x+2)$ (중근 $x=1$)",
+      "svg": "<svg role=\"img\" aria-label=\"삼차함수가 가로축과 세 번 만나는 서로 다른 세 실근 그래프와 한 점에서 접하는 중근 그래프 비교\" viewBox=\"0 0 620 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:620px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"sp-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <clipPath id=\"sp-clip\"><rect x=\"46\" y=\"26\" width=\"538\" height=\"184\"/></clipPath>\n  </defs>\n  <line x1=\"108.1\" y1=\"26\" x2=\"108.1\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"211.5\" y1=\"26\" x2=\"211.5\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"315.0\" y1=\"26\" x2=\"315.0\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"418.5\" y1=\"26\" x2=\"418.5\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"521.9\" y1=\"26\" x2=\"521.9\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"205.2\" x2=\"584\" y2=\"205.2\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"180.9\" x2=\"584\" y2=\"180.9\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"156.7\" x2=\"584\" y2=\"156.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"132.5\" x2=\"584\" y2=\"132.5\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"108.3\" x2=\"584\" y2=\"108.3\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"84.1\" x2=\"584\" y2=\"84.1\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"59.9\" x2=\"584\" y2=\"59.9\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"35.7\" x2=\"584\" y2=\"35.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"132.5\" x2=\"594\" y2=\"132.5\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#sp-arr)\"/><text x=\"599\" y=\"136.5\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text><line x1=\"315.0\" y1=\"218\" x2=\"315.0\" y2=\"16\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#sp-arr)\"/><text x=\"322.0\" y=\"20\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text><text x=\"302.0\" y=\"146.5\" font-size=\"11\" fill=\"#71717a\">O</text><path d=\"M 86.4,233.3 L 90.8,221.4 L 95.3,210.1 L 99.8,199.3 L 104.3,189.1 L 108.8,179.5 L 113.2,170.4 L 117.7,161.9 L 122.2,153.8 L 126.7,146.3 L 131.2,139.3 L 135.7,132.7 L 140.2,126.6 L 144.6,121.0 L 149.1,115.9 L 153.6,111.1 L 158.1,106.8 L 162.6,102.9 L 167.1,99.5 L 171.5,96.4 L 176.0,93.6 L 180.5,91.3 L 185.0,89.3 L 189.5,87.6 L 193.9,86.3 L 198.4,85.3 L 202.9,84.6 L 207.4,84.2 L 211.9,84.1 L 216.4,84.3 L 220.8,84.7 L 225.3,85.3 L 229.8,86.2 L 234.3,87.4 L 238.8,88.7 L 243.3,90.2 L 247.8,92.0 L 252.2,93.9 L 256.7,95.9 L 261.2,98.2 L 265.7,100.5 L 270.2,103.0 L 274.6,105.6 L 279.1,108.4 L 283.6,111.2 L 288.1,114.1 L 292.6,117.0 L 297.1,120.1 L 301.6,123.1 L 306.0,126.2 L 310.5,129.4 L 315.0,132.5 L 319.5,135.7 L 324.0,138.8 L 328.4,141.9 L 332.9,145.0 L 337.4,148.0 L 341.9,151.0 L 346.4,153.9 L 350.9,156.7 L 355.4,159.4 L 359.8,162.0 L 364.3,164.5 L 368.8,166.9 L 373.3,169.1 L 377.8,171.2 L 382.2,173.1 L 386.7,174.8 L 391.2,176.4 L 395.7,177.7 L 400.2,178.8 L 404.7,179.7 L 409.1,180.4 L 413.6,180.8 L 418.1,180.9 L 422.6,180.8 L 427.1,180.4 L 431.6,179.7 L 436.1,178.7 L 440.5,177.4 L 445.0,175.8 L 449.5,173.8 L 454.0,171.4 L 458.5,168.7 L 462.9,165.6 L 467.4,162.1 L 471.9,158.2 L 476.4,153.9 L 480.9,149.2 L 485.4,144.0 L 489.9,138.4 L 494.3,132.3 L 498.8,125.8 L 503.3,118.8 L 507.8,111.2 L 512.3,103.2 L 516.8,94.6 L 521.2,85.6 L 525.7,75.9 L 530.2,65.7 L 534.7,55.0 L 539.2,43.6 L 543.7,31.7 L 548.1,19.2 L 552.6,6.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.3\" clip-path=\"url(#sp-clip)\"/><path d=\"M 72.9,224.4 L 77.4,210.6 L 81.9,197.4 L 86.4,184.9 L 90.8,173.0 L 95.3,161.7 L 99.8,150.9 L 104.3,140.7 L 108.8,131.1 L 113.2,122.0 L 117.7,113.4 L 122.2,105.4 L 126.7,97.9 L 131.2,90.8 L 135.7,84.3 L 140.2,78.2 L 144.6,72.6 L 149.1,67.4 L 153.6,62.7 L 158.1,58.4 L 162.6,54.5 L 167.1,51.0 L 171.5,47.9 L 176.0,45.2 L 180.5,42.9 L 185.0,40.9 L 189.5,39.2 L 193.9,37.9 L 198.4,36.9 L 202.9,36.2 L 207.4,35.8 L 211.9,35.7 L 216.4,35.8 L 220.8,36.3 L 225.3,36.9 L 229.8,37.8 L 234.3,38.9 L 238.8,40.3 L 243.3,41.8 L 247.8,43.5 L 252.2,45.4 L 256.7,47.5 L 261.2,49.7 L 265.7,52.1 L 270.2,54.6 L 274.6,57.2 L 279.1,59.9 L 283.6,62.7 L 288.1,65.6 L 292.6,68.6 L 297.1,71.6 L 301.6,74.7 L 306.0,77.8 L 310.5,81.0 L 315.0,84.1 L 319.5,87.3 L 324.0,90.4 L 328.4,93.5 L 332.9,96.6 L 337.4,99.6 L 341.9,102.6 L 346.4,105.5 L 350.9,108.3 L 355.4,111.0 L 359.8,113.6 L 364.3,116.1 L 368.8,118.5 L 373.3,120.7 L 377.8,122.8 L 382.2,124.7 L 386.7,126.4 L 391.2,127.9 L 395.7,129.3 L 400.2,130.4 L 404.7,131.3 L 409.1,132.0 L 413.6,132.4 L 418.1,132.5 L 422.6,132.4 L 427.1,132.0 L 431.6,131.3 L 436.1,130.3 L 440.5,129.0 L 445.0,127.3 L 449.5,125.3 L 454.0,123.0 L 458.5,120.3 L 462.9,117.2 L 467.4,113.7 L 471.9,109.8 L 476.4,105.5 L 480.9,100.8 L 485.4,95.6 L 489.9,90.0 L 494.3,83.9 L 498.8,77.4 L 503.3,70.3 L 507.8,62.8 L 512.3,54.8 L 516.8,46.2 L 521.2,37.1 L 525.7,27.5 L 530.2,17.3 L 534.7,6.6\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.0\" stroke-dasharray=\"6 3\" clip-path=\"url(#sp-clip)\"/><circle cx=\"135.8\" cy=\"132.5\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"101.8\" y=\"148.5\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">실근 1</text><circle cx=\"315.0\" cy=\"132.5\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"321.0\" y=\"148.5\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">실근 2</text><circle cx=\"494.2\" cy=\"132.5\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"500.2\" y=\"148.5\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">실근 3</text><circle cx=\"108.1\" cy=\"132.5\" r=\"4.2\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"72.1\" y=\"120.5\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">단독 실근</text><circle cx=\"418.5\" cy=\"132.5\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"400.5\" y=\"120.5\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">스치는 중근</text>\n</svg>",
+      "figure_caption": "파란 실선 $y=x^3-3x$은 $x$축과 $3$번 만나고, 검은 점선 $y=(x-1)^2(x+2)$은 $x=1$에서 $x$축에 스치듯 접하며 중근을 갖는다.",
+      "worked_example": {
+        "title": "삼차방정식이 중근을 갖도록 하는 실수 $k$의 값 모두 찾기",
+        "problem": "삼차방정식 $x^3 - 4x^2 + (k + 4)x - 2k = 0$이 중근을 갖도록 하는 모든 실수 $k$의 값의 합을 구하시오.",
+        "idea": "$k$가 사라지는 $x = 2$를 대입해 인수분해한 뒤, 중근이 생기는 두 가지 케이스(이차식 자체 중근 / 앞의 근 $x=2$와 겹침)를 빠짐없이 조사한다.",
+        "steps": [
+          "$k$로 묶으면 $k(x-2) + x(x-2)^2 = 0$이므로 $(x-2)(x^2 - 2x + k) = 0$으로 즉시 인수분해된다.",
+          "Case 1: 뒤의 이차식 $x^2 - 2x + k = 0$이 중근을 가질 때 $\\implies D/4 = 1 - k = 0 \\implies k = 1$.",
+          "Case 2: 뒤의 이차식이 앞의 근 $x = 2$를 근으로 가질 때 $\\implies 2^2 - 2(2) + k = 0 \\implies k = 0$.",
+          "따라서 가능한 실수 $k$는 $0$과 $1$이며, 합은 $0 + 1 = 1$이다."
+        ],
+        "why": "판별식 $D=0$만 풀면 $k=1$만 얻어 틀리게 됩니다. 일차식과 이차식의 곱으로 쪼개졌을 때는 <b>‘서로 겹치는 근(Case 2)’</b>을 반드시 확인하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 항등식 대입 치환",
+        "title": "$(\\alpha+\\beta)(\\beta+\\gamma)(\\gamma+\\alpha)$는 전개하지 말고 $P(S)$로 읽어라",
+        "body": "세 근의 합을 $S = \\alpha+\\beta+\\gamma$라 두면 $\\alpha+\\beta = S - \\gamma$죠! 따라서 $(\\alpha+\\beta)(\\beta+\\gamma)(\\gamma+\\alpha) = (S-\\alpha)(S-\\beta)(S-\\gamma)$가 됩니다. 이 식은 최고차항 계수가 $1$인 원래 다항식 $P(x) = (x-\\alpha)(x-\\beta)(x-\\gamma)$에 $x = S$를 대입한 <b>$P(S)$</b>와 완전히 같아요! 복잡한 전개 대신 $x = S$ 한 번 대입으로 끝내는 쾌감을 꼭 익혀 두세요."
+      },
+      "think_break": {
+        "question": "삼차방정식 $x^3 + ax^2 + bx + c = 0$의 한 근이 $1 + i$이면, $1 - i$도 반드시 이 방정식의 근일까요?",
+        "hint": "계수 $a, b, c$가 어떤 수라는 말이 문제에 적혀 있나요?",
+        "answer": "아니요! $a, b, c$가 모두 <b>실수</b>라는 조건이 있어야만 보장됩니다.",
+        "explanation": "계수에 허수가 허용되면 $(x-(1+i))(x-1)(x-2)=0$처럼 $1-i$가 근이 아닌 방정식을 얼마든지 만들 수 있습니다. 켤레근 정리를 쓰기 전에는 항상 <b>실수 계수(허근) / 유리수 계수(무리근)</b> 조건을 확인하세요."
+      },
+      "linked_items": {
+        "range": "#36 ~ #85",
+        "label": "삼차방정식 근과 계수의 관계 · 켤레근 · 중근 조건"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "[확장·교육과정 외] 허근 $\\omega$의 비밀 — 외우지 말고 ‘3칸 시계’로 돌려라!",
+      "tldr": "$x^3 = 1$의 허근 $\\omega$는 $3$번 곱하면 $1$로 돌아오는 주기 $3$ 시계이며, 연속한 $3$개 항($1 + \\omega + \\omega^2$)을 더하면 깔끔하게 $0$이 된다.",
+      "concept_html": "<p>문제집에서 $\\omega$ 공식 6~7개를 표로 외우려다 포기한 적 있나요? <b>절대 외울 필요 없습니다!</b> $x^3 = 1$을 넘겨 인수분해해 보세요: $(x - 1)(x^2 + x + 1) = 0$. $\\omega$는 실근 $1$이 아닌 <b>허근</b>이므로, $\\omega$는 딱 두 가지 약속만 지키면 됩니다: <b>① $\\omega^3 = 1$</b>, <b>② $\\omega^2 + \\omega + 1 = 0$</b>! 나머지 성질은 여기서 전부 3초 만에 튀어나옵니다.</p><div class='formula-box'><div class='cond-tag'>$x^3 = 1$의 한 허근 $\\omega$ · $(x-1)(x^2+x+1)=0$에서 $\\omega \\neq 1$</div>$$\\begin{aligned}\\text{① } &\\omega^3 = 1, \\qquad \\omega^2 + \\omega + 1 = 0 \\\\\\text{② } &\\omega + \\bar{\\omega} = -1, \\qquad \\omega\\bar{\\omega} = 1 \\\\\\text{③ } &\\omega^2 = \\bar{\\omega} = \\frac{1}{\\omega}\\end{aligned}$$</div><p>비슷하게 $x^3 = -1$의 한 허근 $\\omega$는 $(x + 1)(x^2 - x + 1) = 0$에서 나오므로 <b>부호만 한 번씩 확인</b>하면 됩니다.</p><div class='formula-box'><div class='cond-tag'>$x^3 = -1$의 한 허근 $\\omega$ · $(x+1)(x^2-x+1)=0$에서 $\\omega \\neq -1$</div>$$\\omega^3 = -1 \\;(\\omega^6 = 1), \\qquad \\omega^2 - \\omega + 1 = 0, \\qquad \\omega + \\bar{\\omega} = 1, \\qquad \\omega\\bar{\\omega} = 1, \\qquad \\omega^2 = -\\bar{\\omega} = -\\frac{1}{\\omega}$$</div><p><b>아하!</b> $\\omega^3 = 1$은 시계 바늘이 $1 \\to \\omega \\to \\omega^2 \\to 1$로 <b>3칸마다 제자리</b>로 돌아옵니다. 그래서 $\\omega^{100}$처럼 지수가 아무리 커도 $3$으로 나눈 나머지만 남고, 연속한 $3$칸을 더하면 무게중심 $0$으로 싹 사라져요!</p>",
+      "figure_title": "$x^3=1$의 허근 $\\omega$ — 3칸 순환 시계($\\omega^3=1$)와 연속 3항 소거($1+\\omega+\\omega^2=0$)",
+      "svg": "<svg role=\"img\" aria-label=\"허근 오메가가 1, 오메가, 오메가 제곱 세 정거장을 3칸 주기로 순환하며 세 수를 더하면 무게중심 0이 되는 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"c06s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left card: 3-step cycle clock -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 3번 곱하면 제자리 (주기 3 시계)</text>\n\n  <!-- Cycle arcs -->\n  <circle cx=\"163\" cy=\"112\" r=\"50\" fill=\"none\" stroke=\"#bfdbfe\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <path d=\"M 183 68 A 50 50 0 0 1 208 124\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#c06s3-arr)\"/>\n  <path d=\"M 196 148 A 50 50 0 0 1 130 148\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#c06s3-arr)\"/>\n  <path d=\"M 118 124 A 50 50 0 0 1 143 68\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#c06s3-arr)\"/>\n\n  <!-- 3 stations -->\n  <circle cx=\"163\" cy=\"62\" r=\"18\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"163\" y=\"67\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">1</text>\n\n  <circle cx=\"206\" cy=\"137\" r=\"18\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <text x=\"206\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">ω</text>\n\n  <circle cx=\"120\" cy=\"137\" r=\"18\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"120\" y=\"142\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">ω²</text>\n\n  <text x=\"163\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">세제곱 = 1</text>\n  <text x=\"163\" y=\"179\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">지수를 3으로 나눈 나머지만 남는다!</text>\n\n  <!-- Right card: Sum of 3 consecutive terms = 0 -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"178\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 연속한 3칸을 더하면 깔끔히 0!</text>\n\n  <!-- 3 blocks summing to 0 -->\n  <rect x=\"350\" y=\"64\" width=\"60\" height=\"44\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"380\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1d4ed8\">1</text>\n  <text x=\"424\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#52525b\">+</text>\n\n  <rect x=\"438\" y=\"64\" width=\"60\" height=\"44\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"468\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#b45309\">ω</text>\n  <text x=\"512\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#52525b\">+</text>\n\n  <rect x=\"526\" y=\"64\" width=\"60\" height=\"44\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"556\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#14532d\">ω²</text>\n\n  <rect x=\"378\" y=\"124\" width=\"198\" height=\"34\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"477\" y=\"146\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">세 정거장 합 = 0 (소거!)</text>\n  <text x=\"477\" y=\"179\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">100개 항도 3개씩 묶으면 1개만 남는다</text>\n</svg>",
+      "figure_caption": "$\\omega^3 = 1$이므로 지수를 $3$으로 나눈 나머지로 차수를 낮추고, $1 + \\omega + \\omega^2 = 0$으로 연속한 세 항씩 묶어 소거한다.",
+      "worked_example": {
+        "title": "$x^3 = 1$의 허근 $\\omega$로 고차 분수식 한 줄 정리하기",
+        "problem": "방정식 $x^3 = 1$의 한 허근을 $\\omega$라 할 때, $\\omega^{100} + \\dfrac{1}{\\omega^{100}}$의 값을 구하시오.",
+        "idea": "$\\omega^3 = 1$이므로 지수 $100$을 $3$으로 나눈 나머지로 먼저 차수를 확 낮춘다.",
+        "steps": [
+          "$100 = 3 \\times 33 + 1$이므로 $\\omega^{100} = (\\omega^3)^{33}\\cdot \\omega = \\omega$.",
+          "따라서 구하는 식은 $\\omega + \\dfrac{1}{\\omega}$로 단순해진다.",
+          "$\\omega^2 + \\omega + 1 = 0$의 양변을 $\\omega\\;(\\neq 0)$로 나누면 $\\omega + 1 + \\dfrac{1}{\\omega} = 0 \\implies \\omega + \\dfrac{1}{\\omega} = -1$."
+        ],
+        "why": "분수 $\\dfrac{1}{\\omega}$는 $\\omega^3 = 1$에서 $\\dfrac{1}{\\omega} = \\omega^2$로 바꿔도 되고, $\\omega\\bar{\\omega} = 1$에서 $\\bar{\\omega}$로 바꿔도 모두 $-1$이 나옵니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 부호 혼동 차단",
+        "title": "$x^3 = 1$인지 $x^3 = -1$인지 문제 첫 줄에 동그라미를 쳐라",
+        "body": "시험장에서 $\\omega$ 문제 오답의 대부분은 $x^3 = -1$인데 습관적으로 $\\omega^3 = 1$을 써 버리는 실수입니다. 문제를 보자마자 <b>$x^2 + x + 1 = 0 \\iff x^3 = 1$</b>인지, <b>$x^2 - x + 1 = 0 \\iff x^3 = -1$</b>인지 꼭 양변에 $(x\\mp 1)$을 곱해 확인하고 출발하세요!"
+      },
+      "think_break": {
+        "question": "$x^3 = 1$의 한 허근 $\\omega$에 대하여 $1 + \\omega + \\omega^2 + \\omega^3 + \\dots + \\omega^{20}$의 값은 얼마일까요?",
+        "hint": "항이 모두 몇 개인지($0$제곱부터 $20$제곱까지!) 세어 보고, 앞에서부터 $3$개씩 묶어 보세요.",
+        "answer": "정답은 $0$입니다!",
+        "explanation": "$1 = \\omega^0$부터 $\\omega^{20}$까지 항은 총 $21$개입니다. $21 = 3 \\times 7$로 딱 $3$개씩 $7$묶음이 되며, 각 묶음은 $\\omega^{3k}(1 + \\omega + \\omega^2) = 0$이므로 전체 합은 깔끔히 $0$입니다."
+      },
+      "linked_items": {
+        "range": "#86 ~ #100",
+        "label": "$x^3=1$과 $x^3=-1$의 허근 $\\omega$의 성질과 분수식"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "연립이차방정식과 부정방정식 — 문자 하나를 없애거나 대칭을 써라!",
+      "tldr": "일차+이차는 대입, 이차+이차는 인수분해로 일차식 추출, 대칭형은 합 $u=x+y$와 곱 $v=xy$로 치환하면 이차방정식 하나로 끝난다.",
+      "concept_html": "<p>미지수가 $x, y$ 두 개인 연립이차방정식도 원리는 중학교 연립방정식과 똑같습니다. <b>목표는 딱 하나: 문자 하나를 소거해서 한 문자의 이차방정식으로 만드는 것!</b></p><div class='formula-box'><div class='cond-tag'>연립이차방정식 3대 정석 전략</div><ul><li><b>① 일차식 + 이차식</b>: 일차식을 $y = ax + b$ 꼴로 정리해 이차식에 바로 대입한다.</li><li><b>② 이차식 + 이차식</b>: 상수항이 $0$이거나 인수분해되는 식을 $(ax+by)(cx+dy)=0$으로 쪼개어 <b>일차식 $2$개</b>를 얻은 뒤 각각 다른 식에 대입한다.</li><li><b>③ 대칭형 ($x, y$를 바꿔도 같은 식)</b>: $x + y = u,\\; xy = v$로 두어 $u, v$를 구한 뒤, $x, y$를 이차방정식 <b>$t^2 - ut + v = 0$</b>의 두 근으로 찾는다!</li></ul></div><p><b>잠깐, 식은 1개뿐인데 미지수가 2개면 어떡하죠?</b> 보통은 해가 무수히 많지만, <b>‘정수 조건’</b>이나 <b>‘실수 조건’</b>이 붙으면 해가 딱 몇 개로 좁혀집니다(<b>[확장·교육과정 외]</b> 부정방정식).</p><ul><li><b>정수 조건</b>: 억지로 인수분해해 <b>$(\\text{일차식}) \\times (\\text{일차식}) = (\\text{정수})$</b> 꼴로 만들고 약수 쌍을 찾는다.</li><li><b>실수 조건</b>: <b>$A^2 + B^2 = 0 \\iff A = 0,\\; B = 0$</b> 꼴로 완전제곱식 합을 만들거나, 한 문자로 정리해 판별식 $D \\ge 0$을 쓴다.</li></ul>",
+      "figure_title": "대칭형 연립이차방정식 $\\begin{cases} x+y=3 \\\\ x^2+y^2=5 \\end{cases}$의 두 교점 $(1, 2)$와 $(2, 1)$",
+      "svg": "<svg role=\"img\" aria-label=\"원과 직선이 만나는 두 교점 (1, 2)와 (2, 1)이 서로 대칭인 연립이차방정식의 실수 해 그래프\" viewBox=\"0 0 620 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:620px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"sp-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n    <clipPath id=\"sp-clip\"><rect x=\"46\" y=\"26\" width=\"538\" height=\"184\"/></clipPath>\n  </defs>\n  <line x1=\"60.5\" y1=\"26\" x2=\"60.5\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"133.2\" y1=\"26\" x2=\"133.2\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"205.9\" y1=\"26\" x2=\"205.9\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"278.6\" y1=\"26\" x2=\"278.6\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"351.4\" y1=\"26\" x2=\"351.4\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"424.1\" y1=\"26\" x2=\"424.1\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"496.8\" y1=\"26\" x2=\"496.8\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"569.5\" y1=\"26\" x2=\"569.5\" y2=\"210\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"210.0\" x2=\"584\" y2=\"210.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"182.1\" x2=\"584\" y2=\"182.1\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"154.2\" x2=\"584\" y2=\"154.2\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"126.4\" x2=\"584\" y2=\"126.4\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"98.5\" x2=\"584\" y2=\"98.5\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"70.6\" x2=\"584\" y2=\"70.6\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"46\" y1=\"42.7\" x2=\"584\" y2=\"42.7\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"126.4\" x2=\"594\" y2=\"126.4\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#sp-arr)\"/><text x=\"599\" y=\"130.4\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text><line x1=\"278.6\" y1=\"218\" x2=\"278.6\" y2=\"16\" stroke=\"#71717a\" stroke-width=\"1.2\" marker-end=\"url(#sp-arr)\"/><text x=\"285.6\" y=\"20\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text><text x=\"265.6\" y=\"140.4\" font-size=\"11\" fill=\"#71717a\">O</text><path d=\"M 116.1,125.9 L 118.1,116.5 L 120.1,112.5 L 122.2,109.4 L 124.2,106.9 L 126.2,104.7 L 128.3,102.7 L 130.3,100.9 L 132.3,99.2 L 134.4,97.6 L 136.4,96.2 L 138.4,94.8 L 140.5,93.5 L 142.5,92.3 L 144.5,91.1 L 146.6,90.0 L 148.6,89.0 L 150.6,87.9 L 152.7,87.0 L 154.7,86.0 L 156.7,85.1 L 158.8,84.3 L 160.8,83.4 L 162.8,82.6 L 164.9,81.8 L 166.9,81.1 L 168.9,80.4 L 171.0,79.7 L 173.0,79.0 L 175.0,78.3 L 177.0,77.7 L 179.1,77.1 L 181.1,76.5 L 183.1,75.9 L 185.2,75.4 L 187.2,74.8 L 189.2,74.3 L 191.3,73.8 L 193.3,73.3 L 195.3,72.8 L 197.4,72.4 L 199.4,71.9 L 201.4,71.5 L 203.5,71.1 L 205.5,70.7 L 207.5,70.3 L 209.6,69.9 L 211.6,69.6 L 213.6,69.2 L 215.7,68.9 L 217.7,68.6 L 219.7,68.3 L 221.8,68.0 L 223.8,67.7 L 225.8,67.4 L 227.8,67.1 L 229.9,66.9 L 231.9,66.7 L 233.9,66.4 L 236.0,66.2 L 238.0,66.0 L 240.0,65.8 L 242.1,65.6 L 244.1,65.4 L 246.1,65.3 L 248.2,65.1 L 250.2,65.0 L 252.2,64.9 L 254.3,64.7 L 256.3,64.6 L 258.3,64.5 L 260.4,64.4 L 262.4,64.3 L 264.4,64.3 L 266.5,64.2 L 268.5,64.1 L 270.5,64.1 L 272.6,64.1 L 274.6,64.0 L 276.6,64.0 L 278.6,64.0 L 280.7,64.0 L 282.7,64.0 L 284.7,64.1 L 286.8,64.1 L 288.8,64.1 L 290.8,64.2 L 292.9,64.3 L 294.9,64.3 L 296.9,64.4 L 299.0,64.5 L 301.0,64.6 L 303.0,64.7 L 305.1,64.9 L 307.1,65.0 L 309.1,65.1 L 311.2,65.3 L 313.2,65.4 L 315.2,65.6 L 317.3,65.8 L 319.3,66.0 L 321.3,66.2 L 323.4,66.4 L 325.4,66.7 L 327.4,66.9 L 329.4,67.1 L 331.5,67.4 L 333.5,67.7 L 335.5,68.0 L 337.6,68.3 L 339.6,68.6 L 341.6,68.9 L 343.7,69.2 L 345.7,69.6 L 347.7,69.9 L 349.8,70.3 L 351.8,70.7 L 353.8,71.1 L 355.9,71.5 L 357.9,71.9 L 359.9,72.4 L 362.0,72.8 L 364.0,73.3 L 366.0,73.8 L 368.1,74.3 L 370.1,74.8 L 372.1,75.4 L 374.2,75.9 L 376.2,76.5 L 378.2,77.1 L 380.3,77.7 L 382.3,78.3 L 384.3,79.0 L 386.3,79.7 L 388.4,80.4 L 390.4,81.1 L 392.4,81.8 L 394.5,82.6 L 396.5,83.4 L 398.5,84.3 L 400.6,85.1 L 402.6,86.0 L 404.6,87.0 L 406.7,87.9 L 408.7,89.0 L 410.7,90.0 L 412.8,91.1 L 414.8,92.3 L 416.8,93.5 L 418.9,94.8 L 420.9,96.2 L 422.9,97.6 L 425.0,99.2 L 427.0,100.9 L 429.0,102.7 L 431.1,104.7 L 433.1,106.9 L 435.1,109.4 L 437.1,112.5 L 439.2,116.5 L 441.2,125.9\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.2\" clip-path=\"url(#sp-clip)\"/><path d=\"M 116.1,126.8 L 118.1,136.2 L 120.1,140.2 L 122.2,143.3 L 124.2,145.8 L 126.2,148.1 L 128.3,150.1 L 130.3,151.9 L 132.3,153.5 L 134.4,155.1 L 136.4,156.5 L 138.4,157.9 L 140.5,159.2 L 142.5,160.4 L 144.5,161.6 L 146.6,162.7 L 148.6,163.8 L 150.6,164.8 L 152.7,165.8 L 154.7,166.7 L 156.7,167.6 L 158.8,168.5 L 160.8,169.3 L 162.8,170.1 L 164.9,170.9 L 166.9,171.6 L 168.9,172.4 L 171.0,173.1 L 173.0,173.7 L 175.0,174.4 L 177.0,175.0 L 179.1,175.6 L 181.1,176.2 L 183.1,176.8 L 185.2,177.4 L 187.2,177.9 L 189.2,178.4 L 191.3,178.9 L 193.3,179.4 L 195.3,179.9 L 197.4,180.4 L 199.4,180.8 L 201.4,181.2 L 203.5,181.6 L 205.5,182.0 L 207.5,182.4 L 209.6,182.8 L 211.6,183.2 L 213.6,183.5 L 215.7,183.8 L 217.7,184.2 L 219.7,184.5 L 221.8,184.8 L 223.8,185.0 L 225.8,185.3 L 227.8,185.6 L 229.9,185.8 L 231.9,186.1 L 233.9,186.3 L 236.0,186.5 L 238.0,186.7 L 240.0,186.9 L 242.1,187.1 L 244.1,187.3 L 246.1,187.4 L 248.2,187.6 L 250.2,187.7 L 252.2,187.9 L 254.3,188.0 L 256.3,188.1 L 258.3,188.2 L 260.4,188.3 L 262.4,188.4 L 264.4,188.5 L 266.5,188.5 L 268.5,188.6 L 270.5,188.6 L 272.6,188.7 L 274.6,188.7 L 276.6,188.7 L 278.6,188.7 L 280.7,188.7 L 282.7,188.7 L 284.7,188.7 L 286.8,188.6 L 288.8,188.6 L 290.8,188.5 L 292.9,188.5 L 294.9,188.4 L 296.9,188.3 L 299.0,188.2 L 301.0,188.1 L 303.0,188.0 L 305.1,187.9 L 307.1,187.7 L 309.1,187.6 L 311.2,187.4 L 313.2,187.3 L 315.2,187.1 L 317.3,186.9 L 319.3,186.7 L 321.3,186.5 L 323.4,186.3 L 325.4,186.1 L 327.4,185.8 L 329.4,185.6 L 331.5,185.3 L 333.5,185.0 L 335.5,184.8 L 337.6,184.5 L 339.6,184.2 L 341.6,183.8 L 343.7,183.5 L 345.7,183.2 L 347.7,182.8 L 349.8,182.4 L 351.8,182.0 L 353.8,181.6 L 355.9,181.2 L 357.9,180.8 L 359.9,180.4 L 362.0,179.9 L 364.0,179.4 L 366.0,178.9 L 368.1,178.4 L 370.1,177.9 L 372.1,177.4 L 374.2,176.8 L 376.2,176.2 L 378.2,175.6 L 380.3,175.0 L 382.3,174.4 L 384.3,173.7 L 386.3,173.1 L 388.4,172.4 L 390.4,171.6 L 392.4,170.9 L 394.5,170.1 L 396.5,169.3 L 398.5,168.5 L 400.6,167.6 L 402.6,166.7 L 404.6,165.8 L 406.7,164.8 L 408.7,163.8 L 410.7,162.7 L 412.8,161.6 L 414.8,160.4 L 416.8,159.2 L 418.9,157.9 L 420.9,156.5 L 422.9,155.1 L 425.0,153.5 L 427.0,151.9 L 429.0,150.1 L 431.1,148.1 L 433.1,145.8 L 435.1,143.3 L 437.1,140.2 L 439.2,136.2 L 441.2,126.8\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.2\" clip-path=\"url(#sp-clip)\"/><path d=\"M 169.6,0.9 L 173.0,2.2 L 176.5,3.6 L 180.0,4.9 L 183.4,6.2 L 186.9,7.5 L 190.3,8.9 L 193.8,10.2 L 197.2,11.5 L 200.7,12.8 L 204.1,14.2 L 207.6,15.5 L 211.0,16.8 L 214.5,18.1 L 217.9,19.4 L 221.4,20.8 L 224.8,22.1 L 228.3,23.4 L 231.8,24.7 L 235.2,26.1 L 238.7,27.4 L 242.1,28.7 L 245.6,30.0 L 249.0,31.4 L 252.5,32.7 L 255.9,34.0 L 259.4,35.3 L 262.8,36.7 L 266.3,38.0 L 269.7,39.3 L 273.2,40.6 L 276.6,42.0 L 280.1,43.3 L 283.6,44.6 L 287.0,45.9 L 290.5,47.3 L 293.9,48.6 L 297.4,49.9 L 300.8,51.2 L 304.3,52.6 L 307.7,53.9 L 311.2,55.2 L 314.6,56.5 L 318.1,57.9 L 321.5,59.2 L 325.0,60.5 L 328.4,61.8 L 331.9,63.1 L 335.4,64.5 L 338.8,65.8 L 342.3,67.1 L 345.7,68.4 L 349.2,69.8 L 352.6,71.1 L 356.1,72.4 L 359.5,73.7 L 363.0,75.1 L 366.4,76.4 L 369.9,77.7 L 373.3,79.0 L 376.8,80.4 L 380.3,81.7 L 383.7,83.0 L 387.2,84.3 L 390.6,85.7 L 394.1,87.0 L 397.5,88.3 L 401.0,89.6 L 404.4,91.0 L 407.9,92.3 L 411.3,93.6 L 414.8,94.9 L 418.2,96.3 L 421.7,97.6 L 425.1,98.9 L 428.6,100.2 L 432.1,101.6 L 435.5,102.9 L 439.0,104.2 L 442.4,105.5 L 445.9,106.8 L 449.3,108.2 L 452.8,109.5 L 456.2,110.8 L 459.7,112.1 L 463.1,113.5 L 466.6,114.8 L 470.0,116.1 L 473.5,117.4 L 476.9,118.8 L 480.4,120.1 L 483.9,121.4 L 487.3,122.7 L 490.8,124.1 L 494.2,125.4 L 497.7,126.7 L 501.1,128.0 L 504.6,129.4 L 508.0,130.7 L 511.5,132.0 L 514.9,133.3 L 518.4,134.7 L 521.8,136.0 L 525.3,137.3 L 528.7,138.6 L 532.2,140.0 L 535.7,141.3 L 539.1,142.6 L 542.6,143.9 L 546.0,145.3 L 549.5,146.6 L 552.9,147.9 L 556.4,149.2 L 559.8,150.5 L 563.3,151.9 L 566.7,153.2 L 570.2,154.5 L 573.6,155.8 L 577.1,157.2 L 580.5,158.5 L 584.0,159.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" clip-path=\"url(#sp-clip)\"/><circle cx=\"351.4\" cy=\"70.6\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"359.4\" y=\"64.6\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">해 1 (1, 2)</text><circle cx=\"424.1\" cy=\"98.5\" r=\"4.2\" fill=\"#dc2626\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"432.1\" y=\"92.5\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">해 2 (2, 1)</text>\n</svg>",
+      "figure_caption": "원 $x^2+y^2=5$와 직선 $x+y=3$은 직선 $y=x$에 대칭인 두 점 $(1, 2)$, $(2, 1)$에서 만난다.",
+      "worked_example": {
+        "title": "대칭형 연립이차방정식을 $t^2 - ut + v = 0$으로 풀기",
+        "problem": "연립방정식 $\\begin{cases} x + y = 3 \\\\ x^2 + y^2 = 5 \\end{cases}$를 푸시오.",
+        "idea": "$x$와 $y$를 맞바꿔도 식이 똑같은 대칭형이다! $u = x+y$, $v = xy$를 구해 이차방정식 $t^2 - ut + v = 0$의 두 근으로 $x, y$를 한 번에 찾자.",
+        "steps": [
+          "$u = x + y = 3$이 주어져 있다.",
+          "$x^2 + y^2 = (x+y)^2 - 2xy$이므로 $5 = 3^2 - 2v \\implies 2v = 4 \\implies v = 2$.",
+          "$x, y$는 $t^2 - 3t + 2 = 0$, 즉 $(t-1)(t-2) = 0$의 두 근 $1, 2$이다.",
+          "따라서 해는 $(x, y) = (1, 2)$ 또는 $(2, 1)$이다."
+        ],
+        "why": "대칭형은 $(1, 2)$가 해이면 자리를 바꾼 $(2, 1)$도 항상 해가 됩니다. 그래프에서도 직선 $y=x$에 대칭인 두 점으로 나타나죠!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 오직 한 쌍의 해 = 접선!",
+        "title": "연립이차방정식이 ‘오직 한 쌍의 해’를 가진다 $\\iff$ 대입한 이차방정식의 $D = 0$",
+        "body": "원과 직선이 만나는 연립이차방정식에서 ‘오직 한 쌍의 실수 해를 갖는다’는 말은 기하적으로 <b>직선이 원에 접한다</b>는 뜻입니다. 일차식을 이차식에 대입해 한 문자의 이차방정식을 만든 뒤, 판별식 <b>$D = 0$</b>을 세우면 조건이 바로 풀립니다."
+      },
+      "think_break": {
+        "question": "자연수 $x, y$가 $xy - x - y = 2$를 만족할 때, $(x-1)(y-1)$의 값은 얼마일까요?",
+        "hint": "좌변 $xy - x - y$에 어떤 숫자를 양변에 똑같이 더하면 $(x-1)(y-1)$로 인수분해될까요?",
+        "answer": "$(x-1)(y-1) = 3$입니다!",
+        "explanation": "양변에 $1$을 더하면 $xy - x - y + 1 = 3 \\implies (x-1)(y-1) = 3$. $x, y$가 자연수이므로 $(x-1, y-1) = (1, 3)$ 또는 $(3, 1)$, 즉 $(x, y) = (2, 4)$ 또는 $(4, 2)$로 즉시 구해집니다."
+      },
+      "linked_items": {
+        "range": "#101 ~ #150",
+        "label": "연립이차방정식(일차+이차·인수분해·대칭형) · 부정방정식 · 실생활 활용"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "삼차방정식 중근에서 ‘겹치는 근’ 누락",
+      "wrong": "$(x-2)(x^2-2x+k)=0$이 중근을 가질 조건은 $D/4 = 1-k = 0$, 즉 $k=1$뿐이다.",
+      "missing_condition": "뒤의 이차식이 앞의 근 $x=2$를 근으로 갖는 경우($k=0$) 누락!",
+      "right": "이차식 자체 중근($D=0$)과 일차식의 근 $x=2$ 대입($4-4+k=0$)을 모두 합집합으로 구해 $k=0, 1$을 얻어야 한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "$x^3 = 1$과 $x^3 = -1$의 $\\omega$ 부호 혼동",
+      "wrong": "$x^3 = -1$의 허근 $\\omega$에서도 $\\omega^3 = 1$이고 $\\omega^2 + \\omega + 1 = 0$이다.",
+      "missing_condition": "$x^3 + 1 = (x+1)(x^2 - x + 1) = 0$의 부호 확인 누락!",
+      "right": "$x^3 = -1$에서는 $\\omega^3 = -1$ (주기 $6$), $\\omega^2 - \\omega + 1 = 0$, $\\omega + \\bar{\\omega} = 1$이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "계수 조건 확인 없이 켤레근 정리 사용",
+      "wrong": "방정식 $x^3 + ax^2 + bx + c = 0$의 한 근이 $1+\\sqrt{2}$이면 $1-\\sqrt{2}$도 항상 근이다.",
+      "missing_condition": "계수 $a, b, c$가 유리수(허근은 실수)라는 조건 확인 필수!",
+      "right": "무리근의 켤레는 ‘유리수 계수’, 허근의 켤레는 ‘실수 계수’ 조건이 명시된 경우에만 적용한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "삼차방정식 근과 계수",
+      "math": "$\\sum\\alpha=-\\frac{b}{a},\\; \\sum\\alpha\\beta=\\frac{c}{a},\\; \\alpha\\beta\\gamma=-\\frac{d}{a}$",
+      "condition": "$ax^3+bx^2+cx+d=0\\;(a \\neq 0)$",
+      "counterexample": "부호 순서 $-, +, -$ 혼동 주의"
+    },
+    {
+      "label": "삼차방정식 중근 조건",
+      "math": "$D = 0$ 또는 $ap^2 + bp + c = 0$",
+      "condition": "$(x-p)(ax^2+bx+c)=0\\;(a \\neq 0)$",
+      "counterexample": "$D=0$만 풀면 $x=p$ 겹침 해 누락"
+    },
+    {
+      "label": "$x^3 = 1$의 허근 $\\omega$",
+      "math": "$\\omega^3=1,\\; \\omega^2+\\omega+1=0,\\; \\omega^2=\\bar{\\omega}=\\frac{1}{\\omega}$",
+      "condition": "$\\omega \\neq 1$ (주기 $3$)",
+      "counterexample": "$x^3=-1$은 $\\omega^3=-1,\\; \\omega^2-\\omega+1=0$"
+    },
+    {
+      "label": "대칭형 연립이차방정식",
+      "math": "$u=x+y,\\; v=xy \\implies t^2-ut+v=0$",
+      "condition": "$x, y$를 교환해도 불변인 식",
+      "counterexample": "순서쌍 $(1, 2)$와 $(2, 1)$ 둘 다 적기"
+    },
+    {
+      "label": "정수·실수 부정방정식",
+      "math": "정수: $AB=k$ · 실수: $A^2+B^2=0$",
+      "condition": "정수(자연수) 또는 실수 조건 명시",
+      "counterexample": "정수 조건에서 음의 약수 쌍 $(-1, -3)$ 빠뜨리지 않기"
+    }
+  ],
+  "linked_basic_set_id": "49307c58-f901-4d00-8b62-d57acfc6c368",
+  "linked_basic_set_title": "공통수학1 SN기초훈련 06단원 — 여러 가지 방정식 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 16세기 수학 결투",
+    "title": "목숨 건 삼차방정식 결투와 $\\omega$가 그리는 정삼각형의 마법",
+    "story": "<p>1535년 이탈리아 베네치아에서 <b>타르탈리아</b>와 <b>피오르(안토니오 마리아 피오르, 델 페로의 제자)</b>가 서로 <b>삼차방정식 30문제</b>를 주고받으며 공개 대결을 벌였습니다. 이 대결에서 타르탈리아가 상대의 문제를 모두 풀어 압도적인 승리를 거두었죠! 나중에 의사 겸 수학자 <b>카르다노</b>가 “절대 비밀을 지키겠다”고 맹세하고 해법을 배워 갔다가 책에 출판해 버리면서 수학사 최악의 배신 스캔들이 터졌습니다.</p><p>이 삼차방정식 세계에서 가장 아름다운 보석이 바로 $x^3 = 1$의 허근 $\\omega$입니다. 세 근 $1, \\omega, \\omega^2$을 복소평면 위에 찍으면 반지름이 $1$인 원 위에서 정확히 <b>$120^{\\circ}$ 간격의 정삼각형</b>을 이룹니다! 그래서 $\\omega$를 곱할 때마다 $120^{\\circ}$씩 회전해 세 번 곱하면 제자리($\\omega^3 = 1$)로 돌아오고, 정삼각형의 무게중심이 원점이라 세 근의 합이 $1 + \\omega + \\omega^2 = 0$으로 완벽히 균형을 이루는 것이죠.</p>",
+    "takeaway": "$1 + \\omega + \\omega^2 = 0$은 억지로 외우는 공식이 아니라, 원 위 정삼각형 세 꼭짓점의 힘의 균형이다!"
+  },
+  "math_history": {
+    "era": "19세기 초 프랑스",
+    "mathematician": "에바리스트 갈루아(Évariste Galois) · 닐스 헨리크 아벨(Abel)",
+    "title": "스무 살 결투 전날 밤새 써 내려간 유서 — “5차 방정식엔 근의 공식이 없다!”",
+    "story": "<p>16세기 이탈리아에서 3차·4차 방정식의 근의 공식이 잇달아 발견되자, 이후 250년 동안 유럽 최고의 수학자들은 5차 방정식의 근의 공식을 찾기 위해 모든 재능을 쏟아부었다. 그러나 아무리 치환하고 변형해도 사칙연산과 거듭제곱근만으로 일반적인 5차 방정식의 근을 표현하는 데 번번이 실패했다. 1824년 노르웨이의 젊은 천재 <strong>닐스 아벨</strong>이 마침내 ‘5차 이상 방정식에는 일반 근의 공식이 존재할 수 없다’고 증명했지만, 정작 ‘어떤 방정식은 풀리고 어떤 방정식은 안 풀리는지’의 근본 이유는 여전히 안개 속에 있었다.</p><p>그 답을 완성한 이는 프랑스의 혁명가이자 수학 천재 <strong>에바리스트 갈루아</strong>였다. 그는 방정식의 근들을 서로 맞바꾸는 ‘대칭의 구조(군, Group)’를 들여다보면 근의 공식 존재 여부를 단번에 판별할 수 있다는 혁명적인 이론을 창안했다. 1832년 5월 29일 밤, 불과 스무 살의 나이에 목숨을 건 권총 결투를 앞둔 갈루아는 여백에 ‘시간이 없다(Je n'ai pas le temps)’고 적어 가며 1832년 친구 오귀스트 슈발리에에게 보낸 편지에 자신의 핵심 연구를 요약해 남겼고, 결투 다음 날 끝내 세상을 떠났다. 그가 남긴 60쪽 남짓한 유고는 훗날 ‘갈루아 이론’으로 꽃피워 현대 추상대수학의 문을 열었다.</p>",
+    "legacy": "고차방정식의 해법을 쫓던 300년의 도전은 ‘풀 수 없음’을 증명하는 과정에서 군론(Group Theory)이라는 현대 수학·암호학·입자물리학의 핵심 언어를 낳았다."
+  }
+}

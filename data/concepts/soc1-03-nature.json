@@ -1,0 +1,244 @@
+{
+  "slug": "soc1-03-nature",
+  "subject": "통합사회",
+  "series": "통합사회1",
+  "unit_no": 3,
+  "unit_name": "자연환경과 인간",
+  "subtitle": "기후·지형과 삶의 방식, 자연재해와 안전권, 인간 중심주의 vs 생태 중심주의, 환경 문제의 해법",
+  "tagline": "자연은 인간이 정복할 대상이 아니라 함께 숨 쉬는 생명 공동체입니다. 기후·지형에 적응한 지혜부터 지속 가능한 환경 거버넌스까지 꿰뚫어 봅시다!",
+  "reading_minutes": 18,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능 기후 그래프 · 자연관 사상가 판별",
+  "standards": [
+    "[10통사1-03-01] 자연환경이 인간의 생활에 미치는 영향에 관한 과거와 현재의 사례를 조사하여 분석하고, 안전하고 쾌적한 환경 속에서 살아갈 시민의 권리에 대해 파악한다.",
+    "[10통사1-03-02] 자연에 대한 인간의 다양한 관점을 사례를 통해 설명하고, 인간과 자연의 바람직한 관계에 대해 제안한다.",
+    "[10통사1-03-03] 환경 문제 해결을 위한 정부, 시민사회, 기업 등의 다양한 노력을 조사하고, 개인적 차원의 실천 방안을 모색한다."
+  ],
+  "sources": [
+    "2022 개정 교육과정 통합사회1 교과서 (03. 자연환경과 인간)",
+    "SN 통합사회 개념서 · 쾨펜 기후대 · 자연관 스펙트럼 · 열섬 그래프"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "왜 동남아 전통 집은 바닥이 공중에 떠 있고, 사막 집은 창문이 손바닥만 할까요?",
+    "body": "세계 여행을 떠나면 지역마다 옷·음식·집의 모양이 놀랄 만큼 다릅니다. 동남아시아의 <b>고상 가옥</b>은 바닥을 땅에서 띄워 지면의 열기와 습기, 해충을 막아 주고 지붕을 급경사로 만들어 스콜(소나기)을 흘려보냅니다. 반면 사하라 사막의 <b>흙벽돌 집</b>은 두꺼운 벽과 작은 창문으로 낮의 뜨거운 열기를 차단하고 밤의 한기를 막아 주죠.<br/><br/>인간은 이처럼 <b>기후와 지형</b>이라는 자연환경에 적응하며 다채로운 생활 문화를 만들어 왔습니다. 하지만 자연재해의 위협과 산업화 이후 심각해진 <b>기후변화·미세먼지·도시 열섬</b> 앞에서는 이제 ‘자연과 인간이 어떤 관계를 맺어야 하는가’라는 근본적 질문에 답해야 합니다.<br/><br/>이번 단원에서는 ① 쾨펜 기후대와 지형별 인간 생활, ② 자연재해와 안전권, ③ 인간 중심주의 vs 생태 중심주의, ④ 환경 문제 해결을 위한 4주체의 노력을 한눈에 정리합니다!",
+    "figure_title": "위도별 쾨펜 5대 기후대(A·B·C·D·E)와 인간 생활 스펙트럼",
+    "svg": "<svg role=\"img\" aria-label=\"적도에서 극지방으로 가며 나타나는 쾨펜의 열대, 건조, 온대, 냉대, 한대 5대 기후대와 각 지역의 대표 전통 가옥 및 의식주 특징\" viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Latitude bar -->\n  <rect x=\"20\" y=\"16\" width=\"600\" height=\"24\" rx=\"12\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"></rect>\n  <text x=\"58\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">적도 (0°)</text>\n  <text x=\"320\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">← 저위도 ──────── 중위도 ──────── 고위도 →</text>\n  <text x=\"582\" y=\"32\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">극지방 (90°)</text>\n\n  <!-- 5 Climate Cards -->\n  <rect x=\"20\" y=\"50\" width=\"112\" height=\"176\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"></rect>\n  <text x=\"76\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">A 열대</text>\n  <text x=\"76\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">최한월 18°C 이상</text>\n  <rect x=\"30\" y=\"102\" width=\"92\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\"></rect>\n  <text x=\"76\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">고상 가옥</text>\n  <text x=\"76\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">급경사 지붕</text>\n  <text x=\"76\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">향신료·기름 요리</text>\n  <text x=\"76\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">얇고 헐렁한 옷</text>\n\n  <rect x=\"142\" y=\"50\" width=\"112\" height=\"176\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"></rect>\n  <text x=\"198\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">B 건조</text>\n  <text x=\"198\" y=\"90\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#78350f\">기온·계절 건조 기준</text>\n  <rect x=\"152\" y=\"102\" width=\"92\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fcd34d\"></rect>\n  <text x=\"198\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">흙벽돌·게르</text>\n  <text x=\"198\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">작은 창·평지붕</text>\n  <text x=\"198\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">오아시스·유목</text>\n  <text x=\"198\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">온몸 감싸는 천</text>\n\n  <rect x=\"264\" y=\"50\" width=\"112\" height=\"176\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect>\n  <text x=\"320\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#15803d\">C 온대</text>\n  <text x=\"320\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">최한월 −3~18°C</text>\n  <rect x=\"274\" y=\"102\" width=\"92\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"></rect>\n  <text x=\"320\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">사계절 뚜렷</text>\n  <text x=\"320\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">온돌+마루(한국)</text>\n  <text x=\"320\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">벼농사·혼합농업</text>\n  <text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">인구 밀집 지역</text>\n\n  <rect x=\"386\" y=\"50\" width=\"112\" height=\"176\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect>\n  <text x=\"442\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">D 냉대</text>\n  <text x=\"442\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">최한월 −3°C 미만</text>\n  <rect x=\"396\" y=\"102\" width=\"92\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"></rect>\n  <text x=\"442\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">통나무집</text>\n  <text x=\"442\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">침엽수림(타이가)</text>\n  <text x=\"442\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">연교차 매우 큼</text>\n  <text x=\"442\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">임업·펄프 산업</text>\n\n  <rect x=\"508\" y=\"50\" width=\"112\" height=\"176\" rx=\"12\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.4\"></rect>\n  <text x=\"564\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#6d28d9\">E 한대</text>\n  <text x=\"564\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5b21b6\">최난월 10°C 미만</text>\n  <rect x=\"518\" y=\"102\" width=\"92\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#ddd6fe\"></rect>\n  <text x=\"564\" y=\"121\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">툰드라 고상가옥</text>\n  <text x=\"564\" y=\"138\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#52525b\">영구동토층 붕괴방지</text>\n  <text x=\"564\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5b21b6\">순록 유목·날고기</text>\n  <text x=\"564\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5b21b6\">두꺼운 털옷</text>\n</svg>",
+    "figure_caption": "같은 ‘고상 가옥’이라도 열대는 열기·습기·해충 차단용, 한대(툰드라)는 난방열로 영구동토층이 녹아 집이 무너지는 것을 막기 위한 것이다!",
+    "roadmap": [
+      {
+        "step": "01. 기후·지형과 인간 생활",
+        "desc": "쾨펜 5대 기후대 구분 기준과 산지·평야·해안·화산 지형의 삶"
+      },
+      {
+        "step": "02. 자연재해와 안전권",
+        "desc": "기후·지형 재해의 특성, 재난 관리 4단계, 헌법상 안전권·환경권"
+      },
+      {
+        "step": "03. 인간 중심주의 vs 생태 중심주의",
+        "desc": "베이컨·데카르트·칸트 vs 레오폴드·네스 자연관 비교와 절충"
+      },
+      {
+        "step": "04. 환경 문제와 해결 노력",
+        "desc": "기후변화·미세먼지·도시 열섬 원인과 정부·기업·시민·개인 실천"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "기후와 지형이 인간 생활에 미치는 영향 — 쾨펜 기후 구분 & 지형",
+      "tldr": "쾨펜 기후는 수목기후(A열대·C온대·D냉대)와 무수목기후(B건조·E한대)로 나뉜다! 지형(산지·평야·해안·화산)도 농업·관광·정주 방식을 결정한다.",
+      "concept_html": "<p>기후와 인간 생활의 관계를 읽을 때 쾨펜 기후 구분은 매우 유용한 틀입니다. 다만 건조 기후(B)는 단순 고정 강수량이 아니라 <b>연평균 기온과 강수의 계절 분포에 따른 건조 기준</b>으로 먼저 판별한다는 점을 꼭 기억해야 합니다!</p><div class='formula-box'><div class='cond-tag'>쾨펜 기후 구분 판별 절차 (건조 기준: 기온·강수 계절 분포)</div><ol><li><b>1단계 — 건조 기후(B) 판별</b>: 연평균 기온과 강수의 계절 분포(여름·겨울 집중 여부)를 반영한 건조 기준에 미달하면 <b>B(건조)</b>로 분류한다. (기온이 높을수록 증발량이 커서 같은 강수량이라도 더 건조함)</li><li><b>2단계 — 비건조 지역 중 한대 기후(E) 판별</b>: 건조 기후(B)가 아닌 <b>비건조 지역</b>에서 최난월 평균기온이 $10^\\circ\\text{C}$ 미만이면 <b>E(한대)</b>로 판정한다.</li><li><b>3단계 — 수목기후(A·C·D)는 최한월 평균기온으로 판별</b>: $18^\\circ\\text{C}$ 이상 $\\implies$ <b>A(열대)</b>, $-3^\\circ\\text{C} \\sim 18^\\circ\\text{C}$ $\\implies$ <b>C(온대)</b>, $-3^\\circ\\text{C}$ 미만(최난월 $10^\\circ\\text{C}$ 초과) $\\implies$ <b>D(냉대)</b>.</li></ol></div><p><b>지형별 인간 생활</b>도 꼭 연결해 두세요: ① <b>산지</b>(고산 도시는 열대 지역에서도 고도에 따른 기온 하강으로 서늘해 거주 유리, 예: 안데스 라파스·키토·보고타 / 목축·임업·관광), ② <b>평야</b>(비옥한 충적 평야 → 대규모 농업과 대도시 발달), ③ <b>해안</b>(어업·항구·무역·갯벌 생태관광), ④ <b>화산 지형</b>(지열 발전·온천 관광·비옥한 화산회토, 예: 아이슬란드·일본·제주도).</p>",
+      "figure_title": "월별 기온·강수 그래프 비교 — 툰드라(비건조 E) vs 지중해성(온대 C)과 생활양식",
+      "svg": "<svg role=\"img\" aria-label=\"비건조 조건의 툰드라 지역과 여름 건조 온대 지역의 월별 기온 곡선과 강수량 막대를 비교해 기후와 생활양식을 해석하는 그래프\" viewBox=\"0 0 640 226\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left Panel: Tundra (non-arid E) -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"202\" rx=\"12\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.4\"></rect>\n  <text x=\"163\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#6d28d9\">① 지역 (가): 비건조 · 최난월 5°C (툰드라)</text>\n  <line x1=\"50\" y1=\"166\" x2=\"294\" y2=\"166\" stroke=\"#52525b\" stroke-width=\"1.2\"></line>\n  <line x1=\"50\" y1=\"166\" x2=\"50\" y2=\"50\" stroke=\"#52525b\" stroke-width=\"1.2\"></line>\n  <line x1=\"50\" y1=\"112\" x2=\"290\" y2=\"112\" stroke=\"#d4d4d8\" stroke-dasharray=\"3 3\"></line>\n  <text x=\"44\" y=\"116\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">0°C</text>\n  <text x=\"44\" y=\"92\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"700\" fill=\"#6d28d9\">10°C</text>\n  <line x1=\"50\" y1=\"88\" x2=\"290\" y2=\"88\" stroke=\"#7c3aed\" stroke-width=\"1\" stroke-dasharray=\"4 2\"></line>\n  <text x=\"44\" y=\"158\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">−20</text>\n  <!-- Precip bars (moderate summer) -->\n  <rect x=\"64\" y=\"154\" width=\"16\" height=\"12\" fill=\"#ddd6fe\"></rect>\n  <rect x=\"100\" y=\"152\" width=\"16\" height=\"14\" fill=\"#ddd6fe\"></rect>\n  <rect x=\"136\" y=\"142\" width=\"16\" height=\"24\" fill=\"#c4b5fd\"></rect>\n  <rect x=\"172\" y=\"136\" width=\"16\" height=\"30\" fill=\"#a78bfa\"></rect>\n  <rect x=\"208\" y=\"144\" width=\"16\" height=\"22\" fill=\"#c4b5fd\"></rect>\n  <rect x=\"244\" y=\"152\" width=\"16\" height=\"14\" fill=\"#ddd6fe\"></rect>\n  <!-- Temp line: Jan -22, Mar -16, May -2, Jul +5, Sep -1, Nov -15 -->\n  <polyline points=\"72,158 108,146 144,118 180,100 216,115 252,144\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"></polyline>\n  <circle cx=\"72\" cy=\"158\" r=\"3\" fill=\"#dc2626\"></circle>\n  <circle cx=\"180\" cy=\"100\" r=\"3.5\" fill=\"#dc2626\"></circle>\n  <text x=\"180\" y=\"94\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">7월 +5°C</text>\n  <text x=\"72\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">1월</text>\n  <text x=\"144\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">5월</text>\n  <text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">7월</text>\n  <text x=\"252\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">11월</text>\n  <text x=\"163\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#5b21b6\">건조 기준 초과(비건조) + 최난월 &lt; 10°C → 한대(E)</text>\n\n  <!-- Right Panel: Mediterranean (summer dry C) -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"202\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">② 지역 (나): 여름 고온·건조 온대 (지중해성)</text>\n  <line x1=\"364\" y1=\"166\" x2=\"608\" y2=\"166\" stroke=\"#52525b\" stroke-width=\"1.2\"></line>\n  <line x1=\"364\" y1=\"166\" x2=\"364\" y2=\"50\" stroke=\"#52525b\" stroke-width=\"1.2\"></line>\n  <line x1=\"364\" y1=\"112\" x2=\"604\" y2=\"112\" stroke=\"#d4d4d8\" stroke-dasharray=\"3 3\"></line>\n  <text x=\"358\" y=\"116\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">10°C</text>\n  <text x=\"358\" y=\"76\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">25°C</text>\n  <!-- Precip bars (wet winter, dry summer) -->\n  <rect x=\"378\" y=\"116\" width=\"16\" height=\"50\" fill=\"#86efac\"></rect>\n  <rect x=\"414\" y=\"126\" width=\"16\" height=\"40\" fill=\"#86efac\"></rect>\n  <rect x=\"450\" y=\"148\" width=\"16\" height=\"18\" fill=\"#bbf7d0\"></rect>\n  <rect x=\"486\" y=\"160\" width=\"16\" height=\"6\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"0.8\"></rect>\n  <rect x=\"522\" y=\"146\" width=\"16\" height=\"20\" fill=\"#bbf7d0\"></rect>\n  <rect x=\"558\" y=\"118\" width=\"16\" height=\"48\" fill=\"#86efac\"></rect>\n  <!-- Temp line: Jan 9, Jul 25 -->\n  <polyline points=\"386,116 422,108 458,92 494,72 530,88 566,110\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"></polyline>\n  <circle cx=\"386\" cy=\"116\" r=\"3\" fill=\"#dc2626\"></circle>\n  <circle cx=\"494\" cy=\"72\" r=\"3.5\" fill=\"#dc2626\"></circle>\n  <text x=\"494\" y=\"65\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\">7월 25°C · 강수 극소</text>\n  <text x=\"386\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">1월</text>\n  <text x=\"458\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">5월</text>\n  <text x=\"494\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">7월</text>\n  <text x=\"566\" y=\"180\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">11월</text>\n  <text x=\"477\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">여름 건조·강한 일사 → 올리브·포도 수목농업 · 흰 벽</text>\n</svg>",
+      "figure_caption": "기후 자료는 건조 기준(기온·강수 계절 분포)을 먼저 확인한 뒤, 기온과 강수의 계절 패턴을 전통 가옥·농업 등 생활양식과 연결해 해석한다.",
+      "worked_example": {
+        "title": "월별 기온·강수 그래프에서 기후대와 가옥 구조 추론하기",
+        "problem": "위 도판 ①의 지역 (가)는 기온과 강수 계절 분포를 반영한 건조 기준을 충족하지 않는 <b>비건조 지역</b>이며, 최난월 평균기온이 $5^\\circ\\text{C}$, 최한월 평균기온이 $-22^\\circ\\text{C}$이다. 여름철 짧은 기간에만 지표면이 녹아 이끼류가 자랄 때, 이 지역의 기후대와 전통 가옥의 특징을 설명하시오.",
+        "idea": "건조 기후(B)가 아닌 비건조 조건이 확인되었으므로, 최난월 평균기온 $5^\\circ\\text{C} \\lt 10^\\circ\\text{C}$ 기준을 적용해 한대 기후(E, 툰드라)로 판정한다!",
+        "steps": [
+          "지역 (가)는 비건조 지역이면서 최난월 평균기온이 $5^\\circ\\text{C}$($10^\\circ\\text{C}$ 미만)이므로 <b>한대 기후(툰드라)</b>에 해당한다.",
+          "여름철에 지표면(활동층)이 녹으면서 지반이 약해지므로, 집 안 난방열이 땅으로 전달되어 영구동토층이 녹아 건물이 기울거나 무너지는 것을 막아야 한다.",
+          "따라서 바닥을 땅에서 띄우고 기둥을 영구동토층 깊숙이 박는 <b>고상 가옥</b>을 짓는다."
+        ],
+        "why": "‘고상 가옥’이 나오면 습관적으로 열대 기후로 찍는 실수가 잦습니다! 열대(통풍·습기·해충 방지)와 툰드라(영구동토층 붕괴 방지)의 목적 차이를 꼭 구분하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 기후와 생활양식 연결하기",
+        "title": "기호 암기보다 ‘계절별 기온·강수 → 의식주·농업’ 인과를 읽어라!",
+        "body": "온대 기후 내부도 알파벳 기호를 외우기보다 <b>강수·기온 패턴과 생활양식의 연결</b>로 해석하세요. 여름이 덥고 건조하면 햇볕을 반사하는 흰 벽과 뿌리가 깊은 올리브·포도 <b>수목농업</b>, 연중 강수가 고르고 기온 연교차가 작으면 목초지가 풍부한 <b>혼합농업·낙농업</b>, 여름이 고온 다습하고 강수가 집중되면 <b>벼농사</b>와 통풍·난방을 겸한 가옥(대청마루+온돌)이 발달합니다."
+      },
+      "think_break": {
+        "question": "적도 바로 근처인데도 일 년 내내 봄처럼 서늘한 ‘상춘 기후’가 나타나고 고대 잉카 문명이 발달한 안데스 산맥 지역의 비밀은 무엇일까요?",
+        "hint": "해발 고도가 높아질수록 공기가 희박해지며 기온이 꾸준히 내려가는 고도 냉각 원리를 떠올려 보세요!",
+        "answer": "해발 고도가 매우 높은 <b>열대 고산 기후</b>이기 때문입니다!",
+        "explanation": "저위도 적도 부근이지만 해발 고도가 높아질수록 기온이 낮아져 라파스·키토·보고타처럼 연중 서늘하고 쾌적한 고산 도시가 발달했습니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "자연재해의 유형과 시민의 안전권 · 환경권",
+      "tldr": "자연재해는 기후 재해(태풍·홍수·가뭄·폭설)와 지형 재해(지진·화산·쓰나미)로 나뉜다. 시민은 안전하고 쾌적한 환경에서 살 권리(안전권·환경권)를 가진다!",
+      "concept_html": "<p>자연은 풍요로운 혜택을 주지만, 때로는 인간의 생명과 재산을 위협하는 <b>자연재해</b>로 다가옵니다. 자연재해는 발생 원인에 따라 두 가지로 나뉩니다.</p><div class='formula-box'><div class='cond-tag'>자연재해의 2대 유형</div><ul><li><b>기후(기상) 재해</b>: 태풍(열대 저기압), 집중호우·홍수, 가뭄, 폭설, 한파, 폭염. <b>기후변화</b>로 인해 빈도와 강도가 갈수록 커지고 있다.</li><li><b>지형(지질) 재해</b>: 지진, 화산 폭발, 지진 해일(쓰나미). 주로 판의 경계인 <b>환태평양 조산대(불의 고리)</b>와 알프스-히말라야 조산대에 집중 발생한다.</li></ul></div><p><b>헌법상 재해 보호 의무와 환경권</b>: 대한민국 헌법 <b>제34조 제6항</b>은 “국가는 재해를 예방하고 그 위험으로부터 국민을 보호하기 위하여 노력하여야 한다”고 하여 <b>국가의 재해 예방·보호 노력 의무</b>를 규정하며, <b>제35조 제1항</b>은 “모든 국민은 건강하고 쾌적한 환경에서 생활할 권리를 가지며, 국가와 국민은 환경보전을 위하여 노력하여야 한다”고 하여 <b>환경권</b>을 명시합니다. 국가는 <b>예방 → 대비 → 대응 → 복구</b>의 4단계 재난 관리 체계를 구축하고, 시민 역시 대피 요령 숙지와 안전 점검에 적극 참여해야 합니다.</p>",
+      "figure_title": "동일 강우량(시간당 80mm) 조건에서 불투수율·배수 용량에 따른 침수 비교",
+      "svg": "<svg role=\"img\" aria-label=\"같은 시간당 80mm 폭우가 내릴 때 불투수율이 낮은 녹지 지역과 불투수율이 높고 배수 용량이 부족한 도심 지역의 침수 여부를 비교한 도식\" viewBox=\"0 0 640 218\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Permeable / Rural -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"194\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"163\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">① 녹지·투수 포장 지역 (불투수율 25%)</text>\n  <rect x=\"30\" y=\"46\" width=\"266\" height=\"24\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"163\" y=\"62\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">강우 강도: 시간당 80 mm (동일 조건)</text>\n  <!-- Water split bar -->\n  <text x=\"32\" y=\"92\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">토양 침투 (55%)</text>\n  <rect x=\"130\" y=\"80\" width=\"150\" height=\"16\" rx=\"4\" fill=\"#16a34a\"/>\n  <text x=\"32\" y=\"118\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">지표 유출 (45%)</text>\n  <rect x=\"130\" y=\"106\" width=\"108\" height=\"16\" rx=\"4\" fill=\"#60a5fa\"/>\n  <rect x=\"30\" y=\"136\" width=\"266\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"42\" y=\"156\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">• 배수관 처리 용량: 60 mm/h (여유 확보)</text>\n  <text x=\"42\" y=\"176\" font-size=\"11\" font-weight=\"800\" fill=\"#15803d\">→ 결과: 지표 유출 분산 · 침수 피해 경미</text>\n\n  <!-- Right: Impervious / Urban -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"194\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">② 고밀도 아스팔트 도심 (불투수율 85%)</text>\n  <rect x=\"344\" y=\"46\" width=\"266\" height=\"24\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"477\" y=\"62\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">강우 강도: 시간당 80 mm (동일 조건)</text>\n  <!-- Water split bar -->\n  <text x=\"346\" y=\"92\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7f1d1d\">토양 침투 (15%)</text>\n  <rect x=\"444\" y=\"80\" width=\"38\" height=\"16\" rx=\"4\" fill=\"#86efac\"/>\n  <text x=\"346\" y=\"118\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">지표 유출 (85%)</text>\n  <rect x=\"444\" y=\"106\" width=\"160\" height=\"16\" rx=\"4\" fill=\"#dc2626\"/>\n  <rect x=\"344\" y=\"136\" width=\"266\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\"/>\n  <text x=\"356\" y=\"156\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7f1d1d\">• 배수관 처리 용량: 50 mm/h (용량 초과!)</text>\n  <text x=\"356\" y=\"176\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">→ 결과: 저지대 급격한 침수 · 인명/재산 피해</text>\n</svg>",
+      "figure_caption": "같은 강우량이라도 불투수율과 배수 용량에 따라 침수 피해가 크게 달라지므로, 예방적 공간 설계(투수 포장·저류조·도시 숲)가 핵심이다.",
+      "worked_example": {
+        "title": "침수 비교 자료로 자연재해의 ‘인위적 요인’과 예방책 도출하기",
+        "problem": "위 도판 ①·②는 같은 시간당 $80\\text{mm}$의 폭우가 내린 두 지역의 조건과 결과를 비교한 자료이다. ② 지역에서 침수 피해가 크게 발생한 이유를 자료에서 찾아 설명하고, 예방적 해결책을 제시하시오.",
+        "idea": "두 지역의 강우량은 $80\\text{mm/h}$로 같지만, 불투수율($25\\%$ vs $85\\%$)과 배수관 처리 용량($60$ vs $50\\text{mm/h}$)의 차이가 침수 여부를 갈랐다!",
+        "steps": [
+          "② 지역은 아스팔트·콘크리트 등 불투수 면적 비율이 $85\\%$에 달해 빗물의 $15\\%$만 토양에 스며들고 $85\\%$가 지표면으로 한꺼번에 유출된다.",
+          "이 지표 유출량이 배수관 처리 용량($50\\text{mm/h}$)을 크게 초과하면서 저지대 침수로 이어진다.",
+          "해결책: 투수성 보도블록 확대, 빗물 저류조·배수 용량 확충, 도시 숲·습지 조성 등 재난 관리의 ‘예방’ 단계 공간 설계를 강화해야 한다."
+        ],
+        "why": "현대 사회의 자연재해는 자연 요인뿐 아니라 불투수 면적 증가·기후변화 같은 인위적 요인이 겹쳐 피해가 커진다는 점이 핵심입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 핵심 구분 · 헌법 제34조 제6항 vs 제35조 제1항",
+        "title": "제34조 제6항은 ‘국가의 재해 예방·보호 노력 의무’, 제35조 제1항은 ‘환경권’!",
+        "body": "헌법 조문을 정확히 구분하세요! <b>헌법 제34조 제6항</b>은 재해 예방과 국민 보호를 위한 <b>국가의 노력 의무</b>를 규정하고, <b>헌법 제35조 제1항</b>은 건강하고 쾌적한 환경에서 생활할 국민의 기본권인 <b>환경권</b>과 국가·국민의 환경보전 노력을 함께 명시합니다."
+      },
+      "think_break": {
+        "question": "건물에 내진 설계를 의무화하고, 지진 대피소를 미리 지정해 두는 활동은 재난 관리 4단계 중 어디에 해당할까요?",
+        "hint": "재난이 일어나기 전에 피해를 원천 차단하거나 준비하는 단계입니다!",
+        "answer": "내진 설계는 <b>예방</b>, 대피소 지정 및 훈련은 <b>대비</b> 단계입니다!",
+        "explanation": "재난 발생 전의 구조적 안전 확보는 ‘예방’, 비상시 신속 대처를 위한 계획·훈련은 ‘대비’에 해당합니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "자연을 바라보는 관점 — 인간 중심주의 vs 생태 중심주의",
+      "tldr": "인간 중심주의는 자연을 인간의 이익을 위한 도구(수단적 가치)로, 생태 중심주의는 인간도 생태계의 일부이며 자연 그 자체가 본래적 가치를 지닌다고 본다!",
+      "concept_html": "<p>이 섹션은 통합사회1 3단원에서 <b>가장 출제 비중이 높은 킬러 영역</b>입니다. 사상가 이름과 핵심 키워드를 정확히 짝지어 두세요!</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font-size:12.5px;'><thead><tr style='background:#eff4ff;color:#1e3a8a;'><th style='padding:7px 9px;border:1px solid #dbeafe;'>구분</th><th style='padding:7px 9px;border:1px solid #dbeafe;'>인간 중심주의</th><th style='padding:7px 9px;border:1px solid #dbeafe;'>생태 중심주의</th></tr></thead><tbody><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;'>자연의 가치</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'><b>도구적(수단적) 가치</b> — 인간의 이익을 위한 자원</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'><b>내재적(본래적) 가치</b> — 자연 그 자체로 존중</td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;'>도덕적 고려 범위</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>오직 <b>인간</b>만 (이분법적 세계관)</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>인간 + 동물 + 식물 + <b>무생물(토양·물)·생태계 전체</b></td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;'>대표 사상가</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>베이컨(“아는 것이 힘”), 데카르트(“자연은 기계”), 칸트(동물에 대한 간접적 의무)</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'><b>레오폴드</b>(대지 윤리), <b>네스</b>(심층 생태주의)</td></tr><tr><td style='padding:7px 9px;border:1px solid #e4e4e7;font-weight:700;'>한계점</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>자원 고갈 · 환경 파괴 · 생태계 위기 초래</td><td style='padding:7px 9px;border:1px solid #e4e4e7;'>환경 파시즘(개별 생명·인간 복지 경시) 우려</td></tr></tbody></table><p><b>중요한 확장 포인트!</b> 같은 습지·숲 보전 정책이라도 두 관점은 <b>서로 다른 근거</b>로 지지할 수 있습니다. 온건한 <b>인간 중심주의</b>는 홍수 예방·탄소 흡수·미래 세대의 자원 확보 등 <b>인간의 장기적 이익</b>을 근거로, <b>생태 중심주의</b>는 습지와 숲 생태계 그 자체의 <b>내재적 가치와 온전성·안정성·아름다움</b>을 근거로 보전을 지지합니다. 오늘날에는 인간의 생존과 생태계의 건강을 함께 고려하는 <b>지속 가능한 공존 방안</b>(환경 영향 평가 강화, 생태통로 조성, 자원 순환 등)을 모색해야 합니다!</p>",
+      "figure_title": "인간 중심주의(피라미드) vs 생태 중심주의(생명 그물망) 구조 비교",
+      "svg": "<svg role=\"img\" aria-label=\"인간을 꼭대기에 두는 피라미드형 인간 중심주의와 인간을 생태계 전체의 한 구성원으로 보는 동심원형 생태 중심주의 비교\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Anthropocentrism -->\n  <rect x=\"16\" y=\"14\" width=\"292\" height=\"178\" rx=\"14\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"162\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">인간 중심주의 (지배 피라미드)</text>\n  <polygon points=\"162,52 246,144 78,144\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <polygon points=\"162,52 194,88 130,88\" fill=\"#dc2626\"/>\n  <text x=\"162\" y=\"81\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">인간</text>\n  <text x=\"162\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#7f1d1d\">동물 · 식물</text>\n  <text x=\"162\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7f1d1d\">무생물 (도구·자원)</text>\n  <text x=\"162\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">베이컨 · 데카르트 · 칸트 (수단적 가치)</text>\n\n  <!-- Center VS -->\n  <circle cx=\"320\" cy=\"103\" r=\"17\" fill=\"#111318\"/>\n  <text x=\"320\" y=\"107\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#ffffff\">VS</text>\n\n  <!-- Right: Ecocentrism -->\n  <rect x=\"332\" y=\"14\" width=\"292\" height=\"178\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"478\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">생태 중심주의 (대지 공동체)</text>\n  <circle cx=\"478\" cy=\"100\" r=\"46\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"478\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">토양 · 물 · 대기</text>\n  <circle cx=\"452\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#16a34a\"/>\n  <text x=\"452\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">인간</text>\n  <circle cx=\"504\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#16a34a\"/>\n  <text x=\"504\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">동식물</text>\n  <text x=\"478\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">레오폴드 · 네스 (내재적 가치 · 전일론)</text>\n</svg>",
+      "figure_caption": "인간 중심주의는 인간을 자연 위의 정복자로, 생태 중심주의는 인간을 대지 공동체의 평범한 한 구성원으로 본다.",
+      "worked_example": {
+        "title": "레오폴드 ‘대지 윤리’ 제시문 판별하기",
+        "problem": "“대지 윤리는 인류의 역할을 대지 공동체의 정복자에서 평범한 구성원이자 시민으로 바꾼다. 어떤 것이 생명 공동체의 온전성, 안정성, 아름다움을 보전하는 경향이 있다면 그것은 옳다.” 이 사상가의 입장으로 옳은 것은?",
+        "idea": "‘대지 공동체의 평범한 시민’, ‘생명 공동체의 온전성·안정성·아름다움’은 알도 레오폴드(생태 중심주의)의 원문이다!",
+        "steps": [
+          "레오폴드는 도덕적 고려 대상을 인간·동식물뿐만 아니라 토양·물 같은 무생물을 포함한 <b>대지(생태계 전체)</b>로 확장했다.",
+          "따라서 자연은 인간의 수단이 아니라 그 자체로 <b>내재적 가치</b>를 지닌다.",
+          "단, 개별 생명체보다 생태계 전체의 균형을 우선시하는 ‘전일론적(전체론적)’ 성격 때문에 환경 파시즘 비판을 받기도 한다."
+        ],
+        "why": "레오폴드의 ‘대지 공동체’와 ‘온전성·안정성·아름다움’ 문구는 수능과 내신에서 가장 자주 인용되는 원문입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 핵심 구분 · 칸트는 왜 인간 중심주의인가?",
+        "title": "칸트: “동물을 학대하지 마라 — 동물의 권리 때문이 아니라, 인간의 도덕성이 망가지니까!”",
+        "body": "칸트 제시문에 “동물을 학대해서는 안 된다”는 말이 나오면 생태 중심주의로 착각하기 쉽습니다! 칸트는 동물이 아닌 <b>인간에 대한 간접적 의무</b> 때문에 동물을 아껴야 한다고 보았으므로 <b>인간 중심주의</b>입니다."
+      },
+      "think_break": {
+        "question": "“인간 중심주의는 자연 보호에 반대하고, 생태 중심주의는 자연 이용에 반대한다.” 맞을까요, 틀릴까요?",
+        "hint": "온건한 인간 중심주의와 생태 중심주의의 ‘적정한 이용’ 허용 여부를 떠올려 보세요!",
+        "answer": "<b>틀립니다!</b>",
+        "explanation": "인간 중심주의도 인간 생존·후속 세대를 위한 환경 보호를 찬성하며, 레오폴드 등 생태 중심주의도 생태계 균형을 해치지 않는 범위의 적정한 이용은 인정합니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "주요 환경 문제와 해결을 위한 4주체의 노력",
+      "tldr": "기후변화·미세먼지·도시 열섬·사막화 같은 환경 문제는 정부(법·정책), 기업(친환경 기술·ESG), 시민사회(감시·캠페인), 개인(녹색 소비)의 협력이 필수다!",
+      "concept_html": "<p>현대 사회의 환경 문제는 국경을 넘나들고 피해가 광범위합니다. 교과서에서 꼭 알아야 할 대표 환경 문제 3가지를 정리해 봅시다.</p><div class='formula-box'><div class='cond-tag'>핵심 환경 문제 3종 세트</div><ul><li><b>기후변화(지구온난화)</b>: 화석연료 사용 증가로 온실가스($\\text{CO}_2$, $\\text{CH}_4$) 농도 상승 $\\implies$ 해수면 상승, 극한 기상 이변, 생태계 교란.</li><li><b>도시 열섬 현상</b>: 도심의 콘크리트·아스팔트, 높은 빌딩(바람길 차단), 인공열(에어컨·자동차) 때문에 <b>도심 기온이 주변 교외보다 높게 나타나는 현상</b>.</li><li><b>미세먼지 · 사막화</b>: 화석연료 연소·산업 배출·황사가 결합해 호흡기 질환 유발, 기후변화와 과잉 방목·삼림 벌채 등으로 <b>건조·반건조 지역의 토지가 황폐화되는 사막화</b> 심화.</li></ul></div><p><b>해결을 위한 국제·국내 협력</b>: 국제적으로는 <b>파리협정(2015)</b>이 대표적입니다. 파리협정은 산업화 이전 대비 지구 평균 기온 상승을 $2^\\circ\\text{C}$보다 훨씬 낮게 유지하고 $1.5^\\circ\\text{C}$로 제한하기 위해 노력하며, 금세기 후반 인위적 온실가스 배출과 흡수의 균형을 지향합니다(2050년 탄소중립 목표는 여러 국가가 채택한 정책 사례). 각 당사국은 스스로 정한 국가 온실가스 감축 목표(NDC)를 제출·갱신할 의무를 지며, 목표 달성 자체에는 법적 구속력이 없습니다. 국내에서는 <b>정부</b>(탄소중립 법제·탄소배출권 거래제), <b>기업</b>(친환경 기술·ESG 경영), <b>시민사회</b>(환경 NGO 감시·운동), <b>개인</b>(대중교통·다회용품·녹색 소비)이 함께 움직여야 합니다.</p>",
+      "figure_title": "도시 열섬 현상 기온 단면 그래프 & 4주체 환경 거버넌스",
+      "svg": "<svg role=\"img\" aria-label=\"교외 녹지보다 도심 빌딩숲의 기온이 뚜렷하게 높은 도시 열섬 단면 그래프와 정부, 기업, 시민사회, 개인 4주체의 해결 노력\" viewBox=\"0 0 640 212\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Urban Heat Island Graph -->\n  <rect x=\"14\" y=\"14\" width=\"358\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"193\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">도시 열섬 현상 기온 단면도</text>\n  <!-- Axes -->\n  <line x1=\"46\" y1=\"154\" x2=\"352\" y2=\"154\" stroke=\"#71717a\" stroke-width=\"1.2\"/>\n  <line x1=\"46\" y1=\"154\" x2=\"46\" y2=\"48\" stroke=\"#71717a\" stroke-width=\"1.2\"/>\n  <text x=\"34\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\" transform=\"rotate(-90 34 104)\">기온 (°C)</text>\n  <!-- City skyline subtle bars -->\n  <rect x=\"150\" y=\"108\" width=\"18\" height=\"46\" fill=\"#e4e4e7\"/>\n  <rect x=\"172\" y=\"88\" width=\"24\" height=\"66\" fill=\"#d4d4d8\"/>\n  <rect x=\"200\" y=\"96\" width=\"20\" height=\"58\" fill=\"#e4e4e7\"/>\n  <rect x=\"224\" y=\"114\" width=\"18\" height=\"40\" fill=\"#e4e4e7\"/>\n  <!-- Heat curve -->\n  <path d=\"M 56 134 C 96 132, 130 116, 160 80 C 176 62, 198 60, 214 78 C 244 114, 282 132, 340 134\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  <circle cx=\"188\" cy=\"64\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"188\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">도심 최고 기온 (열섬)</text>\n  <text x=\"82\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">교외·녹지</text>\n  <text x=\"194\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">도심 빌딩숲</text>\n  <text x=\"310\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">교외·농촌</text>\n  <text x=\"193\" y=\"190\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#52525b\">해법: 옥상 녹화 · 바람길 · 도시 숲 · 투수 포장</text>\n\n  <!-- Right: 4 Actors -->\n  <rect x=\"386\" y=\"14\" width=\"240\" height=\"184\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"506\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">환경 문제 해결 4주체</text>\n  <rect x=\"400\" y=\"48\" width=\"212\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"412\" y=\"67\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">정부: 환경법 · 탄소배출권 · 협약</text>\n  <rect x=\"400\" y=\"84\" width=\"212\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"412\" y=\"103\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">기업: 친환경 기술 · ESG 경영</text>\n  <rect x=\"400\" y=\"120\" width=\"212\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"412\" y=\"139\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">시민사회: 감시 · 정책 제안 · 캠페인</text>\n  <rect x=\"400\" y=\"156\" width=\"212\" height=\"30\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"412\" y=\"175\" font-size=\"11\" font-weight=\"700\" fill=\"#be185d\">개인: 녹색 소비 · 에너지 절약</text>\n</svg>",
+      "figure_caption": "도시 열섬은 아스팔트·인공열·바람길 차단 때문에 도심 기온이 섬처럼 높아지는 현상이며, 4주체의 협력으로 해결한다.",
+      "worked_example": {
+        "title": "파리협정 vs 교토의정서 핵심 차이 구분하기",
+        "problem": "온실가스 감축을 위한 국제 협약 중 교토의정서(1997)와 비교한 파리협정(2015)의 핵심 특징을 설명하시오.",
+        "idea": "‘선진국 중심 수량적 감축 의무’에서 ‘선진국+개발도상국 모두가 참여하는 보편적 체제’로의 전환과 기온 목표·NDC 의무를 정확히 짚는다!",
+        "steps": [
+          "교토의정서는 주로 선진국에 수량적 감축 의무를 부과했고 개발도상국은 대체로 수량적 감축 의무 대상 밖이었다. 또한 미국은 서명 후 비준하지 않았고, 캐나다는 2011년 탈퇴를 통보해 2012년 탈퇴 효력이 발생하는 등 한계가 있었다.",
+          "파리협정은 <b>선진국과 개발도상국 모두가 참여</b>하여 각 당사국이 스스로 정한 국가 감축 목표(NDC)를 제출·갱신할 의무를 지며(목표 달성 자체는 법적 구속력 없음), 주기적으로 이행을 점검하는 보편적 기후 체제이다.",
+          "장기 목표: 산업화 이전 대비 지구 평균 기온 상승을 $2^\\circ\\text{C}$보다 훨씬 낮게 유지하고 $1.5^\\circ\\text{C}$로 제한하기 위해 노력하며, 금세기 후반 인위적 온실가스 배출과 흡수의 균형을 지향한다(2050년 탄소중립은 여러 국가의 정책 사례)."
+        ],
+        "why": "국제 환경 협약 중 파리협정(기후변화), 몬트리올 의정서(오존층 파괴), 람사르 협약(습지 보호)은 단골 비교 출제 대상입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 국제 환경 협약 3대장",
+        "title": "파리(온실가스) · 몬트리올(오존층) · 람사르(습지) 3초 매칭!",
+        "body": "국제 협약 이름이 나오면 핵심 대상만 바로 연결하세요: <b>파리협정</b> = 지구온난화(온실가스), <b>몬트리올 의정서</b> = 오존층 파괴(프레온가스 규제), <b>람사르 협약</b> = 물새 서식지·습지 보전, <b>사막화 방지 협약</b> = 사막화 방지!"
+      },
+      "think_break": {
+        "question": "도심 한가운데에 청계천 같은 생태 하천을 복원하고 건물 옥상에 정원을 만드는 정책은 어떤 환경 문제를 완화하는 데 특히 효과적일까요?",
+        "hint": "나무 그늘과 식물의 증발산 작용, 바람길 형성이 도심 온도를 낮춰 줍니다!",
+        "answer": "<b>도시 열섬 현상</b> 완화입니다!",
+        "explanation": "녹지와 수변 공간은 그늘 형성과 식물의 증발산 작용으로 도심 기온을 낮추고, 바람길을 열어 열섬과 미세먼지를 함께 줄여 줍니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 옐로스톤 장기 생태 연구가 남긴 교훈",
+    "title": "늑대가 돌아온 옐로스톤 — 생태계는 단순한 스위치가 아니라 정교한 연결망이다",
+    "story": "<p>1995년, 미국 옐로스톤 국립공원에 수십 년간 사라졌던 회색늑대가 다시 방사되었습니다. 최상위 포식자가 돌아오자 초식동물(엘크)의 개체 수와 이동 행동이 달라졌고, 일부 구간에서는 과도하게 뜯기던 강가 버드나무가 회복되는 등 먹이사슬 전반에 연쇄 변화가 일어났습니다.</p><p>흥미로운 점은 이후 20년 넘게 이어진 장기 현장 실험의 결과입니다. 늑대 방사만으로 훼손된 버드나무 숲과 비버 서식지, 하천 지형이 단번에 옛 모습으로 되돌아간 것은 아니었습니다. 수위 변화, 기후, 비버 댐의 부재 등 여러 요인이 복합적으로 얽혀 있어, 한 번 크게 교란된 생태계는 포식자 하나만 복원해도 쉽게 원상 복구되지 않았던 것입니다. 이 연구는 <b>생태계의 유기적 연결성</b>과 함께 <b>자연이 파괴되기 전에 미리 보전해야 하는 이유</b>를 강하게 일깨워 줍니다.</p>",
+    "takeaway": "생태계는 여러 요인이 얽힌 정교한 그물망이어서, 한 번 훼손되면 되돌리기 어렵다 — 사전 보전이 최선이다!"
+  },
+  "math_history": {
+    "era": "1962년 미국 · 현대 환경운동의 탄생",
+    "mathematician": "레이첼 카슨(Rachel Carson) · 알도 레오폴드(Aldo Leopold)",
+    "title": "“새들이 노래하지 않는 봄이 올 것이다” — 《침묵의 봄》이 깨운 인류",
+    "story": "<p>20세기 중반까지 인류는 살충제 DDT를 ‘기적의 화학 물질’이라 부르며 농경지와 숲에 무차별적으로 뿌렸습니다. 그런데 해양생물학자 <strong>레이첼 카슨</strong>은 이상한 현상을 추적했습니다. 살충제를 뿌린 뒤 곤충만 죽은 게 아니라, 곤충을 먹은 새들이 떼죽음을 당해 봄이 와도 새소리가 들리지 않게 된 것입니다.</p><p>카슨은 1962년 《침묵의 봄(Silent Spring)》을 출간해 화학물질의 먹이사슬 농축과 인간 중심주의의 위험을 고발했습니다. 당시 거대 화학 기업들의 맹렬한 공격을 받았지만, 결국 미국에서 DDT 사용이 금지되고 환경보호청(EPA)이 설립되며 <strong>‘지구의 날’</strong>과 현대 환경운동이 탄생했습니다. 레오폴드의 《모래 군의 열두 달》과 함께 인류의 자연관을 바꾼 결정적 전환점이었습니다.</p>",
+    "legacy": "과학적 근거와 윤리적 성찰이 결합된 《침묵의 봄》은 전 세계 환경법 제정과 지속 가능한 발전 패러다임의 출발점이 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "열대 고상 가옥과 툰드라 고상 가옥의 목적 혼동하기",
+      "wrong": "“고상 가옥은 모두 지면의 열기와 해충을 피하기 위해 열대 기후에만 나타난다.”",
+      "missing_condition": "툰드라(한대) 기후에도 영구동토층 융해·붕괴 방지를 위한 고상 가옥이 존재!",
+      "right": "열대 고상 가옥은 통풍·습기·해충 차단용, 툰드라 고상 가옥은 난방열 차단(동토층 붕괴 방지)용이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "칸트의 ‘동물 학대 금지’를 생태 중심주의로 착각하기",
+      "wrong": "“칸트는 동물을 학대하지 말라고 했으므로 동물에게 내재적 가치를 인정한 생태 중심주의자다.”",
+      "missing_condition": "칸트는 동물이 아니라 ‘인간의 도덕성 훼손 방지(간접적 의무)’를 이유로 들었다!",
+      "right": "칸트는 오직 이성적 존재인 인간만 직접적 도덕적 고려 대상으로 보는 인간 중심주의자다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "건조 기후(B)를 ‘최한월 기온’이나 ‘고정 강수량’만으로 판별하기",
+      "wrong": "“최한월 기온이 20°C이므로 곧바로 열대 기후(A)다” 또는 “연 강수량이 400mm이면 기온과 상관없이 건조 기후(B)다.”",
+      "missing_condition": "건조 기후(B)는 연평균 기온과 강수의 계절 분포를 반영한 건조 기준으로 먼저 판별한다!",
+      "right": "기온·강수 계절 분포 기준의 건조 기후(B)를 먼저 판별한 뒤, 비건조 지역에서 최난월 10°C 미만을 한대(E)로, 나머지를 최한월 기온으로 A·C·D로 나눈다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "쾨펜 기후 판별",
+      "math": "B(기온·계절 건조 기준) $\\to$ 비건조 E(최난 $\\lt 10^\\circ\\text{C}$)",
+      "condition": "수목기후 최한월: A($\\ge 18$), C($-3\\sim 18$), D($\\lt -3$)",
+      "counterexample": "고정 강수량이 아니라 기온·계절 분포 기준 건조 판별"
+    },
+    {
+      "label": "자연재해·헌법",
+      "math": "기후(태풍·홍수·가뭄) vs 지형(지진·화산)",
+      "condition": "제34조 제6항(국가 재해 보호 노력) · 제35조 제1항(환경권)",
+      "counterexample": "재난 관리: 예방→대비→대응→복구"
+    },
+    {
+      "label": "인간 중심주의",
+      "math": "자연 $=$ 도구적(수단적) 가치",
+      "condition": "베이컨 · 데카르트 · 칸트",
+      "counterexample": "칸트의 동물 보호도 ‘인간에 대한 간접 의무’"
+    },
+    {
+      "label": "생태 중심주의",
+      "math": "생태계 전체(무생물 포함) $=$ 내재적 가치",
+      "condition": "레오폴드(대지 윤리) · 네스(심층 생태)",
+      "counterexample": "환경 파시즘(개별 생명 경시) 비판 존재"
+    },
+    {
+      "label": "국제 환경 협약",
+      "math": "파리(기후) · 몬트리올(오존) · 람사르(습지)",
+      "condition": "파리: $2^\\circ\\text{C}$ 훨씬 아래·$1.5^\\circ\\text{C}$ 노력 · NDC 의무",
+      "counterexample": "교토: 선진국 중심 · 미국 미비준 · 캐나다 2011 통보/2012 탈퇴"
+    }
+  ]
+}

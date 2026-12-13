@@ -1,0 +1,236 @@
+.plate {
+  container-type: inline-size;
+  background: #faf9f5;
+  color: #1a1917;
+  border: 1px solid #d6d2c9;
+  margin: 20px 0;
+  line-height: 1.65;
+  word-break: keep-all;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.plate header,
+.plate figcaption,
+.controls,
+.readout {
+  padding: 14px 20px;
+}
+.plate header {
+  display: flex;
+  align-items: baseline;
+  gap: 6px 20px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #d6d2c9;
+}
+.plate header > span,
+.plate small {
+  font-size: 13px;
+  font-weight: 650;
+  color: #57534e;
+}
+.plate header b {
+  font-size: 18px;
+  color: #2b4560;
+  letter-spacing: -0.02em;
+}
+.plate svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  margin: auto;
+  background: #fff;
+  user-select: none;
+}
+.plate svg text {
+  font-family: 'Cambria', 'Noto Serif KR', 'Malgun Gothic', serif;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+}
+.plate figcaption {
+  color: #57534e;
+  font-size: 14px;
+  border-top: 1px solid #d6d2c9;
+}
+.plate strong {
+  color: #8c3b32;
+}
+.plate a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: #2b4560;
+}
+.plate .move {
+  touch-action: none;
+  cursor: crosshair;
+}
+.row,
+.flow {
+  background: white;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.flow {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.row > div,
+.flow > div {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  justify-content: center;
+  position: relative;
+}
+.row > div + div,
+.flow > div + div {
+  border-left: 1px solid #d6d2c9;
+}
+.flow > div + div:before {
+  content: '→';
+  position: absolute;
+  background: #fff;
+  color: #8c3b32;
+  left: 0;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 21px;
+}
+.flow b,
+.row b {
+  color: #2b4560;
+}
+.formula {
+  color: #2b4560;
+  font:
+    600 20px/1.6 Georgia,
+    'Malgun Gothic',
+    serif;
+}
+.readout {
+  background: #fff;
+  border-top: 1px solid #d6d2c9;
+}
+.measurements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 22px;
+  margin-bottom: 4px;
+}
+.switches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.plate button {
+  border-radius: 3px;
+  border: 1px solid #d6d2c9;
+  padding: 6px 11px;
+  background: #fff;
+  color: #2b4560;
+  font-size: 14px;
+  min-height: 38px;
+  cursor: pointer;
+  font-weight: 600;
+  flex: auto;
+}
+.plate button:hover {
+  border-color: #2b4560;
+}
+.plate button[aria-pressed='true'] {
+  background: #2b4560;
+  border-color: #2b4560;
+  color: #fff;
+}
+.plate :focus-visible {
+  outline: 2px solid #8c3b32;
+  outline-offset: 2px;
+}
+.controls {
+  border-top: 1px solid #d6d2c9;
+  display: grid;
+  gap: 10px;
+}
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+.controls input {
+  flex: 1;
+  min-width: 40px;
+  width: 0;
+  accent-color: #2b4560;
+  height: 26px;
+  cursor: pointer;
+}
+.controls output {
+  min-width: 62px;
+  text-align: right;
+}
+.plate table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+  text-align: center;
+}
+.plate td,
+.plate th {
+  padding: 7px 3px;
+  border-bottom: 1px solid #d6d2c9;
+}
+.plate th {
+  color: #57534e;
+  font-weight: 600;
+  font-size: 13px;
+}
+.plate th:first-child,
+.plate td:first-child {
+  text-align: left;
+}
+@container (max-width:600px) {
+  .row,
+  .flow {
+    grid-template-columns: 1fr;
+  }
+  .row > div + div,
+  .flow > div + div {
+    border-top: 1px solid #d6d2c9;
+    border-left: none;
+  }
+  .flow > div + div:before {
+    content: '↓';
+    left: 50%;
+    top: 0;
+  }
+  .plate header,
+  .plate figcaption,
+  .readout,
+  .controls,
+  .row > div,
+  .flow > div {
+    padding: 12px 14px;
+  }
+  .plate header b {
+    font-size: 16px;
+  }
+  .plate button {
+    padding: 5px 9px;
+  }
+  .plate svg {
+    max-height: 290px;
+  }
+}
+@media print {
+  .plate {
+    break-inside: avoid;
+  }
+  .controls {
+    display: none;
+  }
+}

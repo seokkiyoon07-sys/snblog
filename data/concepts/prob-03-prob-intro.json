@@ -1,0 +1,259 @@
+{
+  "slug": "prob-03-prob-intro",
+  "subject": "수학",
+  "series": "확통",
+  "unit_no": 3,
+  "unit_name": "확률의 뜻과 활용",
+  "subtitle": "달랑베르도 속은 ‘같은 정도로 기대됨’의 비밀부터 덧셈정리·여사건까지",
+  "tagline": "확률은 그냥 분수 $\\dfrac{n(A)}{n(S)}$이 아닙니다. “모든 칸이 정말 공평하게 1표씩인가?”를 먼저 확인해야 합니다.",
+  "reading_minutes": 14,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·사고력 확장",
+  "standards": ["[12확통02-01]", "[12확통02-02]", "[12확통02-03]"],
+  "sources": [
+    "22개정 교육과정 확률과 통계 (확률의 뜻과 성질 · 덧셈정리 · 여사건)",
+    "SN 1:1 과외 사고력 · 원리 중심 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "동전 2개를 던졌을 때 ‘앞면 1개, 뒷면 1개’ 확률은 왜 $\\dfrac{1}{3}$이 아니라 $\\dfrac{1}{2}$일까?",
+    "body": "가끔 학생들은 이런 실수를 합니다. “동전 $2$개를 던지면 결과는 <b>① 둘 다 앞, ② 앞 하나 뒤 하나, ③ 둘 다 뒤</b> 딱 $3$가지니까, 앞 $1$·뒤 $1$의 확률은 $\\dfrac{1}{3}$ 아닌가?” (실제로 18세기 수학자 달랑베르도 ‘동전을 최대 두 번 던져 앞면이 적어도 한 번 나올 확률’을 $\\dfrac{3}{4}$이 아닌 $\\dfrac{2}{3}$로 착각한 일화로 유명합니다!)<br/><br/>잠깐, 동전 $A$와 $B$에 색깔을 칠해서 $2\\times 2$ 격자를 그려 보세요! $(H, H),\\; (H, T),\\; (T, H),\\; (T, T)$의 $4$칸이 똑같이 $25\\%$씩 일어나는데, 앞선 풀이에서는 <b>$(H, T)$와 $(T, H)$ 두 칸을 억지로 하나로 뭉개 버린 거예요!</b> <b>확률 단원의 첫 번째 철칙은 ‘모든 근원사건이 같은 정도로 기대되도록 공평하게 쪼개기’입니다!</b>",
+    "figure_title": "달랑베르의 착각($\\dfrac{1}{3}$) vs 공평한 4칸 표본공간($\\dfrac{2}{4} = \\dfrac{1}{2}$)",
+    "svg": "<svg role=\"img\" aria-label=\"동전 2개를 던졌을 때 4가지 근원사건이 모두 같은 확률로 일어남을 보여주는 2x2 격자 도표\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"352\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"190\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">동전 2개 표본공간 (4등분 격자)</text>\n  <text x=\"164\" y=\"58\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">동전 B: 앞(H)</text>\n  <text x=\"292\" y=\"58\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">동전 B: 뒤(T)</text>\n  <text x=\"62\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">동전 A: 앞(H)</text>\n  <text x=\"62\" y=\"154\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">동전 A: 뒤(T)</text>\n\n  <rect x=\"108\" y=\"68\" width=\"112\" height=\"50\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"164\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">(H, H)</text>\n  <text x=\"164\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">앞 · 앞 (25%)</text>\n\n  <rect x=\"236\" y=\"68\" width=\"112\" height=\"50\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"292\" y=\"90\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">(H, T)</text>\n  <text x=\"292\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">앞 · 뒤 (25%)</text>\n\n  <rect x=\"108\" y=\"128\" width=\"112\" height=\"50\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"164\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">(T, H)</text>\n  <text x=\"164\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">뒤 · 앞 (25%)</text>\n\n  <rect x=\"236\" y=\"128\" width=\"112\" height=\"50\" rx=\"8\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"292\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111318\">(T, T)</text>\n  <text x=\"292\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">뒤 · 뒤 (25%)</text>\n\n  <rect x=\"382\" y=\"12\" width=\"244\" height=\"84\" rx=\"12\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <rect x=\"396\" y=\"24\" width=\"118\" height=\"22\" rx=\"6\" fill=\"#fef2f2\"/>\n  <text x=\"455\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">달랑베르의 착각</text>\n  <text x=\"398\" y=\"64\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">결과를 3가지로만 묶어 계산</text>\n  <text x=\"398\" y=\"82\" font-size=\"11\" fill=\"#71717a\">(H,T)와 (T,H)를 하나로 합친 오류</text>\n\n  <rect x=\"382\" y=\"110\" width=\"244\" height=\"84\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <rect x=\"396\" y=\"122\" width=\"136\" height=\"22\" rx=\"6\" fill=\"#ffffff\"/>\n  <text x=\"464\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">올바른 근원사건 (4칸)</text>\n  <text x=\"398\" y=\"162\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">4칸 모두 동일한 기대 확률</text>\n  <text x=\"398\" y=\"180\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">앞 1 · 뒤 1 = 파란 2칸 (50%)</text>\n</svg>",
+    "figure_caption": "$S = \\{(H,H),\\; (H,T),\\; (T,H),\\; (T,T)\\}$의 $4$칸이 모두 같은 확률 $\\dfrac{1}{4}$이므로 앞 $1$·뒤 $1$은 $\\dfrac{2}{4} = \\dfrac{1}{2}$!",
+    "roadmap": [
+      {
+        "step": "01~02. 순열·조합 (지난 단원)",
+        "desc": "경우의 수를 정확히 세는 도구 완성"
+      },
+      {
+        "step": "03. 확률의 뜻과 활용 (지금 여기)",
+        "desc": "표본공간·수학적/통계적 확률·덧셈정리·여사건"
+      },
+      {
+        "step": "04. 조건부확률",
+        "desc": "새로운 정보가 주어졌을 때 표본공간을 축소해 확률 업데이트"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "표본공간·배반사건·여사건 — 집합의 눈으로 확률을 보자!",
+      "tldr": "배반사건은 ‘동시에 안 일어남($A\\cap B=\\varnothing$)’, 여사건은 배반이면서 합치면 전체($A\\cup A^c=S$)까지 채우는 완벽한 짝꿍이다.",
+      "concept_html": "<p>확률 용어가 갑자기 많이 쏟아지지만, 사실 1학년 때 배운 <b>집합 용어를 이름만 살짝 바꾼 것</b>입니다! 주사위 $1$개를 던지는 <b>시행</b>에서 나올 수 있는 모든 결과의 집합 $S = \\{1, 2, 3, 4, 5, 6\\}$이 <b>표본공간(전체집합)</b>, 그 부분집합 $A = \\{1, 2\\}$가 <b>사건</b>이에요.</p><p>여기서 학생들이 제일 자주 헷갈리는 게 <b>배반사건과 여사건의 차이</b>입니다. $A = \\{1, 2\\}$와 $B = \\{5, 6\\}$은 동시에 일어날 수 없으니 <b>배반사건</b>이죠. 하지만 합쳐도 $\\{3, 4\\}$가 비어 있으니 여사건은 아닙니다! 반면 $A^c = \\{3, 4, 5, 6\\}$은 $A$와 안 겹치면서 합치면 전체 $S$를 빈틈없이 채우는 <b>여사건</b>입니다.</p><div class='formula-box'><div class='cond-tag'>배반사건과 여사건의 정의 · 표본공간 $S$의 두 사건 $A, B$</div>$$\\text{배반사건: } A \\cap B = \\varnothing \\qquad\\quad \\text{여사건: } A \\cap A^c = \\varnothing \\;\\text{ 이고 }\\; A \\cup A^c = S$$</div><ul><li><b>포함 관계 기억!</b> 모든 여사건 쌍($A$와 $A^c$)은 배반사건이지만, 배반사건이라고 해서 여사건은 아니다!</li><li><b>근원사건</b>: 원소가 딱 $1$개뿐인 사건($\\{1\\}, \\{2\\}, \\dots$). 표본공간의 최소 벽돌입니다.</li></ul>",
+      "figure_title": "배반사건(안 겹치지만 여백 허용) vs 여사건(표본공간 $S$를 빈틈없이 양분)",
+      "svg": "<svg role=\"img\" aria-label=\"배반사건과 여사건의 차이를 표본공간 벤다이어그램으로 비교한 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Mutually Exclusive -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#fafafa\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 배반사건 (교집합이 공집합)</text>\n  <text x=\"28\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">표본공간 S</text>\n  <circle cx=\"102\" cy=\"112\" r=\"44\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"102\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">사건 A</text>\n  <text x=\"102\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">{1, 2}</text>\n  <circle cx=\"222\" cy=\"112\" r=\"44\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"222\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#14532d\">사건 B</text>\n  <text x=\"222\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">{5, 6}</text>\n  <text x=\"163\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">동시에 절대 안 일어남 (여백 {3,4} 존재 가능)</text>\n\n  <!-- Right: Complementary Event -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 여사건 (S를 빈틈없이 양분)</text>\n  <rect x=\"348\" y=\"54\" width=\"110\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"403\" y=\"96\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">사건 A</text>\n  <text x=\"403\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">{1, 2}</text>\n  <rect x=\"464\" y=\"54\" width=\"142\" height=\"96\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"535\" y=\"96\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">여사건 (A 아님)</text>\n  <text x=\"535\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400e\">{3, 4, 5, 6}</text>\n  <text x=\"477\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">안 겹치고 + 합치면 전체 S (여백 0!)</text>\n</svg>",
+      "figure_caption": "배반은 $A \\cap B = \\varnothing$만 만족하면 OK, 여사건은 $A \\cup A^c = S$까지 완벽히 채워야 한다!",
+      "worked_example": {
+        "title": "주사위 시행에서 배반사건의 개수 구하기",
+        "problem": "한 개의 주사위를 던질 때, 사건 $A = \\{1, 2\\}$와 서로 배반인 사건 $B$의 개수를 구하시오.",
+        "idea": "$A \\cap B = \\varnothing$이려면 사건 $B$에는 $1$과 $2$가 절대 들어가면 안 된다! 즉, $B$는 $\\{3, 4, 5, 6\\}$의 부분집합이면 모두 OK.",
+        "steps": [
+          "표본공간 $S = \\{1, 2, 3, 4, 5, 6\\}$에서 $A = \\{1, 2\\}$의 원소를 제외하면 $\\{3, 4, 5, 6\\}$ ($4$개).",
+          "$B \\subseteq \\{3, 4, 5, 6\\}$인 모든 부분집합이 $A$와 배반이다 (공사건 $\\varnothing$ 포함!).",
+          "따라서 부분집합의 개수는 $2^4 = 16$개이다."
+        ],
+        "why": "공사건 $\\varnothing$도 $A \\cap \\varnothing = \\varnothing$을 만족하므로 배반사건에 포함됩니다. 만약 ‘공사건이 아닌’ 조건이 붙으면 $16 - 1 = 15$개입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 집합 연산 번역",
+        "title": "“$A$ 또는 $B$”는 합집합($\\cup$), “$A$이고 $B$”는 교집합($\\cap$), “둘 다 아님”은 $(A\\cup B)^c$!",
+        "body": "확률 문장을 읽자마자 집합 기호로 번역하세요. 특히 ‘$A$도 일어나지 않고 $B$도 일어나지 않는다’는 $A^c \\cap B^c = (A \\cup B)^c$(드모르간 법칙)로 바꾸면 계산이 절반으로 줄어듭니다."
+      },
+      "think_break": {
+        "question": "두 사건 $A, B$가 서로 배반사건이면 반드시 $B = A^c$일까요? (O / X)",
+        "hint": "주사위에서 $A = \\{1\\}$, $B = \\{2\\}$를 떠올려 보세요!",
+        "answer": "정답은 X (거짓)입니다!",
+        "explanation": "$A = \\{1\\}$과 $B = \\{2\\}$는 교집합이 공집합이므로 배반이지만, $A^c = \\{2, 3, 4, 5, 6\\} \\neq B$입니다."
+      },
+      "linked_items": {
+        "range": "1~15번",
+        "label": "표본공간·사건의 원소 개수·배반사건 판별·여사건"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "수학적 확률 vs 통계적 확률 — 100만 번 던지면 상대도수는 어디로 갈까?",
+      "tldr": "이론으로 계산하는 ‘수학적 확률’과 실제 실험 비율인 ‘통계적 확률’은 시행 횟수가 커질수록 하나로 가까워진다(큰 수의 법칙).",
+      "concept_html": "<p>동전을 딱 $10$번 던졌는데 앞면이 $7$번 나왔다고 해서 “이 동전은 앞면 확률이 $0.7$이야!”라고 할 수 있을까요? 아니죠! 시행 횟수가 적을 때는 우연 때문에 출렁거립니다. 그런데 $100$번, $1{,}000$번, $10{,}000$번 던져 보면 <b>앞면이 나온 비율(상대도수 $\\dfrac{r_n}{n}$)이 신기하게도 수학적 확률 $0.5$에 착 달라붙습니다!</b></p><p>압정 던지기나 내일 비가 올 확률처럼 각 결과가 같은 정도로 기대되지 않아 수학적 확률을 못 구할 때는, 충분히 많이 실험한 상대도수(<b>통계적 확률</b>)를 확률로 사용합니다.</p><div class='formula-box'><div class='cond-tag'>수학적 확률과 통계적 확률 · 모든 근원사건이 같은 정도로 기대됨</div>$$P(A) = \\dfrac{n(A)}{n(S)} \\qquad\\quad \\text{통계적 확률: } n\\text{이 한없이 커질 때 } \\dfrac{r_n}{n} \\to p$$</div><ul><li><b>확률의 기본 범위</b>: 임의의 사건 $A$에 대해 $0 \\le P(A) \\le 1$, 전사건 $P(S) = 1$, 공사건 $P(\\varnothing) = 0$.</li><li><b>수학적 확률의 생명줄</b>: 분모 $n(S)$의 모든 원소가 <b>똑같은 가능성</b>을 가져야만 $\\dfrac{n(A)}{n(S)}$이 성립합니다!</li></ul>",
+      "figure_title": "큰 수의 법칙 직관 — 시행 횟수가 커질수록 상대도수가 수학적 확률 $0.5$로 수렴",
+      "svg": "<svg role=\"img\" aria-label=\"동전 던지기 시행 횟수가 커질수록 상대도수가 수학적 확률 0.5에 가까워지는 통계적 확률 수렴 그래프\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"32\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">동전 던지기 시행 횟수가 커질수록 상대도수는 0.5로 수렴!</text>\n  <line x1=\"68.0\" y1=\"156.0\" x2=\"598.0\" y2=\"156.0\" stroke=\"#52525b\" stroke-width=\"1.4\"/>\n  <line x1=\"68.0\" y1=\"156.0\" x2=\"68.0\" y2=\"36.0\" stroke=\"#52525b\" stroke-width=\"1.4\"/>\n  <text x=\"58.0\" y=\"160.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#71717a\">0</text>\n  <text x=\"58.0\" y=\"100.0\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">0.5</text>\n  <text x=\"58.0\" y=\"42.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#71717a\">1.0</text>\n  <line x1=\"68.0\" y1=\"96.0\" x2=\"588.0\" y2=\"96.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <rect x=\"448\" y=\"68.0\" width=\"138\" height=\"22\" rx=\"6\" fill=\"#fef2f2\"/>\n  <text x=\"517\" y=\"83.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">수학적 확률 = 0.5</text>\n  <path d=\"M 78.0 60.0 L 98.0 84.0 L 128.0 78.0 L 168.0 104.6 L 210.0 88.8 L 262.0 100.0 L 318.0 92.4 L 382.0 97.7 L 450.0 94.7 L 518.0 97.1 L 588.0 95.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <circle cx=\"78.0\" cy=\"60.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"98.0\" cy=\"84.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"128.0\" cy=\"78.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"168.0\" cy=\"104.6\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"210.0\" cy=\"88.8\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"262.0\" cy=\"100.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"318.0\" cy=\"92.4\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"382.0\" cy=\"97.7\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"450.0\" cy=\"94.7\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"518.0\" cy=\"97.1\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"588.0\" cy=\"95.5\" r=\"3.5\" fill=\"#2563eb\"/>\n  <text x=\"210.0\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">50회</text>\n  <text x=\"382.0\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">140회</text>\n  <text x=\"556.0\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">시행 횟수 증가 →</text>\n</svg>",
+      "figure_caption": "시행 횟수가 적을 때는 크게 출렁이지만, $n$이 커질수록 $\\dfrac{r_n}{n} \\to 0.5$에 가까워진다!",
+      "worked_example": {
+        "title": "통계적 확률을 이용한 모집단 추정",
+        "problem": "어느 공장에서 생산된 전구 $500$개를 검사했더니 불량품이 $15$개 나왔다. 이 공장에서 만든 전구 $1$개가 불량품일 통계적 확률과, 전구 $2{,}000$개 중 예상 불량품 개수를 구하시오.",
+        "idea": "충분히 큰 표본 $500$개에서의 상대도수 $\\dfrac{15}{500}$을 통계적 확률로 사용한다.",
+        "steps": [
+          "통계적 확률: $p = \\dfrac{15}{500} = \\dfrac{3}{100} = 0.03$.",
+          "$2{,}000$개 중 예상 불량품 수: $2{,}000 \\times 0.03 = 60$개."
+        ],
+        "why": "전구 불량 여부처럼 이론적 대칭성이 없는 현실 현상은 대규모 실측 데이터의 상대도수로 확률을 정의합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 검산 습관",
+        "title": "확률 답이 $1$보다 크거나 음수가 나왔다면 100% 분모·분자 기준이 틀린 것!",
+        "body": "복잡한 순열·조합 확률을 계산한 뒤에는 반드시 $0 \\le P(A) \\le 1$을 확인하고, 여사건과 합쳐서 $1$이 되는지 대략적으로 어림해 보세요."
+      },
+      "think_break": {
+        "question": "서로 다른 두 주사위를 던질 때, 눈의 합이 $7$이 될 확률은? (힌트: 표본공간 원소 개수는 몇 개일까요?)",
+        "hint": "두 주사위는 구별되므로 표본공간은 $6 \\times 6 = 36$칸입니다. 합이 $7$인 순서쌍을 세어 보세요!",
+        "answer": "정답은 $\\dfrac{6}{36} = \\dfrac{1}{6}$입니다!",
+        "explanation": "$(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$의 $6$가지이므로 $\\dfrac{6}{36} = \\dfrac{1}{6}$입니다."
+      },
+      "linked_items": {
+        "range": "16~40번, 91~95번",
+        "label": "동전·주사위·공 꺼내기 기본 확률과 통계적 확률"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "순열·조합을 활용한 확률 — 색이 같아도 항상 ‘번호표’를 붙여라!",
+      "tldr": "똑같은 흰 공 3개라도 확률에서는 전부 서로 다른 공(흰1, 흰2, 흰3)으로 봐야 공평하다! 그리고 분모와 분자는 반드시 같은 기준으로 센다.",
+      "concept_html": "<p>주머니에 <b>똑같이 생긴 흰 공 $3$개, 검은 공 $2$개</b>가 들어 있을 때, $2$개를 동시에 꺼내 모두 흰 공일 확률은 얼마일까요? 가끔 “어차피 결과는 (흰,흰), (흰,검), (검,검) $3$가지니까 $\\dfrac{1}{3}$ 아닌가요?”라고 묻는 학생이 있습니다.</p><p>잠깐! 흰 공이 $3$개나 있는데 어떻게 (흰,흰)과 (검,검)의 가능성이 같겠어요! 그래서 확률 문제에서는 <b>모양과 색이 똑같은 공이라도 속으로 번호표(흰1, 흰2, 흰3, 검1, 검2)를 붙여 전부 서로 다른 $5$개로 취급</b>해야 합니다! 그래야 $5$개 중 $2$개를 뽑는 ${}_5\\mathrm{C}_2 = 10$가지가 완벽히 공평해지죠. 그중 흰 공 $2$개는 ${}_3\\mathrm{C}_2 = 3$가지이므로 확률은 $\\dfrac{3}{10}$입니다!</p><div class='formula-box'><div class='cond-tag'>순열·조합 확률의 절대 원칙 · 분모와 분자의 ‘기준 일치’</div>$$\\text{분모를 조합 } ({}_n\\mathrm{C}_r)\\text{로 셌으면 분자도 조합!} \\qquad \\text{분모를 순열 } (n!)\\text{으로 셌으면 분자도 순열!}$$</div><ul><li><b>왜 기준이 같아야 할까?</b> $2$개를 뽑는 문제에서 분모를 순열(${}_5\\mathrm{P}_2 = 20$)로 셌다면 분자도 순열(${}_3\\mathrm{P}_2 = 6$)로 세야 $\\dfrac{6}{20} = \\dfrac{3}{10}$으로 같은 답이 나옵니다!</li><li><b>일렬 배열 확률</b>: 분모를 전체 일렬 순열 $n!$로 잡았으면 분자도 이웃 묶음 등 같은 일렬 순열 기준으로 세어야 약분이 정확합니다.</li></ul>",
+      "figure_title": "같은 색 공에 번호표 붙이기 & 분모·분자 기준 일치 원칙",
+      "svg": "<svg role=\"img\" aria-label=\"색이 같은 공에도 번호표를 붙여 서로 다른 근원사건으로 만들고 분모와 분자의 세기 기준을 일치시키는 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p3s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"278\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"153\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">주머니 속 공에 번호표 붙이기!</text>\n  <circle cx=\"62\" cy=\"84\" r=\"18\" fill=\"#dc2626\"/>\n  <text x=\"62\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">흰1</text>\n  <circle cx=\"108\" cy=\"84\" r=\"18\" fill=\"#dc2626\"/>\n  <text x=\"108\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">흰2</text>\n  <circle cx=\"154\" cy=\"84\" r=\"18\" fill=\"#dc2626\"/>\n  <text x=\"154\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">흰3</text>\n  <circle cx=\"204\" cy=\"84\" r=\"18\" fill=\"#2563eb\"/>\n  <text x=\"204\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">검1</text>\n  <circle cx=\"250\" cy=\"84\" r=\"18\" fill=\"#2563eb\"/>\n  <text x=\"250\" y=\"89\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">검2</text>\n  <rect x=\"32\" y=\"118\" width=\"242\" height=\"56\" rx=\"10\" fill=\"#f8f9fb\" stroke=\"#e4e4e7\"/>\n  <text x=\"153\" y=\"140\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">색이 같아도 모두 ‘서로 다른 5개’!</text>\n  <text x=\"153\" y=\"160\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">그래야 2개 뽑는 모든 쌍이 같은 확률!</text>\n\n  <line x1=\"300\" y1=\"102\" x2=\"340\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#p3s3-arr)\"/>\n\n  <rect x=\"348\" y=\"14\" width=\"278\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"487\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">분모와 분자는 ‘같은 자’로 잰다!</text>\n  <rect x=\"372\" y=\"54\" width=\"230\" height=\"44\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"1.5\"/>\n  <text x=\"487\" y=\"73\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">분모: 조합(5개 중 2개) = 10</text>\n  <text x=\"487\" y=\"90\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">분자: 조합(흰 3개 중 2개) = 3  → 3/10</text>\n  <rect x=\"372\" y=\"112\" width=\"230\" height=\"56\" rx=\"9\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"487\" y=\"133\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">금지! 분모는 순열, 분자는 조합</text>\n  <text x=\"487\" y=\"153\" text-anchor=\"middle\" font-size=\"11\" fill=\"#991b1b\">기준이 섞이면 확률이 절반·두 배로 왜곡!</text>\n</svg>",
+      "figure_caption": "분모 ${}_5\\mathrm{C}_2 = 10$, 분자 ${}_3\\mathrm{C}_2 = 3 \\implies \\dfrac{3}{10}$ (순열로 통일해도 $\\dfrac{{}_3\\mathrm{P}_2}{{}_5\\mathrm{P}_2} = \\dfrac{6}{20} = \\dfrac{3}{10}$ 동일!)",
+      "worked_example": {
+        "title": "일렬로 이웃하여 앉을 확률",
+        "problem": "남학생 $3$명과 여학생 $2$명이 번호가 붙은 일렬의 의자 $5$개에 임의로 앉을 때, 여학생 $2$명이 서로 이웃하여 앉을 확률을 구하시오.",
+        "idea": "분모와 분자를 모두 일렬 순열로 통일하자! (전체 $5$명 일렬 배열, 여학생 $2$명을 한 묶음으로 본 $4$덩어리 배열)",
+        "steps": [
+          "분모(전체 순열): $5! = 120$.",
+          "분자(여학생 $2$명을 한 묶음으로 본 $4$덩어리 배열 $\\times$ 여학생 자리 바꿈): $4! \\times 2! = 24 \\times 2 = 48$.",
+          "따라서 구하는 확률은 $\\dfrac{48}{120} = \\dfrac{2}{5}$."
+        ],
+        "why": "분모와 분자 모두 ‘순서를 고려한 일렬 배열’이라는 같은 기준으로 세어야 근원사건의 확률이 공평하게 유지됩니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 중복조합 확률의 함정 주의",
+        "title": "방정식 해를 뽑는 문제가 아니라 ‘공을 꺼내는 문제’에 중복조합을 분모로 쓰지 마라!",
+        "body": "주사위 $2$개를 던져 나온 눈의 조합을 ${}_6\\mathrm{H}_2 = 21$로 분모를 잡으면 $(1,1)$은 $1$가지, $(1,2)$는 $2$가지라 <b>근원사건의 확률이 달라져서 틀립니다!</b> 중복조합을 분모로 쓸 때는 문제에서 “음이 아닌 정수해 중 임의로 하나를 택할 때”처럼 각 해가 같은 확률로 뽑힌다고 명시된 경우뿐입니다."
+      },
+      "think_break": {
+        "question": "흰 공 $4$개, 검은 공 $3$개가 든 주머니에서 임의로 $2$개를 동시에 꺼낼 때, 서로 다른 색의 공이 나올 확률은?",
+        "hint": "분모는 ${}_7\\mathrm{C}_2$, 분자는 흰 공 $4$개 중 $1$개 $\\times$ 검은 공 $3$개 중 $1$개입니다!",
+        "answer": "정답은 $\\dfrac{12}{21} = \\dfrac{4}{7}$입니다!",
+        "explanation": "$\\dfrac{{}_4\\mathrm{C}_1 \\times {}_3\\mathrm{C}_1}{{}_7\\mathrm{C}_2} = \\dfrac{4 \\times 3}{21} = \\dfrac{4}{7}$입니다."
+      },
+      "linked_items": {
+        "range": "41~90번",
+        "label": "순열·조합·중복조합을 이용한 확률"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "확률의 덧셈정리 & 여사건 — ‘적어도 하나’가 보이면 반대로 돌아가라!",
+      "tldr": "합사건은 겹친 교집합을 딱 1번 빼 주고($P(A)+P(B)-P(A\\cap B)$), 케이스가 많은 ‘적어도’ 문제는 $1 - P(A^c)$로 1줄 만에 끝낸다.",
+      "concept_html": "<p>$1$부터 $10$까지 카드 중 $1$장을 뽑을 때, <b>$2$의 배수 또는 $3$의 배수</b>가 나올 확률은 얼마일까요? $2$의 배수는 $5$장($\\frac{5}{10}$), $3$의 배수는 $3$장($\\frac{3}{10}$)이니까 그냥 더하면 $\\frac{8}{10}$? <b>잠깐! 숫자 $6$은 $2$의 배수에서도 세고, $3$의 배수에서도 또 셌잖아요!</b> 두 번 센 교집합 $\\{6\\}$($\\frac{1}{10}$)을 딱 한 번 빼 줘야 진짜 확률 $\\frac{7}{10}$이 나옵니다.</p><p>그리고 문제에 <b>“적어도 한 개는~”, “~ 이상”</b> 같은 표현이 보이면 정면 돌파하지 마세요! 전체 확률 $1$에서 반대쪽 여사건(단 $1$가지 케이스!)만 빼는 게 훨씬 빠르고 안전합니다.</p><div class='formula-box'><div class='cond-tag'>확률의 덧셈정리와 여사건의 확률</div>$$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) \\qquad\\quad P(A^c) = 1 - P(A)$$$$(\\text{특히 } A, B\\text{가 배반이면 } P(A\\cap B)=0 \\implies P(A\\cup B) = P(A)+P(B))$$</div><ul><li><b>드모르간 법칙 단골</b>: $P(A^c \\cap B^c) = P((A\\cup B)^c) = 1 - P(A\\cup B)$.</li></ul>",
+      "figure_title": "덧셈정리(겹친 부분 1번 빼기)와 여사건 막대(‘적어도 하나’ = $1 -$ ‘0개’)",
+      "svg": "<svg role=\"img\" aria-label=\"확률의 덧셈정리에서 겹친 교집합을 1번 빼는 벤다이어그램과 적어도 하나 사건을 1에서 여사건으로 빼는 막대 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <clipPath id=\"p3s4-ca\"><circle cx=\"118\" cy=\"108\" r=\"46\"/></clipPath>\n  </defs>\n  <!-- Left: Inclusion-Exclusion -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 덧셈정리: 두 번 센 교집합은 1번 빼라!</text>\n  <circle cx=\"118\" cy=\"108\" r=\"46\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"196\" cy=\"108\" r=\"46\" fill=\"#f0fdf4\" fill-opacity=\"0.7\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <circle cx=\"196\" cy=\"108\" r=\"46\" fill=\"#dc2626\" fill-opacity=\"0.24\" clip-path=\"url(#p3s4-ca)\"/>\n  <text x=\"92\" y=\"112\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">A</text>\n  <text x=\"222\" y=\"112\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">B</text>\n  <text x=\"157\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">2번</text>\n  <text x=\"157\" y=\"120\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">겹침!</text>\n  <text x=\"163\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">P(A) + P(B) − P(A ∩ B)</text>\n\n  <!-- Right: Complement Bar -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. ‘적어도 하나’ = 전체 1에서 반대쪽만 빼기!</text>\n  <!-- Stacked probability bar -->\n  <rect x=\"352\" y=\"68\" width=\"186\" height=\"44\" rx=\"8\" fill=\"#2563eb\"/>\n  <text x=\"445\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">적어도 1개 (케이스 많음)</text>\n  <rect x=\"542\" y=\"68\" width=\"60\" height=\"44\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <text x=\"572\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">0개</text>\n  <text x=\"572\" y=\"103\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">(단 1줄!)</text>\n  <rect x=\"352\" y=\"128\" width=\"250\" height=\"44\" rx=\"10\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"477\" y=\"147\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">복잡한 파란 영역 직접 세지 말고</text>\n  <text x=\"477\" y=\"164\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">1 − (노란 여사건 1줄)로 깔끔하게!</text>\n</svg>",
+      "figure_caption": "교집합 중복 제거: $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ &nbsp;·&nbsp; 여사건: $P(\\text{적어도 }1\\text{개})=1-P(0\\text{개})$",
+      "worked_example": {
+        "title": "‘적어도 하나’ 여사건 전략",
+        "problem": "불량품 $3$개를 포함한 $10$개의 제품 중 임의로 $2$개를 동시에 꺼낼 때, 적어도 $1$개가 불량품일 확률을 구하시오.",
+        "idea": "‘불량 $1$개’ + ‘불량 $2$개’를 따로 구하는 대신, 반대쪽인 <b>‘$2$개 모두 정상품’</b>을 구해 $1$에서 뺀다!",
+        "steps": [
+          "정상품은 $10 - 3 = 7$개.",
+          "여사건($2$개 모두 정상품)의 확률: $\\dfrac{{}_7\\mathrm{C}_2}{{}_{10}\\mathrm{C}_2} = \\dfrac{21}{45} = \\dfrac{7}{15}$.",
+          "구하는 확률: $1 - \\dfrac{7}{15} = \\dfrac{8}{15}$."
+        ],
+        "why": "직접 구하면 $\\dfrac{{}_3\\mathrm{C}_1{}_7\\mathrm{C}_1 + {}_3\\mathrm{C}_2}{{}_{10}\\mathrm{C}_2} = \\dfrac{21+3}{45} = \\dfrac{8}{15}$로 같지만, 뽑는 개수가 $3, 4$개로 늘어날수록 여사건이 압도적으로 유리합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · ‘적어도’의 부정 정확히 만들기",
+        "title": "여사건을 쓸 때는 반드시 ‘부정 문장’을 말로 또박또박 적어라",
+        "body": "‘적어도 $2$개 이상’의 여사건은 ‘$0$개 또는 $1$개’이고, ‘서로 다른 색’의 여사건은 ‘모두 같은 색’입니다. 부정을 대충 머릿속으로 넘기다 ‘$1$개’ 케이스를 빠뜨리는 실수가 가장 많습니다."
+      },
+      "think_break": {
+        "question": "$P(A) = \\dfrac{1}{2},\\; P(B) = \\dfrac{1}{3},\\; P(A \\cap B) = \\dfrac{1}{6}$일 때, $P(A^c \\cap B^c)$의 값은?",
+        "hint": "드모르간 법칙으로 $P(A^c \\cap B^c) = 1 - P(A \\cup B)$로 바꾼 뒤 덧셈정리를 써 보세요!",
+        "answer": "정답은 $\\dfrac{1}{3}$입니다!",
+        "explanation": "$P(A\\cup B) = \\dfrac{1}{2} + \\dfrac{1}{3} - \\dfrac{1}{6} = \\dfrac{4}{6} = \\dfrac{2}{3}$이므로 $P(A^c\\cap B^c) = 1 - \\dfrac{2}{3} = \\dfrac{1}{3}$입니다."
+      },
+      "linked_items": {
+        "range": "96~150번",
+        "label": "확률의 덧셈정리·배반사건·여사건·드모르간 법칙"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "같은 정도로 기대되지 않는 표본공간 잡기",
+      "wrong": "동전 $2$개를 던져 앞 $1$·뒤 $1$이 나올 확률은 $(HH, HT, TT)$ 중 하나이므로 $\\dfrac{1}{3}$이다.",
+      "missing_condition": "$(H,T)$와 $(T,H)$는 서로 다른 근원사건으로 구별해야 공평함",
+      "right": "$4$개 근원사건 중 $2$개이므로 $\\dfrac{2}{4} = \\dfrac{1}{2}$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "분모는 순열, 분자는 조합으로 기준 섞기",
+      "wrong": "흰 공 $3$, 검은 공 $2$에서 $2$개 뽑아 모두 흰 공일 확률은 $\\dfrac{{}_3\\mathrm{C}_2}{{}_5\\mathrm{P}_2} = \\dfrac{3}{20}$이다.",
+      "missing_condition": "분모와 분자의 세기 기준(순서 유무)이 반드시 일치해야 함",
+      "right": "조합으로 통일하면 $\\dfrac{{}_3\\mathrm{C}_2}{{}_5\\mathrm{C}_2} = \\dfrac{3}{10}$, 순열로 통일해도 $\\dfrac{{}_3\\mathrm{P}_2}{{}_5\\mathrm{P}_2} = \\dfrac{6}{20} = \\dfrac{3}{10}$이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "배반이 아닌데 교집합 빼먹기",
+      "wrong": "주사위에서 짝수 또는 $3$의 배수 확률은 $\\dfrac{3}{6} + \\dfrac{2}{6} = \\dfrac{5}{6}$이다.",
+      "missing_condition": "짝수이면서 $3$의 배수인 $\\{6\\}$이 두 번 세어짐!",
+      "right": "교집합 $\\dfrac{1}{6}$을 빼서 $\\dfrac{3}{6} + \\dfrac{2}{6} - \\dfrac{1}{6} = \\dfrac{4}{6} = \\dfrac{2}{3}$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "수학적 확률",
+      "math": "$P(A) = \\dfrac{n(A)}{n(S)}$",
+      "condition": "모든 근원사건이 같은 정도로 기대됨",
+      "counterexample": "색이 같은 공도 번호표를 붙여 구별"
+    },
+    {
+      "label": "통계적 확률",
+      "math": "$n$이 커질 때 $\\dfrac{r_n}{n} \\to p$",
+      "condition": "동일 시행을 충분히 많이 반복",
+      "counterexample": "적은 시행 횟수의 상대도수는 오차가 큼"
+    },
+    {
+      "label": "배반 vs 여사건",
+      "math": "배반: $A\\cap B=\\varnothing$, 여사건: $A\\cup A^c=S$ 추가",
+      "condition": "$A, B \\subseteq S$",
+      "counterexample": "$A=\\{1\\}, B=\\{2\\}$는 배반이지만 여사건 아님"
+    },
+    {
+      "label": "확률의 덧셈정리",
+      "math": "$P(A\\cup B) = P(A)+P(B)-P(A\\cap B)$",
+      "condition": "임의의 두 사건 $A, B$",
+      "counterexample": "배반일 때만 $P(A)+P(B)$"
+    },
+    {
+      "label": "여사건 전략",
+      "math": "$P(A^c) = 1 - P(A)$",
+      "condition": "‘적어도’, ‘~ 이상’ 표현 시 강력",
+      "counterexample": "‘적어도 $2$개’의 부정은 ‘$0$개 또는 $1$개’"
+    },
+    {
+      "label": "드모르간 법칙",
+      "math": "$P(A^c\\cap B^c) = 1 - P(A\\cup B)$",
+      "condition": "둘 다 일어나지 않을 확률",
+      "counterexample": "$P(A^c)\\cdot P(B^c)$는 독립일 때만 성립"
+    }
+  ],
+  "linked_basic_set_id": "b7779a6d-7d21-4862-8a40-1eb4122e5901",
+  "linked_basic_set_title": "확통 SN기초훈련 03단원 — 확률의 뜻과 활용 (150제)",
+  "creative_spark": {
+    "badge": "BIRTHDAY PARADOX · 직관을 깨는 여사건",
+    "title": "반에 고작 $23$명만 모여도 생일이 같은 짝이 있을 확률이 $50\\%$를 넘는다?",
+    "story": "<p>일 년은 $365$일이나 되는데, 한 교실에 학생이 몇 명쯤 모여야 생일이 똑같은 두 사람이 나올 확률이 반을 넘을까요? 보통 직관으로는 $180$명쯤은 되어야 할 것 같지만, 수학적 정답은 믿기 어렵게도 단 <b>$23$명</b>입니다. 핵심은 ‘나와 생일이 같은 사람’을 찾는 것이 아니라, $23$명 중 <b>아무 두 명이나</b> 짝을 이루어 생일이 겹치면 된다는 점에 있습니다. $23$명이 만들 수 있는 쌍의 개수는 무려 ${}_{23}\\mathrm{C}_2 = 253$쌍이나 됩니다.</p><p>직접 계산하려 하면 겹치는 인원이 $2$명, $3$명, $\\dots$인 경우를 모두 나누어야 해서 막막하지만, <b>여사건</b>인 ‘$23$명의 생일이 모두 다를 확률’을 구하면 한 줄로 풀립니다. $P(A^c) = \\dfrac{365}{365} \\times \\dfrac{364}{365} \\times \\cdots \\times \\dfrac{343}{365} = \\dfrac{{}_{365}\\mathrm{P}_{23}}{365^{23}} \\approx 0.4927$이므로, 적어도 한 쌍의 생일이 같을 확률은 $P(A) = 1 - P(A^c) \\approx 0.5073$, 즉 $50.7\\%$로 절반을 가볍게 넘어섭니다.</p>",
+    "takeaway": "‘적어도 하나’가 보이면 여사건 $1 - P(A^c)$으로 뒤집어라 — 인간의 직관이 놓치는 조합의 폭발을 정확히 잡아낸다."
+  },
+  "math_history": {
+    "era": "1654년",
+    "mathematician": "블레즈 파스칼 & 피에르 드 페르마",
+    "title": "도박사의 편지 한 통에서 시작된 확률론의 탄생",
+    "story": "<p>1654년 여름, 프랑스의 수학자 <b>블레즈 파스칼</b>은 당대 최고의 수학자 <b>피에르 드 페르마</b>에게 중단된 내기의 판돈을 어떻게 공정하게 나눌 것인가를 묻는 역사적인 편지를 보냈습니다. 예를 들어 실력이 똑같은 두 사람이 총 판돈 $64$를 걸고 먼저 $3$번 이기면 모두 갖는 내기를 하다가, $2:1$로 앞선 상태에서 중단되었다면 어떻게 나눠야 공정할까요? 단순히 현재 점수대로 $2:1$로 나누면, $1$승만 더하면 이기는 쪽과 $2$연승을 해야 하는 쪽의 차이가 반영되지 않습니다.</p><p>파스칼과 페르마는 수개월간 서신을 주고받으며 이 문제를 완벽히 풀어냈습니다. 페르마는 앞으로 최대 $2$판이 더 진행된다고 보고 똑같이 일어날 수 있는 $4$가지 미래 경로를 모두 나열해 $3:1$, 즉 <b>$48$과 $16$</b>으로 나눠야 함을 보였고, 파스칼은 기댓값을 추적하는 점화식과 산술 삼각형으로 똑같은 <b>$48$과 $16$</b>을 이끌어 냈습니다. ‘우연은 계산할 수 없다’는 오랜 통념이 깨지며 근대 <b>확률론</b>이 탄생한 결정적 순간이었습니다.</p>",
+    "legacy": "중단된 내기의 공정한 분배라는 현실의 딜레마가, 미래의 불확실성을 경우의 수의 비율로 측정하는 수학적 확률론을 열었다."
+  }
+}

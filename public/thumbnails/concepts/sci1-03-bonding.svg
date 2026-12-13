@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학1 03단원 원소의 주기성과 화학 결합">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학1 · 03단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 03</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="42" font-weight="700" letter-spacing="-0.6" fill="#141413">원소의 주기성과 화학 결합</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">왜 소금은 물에 녹아 전기가 통하고 설탕은 안 통할까? — 주기율표 · 옥텟 규칙 · 이온 결합…</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 232" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="s3h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+  <rect x="12" y="12" width="616" height="208" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <!-- Left: Ionic -->
+  <rect x="24" y="26" width="286" height="180" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="167" y="48" text-anchor="middle" font-size="12.5" font-weight="800" fill="#243b53">이온 결합 (금속 + 비금속)</text>
+  <circle cx="96" cy="108" r="28" fill="#ffffff" stroke="#2b4560" stroke-width="2"/>
+  <text x="96" y="113" text-anchor="middle" font-size="13" font-weight="800" fill="#243b53">Na⁺</text>
+  <circle cx="238" cy="108" r="32" fill="#ffffff" stroke="#8c3b32" stroke-width="2"/>
+  <text x="238" y="113" text-anchor="middle" font-size="13" font-weight="800" fill="#8c3b32">Cl⁻</text>
+  <path d="M 122 86 Q 167 60 208 86" fill="none" stroke="#2b4560" stroke-width="2" marker-end="url(#s3h-arr)"/>
+  <text x="167" y="69" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">전자(e⁻) 이동!</text>
+  <text x="167" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">양이온(+)과 음이온(−)의 정전기적 인력</text>
+  <text x="167" y="184" text-anchor="middle" font-size="11" fill="#1d3145">예: NaCl(소금), MgO, CaCl₂</text>
+
+  <!-- Right: Covalent -->
+  <rect x="330" y="26" width="286" height="180" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.4"/>
+  <text x="473" y="48" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1f3b2e">공유 결합 (비금속 + 비금속)</text>
+  <circle cx="435" cy="108" r="32" fill="none" stroke="#2f5241" stroke-width="2"/>
+  <circle cx="511" cy="108" r="32" fill="none" stroke="#2f5241" stroke-width="2"/>
+  <text x="421" y="113" text-anchor="middle" font-size="13" font-weight="800" fill="#1f3b2e">H</text>
+  <text x="525" y="113" text-anchor="middle" font-size="13" font-weight="800" fill="#1f3b2e">H</text>
+  <!-- Shared electron pair -->
+  <circle cx="473" cy="99" r="4.5" fill="#2f5241"/>
+  <circle cx="473" cy="117" r="4.5" fill="#2f5241"/>
+  <text x="473" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">전자를 내놓아 전자쌍을 함께 공유!</text>
+  <text x="473" y="184" text-anchor="middle" font-size="11" fill="#244234">예: H₂, H₂O(물), CO₂, CH₄, 설탕</text>
+</svg>
+  </g>
+</svg>

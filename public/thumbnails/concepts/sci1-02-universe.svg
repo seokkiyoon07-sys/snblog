@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학1 02단원 물질의 규칙성과 우주">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학1 · 02단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 02</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">물질의 규칙성과 우주</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">우리 몸의 탄소와 철은 어디서 왔을까? — 빅뱅 우주론 · 스펙트럼 · 별의 진화와 무거운 원소…</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 236" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="s2h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+  <rect x="12" y="12" width="616" height="212" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <text x="320" y="38" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">우주 원소 생성의 3대 공장</text>
+
+  <!-- Stage 1 -->
+  <rect x="24" y="54" width="178" height="154" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="113" y="76" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b4560">1단계 · 빅뱅 (약 3분)</text>
+  <circle cx="88" cy="112" r="16" fill="#2b4560"/>
+  <text x="88" y="117" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">H</text>
+  <circle cx="138" cy="112" r="20" fill="#243b53"/>
+  <text x="138" y="117" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">He</text>
+  <text x="113" y="156" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">수소(H) · 헬륨(He)</text>
+  <text x="113" y="176" text-anchor="middle" font-size="11" fill="#1d3145">질량비 약 3 : 1</text>
+  <text x="113" y="194" text-anchor="middle" font-size="11" fill="#4f4c46">우주 초기 팽창·냉각</text>
+
+  <line x1="206" y1="131" x2="226" y2="131" stroke="#2b4560" stroke-width="2" marker-end="url(#s2h-arr)"/>
+
+  <!-- Stage 2 -->
+  <rect x="231" y="54" width="178" height="154" rx="2" fill="#f5f0e3" stroke="#7c5c2b" stroke-width="1.4"/>
+  <text x="320" y="76" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6e5024">2단계 · 별 내부 핵융합</text>
+  <circle cx="320" cy="114" r="26" fill="#8f6c36" opacity="0.25" stroke="#7c5c2b" stroke-width="1.5"/>
+  <circle cx="320" cy="114" r="14" fill="#7c5c2b"/>
+  <text x="320" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">Fe</text>
+  <text x="320" y="156" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">탄소(C) ~ 철(Fe)</text>
+  <text x="320" y="176" text-anchor="middle" font-size="11" fill="#5e441e">질량 큰 별 중심부</text>
+  <text x="320" y="194" text-anchor="middle" font-size="11" fill="#4f4c46">철까지 양파 껍질 구조</text>
+
+  <line x1="413" y1="131" x2="433" y2="131" stroke="#2b4560" stroke-width="2" marker-end="url(#s2h-arr)"/>
+
+  <!-- Stage 3 -->
+  <rect x="438" y="54" width="178" height="154" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.4"/>
+  <text x="527" y="76" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8c3b32">3단계 · 초신성 폭발</text>
+  <polygon points="527,86 534,104 553,104 538,115 544,133 527,122 510,133 516,115 501,104 520,104" fill="#8c3b32" opacity="0.85"/>
+  <text x="527" y="156" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">금(Au) · 우라늄(U)</text>
+  <text x="527" y="176" text-anchor="middle" font-size="11" fill="#6b2a23">철보다 무거운 원소</text>
+  <text x="527" y="194" text-anchor="middle" font-size="11" fill="#4f4c46">성운으로 우주에 방출</text>
+</svg>
+  </g>
+</svg>

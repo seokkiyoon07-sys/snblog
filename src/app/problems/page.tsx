@@ -89,6 +89,30 @@ export default function ProblemsPage() {
         </p>
       </div>
 
+      {/* 수학 개념서 바로가기 배너 */}
+      <section aria-label="22개정 수학 개념서">
+        <Link
+          href="/problems/concepts"
+          className="group flex flex-col justify-between gap-4 border border-stone-300 bg-[#faf9f5] p-6 transition hover:border-stone-900 dark:border-stone-700 dark:bg-stone-900/50 dark:hover:border-stone-300 sm:flex-row sm:items-center"
+        >
+          <div className="space-y-1">
+            <div className="text-xs font-medium text-stone-500 dark:text-stone-400">
+              22개정 교육과정 · 중학 필수 ~ 고등 수학 54개 단원
+            </div>
+            <h2 className="font-serif text-xl font-bold text-stone-950 dark:text-white">
+              눈으로 이해하는 22개정 수학 개념서
+            </h2>
+            <p className="text-sm text-stone-600 dark:text-stone-300">
+              수능 필수 중학수학과 공통수학1·2, 대수, 미적분Ⅰ, 확률과 통계 전
+              단원을 도표·예제·자주 하는 실수·핵심 요약으로 정리했습니다.
+            </p>
+          </div>
+          <span className="inline-flex shrink-0 items-center justify-center border border-stone-900 bg-stone-900 px-5 py-2 text-sm font-medium text-white transition group-hover:bg-stone-700 dark:border-stone-200 dark:bg-stone-200 dark:text-stone-950">
+            개념서 열기 →
+          </span>
+        </Link>
+      </section>
+
       {pinnedPosts.length > 0 && (
         <section aria-labelledby="problems-pinned" className="space-y-4">
           <h2

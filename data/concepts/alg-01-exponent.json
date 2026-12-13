@@ -1,0 +1,252 @@
+{
+  "slug": "alg-01-exponent",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 1,
+  "unit_name": "지수",
+  "subtitle": "거듭제곱근의 정확한 정의부터 실수 지수의 확장까지",
+  "tagline": "표를 외우지 마세요. 그래프 교점 2개와 ‘조건 체크’ 습관이면 지수는 흔들리지 않습니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 기초 ~ 수능 쉬운 3점·사고력 확장",
+  "standards": ["[12대수01-01]", "[12대수01-02]", "[12대수01-03]"],
+  "sources": ["22개정 ·천재 대수 교과서", "SN 실전 사고력 구성"],
+  "linked_basic_set_id": "ae6e73c7-eaf5-4bc9-8209-cff89ed0cc18",
+  "linked_basic_set_title": "대수 SN기초훈련 01단원 — 지수 (150제)",
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "피아노 12평균율과 정육면체 부피 2의 비밀",
+    "body": "현대 피아노의 <b>12평균율 모델</b>에서는 1번 도(C)에서 다음 옥타브 13번 도(C')까지 반음을 <b>12번 이동</b>하면 소리의 진동수가 정확히 <b>2배</b>($K \\to 2K$, 단 $K\\gt 0$)가 됩니다. 잠깐 멈춰 생각해 볼까요? <b>반음 한 칸 올라갈 때 진동수의 비를 양수 $r$이라 하면, 어떤 방정식이 세워질까요?</b><br/><br/>같은 비율 $r$을 12번 곱해 2가 되어야 하므로 $r^{12} = 2\\;(r\\gt 0)$, 즉 $r = \\sqrt[12]{2} = 2^{\\frac{1}{12}}$입니다. (기준 도가 1번 건반일 때 $n$번 건반의 진동수는 $f(n) = K \\cdot 2^{\\frac{n-1}{12}}$)<br/><br/>또 하나, 부피가 $2$인 정육면체의 한 모서리 길이 $x\\;(x\\gt 0)$는 $x^3 = 2$를 만족합니다. 중학교 때까지 지수는 자연수 범위에서만 다뤘지만, 현실과 함수의 세계는 정수·유리수·실수 지수 전체를 요구합니다. <b>지수 단원은 지수법칙을 유지하면서 지수의 범위를 실수 전체로 확장하는 논리 프로젝트</b>입니다.",
+    "figure_title": "피아노 1옥타브 · 12평균율 진동수 모델 $\\; f(n) = K \\cdot 2^{\\frac{n-1}{12}}$ ($K\\gt 0$)",
+    "svg": "<svg role=\"img\" aria-label=\"피아노 1옥타브 12평균율 건반 도표: 1번 도(K)에서 반음 12번 이동해 13번 도(2K)로 진동수가 2배가 됨\" viewBox=\"0 0 640 182\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"48\" y=\"30\" width=\"68\" height=\"110\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"82.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">C</text><text x=\"82.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#1</text><text x=\"82.0\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">K</text><rect x=\"116\" y=\"30\" width=\"68\" height=\"110\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1\"/><text x=\"150.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">D</text><text x=\"150.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#3</text><rect x=\"184\" y=\"30\" width=\"68\" height=\"110\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1\"/><text x=\"218.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">E</text><text x=\"218.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#5</text><rect x=\"252\" y=\"30\" width=\"68\" height=\"110\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1\"/><text x=\"286.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">F</text><text x=\"286.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#6</text><rect x=\"320\" y=\"30\" width=\"68\" height=\"110\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1\"/><text x=\"354.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">G</text><text x=\"354.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#8</text><rect x=\"388\" y=\"30\" width=\"68\" height=\"110\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1\"/><text x=\"422.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">A</text><text x=\"422.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#10</text><rect x=\"456\" y=\"30\" width=\"68\" height=\"110\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1\"/><text x=\"490.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">B</text><text x=\"490.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#12</text><rect x=\"524\" y=\"30\" width=\"68\" height=\"110\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"558.0\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">C'</text><text x=\"558.0\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">#13</text><text x=\"558.0\" y=\"21\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">2K</text>\n  <rect x=\"97.0\" y=\"30\" width=\"38\" height=\"66\" fill=\"#111318\" rx=\"1.5\"/><text x=\"116.0\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e4e4e7\">#2</text><rect x=\"165.0\" y=\"30\" width=\"38\" height=\"66\" fill=\"#111318\" rx=\"1.5\"/><text x=\"184.0\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e4e4e7\">#4</text><rect x=\"301.0\" y=\"30\" width=\"38\" height=\"66\" fill=\"#111318\" rx=\"1.5\"/><text x=\"320.0\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e4e4e7\">#7</text><rect x=\"369.0\" y=\"30\" width=\"38\" height=\"66\" fill=\"#111318\" rx=\"1.5\"/><text x=\"388.0\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e4e4e7\">#9</text><rect x=\"437.0\" y=\"30\" width=\"38\" height=\"66\" fill=\"#111318\" rx=\"1.5\"/><text x=\"456.0\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" fill=\"#e4e4e7\">#11</text>\n  <path d=\"M 82 148 Q 99 162 116 148\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-end=\"url(#p-arr)\"/>\n  <path d=\"M 82 160 L 82 168 L 558 168 L 558 160\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.1\"/>\n  <rect x=\"248\" y=\"158\" width=\"144\" height=\"20\" fill=\"#f8f9fb\"/>\n  <text x=\"320\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">반음 12번 이동 = 1옥타브</text>\n</svg>",
+    "figure_caption": "반음 1칸 이동: $r^{12} = 2\\;(r\\gt 0) \\implies r = 2^{\\frac{1}{12}} = \\sqrt[12]{2}$ &nbsp;&nbsp;·&nbsp;&nbsp; 반음 12번 이동: $K \\to 2K$",
+    "roadmap": [
+      {
+        "step": "01. 지수 (지금 여기)",
+        "desc": "거듭제곱근의 정의·성질과 실수 지수로의 논리적 확장"
+      },
+      {
+        "step": "02. 로그",
+        "desc": "$a^x = N$에서 지수 $x$를 주인공으로 꺼내는 역연산 언어"
+      },
+      {
+        "step": "03. 지수함수",
+        "desc": "실수 지수 $a^x$를 좌표평면에 그려 단조성·일대일성을 분석"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "거듭제곱근의 뜻, 그래프 교점, 기호 $\\sqrt[n]{a}$의 정의",
+      "tldr": "‘$a$의 $n$제곱근’은 방정식 $x^n = a$의 해이고, 기호 $\\sqrt[n]{a}$는 짝수 $n$($a \\ge 0$)이면 음이 아닌 실근(양의 실근 또는 $0$), 홀수 $n$이면 유일한 실근을 뜻한다(짝수 $n$·$a \\lt 0$이면 실수 범위 정의 불가).",
+      "concept_html": "<p>먼저 전제 조건부터 확실히 선언합니다. <b>$n$은 $2$ 이상의 자연수, $a$는 실수</b>일 때:</p><div class='formula-box'><div class='cond-tag'>정의 · $n \\ge 2$ 자연수, $a \\in \\mathbb{R}$</div>$$\\text{‘}a\\text{의 }n\\text{제곱근’} \\;\\Longleftrightarrow\\; n\\text{제곱하여 }a\\text{가 되는 수} \\;\\Longleftrightarrow\\; \\text{방정식 } x^n = a \\text{ 의 근}$$</div><p>복소수 범위에서 방정식 $x^n = a$는 $a \\neq 0$이면 서로 다른 복소수 근이 $n$개 존재함이 알려져 있습니다(참고: 대수학의 기본정리). 단, <b>$a = 0$일 때는 서로 다른 근이 $x = 0$ 하나뿐</b>이고 중복도가 $n$인 $n$중근입니다.</p><p>실수인 $n$제곱근의 개수는 표를 외우지 말고 <b>곡선 $y = x^n$과 가로선 $y = a$의 교점 개수</b>로 바로 읽어 내세요.</p><ul><li><b>$n$이 짝수 ($y = x^2, x^4, \\dots$, U자형 아래로 볼록)</b>: $a\\gt 0$이면 <b>2개</b>, $a=0$이면 <b>1개</b>($x=0$), $a\\lt 0$이면 <b>0개</b>(교점 없음).</li><li><b>$n$이 홀수 ($y = x^3, x^5, \\dots$, S자형 증가 곡선)</b>: 모든 실수 $a$에 대해 교점이 <b>항상 1개</b>.</li></ul><div class='formula-box'><div class='cond-tag'>기호 $\\sqrt[n]{a}$의 정확한 정의 (부호 규칙)</div><ul><li><b>$n$ 짝수, $a \\gt  0$</b>: 두 실근 중 <b>양의 실근</b>을 $\\sqrt[n]{a}$, 음의 실근을 $-\\sqrt[n]{a}$로 쓴다.</li><li><b>$n$ 짝수, $a = 0$</b>: $\\sqrt[n]{0} = 0$으로 쓴다.</li><li><b>$n$ 짝수, $a \\lt  0$</b>: 실근이 없으므로 <b>$\\sqrt[n]{a}$는 실수 범위에서 정의되지 않는다.</b></li><li><b>$n$ 홀수, 모든 실수 $a$</b>: 하나뿐인 실근을 $\\sqrt[n]{a}$로 쓴다. (예: $\\sqrt[3]{-8} = -2$)</li></ul></div><p>이제 시험에서 가장 자주 헷갈리는 <b>‘$a$의 $n$제곱근’</b>(방정식의 해)과 <b>‘$n$제곱근 $a$’</b>(기호 $\\sqrt[n]{a}$의 값)를 네 가지 대표 사례로 구별해 보세요.</p><table class='cmp-table'><thead><tr><th>표현</th><th>$a=16, n=4$</th><th>$a=0, n=4$</th><th>$a=-16, n=4$</th><th>$a=-8, n=3$</th></tr></thead><tbody><tr><td><b>$a$의 $n$제곱근 (실수)</b></td><td>$2, -2$ (2개)</td><td>$0$ (1개)</td><td>없음 (0개)</td><td>$-2$ (1개)</td></tr><tr><td><b>$n$제곱근 $a$ ($\\sqrt[n]{a}$)</b></td><td>$\\sqrt[4]{16} = 2$</td><td>$\\sqrt[4]{0} = 0$</td><td><b>실수 범위 정의 불가</b></td><td>$\\sqrt[3]{-8} = -2$</td></tr></tbody></table>",
+      "figure_title": "곡선 $y = x^n$과 가로선 $y = a$의 교점 개수 ($n$: 짝수 vs 홀수 대표 그림)",
+      "svg": "<svg role=\"img\" aria-label=\"짝수차 대표 y=x^2 곡선과 홀수차 대표 y=x^3 곡선에서 가로선 y=a와의 교점 개수를 비교한 그래프\" viewBox=\"0 0 650 248\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:650px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"g-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#71717a\"/>\n    </marker>\n  </defs>\n  <line x1=\"56.0\" y1=\"48\" x2=\"56.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"372.0\" y1=\"48\" x2=\"372.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"102.0\" y1=\"48\" x2=\"102.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"420.0\" y1=\"48\" x2=\"420.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"148.0\" y1=\"48\" x2=\"148.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"468.0\" y1=\"48\" x2=\"468.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"194.0\" y1=\"48\" x2=\"194.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"516.0\" y1=\"48\" x2=\"516.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"240.0\" y1=\"48\" x2=\"240.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"564.0\" y1=\"48\" x2=\"564.0\" y2=\"226\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"224.0\" x2=\"260\" y2=\"224.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"178.0\" x2=\"260\" y2=\"178.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"132.0\" x2=\"260\" y2=\"132.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"40\" y1=\"86.0\" x2=\"260\" y2=\"86.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"358\" y1=\"210.0\" x2=\"578\" y2=\"210.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"358\" y1=\"172.0\" x2=\"578\" y2=\"172.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"358\" y1=\"134.0\" x2=\"578\" y2=\"134.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"358\" y1=\"96.0\" x2=\"578\" y2=\"96.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/><line x1=\"358\" y1=\"58.0\" x2=\"578\" y2=\"58.0\" stroke=\"#eceae4\" stroke-width=\"0.9\"/>\n\n  <!-- LEFT: n EVEN representative -->\n  <text x=\"18\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#111318\">Case 1. n 짝수 (대표: y = x²)</text>\n  <line x1=\"34\" y1=\"178.0\" x2=\"274\" y2=\"178.0\" stroke=\"#71717a\" stroke-width=\"1.1\" marker-end=\"url(#g-arr)\"/>\n  <line x1=\"148.0\" y1=\"230\" x2=\"148.0\" y2=\"42\" stroke=\"#71717a\" stroke-width=\"1.1\" marker-end=\"url(#g-arr)\"/>\n  <text x=\"280\" y=\"182.0\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text>\n  <text x=\"155.0\" y=\"46\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text>\n  <text x=\"134.0\" y=\"193.0\" font-size=\"11\" fill=\"#71717a\">O</text>\n\n  <path d=\"M 73.5,57.3 L 75.3,63.2 L 77.2,69.0 L 79.1,74.7 L 80.9,80.2 L 82.8,85.6 L 84.7,90.8 L 86.5,95.8 L 88.4,100.7 L 90.2,105.5 L 92.1,110.1 L 94.0,114.5 L 95.8,118.8 L 97.7,123.0 L 99.6,127.0 L 101.4,130.8 L 103.3,134.5 L 105.2,138.1 L 107.0,141.5 L 108.9,144.7 L 110.7,147.8 L 112.6,150.8 L 114.5,153.6 L 116.3,156.2 L 118.2,158.7 L 120.1,161.0 L 121.9,163.2 L 123.8,165.2 L 125.6,167.1 L 127.5,168.9 L 129.4,170.5 L 131.2,171.9 L 133.1,173.2 L 135.0,174.3 L 136.8,175.3 L 138.7,176.1 L 140.5,176.8 L 142.4,177.3 L 144.3,177.7 L 146.1,177.9 L 148.0,178.0 L 149.9,177.9 L 151.7,177.7 L 153.6,177.3 L 155.5,176.8 L 157.3,176.1 L 159.2,175.3 L 161.0,174.3 L 162.9,173.2 L 164.8,171.9 L 166.6,170.5 L 168.5,168.9 L 170.4,167.1 L 172.2,165.2 L 174.1,163.2 L 175.9,161.0 L 177.8,158.7 L 179.7,156.2 L 181.5,153.6 L 183.4,150.8 L 185.3,147.8 L 187.1,144.7 L 189.0,141.5 L 190.8,138.1 L 192.7,134.5 L 194.6,130.8 L 196.4,127.0 L 198.3,123.0 L 200.2,118.8 L 202.0,114.5 L 203.9,110.1 L 205.8,105.5 L 207.6,100.7 L 209.5,95.8 L 211.3,90.8 L 213.2,85.6 L 215.1,80.2 L 216.9,74.7 L 218.8,69.0 L 220.7,63.2 L 222.5,57.3\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n\n  <line x1=\"44\" y1=\"111.8\" x2=\"262\" y2=\"111.8\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"92.8\" y1=\"111.8\" x2=\"92.8\" y2=\"178.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/>\n  <line x1=\"203.2\" y1=\"111.8\" x2=\"203.2\" y2=\"178.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/>\n  <circle cx=\"92.8\" cy=\"111.8\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n  <circle cx=\"203.2\" cy=\"111.8\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n  <rect x=\"210\" y=\"91.8\" width=\"92\" height=\"18\" rx=\"3\" fill=\"#eff4ff\"/>\n  <text x=\"256\" y=\"104.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">a &gt; 0 · 2개</text>\n\n  <circle cx=\"148.0\" cy=\"178.0\" r=\"3.8\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.1\"/>\n  <text x=\"254\" y=\"172.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#52525b\">a = 0 · 1개</text>\n\n  <line x1=\"44\" y1=\"207.9\" x2=\"262\" y2=\"207.9\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/>\n  <rect x=\"210\" y=\"188.9\" width=\"92\" height=\"18\" rx=\"3\" fill=\"#fef2f2\"/>\n  <text x=\"256\" y=\"201.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">a &lt; 0 · 0개</text>\n\n  <line x1=\"322\" y1=\"14\" x2=\"322\" y2=\"236\" stroke=\"#e4e4e7\" stroke-width=\"1\"/>\n\n  <!-- RIGHT: n ODD representative -->\n  <text x=\"342\" y=\"24\" font-size=\"12.5\" font-weight=\"700\" fill=\"#111318\">Case 2. n 홀수 (대표: y = x³)</text>\n  <line x1=\"352\" y1=\"134.0\" x2=\"590\" y2=\"134.0\" stroke=\"#71717a\" stroke-width=\"1.1\" marker-end=\"url(#g-arr)\"/>\n  <line x1=\"468.0\" y1=\"230\" x2=\"468.0\" y2=\"42\" stroke=\"#71717a\" stroke-width=\"1.1\" marker-end=\"url(#g-arr)\"/>\n  <text x=\"596\" y=\"138.0\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">x</text>\n  <text x=\"475.0\" y=\"46\" font-size=\"11.5\" font-style=\"italic\" fill=\"#52525b\">y</text>\n  <text x=\"454.0\" y=\"149.0\" font-size=\"11\" fill=\"#71717a\">O</text>\n\n  <path d=\"M 404.2,223.4 L 405.8,216.9 L 407.4,210.6 L 408.9,204.8 L 410.5,199.2 L 412.1,193.9 L 413.7,188.9 L 415.3,184.2 L 416.9,179.8 L 418.5,175.6 L 420.1,171.7 L 421.7,168.1 L 423.3,164.7 L 424.9,161.5 L 426.5,158.6 L 428.1,155.8 L 429.7,153.3 L 431.3,151.0 L 432.9,148.9 L 434.5,146.9 L 436.1,145.2 L 437.7,143.6 L 439.3,142.1 L 440.9,140.9 L 442.5,139.7 L 444.1,138.7 L 445.7,137.8 L 447.3,137.1 L 448.8,136.4 L 450.4,135.9 L 452.0,135.4 L 453.6,135.0 L 455.2,134.7 L 456.8,134.5 L 458.4,134.3 L 460.0,134.2 L 461.6,134.1 L 463.2,134.0 L 464.8,134.0 L 466.4,134.0 L 468.0,134.0 L 469.6,134.0 L 471.2,134.0 L 472.8,134.0 L 474.4,133.9 L 476.0,133.8 L 477.6,133.7 L 479.2,133.5 L 480.8,133.3 L 482.4,133.0 L 484.0,132.6 L 485.6,132.1 L 487.2,131.6 L 488.7,130.9 L 490.3,130.2 L 491.9,129.3 L 493.5,128.3 L 495.1,127.1 L 496.7,125.9 L 498.3,124.4 L 499.9,122.8 L 501.5,121.1 L 503.1,119.1 L 504.7,117.0 L 506.3,114.7 L 507.9,112.2 L 509.5,109.4 L 511.1,106.5 L 512.7,103.3 L 514.3,99.9 L 515.9,96.3 L 517.5,92.4 L 519.1,88.2 L 520.7,83.8 L 522.3,79.1 L 523.9,74.1 L 525.5,68.8 L 527.1,63.2 L 528.6,57.4 L 530.2,51.1 L 531.8,44.6\" fill=\"none\" stroke=\"#111318\" stroke-width=\"2.2\"/>\n\n  <line x1=\"364\" y1=\"86.5\" x2=\"580\" y2=\"86.5\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"519.7\" y1=\"86.5\" x2=\"519.7\" y2=\"134.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/>\n  <circle cx=\"519.7\" cy=\"86.5\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n  <rect x=\"530\" y=\"66.5\" width=\"92\" height=\"18\" rx=\"3\" fill=\"#eff4ff\"/>\n  <text x=\"576\" y=\"79.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">a &gt; 0 · 1개</text>\n\n  <circle cx=\"468.0\" cy=\"134.0\" r=\"3.8\" fill=\"#111318\" stroke=\"#ffffff\" stroke-width=\"1.1\"/>\n  <text x=\"572\" y=\"128.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#52525b\">a = 0 · 1개</text>\n\n  <line x1=\"364\" y1=\"181.5\" x2=\"580\" y2=\"181.5\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"416.3\" y1=\"181.5\" x2=\"416.3\" y2=\"134.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/>\n  <circle cx=\"416.3\" cy=\"181.5\" r=\"4.2\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"1.2\"/>\n  <rect x=\"530\" y=\"186.5\" width=\"92\" height=\"18\" rx=\"3\" fill=\"#eff4ff\"/>\n  <text x=\"576\" y=\"199.5\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">a &lt; 0 · 1개</text>\n</svg>",
+      "figure_caption": "교점에서 $x$축으로 내린 수선의 발의 $x$좌표가 곧 방정식 $x^n = a$의 실근이다. &nbsp;|&nbsp; 짝수 $n$: $a\\gt 0 \\Rightarrow \\pm\\sqrt[n]{a}$(2개), $a=0 \\Rightarrow 0$(1개), $a\\lt 0 \\Rightarrow$ 0개 &nbsp;·&nbsp; 홀수 $n$: 항상 $\\sqrt[n]{a}$(1개)",
+      "worked_example": {
+        "title": "실수인 거듭제곱근의 개수 함수 $f(n)$",
+        "problem": "$2$ 이상의 자연수 $n$에 대하여 $(n-5)$의 $n$제곱근 중 실수인 것의 개수를 $f(n)$이라 할 때, $\\displaystyle\\sum_{n=2}^{10} f(n)$의 값을 구하시오.",
+        "idea": "실근 개수는 밑에 해당하는 $(n-5)$의 <b>부호</b>와 차수 $n$의 <b>홀짝</b> 두 가지로만 결정된다. 먼저 $(n-5)$의 부호가 바뀌는 기준점 $n=5$로 구간을 나눈다.",
+        "steps": [
+          "$n-5 \\lt  0$ ($n = 2, 3, 4$): 짝수 $n$이면 $0$개, 홀수 $n$이면 $1$개이므로 $f(2)=0,\\; f(3)=1,\\; f(4)=0$.",
+          "$n-5 = 0$ ($n = 5$): $0$의 $5$제곱근 중 실수는 $0$ 하나이므로 $f(5) = 1$.",
+          "$n-5 \\gt  0$ ($n = 6, 7, 8, 9, 10$): 짝수 $n$이면 $2$개, 홀수 $n$이면 $1$개이므로 $f(6)=f(8)=f(10)=2,\\; f(7)=f(9)=1$.",
+          "따라서 $\\displaystyle\\sum_{n=2}^{10} f(n) = (0+1+0) + 1 + (2+1+2+1+2) = 10$."
+        ],
+        "why": "‘$n$에 따라 밑의 부호와 차수의 홀짝이 동시에 변할 때’는 부호 기준점($n=5$)으로 먼저 자른 뒤 각 구간에서 그래프 교점을 세면 빠뜨림 없이 정리됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 정의 확인 vs 그래프 유도",
+        "title": "근호 문장을 만나면 ‘차수의 홀짝 × 근호 안 부호’부터 확인하라",
+        "body": "‘$a$의 $n$제곱근 $\\iff x^n=a$의 근’은 정의이므로 그대로 기억하되, 실근 개수 표는 외우지 말고 <b>$y=x^n$과 $y=a$의 교점 그림에서 즉시 유도하는 그래프 유도 습관</b>로 익히세요. 또한 문장에 ‘~의 $n$제곱근’처럼 조사 ‘의’가 있으면 방정식 $x^n=a$를, ‘$n$제곱근 $a$’처럼 ‘의’가 없으면 기호 $\\sqrt[n]{a}$의 정의 가능 여부부터 확인하세요."
+      },
+      "think_break": {
+        "question": "다음 두 문장 중 참인 것은? ① ‘$-8$의 세제곱근은 $-2$뿐이다.’ vs ② ‘$-8$의 세제곱근 중 실수인 것은 $-2$뿐이다.’ (추가: ‘$\\sqrt{16}$의 제곱근’은?)",
+        "hint": "‘중 실수인 것’이라는 제한이 있는지, 그리고 $\\sqrt{16}$을 먼저 숫자로 바꿨는지 확인해 보세요.",
+        "answer": "②번만 참! 그리고 ‘$\\sqrt{16}$의 제곱근’은 $\\pm 2$입니다.",
+        "explanation": "①은 $x^3=-8$의 허근 $1\\pm\\sqrt{3}i$를 빠뜨려 거짓입니다. 또 $\\sqrt{16} = 4$이므로 ‘$\\sqrt{16}$의 제곱근’은 곧 ‘$4$의 제곱근’, 즉 $x^2=4$의 해인 $\\pm 2$가 됩니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #15",
+        "label": "거듭제곱근의 뜻과 계산 · 실수인 거듭제곱근의 개수"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "거듭제곱근의 성질 5종, $\\sqrt[n]{a^n}$ 정리, 대소 비교",
+      "tldr": "양수 조건($a\\gt 0, b\\gt 0$)에서 거듭제곱근의 성질 5종이 성립한다. 증명 열쇠는 ‘양수인 $n$제곱근의 유일성’ 하나!",
+      "concept_html": "<p>22개정 성취기준 <b>[12대수01-01]</b>의 핵심인 거듭제곱근의 성질입니다. 반드시 <b>양수 밑 조건</b>을 먼저 확인하세요.</p><div class='formula-box'><div class='cond-tag'>거듭제곱근의 성질 · $a \\gt 0,\\; b \\gt 0$ 이고 $m$은 자연수(④에서는 $m \\ge 2$), $n, p \\ge 2$ 인 자연수</div>$$\\begin{aligned}\\text{① } &\\sqrt[n]{a}\\sqrt[n]{b} = \\sqrt[n]{ab} &\\qquad \\text{② } &\\frac{\\sqrt[n]{a}}{\\sqrt[n]{b}} = \\sqrt[n]{\\frac{a}{b}} \\\\\\text{③ } &(\\sqrt[n]{a})^m = \\sqrt[n]{a^m} &\\qquad \\text{④ } &\\sqrt[m]{\\sqrt[n]{a}} = \\sqrt[mn]{a} \\\\\\text{⑤ } &\\sqrt[np]{a^{mp}} = \\sqrt[n]{a^m} & &\\text{(근호 차수와 지수의 약분과 확장)}\\end{aligned}$$</div><p><b>왜 성립할까요? (한 줄 증명 논리)</b> ①을 예로 들어 봅시다. $a\\gt 0, b\\gt 0$이므로 $\\sqrt[n]{a}\\gt 0,\\; \\sqrt[n]{b}\\gt 0$이고, 따라서 곱 $\\sqrt[n]{a}\\sqrt[n]{b}$도 <b>양수</b>입니다. 이 양수를 $n$제곱해 보면 $(\\sqrt[n]{a}\\sqrt[n]{b})^n = (\\sqrt[n]{a})^n(\\sqrt[n]{b})^n = ab$입니다. <b>양수 $ab$의 양의 $n$제곱근은 오직 하나($\\sqrt[n]{ab}$)뿐</b>이므로 $\\sqrt[n]{a}\\sqrt[n]{b} = \\sqrt[n]{ab}$가 필연적으로 성립합니다! ②~⑤도 똑같은 논리로 증명됩니다.</p><p><b>주의! 밑이 음수일 수도 있는 $\\sqrt[n]{a^n}$ 정리</b> (공통수학1에서 $\\sqrt{-2}\\sqrt{-3} = -\\sqrt{6} \\neq \\sqrt{6}$이었던 이유와 같습니다!)</p><div class='formula-box'><div class='cond-tag'>실수 $a$, $n \\ge 2$ 인 자연수</div>$$\\sqrt[n]{a^n} = \\begin{cases} |a| & (n\\text{이 짝수}) \\\\ a & (n\\text{이 홀수}) \\end{cases}, \\qquad \\sqrt[n]{-a} = -\\sqrt[n]{a} \\;\\;(n\\text{이 홀수})$$</div>",
+      "worked_example": {
+        "title": "서로 다른 차수의 거듭제곱근 대소 비교",
+        "problem": "세 수 $A = \\sqrt{2},\\; B = \\sqrt[3]{3},\\; C = \\sqrt[6]{6}$의 대소를 비교하시오.",
+        "idea": "근호의 차수 $2, 3, 6$의 최소공배수 $6$으로 통일하거나, 세 수가 모두 양수이므로 똑같이 $6$제곱하여 비교한다.",
+        "steps": [
+          "$A, B, C$는 모두 양수이고, $x\\gt 0$에서 $y = x^6$은 증가하므로 $6$제곱해도 대소 관계(부등호 방향)가 그대로 유지된다.",
+          "$A^6 = (\\sqrt{2})^6 = 2^3 = 8$, $\\; B^6 = (\\sqrt[3]{3})^6 = 3^2 = 9$, $\\; C^6 = (\\sqrt[6]{6})^6 = 6$.",
+          "$6 \\lt  8 \\lt  9$이므로 $C^6 \\lt  A^6 \\lt  B^6$, 따라서 $C \\lt  A \\lt  B$ (즉 $\\sqrt[6]{6} \\lt  \\sqrt{2} \\lt  \\sqrt[3]{3}$)."
+        ],
+        "why": "양수 $u, v$에 대해 $u \\lt  v \\iff u^k \\lt  v^k\\;(k \\ge 1\\text{ 자연수})$가 성립하기 때문에, 근호 차수의 최소공배수만큼 거듭제곱해 정수로 비교할 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 조건 체크리스트",
+        "title": "근호 합치기 전 ‘밑이 모두 양수인가?’ 1초 점검",
+        "body": "거듭제곱근의 성질 ①~⑤는 <b>$a\\gt 0, b\\gt 0$</b>일 때만 쓸 수 있습니다. 만약 $\\sqrt[3]{-8} \\cdot \\sqrt[3]{-27}$처럼 홀수차 근호 안에 음수가 들어 있으면, 먼저 $\\sqrt[3]{-a} = -\\sqrt[3]{a}$를 이용해 마이너스를 근호 밖으로 빼내 <b>양수 밑으로 만든 뒤</b> 성질을 적용하는 것이 가장 안전합니다."
+      },
+      "think_break": {
+        "question": "$\\sqrt[4]{(-3)^4} + \\sqrt[3]{(-3)^3}$의 값은 얼마일까요? ($0$일까, $-6$일까?)",
+        "hint": "앞 항은 짝수차 근호($|a|$), 뒤 항은 홀수차 근호($a$)입니다.",
+        "answer": "정답은 $0$!",
+        "explanation": "짝수차 근호는 절댓값으로 나오므로 $\\sqrt[4]{(-3)^4} = |-3| = 3$, 홀수차 근호는 부호를 유지하므로 $\\sqrt[3]{(-3)^3} = -3$. 둘을 더하면 $3 + (-3) = 0$입니다."
+      },
+      "linked_items": {
+        "range": "#16 ~ #40",
+        "label": "거듭제곱근의 성질 · 중첩 근호 · 대소 비교"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "지수의 확장과 지수법칙 — 지수가 자유를 얻는 대신 밑이 세금을 낸다",
+      "tldr": "지수법칙을 보존하며 지수를 자연수→정수→유리수→실수로 넓힐수록, 밑의 조건은 모든 실수→$a\\ne 0$→$a\\gt 0$으로 좁아진다.",
+      "concept_html": "<p>지수를 확장하는 단 하나의 원칙은 <b>기존의 지수법칙 $a^m a^n = a^{m+n},\\; (a^m)^n = a^{mn}$이 깨지지 않도록 정의하는 것</b>입니다.</p><ol><li><b>정수 지수 (전제: $a \\neq 0$, $n$은 양의 정수)</b>:<br/>$a^m \\cdot a^0 = a^m$의 양변을 $a^m$으로 나누려면 처음부터 <b>$a \\neq 0$</b>이어야 하며, 이때 <b>$a^0 = 1$</b>로 정의됩니다. 마찬가지로 $a^n \\cdot a^{-n} = a^0 = 1$에서 <b>$a^{-n} = \\dfrac{1}{a^n}$</b>을 얻습니다. ($0^0$과 $0^{-n}$은 정의하지 않습니다.) 덕분에 $a^m \\div a^n = a^{m-n}$이 $m \\lt  n$일 때도 하나의 식으로 통일되며, <b>정수 지수 단계에서는 $(-2)^{-3} = -\\dfrac{1}{8}$처럼 음수 밑도 여전히 쓸 수 있습니다.</b></li><li><b>유리수 지수 (전제: $a \\gt  0$, $m$은 정수, $n$은 $2$ 이상의 자연수)</b>:<br/>먼저 <b>$a \\gt  0$을 선언</b>한 뒤, $x^n = a^m$의 유일한 양의 실근으로 유리수 지수를 정의합니다.<div class='formula-box'><div class='cond-tag'>정의 · $a \\gt 0,\\; m \\in \\mathbb{Z},\\; n \\ge 2$ 자연수</div>$$a^{\\frac{1}{n}} = \\sqrt[n]{a}, \\qquad a^{\\frac{m}{n}} = \\sqrt[n]{a^m} = (\\sqrt[n]{a})^m$$</div><b>왜 반드시 $a \\gt  0$이어야 할까요?</b> 두 가지 치명적 이유 때문입니다.<br/>① <b>분수 표현의 일관성(잘 정의됨) 붕괴</b>: $\\dfrac{1}{3} = \\dfrac{2}{6}$인데 밑이 음수면 $$(-8)^{\\frac{1}{3}} = \\sqrt[3]{-8} = -2 \\quad\\neq\\quad (-8)^{\\frac{2}{6}} = \\sqrt[6]{(-8)^2} = \\sqrt[6]{64} = 2$$처럼 같은 유리수인데 값이 달라집니다! 반면 $a\\gt 0$이면 $\\frac{m}{n} = \\frac{p}{q}$일 때 양의 두 후보의 $nq$제곱이 $a^{mq} = a^{pn}$으로 같아 표현과 무관하게 값이 유일합니다.<br/>② <b>지수법칙 붕괴</b>: $\\bigl((-2)^2\\bigr)^{\\frac{1}{2}} = 4^{\\frac{1}{2}} = 2 \\neq (-2)^{2\\cdot\\frac{1}{2}} = -2$.</li><li><b>실수 지수 (전제: $a \\gt  0, b \\gt  0$, $x, y$는 실수)</b>:<br/>$3^{\\sqrt{2}}$는 $1.41 \\lt  \\sqrt{2} \\lt  1.42$, $1.414 \\lt  \\sqrt{2} \\lt  1.415$처럼 $\\sqrt{2}$에 아래·위로 한없이 가까워지는 유리수 지수를 잡을 때, 어떤 유리수 열을 고르더라도 거듭제곱값이 <b>하나의 일정한 실수에 한없이 가까워진다</b>는 사실로 정의합니다(엄밀한 극한 정의는 미적분에서 다룹니다). 이제 $a\\gt 0, b\\gt 0$일 때 모든 실수 $x, y$에 대해 지수법칙 4종이 성립합니다.<div class='formula-box'><div class='cond-tag'>실수 지수법칙 · $a \\gt 0,\\; b \\gt 0,\\; x, y \\in \\mathbb{R}$</div>$$a^x a^y = a^{x+y}, \\quad a^x \\div a^y = a^{x-y}, \\quad (a^x)^y = a^{xy}, \\quad (ab)^x = a^x b^x$$</div></li></ol>",
+      "figure_title": "지수 범위 확장에 따른 밑($a$)의 조건 변화 — 지수가 자유를 얻는 대신 밑이 세금을 낸다",
+      "diagram_html": "<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;text-align:left;\">\n  <div style=\"background:#ffffff;border:1px solid #e4e4e7;border-radius:14px;padding:14px;\">\n    <div style=\"font-size:10.5px;font-weight:700;color:#71717a;letter-spacing:.06em;\">STEP 01</div>\n    <div style=\"margin-top:4px;font-size:14px;font-weight:800;color:#111318;\">자연수 지수</div>\n    <div style=\"margin-top:6px;font-size:12.5px;color:#52525b;\">$n = 1, 2, 3, \\dots$</div>\n    <div style=\"margin-top:10px;padding-top:8px;border-top:1px solid #f4f4f5;font-size:12px;font-weight:700;color:#111318;\">밑 $a$: 모든 실수</div>\n  </div>\n  <div style=\"background:#ffffff;border:1px solid #e4e4e7;border-radius:14px;padding:14px;\">\n    <div style=\"font-size:10.5px;font-weight:700;color:#71717a;letter-spacing:.06em;\">STEP 02</div>\n    <div style=\"margin-top:4px;font-size:14px;font-weight:800;color:#111318;\">정수 지수</div>\n    <div style=\"margin-top:6px;font-size:12.5px;color:#52525b;\">$a^0 = 1,\\; a^{-n} = \\dfrac{1}{a^n}$</div>\n    <div style=\"margin-top:10px;padding-top:8px;border-top:1px solid #f4f4f5;font-size:12px;font-weight:700;color:#2563eb;\">밑 $a \\neq 0$ (음수 OK!)</div>\n  </div>\n  <div style=\"background:#ffffff;border:1px solid #bfdbfe;border-radius:14px;padding:14px;\">\n    <div style=\"font-size:10.5px;font-weight:700;color:#2563eb;letter-spacing:.06em;\">STEP 03</div>\n    <div style=\"margin-top:4px;font-size:14px;font-weight:800;color:#111318;\">유리수 지수</div>\n    <div style=\"margin-top:6px;font-size:12.5px;color:#52525b;\">$a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$</div>\n    <div style=\"margin-top:10px;padding-top:8px;border-top:1px solid #eff6ff;font-size:12px;font-weight:700;color:#2563eb;\">밑 $a \\gt  0$ (음수 탈락)</div>\n  </div>\n  <div style=\"background:#eff4ff;border:1.5px solid #2563eb;border-radius:14px;padding:14px;color:#111318;\">\n    <div style=\"font-size:10.5px;font-weight:700;color:#2563eb;letter-spacing:.06em;\">STEP 04</div>\n    <div style=\"margin-top:4px;font-size:14px;font-weight:800;color:#111318;\">실수 지수</div>\n    <div style=\"margin-top:6px;font-size:12.5px;color:#3f3f46;\">$3^{\\sqrt{2}}$까지 확장</div>\n    <div style=\"margin-top:10px;padding-top:8px;border-top:1px solid #bfdbfe;font-size:12px;font-weight:700;color:#1d4ed8;\">밑 $a \\gt  0$ 유지</div>\n  </div>\n</div>",
+      "figure_caption": "정수 지수까지는 음수 밑(예: $(-2)^{-3}=-\\frac{1}{8}$)이 가능하지만, 유리수·실수 지수부터는 $a\\gt 0$ 조건이 필수다.",
+      "worked_example": {
+        "title": "중첩 근호를 유리수 지수로 변환해 간단히 하기",
+        "problem": "$a \\gt  0$일 때, $\\sqrt{a\\sqrt{a\\sqrt{a}}}$를 $a^k$ 꼴로 나타내시오.",
+        "idea": "밑 $a \\gt  0$이 보장되어 있으므로, 안쪽 근호부터 차례로 유리수 지수($\\frac{1}{2}$제곱)로 바꾸어 지수법칙을 적용한다.",
+        "steps": [
+          "가장 안쪽: $a\\sqrt{a} = a^1 \\cdot a^{\\frac{1}{2}} = a^{\\frac{3}{2}}$.",
+          "가운데 근호: $a\\sqrt{a\\sqrt{a}} = a \\cdot (a^{\\frac{3}{2}})^{\\frac{1}{2}} = a^1 \\cdot a^{\\frac{3}{4}} = a^{\\frac{7}{4}}$.",
+          "바깥 근호: $\\sqrt{a\\sqrt{a\\sqrt{a}}} = (a^{\\frac{7}{4}})^{\\frac{1}{2}} = a^{\\frac{7}{8}}$. 따라서 $k = \\dfrac{7}{8}$."
+        ],
+        "why": "2절의 거듭제곱근 성질로 풀 수도 있지만, $a\\gt 0$을 확인한 뒤 유리수 지수로 번역하면 지수의 덧셈과 곱셈만으로 일관되게 처리할 수 있습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 근호 ↔ 유리수 지수 번역",
+        "title": "양수 밑을 확인하면 모든 $\\sqrt[n]{a^m}$을 $a^{\\frac{m}{n}}$으로 번역하라",
+        "body": "양수 밑($a\\gt 0, b\\gt 0$)이 확인되는 순간, 복잡한 거듭제곱근 식을 전부 유리수 지수로 바꾸면 분수 사칙연산으로 통일됩니다. 단, 밑이 음수인 항이 섞여 있으면 절대 바로 분수 지수로 바꾸지 말고, <b>짝수 제곱 정리나 홀수 근호 부호 분리로 밑을 양수로 만든 뒤</b> 변환하세요."
+      },
+      "think_break": {
+        "question": "다음 계산에서 잘못된 등호는 어디일까요? $\\sqrt{(-2)^2} = (-2)^{\\frac{2}{2}} = (-2)^1 = -2$",
+        "hint": "유리수 지수 변환 공식 $\\sqrt[n]{a^m} = a^{\\frac{m}{n}}$이 성립하기 위한 밑의 조건을 떠올려 보세요.",
+        "answer": "첫 번째 등호 $\\sqrt{(-2)^2} = (-2)^{\\frac{2}{2}}$가 오류입니다!",
+        "explanation": "변환 공식 $\\sqrt[n]{a^m} = a^{\\frac{m}{n}}$은 <b>밑 $a \\gt  0$일 때만</b> 성립합니다. 음수 밑 $-2$에 이를 적용해 잘못된 결과 $-2$가 나왔습니다. 정확한 풀이는 $(-2)^2 = 2^2 = 4$로 밑을 먼저 양수로 바꾼 뒤 $\\sqrt{4} = 2$ (또는 $\\sqrt{(-2)^2} = |-2| = 2$)로 계산하는 것입니다."
+      },
+      "linked_items": {
+        "range": "#41 ~ #75",
+        "label": "정수·유리수·실수 지수의 확장과 지수법칙"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "개념에서 도구로 — 실전 식 변형 & 자연수 조건 역추적",
+      "tldr": "실전 3점 문항은 ① 역수 쌍 곱셈공식, ② 대칭 분수식, ③ 연쇄 등식 $=k$, ④ 소인수분해 지수 배수 조건의 4가지 도구로 정리된다.",
+      "concept_html": "<p>이제 개념을 실전 문제 풀이 도구로 전환합니다. 각 도구마다 <b>성립 조건</b>을 반드시 함께 기억하세요.</p><ul><li><b>도구 A — 서로 부호가 반대인 지수(역수 쌍)와 곱셈공식</b> <span class='cond-tag'>조건: $a \\gt 0,\\; t = a^{\\frac{1}{2}} + a^{-\\frac{1}{2}} \\ge 2$</span><br/>$u = a^{\\frac{1}{2}},\\; v = a^{-\\frac{1}{2}}$은 서로 역수($uv = 1$)입니다. 따라서 $u + v = t$일 때 $$a + a^{-1} = u^2 + v^2 = t^2 - 2, \\qquad a^{\\frac{3}{2}} + a^{-\\frac{3}{2}} = u^3 + v^3 = t^3 - 3t$$</li><li><b>도구 B — 대칭 분수식 정리</b> <span class='cond-tag'>조건: $a \\gt 0,\\; a^{2x} \\neq 1$</span><br/>분모·분자에 $a^x$를 곱해 음수 지수를 없애고 $a^{2x}$로 통일합니다: $$\\frac{a^x + a^{-x}}{a^x - a^{-x}} = \\frac{a^{2x} + 1}{a^{2x} - 1}$$</li><li><b>도구 C — 연쇄 등식 $a^x = b^y = c^z$ 치환</b> <span class='cond-tag'>조건: $a, b, c \\gt 0,\\; xyz \\neq 0,\\; k \\gt 0,\\; k \\neq 1$</span><br/>공통값을 $k$로 두면 $a = k^{\\frac{1}{x}},\\; b = k^{\\frac{1}{y}},\\; c = k^{\\frac{1}{z}}$이므로 $$k^{\\frac{1}{x} + \\frac{1}{y} - \\frac{1}{z}} = \\frac{ab}{c}$$ (참고: 마지막에 $k^A = k^B \\implies A = B$를 결론 내릴 때는 $k \\neq 1$과 <b>03단원 지수함수의 일대일성</b>을 사용합니다.)</li><li><b>도구 D — $N^{\\frac{m}{n}}$이 자연수가 될 조건</b> <span class='cond-tag'>조건: $N \\gt 1$ 자연수, 기약분수 $\\frac{m}{n}$ ($n \\ge 2$)</span><br/>$N$을 소인수분해했을 때 <b>모든 소인수의 지수에 $m$을 곱한 값이 $n$의 배수</b>가 되어야 합니다.</li></ul>",
+      "worked_example": {
+        "title": "거듭제곱근이 자연수가 되도록 하는 최소 자연수",
+        "problem": "$\\sqrt[3]{72k}$가 자연수가 되도록 하는 가장 작은 자연수 $k$의 값을 구하시오.",
+        "idea": "$72$를 소인수분해하여 세제곱근($\\frac{1}{3}$제곱) 밖으로 나오려면 모든 소인수의 지수가 $3$의 배수가 되어야 함을 이용한다.",
+        "steps": [
+          "$72 = 2^3 \\cdot 3^2$이므로 $\\sqrt[3]{72k} = (2^3 \\cdot 3^2 \\cdot k)^{\\frac{1}{3}} = 2 \\cdot (3^2 \\cdot k)^{\\frac{1}{3}}$.",
+          "이 값이 자연수가 되려면 $3^2 \\cdot k$의 모든 소인수의 지수가 $3$의 배수여야 한다.",
+          "소인수 $3$의 지수가 현재 $2$이므로, $3$의 배수로 만들기 위해 최소 $3^1$이 필요하다. 따라서 최소 자연수 $k = 3$."
+        ],
+        "why": "근호가 사라져 자연수가 된다는 것은 유리수 지수의 분모가 완전히 약분되어 정수가 된다는 뜻이므로, 소인수분해 지수의 배수 조건으로 직결됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · $= k$ 치환의 필연성",
+        "title": "지수의 역수 합($\\frac{1}{x}+\\frac{1}{y}$)이 보이면 공통 밑 $k$를 만들어라",
+        "body": "$2^x = 3^y = 6^z$에서 $\\frac{1}{x} + \\frac{1}{y} - \\frac{1}{z}$를 묻는다면, 지수를 역수($\\frac{1}{x}$)로 바꾸기 위해 양변을 $\\frac{1}{x}$제곱해야 하고, 그 지수들을 더하거나 빼려면 <b>밑이 같아야</b> 합니다. 그래서 공통값 $= k$를 도입하는 것이 필연적 발상입니다."
+      },
+      "think_break": {
+        "question": "$3^x = 5^y = 15^z$ ($xyz \\ne 0$)일 때, $\\dfrac{1}{x} + \\dfrac{1}{y} - \\dfrac{1}{z}$의 값을 구하고, 공통값 $k$가 왜 $1$이 될 수 없는지 설명해 보세요.",
+        "hint": "만약 $k = 1$이라면 $3^x = 1$에서 $x$는 얼마가 될까요?",
+        "answer": "값은 $0$이며, $k=1$이면 $x=y=z=0$이 되어 $xyz \\neq 0$에 모순입니다!",
+        "explanation": "$3^x = 5^y = 15^z = k$ ($k\\gt 0$)로 두면, $k=1$일 때 $x=y=z=0$이 되어 조건 $xyz\\neq 0$에 위배되므로 $k \\neq 1$입니다. $3 = k^{\\frac{1}{x}},\\; 5 = k^{\\frac{1}{y}},\\; 15 = k^{\\frac{1}{z}}$에서 $3\\times 5 = 15$이므로 $k^{\\frac{1}{x}+\\frac{1}{y}-\\frac{1}{z}} = 1 = k^0$. $k \\neq 1$이므로 $\\frac{1}{x}+\\frac{1}{y}-\\frac{1}{z} = 0$입니다."
+      },
+      "linked_items": {
+        "range": "#76 ~ #150",
+        "label": "곱셈공식 변형 · 분수식 · 연쇄 등식 · 자연수 조건 · 실생활 모델링"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "짝수차 근호 안의 음수 — 정의 불가 & 절댓값",
+      "wrong": "$\\sqrt[4]{(-2)^4} = -2$, 또는 ‘네제곱근 $-16$’이 실수로 존재한다.",
+      "missing_condition": "짝수차 $\\sqrt[n]{a^n} = |a|$이며, $a\\lt 0$이면 $\\sqrt[n]{a}$는 실수 범위에서 정의되지 않음",
+      "right": "$\\sqrt[4]{(-2)^4} = |-2| = 2$, 그리고 $\\sqrt[4]{-16}$은 실수 범위에서 정의되지 않는다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "음수 밑에 분수 약분·유리수 지수법칙 적용",
+      "wrong": "$(-8)^{\\frac{1}{3}} = (-8)^{\\frac{2}{6}} = \\sqrt[6]{64} = 2$",
+      "missing_condition": "유리수 지수 $a^{\\frac{m}{n}}$은 밑 $a \\gt  0$일 때만 정의됨",
+      "right": "유리수 지수는 밑이 양수($a \\gt 0$)일 때만 정의되므로 $(-8)^{\\frac{1}{3}}$ 자체가 정의되지 않는다. 거듭제곱근 $\\sqrt[3]{-8}$만 정의되며, 값은 $-\\sqrt[3]{8} = -2$이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "정수 지수에서의 밑 조건 혼동 ($0$ vs 음수)",
+      "wrong": "‘음의 지수가 있으면 밑이 양수여야 하므로 $(-2)^{-3}$은 정의되지 않는다.’ 또는 ‘$0^0 = 1$이다.’",
+      "missing_condition": "정수 지수의 밑 조건은 $a \\gt  0$이 아니라 $a \\neq 0$",
+      "right": "$(-2)^{-3} = -\\dfrac{1}{8}$은 정상 정의되며, 대신 $0^0$과 $0^{-n}$은 정의되지 않는다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "거듭제곱근 정의",
+      "math": "$a$의 $n$제곱근 $\\iff x^n = a$의 근",
+      "condition": "$n \\ge 2$ 자연수, $a \\in \\mathbb{R}$",
+      "counterexample": "$a=0$이면 서로 다른 근은 $0$ 하나($n$중근)"
+    },
+    {
+      "label": "기호 $\\sqrt[n]{a}$와 실근 개수",
+      "math": "짝수: $2/1/0$개 ($\\pm\\sqrt[n]{a}, 0$), 홀수: 항상 $1$개 ($\\sqrt[n]{a}$)",
+      "condition": "짝수 $n$일 때 $\\sqrt[n]{a}$는 $a \\ge 0$에서만 정의",
+      "counterexample": "$\\sqrt[4]{-16}$은 실수 범위 정의 불가"
+    },
+    {
+      "label": "거듭제곱근의 성질 5종",
+      "math": "$\\sqrt[n]{a}\\sqrt[n]{b}=\\sqrt[n]{ab},\\; (\\sqrt[n]{a})^m=\\sqrt[n]{a^m},\\; \\sqrt[m]{\\sqrt[n]{a}}=\\sqrt[mn]{a}$",
+      "condition": "$a \\gt  0,\\; b \\gt  0,\\; m, n \\ge 2$ 자연수",
+      "counterexample": "$\\sqrt{-2}\\sqrt{-3} = -\\sqrt{6} \\neq \\sqrt{6}$"
+    },
+    {
+      "label": "$\\sqrt[n]{a^n}$ 홀짝 정리",
+      "math": "$n$ 짝수 $\\to |a|$, $\\; n$ 홀수 $\\to a$",
+      "condition": "$a \\in \\mathbb{R},\\; n \\ge 2$ 자연수",
+      "counterexample": "$\\sqrt[4]{(-2)^4} = 2 \\neq -2$"
+    },
+    {
+      "label": "정수 지수",
+      "math": "$a^0 = 1,\\; a^{-n} = \\dfrac{1}{a^n}$",
+      "condition": "$a \\neq 0$ (음수 밑 가능!), $n$ 자연수",
+      "counterexample": "$0^0,\\; 0^{-2}$는 정의 불가"
+    },
+    {
+      "label": "유리수·실수 지수법칙",
+      "math": "$a^{\\frac{m}{n}}=\\sqrt[n]{a^m}$, $\\; a^x a^y = a^{x+y},\\; (a^x)^y = a^{xy}$",
+      "condition": "$a \\gt  0,\\; b \\gt  0,\\; x, y \\in \\mathbb{R}$",
+      "counterexample": "$(-8)^{\\frac{1}{3}} = -2 \\neq (-8)^{\\frac{2}{6}} = 2$"
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 우주와 종이접기",
+    "title": "A4 용지를 딱 42번만 접으면 지구에서 달까지 닿는다?",
+    "story": "<p>두께가 겨우 $0.1\\,\\text{mm}$인 평범한 A4 용지 한 장을 상상해 보자. 이 종이를 반으로 한 번 접으면 두께는 $0.2\\,\\text{mm}$, 두 번 접으면 $0.4\\,\\text{mm}$가 된다. ‘종이를 몇 번 접어 봤자 책 한 권 두께겠지’ 싶지만, $n$번 접었을 때의 두께는 $0.1 \\times 2^n\\,\\text{mm}$로 커진다. 겨우 <b>20번</b>만 접어도 에베레스트산보다 낮은 정도가 아니라 이미 $100\\,\\text{m}$가 넘는 초고층 빌딩 높이가 되고, <b>42번</b> 접으면 $0.1\\,\\text{mm} \\times 2^{42} \\approx 4.4 \\times 10^{11}\\,\\text{mm} = 44\\text{만}\\,\\text{km}$에 도달한다.</p><p>지구에서 달까지의 평균 거리가 약 $38.4\\text{만}\\,\\text{km}$이니, 종이 한 장을 고작 42번 접는 것만으로 달에 닿고도 남는 셈이다! 물리적으로는 종이가 찢어져 7~8번 이상 접기 어렵지만, 거듭제곱 $2^n$이 품은 <b>곱셈의 누적 폭발력</b>이 인간의 직관을 얼마나 아득히 뛰어넘는지 가장 선명하게 보여 주는 장면이다.</p>",
+    "takeaway": "더하기는 한 걸음씩 걷지만, 지수 $a^n$은 매 단계마다 스케일 자체를 $a$배씩 키워 우주로 점프한다."
+  },
+  "math_history": {
+    "era": "15~17세기 유럽",
+    "mathematician": "니콜라 슈케 · 르네 데카르트 · 존 월리스",
+    "title": "$aaaa$를 $a^4$로 압축하고 음수·분수 지수까지 열어젖힌 기호의 혁명",
+    "story": "<p>16세기까지 수학자들은 같은 문자를 여러 번 곱할 때 $aaaa$처럼 문자를 줄줄이 늘어놓거나 ‘제곱의 제곱’ 같은 긴 문장으로 일일이 풀어서 적어야 했다. 식이 조금만 길어져도 종이 한 줄이 가득 차서 계산 실수가 쏟아졌고, 차수가 높은 방정식을 다루는 일 자체가 고역이었다. 이 불편을 깨뜨린 첫 주자는 1484년 프랑스의 <b>니콜라 슈케(Nicolas Chuquet)</b>였다. 그는 숫자 오른쪽 위에 작은 위첨자를 올려 거듭제곱을 적는 획기적 표기를 고안하며 $0$제곱과 음수 지수 개념까지 과감히 도입했다. 이후 1637년 <b>르네 데카르트(René Descartes)</b>가 《기하학》에서 $a^3, a^4$ 같은 현대식 지수 표기를 정착시키면서, 마침내 대수학은 문장의 족쇄를 벗고 간결한 기호 언어로 도약했다.</p><p>표기가 깔끔해지자 곧바로 더 대담한 질문이 따라왔다. ‘자연수만 들어가던 위첨자 자리에 음수나 분수를 넣으면 어떻게 될까?’ 1656년 저서 《무한산술》에서 영국의 <b>존 월리스(John Wallis)</b>는 지수법칙의 규칙성을 그대로 밀어붙여 역수를 음수 지수 $a^{-n} = \\frac{1}{a^n}$으로, $n$제곱근을 분수 지수 $a^{\\frac{1}{n}} = \\sqrt[n]{a}$로 표현할 수 있음을 간파했고, 뒤이어 뉴턴이 이를 일반 이항정리에 활용하며 실수 지수 확장의 길을 열었다. 단순히 글자 수를 줄이려고 만든 위첨자 하나가, 거듭제곱과 근호와 분수를 하나의 법칙으로 통합하는 열쇠가 된 것이다.</p>",
+    "legacy": "거듭제곱의 불편한 반복 표기를 줄이려는 시도에서 탄생한 지수 기호는, 음수·유리수·실수로 확장되며 현대 대수학의 뼈대가 되었다."
+  }
+}

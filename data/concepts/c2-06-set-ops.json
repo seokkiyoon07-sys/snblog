@@ -1,0 +1,255 @@
+{
+  "slug": "c2-06-set-ops",
+  "subject": "수학",
+  "series": "공통수학2",
+  "unit_no": 6,
+  "unit_name": "집합의 연산",
+  "subtitle": "집합을 더하고 빼는 게 아니라, 조건을 가장 짧게 압축하는 ‘논리 필터’",
+  "tagline": "복잡한 집합 식이 보이면 일일이 원소를 넣지 말고, 차집합을 교집합으로 바꾼 뒤 벤다이어그램과 연산법칙으로 한 줄에 줄이세요.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·4점 논리형",
+  "standards": ["[10공수2-02-03]"],
+  "sources": [
+    "22개정 공통수학2 교과서 (02. 집합의 연산)",
+    "SN 실전 핵심·SN 실전 원리 중심 관점 반영"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "쇼핑몰 검색 필터 3개만 눌러도 이미 ‘집합의 연산’을 쓰고 있다!",
+    "body": "온라인 쇼핑몰에서 운동화를 고를 때 <b>‘무료배송’이면서 ‘오늘출발’</b> 체크박스를 둘 다 누른 적 있죠? 그 순간 화면에는 두 조건을 동시에 만족하는 <b>교집합($A \\cap B$)</b>만 남습니다. 반대로 <b>‘A 브랜드 또는 B 브랜드’</b>를 고르면 <b>합집합($A \\cup B$)</b>, <b>‘품절 제외’</b>를 누르면 <b>여집합($A^C$)</b>이 작동하죠.<br/><br/>잠깐, 그럼 집합의 연산을 왜 굳이 기호와 법칙으로 배울까요? 조건이 3~4개씩 얽히면 머릿속으로 따지다가 꼭 실수하기 때문입니다. <b>집합의 연산법칙은 복잡한 조건을 가장 짧고 명확한 한 줄로 압축하는 논리 계산기</b>이자, 바로 다음 07단원 <b>명제(‘그리고·또는·부정’)</b>의 설계도입니다!",
+    "figure_title": "검색 필터로 한눈에 이해하는 집합의 3대 연산: 교집합($A \\cap B$) · 합집합($A \\cup B$) · 여집합($A^C$)",
+    "svg": "<svg role=\"img\" aria-label=\"쇼핑몰 검색 필터로 이해하는 교집합, 합집합, 여집합 3패널 벤다이어그램\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <clipPath id=\"u06h-clip-a\"><circle cx=\"88\" cy=\"110\" r=\"39\"/></clipPath>\n    <mask id=\"u06h-mask-c\">\n      <rect x=\"434\" y=\"46\" width=\"194\" height=\"128\" fill=\"#ffffff\"/>\n      <circle cx=\"531\" cy=\"110\" r=\"40\" fill=\"#000000\"/>\n    </mask>\n  </defs>\n\n  <!-- Panel 1: AND -->\n  <text x=\"109\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">① 교집합 필터 (AND)</text>\n  <text x=\"109\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">무료배송 그리고 오늘출발</text>\n  <rect x=\"12\" y=\"46\" width=\"194\" height=\"128\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"24\" y=\"64\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">U</text>\n  <circle cx=\"130\" cy=\"110\" r=\"39\" fill=\"#bfdbfe\" clip-path=\"url(#u06h-clip-a)\"/>\n  <circle cx=\"88\" cy=\"110\" r=\"39\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <circle cx=\"130\" cy=\"110\" r=\"39\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"68\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"144\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">B</text>\n  <text x=\"109\" y=\"191\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">둘 다 만족하는 겹친 영역</text>\n\n  <!-- Panel 2: OR -->\n  <text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 합집합 필터 (OR)</text>\n  <text x=\"320\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">A 브랜드 또는 B 브랜드</text>\n  <rect x=\"223\" y=\"46\" width=\"194\" height=\"128\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"235\" y=\"64\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">U</text>\n  <circle cx=\"299\" cy=\"110\" r=\"39\" fill=\"#dcfce7\" stroke=\"none\"/>\n  <circle cx=\"341\" cy=\"110\" r=\"39\" fill=\"#dcfce7\" stroke=\"none\"/>\n  <circle cx=\"299\" cy=\"110\" r=\"39\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <circle cx=\"341\" cy=\"110\" r=\"39\" fill=\"none\" stroke=\"#14532d\" stroke-width=\"1.6\"/>\n  <text x=\"279\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"355\" y=\"114\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">B</text>\n  <text x=\"320\" y=\"191\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">한쪽이라도 만족하면 전부</text>\n\n  <!-- Panel 3: NOT -->\n  <text x=\"531\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">③ 여집합 필터 (NOT)</text>\n  <text x=\"531\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">품절 상품 제외</text>\n  <rect x=\"434\" y=\"46\" width=\"194\" height=\"128\" rx=\"12\" fill=\"#eff4ff\" mask=\"url(#u06h-mask-c)\"/>\n  <rect x=\"434\" y=\"46\" width=\"194\" height=\"128\" rx=\"12\" fill=\"none\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"446\" y=\"64\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">U</text>\n  <circle cx=\"531\" cy=\"110\" r=\"40\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"531\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">품절 A</text>\n  <text x=\"531\" y=\"191\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">A를 도려낸 바깥 영역</text>\n</svg>",
+    "figure_caption": "‘그리고($\\cap$)’, ‘또는($\\cup$)’, ‘제외($^C$)’ 세 가지 필터만 조합하면 모든 데이터 분류와 집합 연산을 표현할 수 있다.",
+    "roadmap": [
+      {
+        "step": "06. 집합의 연산 (지금 여기)",
+        "desc": "합·교·여·차집합, 드모르간 법칙, 원소 개수의 최대·최소"
+      },
+      {
+        "step": "07. 명제",
+        "desc": "집합의 포함관계와 여집합으로 명제의 참·거짓·대우를 판정"
+      },
+      {
+        "step": "08. 함수",
+        "desc": "두 집합 사이의 대응 규칙과 합성·역함수 구조 분석"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "합·교·여·차집합 — 그리고 $A \\subset B$를 읽는 6가지 번역법",
+      "tldr": "차집합 $A - B$는 반드시 $A \\cap B^C$로 바꿀 수 있어야 하고, $A \\cap B = A$ 같은 식을 보면 즉시 포함관계 $A \\subset B$로 번역해야 한다.",
+      "concept_html": "<p>구체적인 숫자부터 같이 볼까요? 전체집합 $U = \\{1, 2, 3, 4, 5, 6\\}$ 안에 $A = \\{1, 2, 3\\}$, $B = \\{2, 4, 5\\}$가 있다고 해 봅시다. 둘에 <b>모두</b> 들어 있는 원소는 $2$뿐이니 교집합 $A \\cap B = \\{2\\}$, <b>어느 한쪽이라도</b> 들어 있으면 합집합 $A \\cup B = \\{1, 2, 3, 4, 5\\}$죠.</p><p><b>잠깐, 여기서 차집합 $A - B$는 어떻게 생각하면 쉬울까요?</b> 숫자 뺄셈처럼 $A$에서 $B$ 원소를 다 빼는 게 아니라, <b>$A$ 안에 들어 있는 $B$의 흔적($2$)만 쏙 덜어내는 것</b>입니다! 그래서 $A - B = \\{1, 3\\}$이 되고, 달리 말하면 <b>“$A$에는 속하고($\\cap$), $B$에는 속하지 않는($B^C$) 원소”</b>이므로 <b>$A - B = A \\cap B^C$</b>라는 초핵심 등식이 탄생합니다!</p><div class='formula-box'><div class='cond-tag'>기본 연산의 정의 & 차집합 변환 · $A, B \\subset U$</div>$$\\begin{aligned}A \\cup B &= \\{x \\mid x \\in A \\text{ 또는 } x \\in B\\}, &\\quad A \\cap B &= \\{x \\mid x \\in A \\text{ 그리고 } x \\in B\\} \\\\A^C &= \\{x \\mid x \\in U \\text{ 그리고 } x \\notin A\\}, &\\quad A - B &= A \\cap B^C = A - (A \\cap B)\\end{aligned}$$</div><p>아하! 그럼 <b>$A \\cap B = A$</b>라는 식이 문제에 나오면 무슨 뜻일까요? 겹치는 부분을 구했더니 $A$가 통째로 나왔다는 건, <b>$A$가 $B$ 안에 쏙 들어가 있다($A \\subset B$)</b>는 뜻이죠! 시험에 단골로 나오는 <b>$A \\subset B$의 6가지 동치 번역</b>을 한눈에 익혀 두세요.</p><table class='cmp-table'><thead><tr><th>포함관계</th><th>합·교집합 표현</th><th>차집합·여집합 표현</th></tr></thead><tbody><tr><td><b>$A \\subset B$</b></td><td>$A \\cap B = A$, $\\; A \\cup B = B$</td><td>$A - B = \\emptyset$, $\\; B^C \\subset A^C$, $\\; A^C \\cup B = U$</td></tr><tr><td><b>$A \\cap B = \\emptyset$ (서로소)</b></td><td>$A \\subset B^C$, $\\; B \\subset A^C$</td><td>$A - B = A$, $\\; B - A = B$</td></tr></tbody></table>",
+      "figure_title": "$U=\\{1,2,3,4,5,6\\},\\; A=\\{1,2,3\\},\\; B=\\{2,4,5\\}$ 의 교집합($A \\cap B$) · 차집합($A - B$) · 여집합($A^C$)",
+      "svg": "<svg role=\"img\" aria-label=\"두 집합 A와 B의 교집합, 차집합, 여집합 영역을 구체적 원소와 함께 나타낸 벤다이어그램\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <clipPath id=\"u06s1-clip\"><circle cx=\"88\" cy=\"106\" r=\"42\"/></clipPath>\n    <mask id=\"u06s1-diff\">\n      <rect x=\"220\" y=\"38\" width=\"200\" height=\"134\" fill=\"#ffffff\"/>\n      <circle cx=\"348\" cy=\"106\" r=\"42\" fill=\"#000000\"/>\n    </mask>\n    <mask id=\"u06s1-comp\">\n      <rect x=\"434\" y=\"38\" width=\"194\" height=\"134\" fill=\"#ffffff\"/>\n      <circle cx=\"531\" cy=\"106\" r=\"42\" fill=\"#000000\"/>\n    </mask>\n  </defs>\n\n  <!-- Panel 1: Intersection -->\n  <text x=\"109\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">교집합 (겹치는 원소)</text>\n  <rect x=\"12\" y=\"38\" width=\"194\" height=\"134\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"24\" y=\"56\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">U</text>\n  <circle cx=\"130\" cy=\"106\" r=\"42\" fill=\"#bfdbfe\" clip-path=\"url(#u06s1-clip)\"/>\n  <circle cx=\"88\" cy=\"106\" r=\"42\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <circle cx=\"130\" cy=\"106\" r=\"42\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"68\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">1, 3</text>\n  <text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <text x=\"150\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">4, 5</text><text x=\"176\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">6</text><text x=\"176\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">6</text>\n  <text x=\"109\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">공통 원소: 2</text>\n\n  <!-- Panel 2: Difference -->\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">차집합 (순수 A 영역)</text>\n  <rect x=\"223\" y=\"38\" width=\"194\" height=\"134\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"235\" y=\"56\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">U</text>\n  <circle cx=\"306\" cy=\"106\" r=\"42\" fill=\"#dcfce7\" mask=\"url(#u06s1-diff)\"/>\n  <circle cx=\"306\" cy=\"106\" r=\"42\" fill=\"none\" stroke=\"#14532d\" stroke-width=\"1.6\"/>\n  <circle cx=\"348\" cy=\"106\" r=\"42\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"284\" y=\"110\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">1, 3</text>\n  <text x=\"327\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">2</text>\n  <text x=\"366\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">4, 5</text><text x=\"387\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">6</text><text x=\"387\" y=\"156\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">6</text>\n  <text x=\"320\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">A 안에서 B를 덜어냄: 1, 3</text>\n\n  <!-- Panel 3: Complement -->\n  <text x=\"531\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">여집합 (A의 바깥)</text>\n  <rect x=\"434\" y=\"38\" width=\"194\" height=\"134\" rx=\"12\" fill=\"#fee2e2\" mask=\"url(#u06s1-comp)\"/>\n  <rect x=\"434\" y=\"38\" width=\"194\" height=\"134\" rx=\"12\" fill=\"none\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"446\" y=\"56\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">U</text>\n  <circle cx=\"531\" cy=\"106\" r=\"42\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <text x=\"531\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">1, 2, 3</text>\n  <text x=\"462\" y=\"156\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">4, 5, 6</text>\n  <text x=\"531\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">전체에서 A 제외: 4, 5, 6</text>\n</svg>",
+      "figure_caption": "$A - B = \\{1, 3\\}$은 $A$에서 $B$와 겹치는 $2$만 덜어낸 영역이며, 전체집합 $U$ 안에서 항상 $A \\cap B^C$와 같다.",
+      "worked_example": {
+        "title": "연산 조건을 포함관계로 번역해 집합 $X$ 개수 구하기",
+        "problem": "전체집합 $U = \\{1, 2, 3, 4, 5, 6\\}$의 두 부분집합 $A = \\{1, 2, 3\\}$, $B = \\{2, 4, 5\\}$에 대하여 $A \\cap X = X$이고 $(A - B) \\cup X = X$를 만족시키는 집합 $X$의 개수를 구하시오.",
+        "idea": "집합을 하나씩 대입하지 말고, 연산식을 <b>포함관계 $P \\subset X \\subset Q$</b>로 먼저 번역한다!",
+        "steps": [
+          "$A \\cap X = X$는 교집합 결과가 $X$이므로 <b>작은 쪽이 $X$</b>, 즉 $X \\subset A = \\{1, 2, 3\\}$이다.",
+          "$(A - B) \\cup X = X$는 합집합 결과가 $X$이므로 <b>큰 쪽이 $X$</b>, 즉 $(A - B) \\subset X$이다.",
+          "여기서 $A - B = \\{1, 3\\}$이므로 두 조건을 합치면 $\\{1, 3\\} \\subset X \\subset \\{1, 2, 3\\}$.",
+          "$1, 3$은 반드시 포함하고 $2$는 넣거나 뺄 수 있으므로 가능한 $X$의 개수는 $2^{3-2} = 2$개이다."
+        ],
+        "why": "‘교집합은 작은 쪽, 합집합은 큰 쪽을 뱉는다’는 감각만 있으면 복잡한 연산 조건도 부분집합 개수 문제로 즉시 바뀝니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 조건 번역",
+        "title": "교집합은 ‘작은 쪽’, 합집합은 ‘큰 쪽’을 뱉는다",
+        "body": "문제에서 $A \\cap X = X$나 $(A-B) \\cup X = X$처럼 연산 결과로 자기 자신이 튀어나오면 100% <b>포함관계 신호</b>입니다. 특히 $A - B = \\emptyset$을 보면 ‘$A$에서 $B$를 뺐더니 아무것도 안 남았다 $\\implies A \\subset B$’로 바로 번역하세요!"
+      },
+      "think_break": {
+        "question": "두 집합 $A, B$에 대하여 $A - B = A$가 성립하면, $A$와 $B$는 어떤 관계일까요?",
+        "hint": "$A$에서 $B$와 겹치는 부분을 덜어냈는데 $A$가 하나도 줄어들지 않았습니다!",
+        "answer": "$A$와 $B$는 서로소($A \\cap B = \\emptyset$)입니다!",
+        "explanation": "$A - B = A - (A \\cap B) = A$이므로 겹치는 부분 $A \\cap B$가 공집합($\\emptyset$)이어야 합니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #50",
+        "label": "합·교·여·차집합, 서로소, 포함관계 동치와 미정계수"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "집합의 연산법칙과 드모르간의 법칙 — 괄호 밖 $C$를 뿌리면 기호가 뒤집힌다!",
+      "tldr": "차집합을 $A \\cap B^C$로 바꾼 뒤 드모르간과 분배법칙(특히 묶어내기!)을 쓰면 긴 집합식이 한 줄로 정리된다.",
+      "concept_html": "<p>잠깐, 일상 문장으로 먼저 느껴 볼까요? 친구가 <b>“사과나 바나나 둘 다 싫어!”</b>라고 말했습니다. 이걸 다르게 말하면 <b>“사과도 싫고(AND) 바나나도 싫어!”</b>가 되죠. ‘사과 또는($\\cup$) 바나나’의 반대($^C$)를 구했더니, ‘사과 아님($A^C$) <b>그리고($\\cap$)</b> 바나나 아님($B^C$)’으로 가운데 연결어가 뒤집혔습니다!</p><p>아하! 이게 바로 <b>드모르간의 법칙</b>입니다. 여집합 기호 $C$가 괄호 안으로 들어가거나 밖으로 묶여 나올 때는 <b>가운데 $\\cup$과 $\\cap$이 서로 반대로 뒤집힌다</b>는 것만 기억하면 끝이에요!</p><div class='formula-box'><div class='cond-tag'>집합의 연산법칙 & 드모르간의 법칙 · $A, B, C \\subset U$</div>$$\\begin{aligned}\\text{분배법칙: } & A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C), \\quad A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C) \\\\\\text{드모르간: } & (A \\cup B)^C = A^C \\cap B^C, \\qquad (A \\cap B)^C = A^C \\cup B^C\\end{aligned}$$</div><p>여기에 <b>흡수법칙</b> $A \\cup (A \\cap B) = A$, $\\; A \\cap (A \\cup B) = A$와 <b>상보법칙</b> $A \\cup A^C = U$, $\\; A \\cap A^C = \\emptyset$을 곁들이면 아무리 긴 집합식도 순식간에 줄어듭니다. <b>단, 차집합 ‘$-$’에는 교환법칙도 결합법칙도 성립하지 않으니</b> 반드시 $A \\cap B^C$로 먼저 바꾸고 시작하세요!</p>",
+      "figure_title": "드모르간의 법칙 $(A \\cup B)^C = A^C \\cap B^C$ 의 벤다이어그램 직관 검증",
+      "svg": "<svg role=\"img\" aria-label=\"합집합의 여집합과 두 여집합의 교집합이 동일한 바깥 영역임을 보여주는 드모르간 법칙 벤다이어그램\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <mask id=\"u06s2-ml\">\n      <rect x=\"24\" y=\"38\" width=\"250\" height=\"140\" fill=\"#ffffff\"/>\n      <circle cx=\"118\" cy=\"108\" r=\"45\" fill=\"#000000\"/>\n      <circle cx=\"176\" cy=\"108\" r=\"45\" fill=\"#000000\"/>\n    </mask>\n    <mask id=\"u06s2-mr\">\n      <rect x=\"366\" y=\"38\" width=\"250\" height=\"140\" fill=\"#ffffff\"/>\n      <circle cx=\"460\" cy=\"108\" r=\"45\" fill=\"#000000\"/>\n      <circle cx=\"518\" cy=\"108\" r=\"45\" fill=\"#000000\"/>\n    </mask>\n  </defs>\n\n  <text x=\"149\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 합집합의 바깥 영역</text>\n  <rect x=\"24\" y=\"38\" width=\"250\" height=\"140\" rx=\"12\" fill=\"#dbeafe\" mask=\"url(#u06s2-ml)\"/>\n  <rect x=\"24\" y=\"38\" width=\"250\" height=\"140\" rx=\"12\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"1.4\"/>\n  <circle cx=\"118\" cy=\"108\" r=\"45\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <circle cx=\"176\" cy=\"108\" r=\"45\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <circle cx=\"118\" cy=\"108\" r=\"45\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <text x=\"38\" y=\"58\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">U</text>\n  <text x=\"100\" y=\"112\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"190\" y=\"112\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">B</text>\n\n  <text x=\"320\" y=\"115\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"800\" fill=\"#2563eb\">=</text>\n  <text x=\"320\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">완벽 일치!</text>\n\n  <text x=\"491\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 두 여집합의 공통 영역</text>\n  <rect x=\"366\" y=\"38\" width=\"250\" height=\"140\" rx=\"12\" fill=\"#dcfce7\" mask=\"url(#u06s2-mr)\"/>\n  <rect x=\"366\" y=\"38\" width=\"250\" height=\"140\" rx=\"12\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"1.4\"/>\n  <circle cx=\"460\" cy=\"108\" r=\"45\" fill=\"#ffffff\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <circle cx=\"518\" cy=\"108\" r=\"45\" fill=\"#ffffff\" stroke=\"#14532d\" stroke-width=\"1.6\"/>\n  <circle cx=\"460\" cy=\"108\" r=\"45\" fill=\"none\" stroke=\"#111318\" stroke-width=\"1.6\"/>\n  <text x=\"380\" y=\"58\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">U</text>\n  <text x=\"442\" y=\"112\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">A</text>\n  <text x=\"532\" y=\"112\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">B</text>\n</svg>",
+      "figure_caption": "‘$A$ 또는 $B$’의 바깥 영역(좌)은 ‘$A$도 아니고 $B$도 아닌’ 공통 영역(우)과 완벽히 겹친다.",
+      "worked_example": {
+        "title": "차집합 제거 + 분배법칙 묶어내기로 한 줄 압축하기",
+        "problem": "전체집합 $U$의 두 부분집합 $A, B$에 대하여 $\\{(A - B) \\cup (A \\cap B)\\} \\cap B^C$를 간단히 하시오.",
+        "idea": "차집합 ‘$-$’가 있으면 연산법칙을 못 쓴다! $A - B = A \\cap B^C$로 바꾼 뒤 공통인 $A \\cap$을 묶어내자.",
+        "steps": [
+          "$A - B = A \\cap B^C$이므로 중괄호 안은 $(A \\cap B^C) \\cup (A \\cap B)$.",
+          "분배법칙 역과정으로 $A \\cap$을 앞으로 묶으면 $A \\cap (B^C \\cup B) = A \\cap U = A$.",
+          "이제 남은 식은 $A \\cap B^C = A - B$이다."
+        ],
+        "why": "분배법칙은 전개하는 것보다 <b>공통 집합을 묶어 $B^C \\cup B = U$나 $B^C \\cap B = \\emptyset$을 만들어 소거하는 역방향</b>이 훨씬 자주 쓰입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 3단계 정리 루틴",
+        "title": "집합식 정리 순서는 ① 차집합 제거 → ② 드모르간 → ③ 분배 묶기",
+        "body": "긴 집합식이 나와도 당황하지 마세요. 기계적으로 <b>① 모든 $X-Y$를 $X \\cap Y^C$로 바꾼다 → ② 괄호 밖 $C$를 드모르간으로 푼다 → ③ 겹치는 집합을 분배법칙으로 묶는다</b> 순서만 밟으면 답이 자동으로 나옵니다."
+      },
+      "think_break": {
+        "question": "두 집합 $A, B$에 대하여 $(A - B) \\cup (B - A)$와 $(A \\cup B) - (A \\cap B)$는 항상 같을까요?",
+        "hint": "벤다이어그램에서 두 원의 합집합 중 가운데 겹치는 부분만 쏙 뺀 양쪽 초승달 모양을 떠올려 보세요!",
+        "answer": "항상 같습니다! (이를 대칭차집합 $A \\triangle B$라 부릅니다.)",
+        "explanation": "두 식 모두 ‘$A$와 $B$ 중 정확히 한쪽에만 속하는 원소들’을 뜻합니다. $(A \\cup B) \\cap (A \\cap B)^C = (A \\cup B) \\cap (A^C \\cup B^C) = (A \\cap B^C) \\cup (B \\cap A^C)$로 연산법칙 증명도 깔끔합니다."
+      },
+      "linked_items": {
+        "range": "#51 ~ #90",
+        "label": "벤다이어그램 영역, 분배법칙, 드모르간, 대칭차집합"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "배수·약수의 집합 — 왜 배수 관계($n \\mid m$)일 때 $A_m \\subset A_n$일까?",
+      "tldr": "배수 집합 $A_k$는 교집합이 최소공배수($A_{\\mathrm{lcm}}$)로 닫히지만, 합집합은 한쪽이 배수일 때만 하나로 합쳐진다!",
+      "concept_html": "<p>잠깐, $3$의 배수 집합 $A_3 = \\{3, 6, 9, 12, \\dots\\}$와 $6$의 배수 집합 $A_6 = \\{6, 12, 18, \\dots\\}$ 중 어느 쪽이 더 클까요? 숫자는 $6$이 $3$보다 크지만, <b>$6$의 배수는 전부 $3$의 배수 안에 들어가므로 $A_6 \\subset A_3$</b>입니다! 반면 약수 집합 $D_6 = \\{1, 2, 3, 6\\}$과 $D_{12} = \\{1, 2, 3, 4, 6, 12\\}$는 <b>$D_6 \\subset D_{12}$</b>로 방향이 정반대죠.</p><p><b>여기서 시험 최빈출 함정!</b> $A_4 \\cap A_6$은 ‘$4$의 배수이면서 $6$의 배수’니까 최소공배수 $12$의 배수 $A_{12}$로 깔끔하게 합쳐집니다. 그럼 <b>$A_4 \\cup A_6 = A_2$일까요?</b> 직접 숫자 $2$를 넣어 보세요! $2$는 $A_2$에는 있지만 $4$의 배수도, $6$의 배수도 아니라서 $A_4 \\cup A_6$에는 없습니다! 즉 <b>배수 집합의 합집합은 $A_{\\gcd}$와 같지 않고, 한쪽이 다른 쪽의 배수일 때만 하나로 합쳐집니다.</b></p><div class='formula-box'><div class='cond-tag'>배수 집합 $A_k$ & 약수 집합 $D_k$ · 자연수 $m, n$</div>$$\\begin{aligned}\\text{배수 집합: } & A_m \\subset A_n \\iff m\\text{은 } n\\text{의 배수}, &\\quad A_m \\cap A_n = A_{\\mathrm{lcm}(m,n)} \\\\\\text{약수 집합: } & D_m \\subset D_n \\iff m\\text{은 } n\\text{의 약수}, &\\quad D_m \\cap D_n = D_{\\gcd(m,n)}\\end{aligned}$$</div>",
+      "figure_title": "배수 집합($A_6 \\subset A_3$) vs 약수 집합($D_6 \\subset D_{12}$) — 포함관계 방향이 정반대!",
+      "svg": "<svg role=\"img\" aria-label=\"배수 집합은 수가 클수록 집합이 작아지고 약수 집합은 수가 클수록 집합이 커지는 반비례 비교 도식\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left Card: Multiples -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"163\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">① 배수 집합: 숫자가 클수록 좁아짐!</text>\n  <ellipse cx=\"163\" cy=\"104\" rx=\"118\" ry=\"48\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"236\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">3의 배수</text>\n  <text x=\"242\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">3, 9, 15...</text>\n  <ellipse cx=\"122\" cy=\"108\" rx=\"64\" ry=\"30\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <text x=\"122\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">6의 배수</text>\n  <text x=\"122\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">6, 12, 18...</text>\n  <text x=\"163\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">교집합 = 최소공배수 (4와 6 → 12의 배수)</text>\n\n  <!-- Right Card: Divisors -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bbf7d0\" stroke-width=\"1.5\"/>\n  <text x=\"477\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">② 약수 집합: 숫자가 클수록 넓어짐!</text>\n  <ellipse cx=\"477\" cy=\"104\" rx=\"118\" ry=\"48\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/>\n  <text x=\"548\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">12의 약수</text>\n  <text x=\"556\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">4, 12</text>\n  <ellipse cx=\"436\" cy=\"108\" rx=\"64\" ry=\"30\" fill=\"#bbf7d0\" stroke=\"#14532d\" stroke-width=\"1.8\"/>\n  <text x=\"436\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">6의 약수</text>\n  <text x=\"436\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#14532d\">1, 2, 3, 6</text>\n  <text x=\"477\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">교집합 = 최대공약수 (8과 12 → 4의 약수)</text>\n</svg>",
+      "figure_caption": "배수 집합은 $m$이 $n$의 배수($n \\mid m$)일 때 $A_m \\subset A_n$이 성립하고($A_6 \\subset A_3$), 약수 집합은 수가 커질수록 집합이 커진다($D_6 \\subset D_{12}$).",
+      "worked_example": {
+        "title": "배수 집합에서 분배법칙으로 교집합 먼저 처리하기",
+        "problem": "자연수 $k$의 양의 배수의 집합을 $A_k$라 할 때, $A_4 \\cap (A_6 \\cup A_8)$을 가장 간단한 형태로 나타내시오.",
+        "idea": "괄호 안의 합집합 $A_6 \\cup A_8$은 하나로 못 합친다! <b>분배법칙으로 교집합 $A_4 \\cap$을 안으로 집어넣어</b> 최소공배수 집합으로 줄이자.",
+        "steps": [
+          "분배법칙: $A_4 \\cap (A_6 \\cup A_8) = (A_4 \\cap A_6) \\cup (A_4 \\cap A_8)$.",
+          "$\\mathrm{lcm}(4, 6) = 12$이므로 $A_4 \\cap A_6 = A_{12}$, $\\; \\mathrm{lcm}(4, 8) = 8$이므로 $A_4 \\cap A_8 = A_8$.",
+          "따라서 답은 $A_{12} \\cup A_8$이다. ($12$와 $8$은 배수·약수 관계가 아니므로 여기서 끝!)"
+        ],
+        "why": "배수 집합은 교집합에서만 $A_{\\mathrm{lcm}}$으로 깔끔하게 닫히므로, 합집합이 괄호 안에 보이면 반드시 분배법칙부터 꺼내세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 반비례 감각",
+        "title": "‘$n \\mid m$($m$이 $n$의 배수)이면 $A_m \\subset A_n$’ 하나만 기억하라",
+        "body": "배수 집합이 헷갈리면 머릿속으로 딱 한 쌍 <b>$A_6 \\subset A_3$</b>만 떠올리세요. ‘$6$이 더 큰데 집합은 더 작네!’가 잡히면 교집합은 더 큰 수인 최소공배수($A_{\\mathrm{lcm}}$), 약수는 정반대로 최대공약수($D_{\\gcd}$)가 자연스럽게 따라옵니다."
+      },
+      "think_break": {
+        "question": "$A_4 \\cup A_6 = A_2$는 참일까요, 거짓일까요? 가장 작은 반례 숫자를 하나 찾아보세요!",
+        "hint": "$2$의 배수 중에서 $4$의 배수도 아니고 $6$의 배수도 아닌 수가 있을까요?",
+        "answer": "거짓입니다! 가장 작은 반례는 $2$입니다.",
+        "explanation": "$A_4 \\cup A_6 \\subset A_2$는 참이지만, $2 \\in A_2$이면서 $2 \\notin A_4 \\cup A_6$이므로 등호는 성립하지 않습니다."
+      },
+      "linked_items": {
+        "range": "#91 ~ #105",
+        "label": "배수의 집합 교집합·분배법칙, 약수의 집합 교집합"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "유한집합의 원소의 개수 — 중복 빼기와 최대·최소 극단 배치",
+      "tldr": "합집합 원소 개수는 2번 센 교집합을 1번 빼는 원리이며, 교집합의 최대·최소는 ‘쏙 넣기’와 ‘최대한 벌리기’ 두 그림으로 끝난다.",
+      "concept_html": "<p>다음 숫자 예시를 그대로 볼까요? $A = \\{1, 3, 5, 7\\}$ ($4$개)과 $B = \\{2, 3, 4, 5, 6\\}$ ($5$개)를 합치면 원소가 $4 + 5 = 9$개일까요? 아니죠! 세어 보면 $\\{1, 2, 3, 4, 5, 6, 7\\}$로 $7$개뿐입니다. <b>왜 $2$개가 줄었을까요?</b> 겹치는 원소 $3, 5$를 $A$ 셀 때도 세고 $B$ 셀 때도 세어서 <b>총 2번 셌기 때문</b>이죠! 그래서 겹친 부분 $n(A \\cap B)$를 딱 한 번 빼 주면 정확한 개수가 나옵니다.</p><div class='formula-box'><div class='cond-tag'>유한집합의 원소의 개수 · 포함·배제 원리</div>$$\\begin{aligned}n(A \\cup B) &= n(A) + n(B) - n(A \\cap B) \\\\n(A \\cup B \\cup C) &= n(A) + n(B) + n(C) - n(A \\cap B) - n(B \\cap C) - n(C \\cap A) + n(A \\cap B \\cap C) \\\\n(A^C) &= n(U) - n(A), \\qquad n(A - B) = n(A) - n(A \\cap B)\\end{aligned}$$</div><p><b>이제 시험 단골! 전체 $40$명 중 수학 좋아하는 학생 $28$명, 영어 좋아하는 학생 $22$명일 때 둘 다 좋아하는 학생 $n(A \\cap B)$의 최대·최소는?</b> 공식 외우지 말고 두 원을 움직여 보세요! <b>최댓값</b>은 작은 원($22$명)이 큰 원($28$명) 안에 <b>쏙 들어갈 때</b> $22$명! <b>최솟값</b>은 두 원을 전체 $40$명 상자 양끝으로 <b>최대한 밀어내어</b> $n(A \\cup B) = 40$이 될 때, 어쩔 수 없이 겹치는 $28 + 22 - 40 = 10$명입니다!</p><div class='formula-box'><div class='cond-tag'>교집합 원소 개수의 최대·최소 · $A, B \\subset U$</div>$$\\max\\bigl(0,\\; n(A) + n(B) - n(U)\\bigr) \\;\\le\\; n(A \\cap B) \\;\\le\\; \\min\\bigl(n(A),\\; n(B)\\bigr)$$</div>",
+      "figure_title": "포함·배제 원리(중복 1번 빼기)와 교집합 원소 개수의 최대·최소 극단 배치",
+      "svg": "<svg role=\"img\" aria-label=\"합집합 원소 개수에서 교집합 중복을 빼는 원리와 교집합 최대·최소 극단 배치 비교 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <clipPath id=\"u06s4-clip\"><circle cx=\"114\" cy=\"96\" r=\"40\"/></clipPath>\n  </defs>\n\n  <!-- Left: Inclusion-Exclusion -->\n  <rect x=\"14\" y=\"14\" width=\"286\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"157\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">① 왜 교집합을 한 번 뺄까?</text>\n  <circle cx=\"114\" cy=\"96\" r=\"40\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <circle cx=\"176\" cy=\"96\" r=\"40\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <circle cx=\"176\" cy=\"96\" r=\"40\" fill=\"#fde68a\" clip-path=\"url(#u06s4-clip)\"/>\n  <circle cx=\"114\" cy=\"96\" r=\"40\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"92\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">1, 7</text>\n  <text x=\"145\" y=\"94\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">3, 5</text>\n  <text x=\"145\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(2번 셈!)</text>\n  <text x=\"198\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">2, 4, 6</text>\n  <text x=\"157\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">4 + 5 − 2 = 7명</text>\n  <text x=\"157\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">가운데를 2번 셌으니 1번 빼기!</text>\n\n  <!-- Right: Max & Min of Intersection -->\n  <rect x=\"316\" y=\"14\" width=\"310\" height=\"174\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"471\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 교집합의 최대 · 최소 (전체 40명)</text>\n\n  <!-- Top sub-bar: MAX -->\n  <rect x=\"332\" y=\"50\" width=\"278\" height=\"54\" rx=\"10\" fill=\"#eff4ff\"/>\n  <text x=\"344\" y=\"70\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">최댓값: 작은 쪽이 쏙 들어갈 때!</text>\n  <text x=\"344\" y=\"92\" font-size=\"11\" fill=\"#111318\">28명 안에 22명이 전부 포함 → 최대 22명</text>\n\n  <!-- Bottom sub-bar: MIN -->\n  <rect x=\"332\" y=\"116\" width=\"278\" height=\"58\" rx=\"10\" fill=\"#fef2f2\"/>\n  <text x=\"344\" y=\"136\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">최솟값: 최대한 양끝으로 벌릴 때!</text>\n  <text x=\"344\" y=\"158\" font-size=\"11\" fill=\"#111318\">28 + 22 − 40 = 10명은 어쩔 수 없이 겹침!</text>\n</svg>",
+      "figure_caption": "교집합 최대는 ‘작은 집합이 쏙 포함될 때’, 최소는 ‘합집합이 전체집합 $U$를 꽉 채울 때’ 결정된다.",
+      "worked_example": {
+        "title": "설문조사에서 교집합의 최댓값과 최솟값 구하기",
+        "problem": "어느 반 학생 $40$명 중 영화를 본 학생이 $28$명, 소설을 읽은 학생이 $22$명이다. 영화와 소설을 모두 접한 학생 수의 최댓값 $M$과 최솟값 $m$의 합을 구하시오.",
+        "idea": "영화를 본 집합을 $A$, 소설을 읽은 집합을 $B$라 두면 $n(A \\cap B)$의 최대는 작은 쪽에 쏙, 최소는 $n(A \\cup B) \\le 40$에서 나온다!",
+        "steps": [
+          "최댓값 $M$: $B \\subset A$일 때 가장 많이 겹치므로 $M = \\min(28, 22) = 22$.",
+          "최솟값 $m$: $n(A \\cup B) = 28 + 22 - n(A \\cap B) \\le 40$이므로 $n(A \\cap B) \\ge 50 - 40 = 10$.",
+          "따라서 $M = 22,\\; m = 10$이고 합은 $M + m = 32$이다."
+        ],
+        "why": "만약 $n(A) + n(B) \\lt n(U)$라면 두 집합이 아예 안 겹칠 수도 있으므로 최솟값이 음수가 아니라 $0$이 됩니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 발상 · 3개 집합 세기",
+        "title": "세 집합 설문조사 문제는 공식보다 벤다이어그램 ‘한가운데’부터 채워라",
+        "body": "세 집합 $A, B, C$ 문제가 나오면 긴 공식에 바로 대입하다가 부호 실수를 하기 쉽습니다. 벤다이어그램 8개 영역을 그린 뒤 <b>가장 안쪽 $n(A \\cap B \\cap C)$부터 숫자를 채워 바깥으로 퍼져 나가면</b> ‘정확히 2개만 선택한 학생’ 같은 변형 질문도 한눈에 읽힙니다."
+      },
+      "think_break": {
+        "question": "전체 학생 $40$명 중 $n(A) = 18,\\; n(B) = 15$일 때, $n(A \\cap B)$의 최솟값은 $-7$일까요?",
+        "hint": "원소의 개수가 음수가 될 수 있을까요? $18 + 15 = 33 \\lt 40$입니다!",
+        "answer": "아니요! 최솟값은 $0$입니다.",
+        "explanation": "$n(A) + n(B) = 33 \\le 40$이므로 두 집합이 서로소(아예 안 겹침)일 수 있습니다. 따라서 $n(A \\cap B)$의 최솟값은 $\\max(0, -7) = 0$입니다."
+      },
+      "linked_items": {
+        "range": "#106 ~ #150",
+        "label": "합집합·차집합·세 집합 원소 개수, 최대·최소, 실생활 설문조사"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "차집합에 결합법칙·교환법칙 적용하기",
+      "wrong": "$(A - B) - C = A - (B - C)$, 또는 $A - B = B - A$",
+      "missing_condition": "차집합 ‘$-$’는 교환·결합법칙이 성립하지 않음",
+      "right": "항상 $A - B = A \\cap B^C$로 바꾼 뒤 연산법칙을 적용한다. $(A - B) - C = A - (B \\cup C)$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "배수 집합의 합집합을 최대공약수 집합으로 착각",
+      "wrong": "$A_4 \\cup A_6 = A_{\\gcd(4,6)} = A_2$",
+      "missing_condition": "$A_m \\cup A_n = A_k$는 한쪽이 다른 쪽의 배수일 때만 성립",
+      "right": "$A_4 \\cup A_6 \\subset A_2$만 성립한다. ($2 \\in A_2$이지만 $2 \\notin A_4 \\cup A_6$)"
+    },
+    {
+      "num": "TRAP 03",
+      "title": "원소 개수 공식에서 $n(A - B) = n(A) - n(B)$로 계산",
+      "wrong": "$n(A) = 10,\\; n(B) = 7$이면 $n(A - B) = 10 - 7 = 3$이다.",
+      "missing_condition": "$B \\subset A$ 조건이 없을 때는 겹치는 부분만 빼야 함",
+      "right": "항상 $n(A - B) = n(A) - n(A \\cap B)$로 계산한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "차집합 변환",
+      "math": "$A - B = A \\cap B^C = A - (A \\cap B)$",
+      "condition": "$A, B \\subset U$",
+      "counterexample": "$n(A-B) \\neq n(A) - n(B)$ ($B \\not\\subset A$일 때)"
+    },
+    {
+      "label": "$A \\subset B$ 동치",
+      "math": "$A \\cap B = A \\iff A \\cup B = B \\iff A - B = \\emptyset \\iff B^C \\subset A^C$",
+      "condition": "$A, B \\subset U$",
+      "counterexample": "$A \\cap B = \\emptyset$은 포함이 아니라 서로소"
+    },
+    {
+      "label": "드모르간의 법칙",
+      "math": "$(A \\cup B)^C = A^C \\cap B^C$, $\\; (A \\cap B)^C = A^C \\cup B^C$",
+      "condition": "$A, B \\subset U$",
+      "counterexample": "$(A \\cup B)^C \\neq A^C \\cup B^C$ (기호 반전 필수)"
+    },
+    {
+      "label": "배수·약수 교집합",
+      "math": "$A_m \\cap A_n = A_{\\mathrm{lcm}(m,n)}$, $\\; D_m \\cap D_n = D_{\\gcd(m,n)}$",
+      "condition": "$m, n \\in \\mathbb{N}$",
+      "counterexample": "$A_4 \\cup A_6 \\neq A_2$ (반례: $2$)"
+    },
+    {
+      "label": "원소 개수와 최대·최소",
+      "math": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$",
+      "condition": "$\\max(0, n(A)+n(B)-n(U)) \\le n(A \\cap B) \\le \\min(n(A), n(B))$",
+      "counterexample": "$n(A)+n(B) \\lt n(U)$이면 최솟값은 음수가 아니라 $0$"
+    }
+  ],
+  "linked_basic_set_id": "8c829da9-8dff-413f-b0ac-0c78f2c67112",
+  "linked_basic_set_title": "공통수학2 SN기초훈련 06단원 — 집합의 연산 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 넷플릭스 & 유튜브 추천",
+    "title": "넷플릭스가 내 취향을 귀신같이 아는 비밀 — 자카드 유사도 $\\dfrac{n(A \\cap B)}{n(A \\cup B)}$",
+    "story": "<p>넷플릭스나 유튜브를 켜면 내가 좋아할 만한 콘텐츠가 신기할 정도로 정확하게 추천됩니다. 그 기초 알고리즘 중 하나가 바로 교집합과 합집합의 원소 개수를 나누는 <b>자카드 유사도(Jaccard Similarity)</b>입니다! 내가 본 영화 집합을 $A$, 다른 사용자 민수가 본 영화 집합을 $B$라고 할 때, 두 사람의 취향 일치도는 $J(A, B) = \\dfrac{n(A \\cap B)}{n(A \\cup B)}$로 계산합니다.</p><p>두 사람이 본 영화가 완전히 똑같으면 $A \\cap B = A \\cup B$이므로 유사도가 $1$, 겹치는 영화가 하나도 없으면 $0$이 되죠. 예를 들어 내가 본 영화 $10$편, 민수가 본 영화 $12$편 중 겹치는 게 $6$편이라면 합집합은 $n(A \\cup B) = 10 + 12 - 6 = 16$이므로 유사도는 $\\dfrac{6}{16} = 0.375$입니다. 이렇게 나와 유사도가 높은 사람들의 집합에서 <b>차집합 $B - A$</b>(민수는 봤는데 나는 아직 안 본 영화!)를 뽑아 추천 후보를 만드는 기초 모형으로 쓰이는 것이죠!</p>",
+    "takeaway": "추천 알고리즘의 핵심은 교집합으로 취향이 비슷한 친구를 찾고, 차집합 $B - A$를 나에게 건네는 것이다!"
+  },
+  "math_history": {
+    "era": "19세기 영국",
+    "mathematician": "오거스터스 드모르간(De Morgan) · 존 벤(John Venn)",
+    "title": "머리가 지끈거리던 논리 문장을 ‘겹친 원 그림’과 드모르간 법칙으로 단번에 풀다",
+    "story": "<p>19세기 중반 논리학자들은 ‘A도 아니고 B도 아니다’처럼 부정이 겹친 복잡한 조건 문장을 말로만 따지느라 끊임없이 오류를 범했다. 영국의 수학자 <strong>오거스터스 드모르간</strong>은 1847년 《형식 논리학》에서 합집합의 여집합은 각 여집합의 교집합과 같고($(A \\cup B)^c = A^c \\cap B^c$), 교집합의 여집합은 각 여집합의 합집합과 같다($(A \\cap B)^c = A^c \\cup B^c$)는 명쾌한 쌍대성 법칙을 정립해 복잡한 부정 연산을 기계적으로 바꿀 수 있게 했다.</p><p>그로부터 30여 년 뒤인 1880년, 케임브리지 대학의 논리학자 <strong>존 벤</strong>은 한 걸음 더 나아가 모든 가능한 집합의 겹침을 대칭적인 원들로 미리 그려 놓고 빈 영역에 빗금을 치는 ‘벤다이어그램’을 발표했다. 이전에도 오일러가 원을 쓴 적은 있었지만, 벤은 집합 사이의 포함 관계를 미리 몰라도 모든 경우를 한 도표에 담아낼 수 있게 고안했다. 글로 읽으면 헷갈리는 조건을 눈으로 한 번에 검증하게 만든 이 그림은 오늘날 논리학·통계학·데이터베이스 쿼리의 필수 도구가 되었다.</p>",
+    "legacy": "드모르간 법칙과 벤다이어그램은 복잡한 조건 연산을 직관적인 대수 규칙과 시각 도표로 바꾸어 디지털 논리 회로와 SQL 검색의 토대가 되었다."
+  }
+}

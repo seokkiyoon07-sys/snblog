@@ -1,0 +1,263 @@
+{
+  "slug": "alg-02-log",
+  "subject": "수학",
+  "series": "대수",
+  "unit_no": 2,
+  "unit_name": "로그",
+  "subtitle": "로그는 새로운 괴물이 아니다 — 지수를 주인공으로 꺼내 쓰는 ‘압축 언어’",
+  "tagline": "공식 외우기 전에 딱 한 문장만 기억하세요: 로그는 그냥 ‘지수’를 부르는 또 다른 이름입니다.",
+  "reading_minutes": 14,
+  "difficulty_range": "교과서 직관 ~ 수능 쉬운 3점·사고력 확장",
+  "standards": ["[12대수01-04]", "[12대수01-05]"],
+  "sources": [
+    "22개정 대수 교과서 (03. 로그의 뜻과 성질 · 04. 상용로그)",
+    "SN 실전 핵심 정리 · 1-1 로그의 정의 · 성질 · 밑·진수 교환 성질 · 밑 통일"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "지진 규모가 5에서 7로 겨우 2 올랐는데, 왜 땅은 100배나 세게 흔들릴까?",
+    "body": "뉴스에서 <b>‘리히터 규모 5 지진’</b>과 <b>‘규모 7 지진’</b>을 들으면 숫자 차이는 고작 $2$뿐이죠. 그런데 실제 지진 공식을 보면, 동일 거리·표준 지진계 기준 기록 최대 진폭의 비로 보면 규모 $7$은 규모 $5$의 무려 <b>$10^2 = 100$배</b>입니다!<br/><br/>왜 과학자들은 $100{,}000$이나 $10{,}000{,}000$ 같은 어마어마한 숫자를 그대로 안 쓰고 $5$와 $7$로 줄여 부를까요? 숫자가 너무 커지면 한눈에 비교하기가 어렵기 때문입니다. 그래서 $10^5$에서는 어깨 위의 지수 $5$만, $10^7$에서는 지수 $7$만 쏙 꺼내서 부르기로 약속했죠. <b>이렇게 거대한 숫자를 ‘어깨 위의 지수’로 압축해서 부르는 언어, 그게 바로 로그($\\log$)입니다!</b>",
+    "figure_title": "교과서 핵심 아이디어 — 거대한 곱셈의 세계를 아담한 덧셈의 세계로 압축하는 LOG",
+    "svg": "<svg role=\"img\" aria-label=\"로그 압축기 도표: 진폭이 10배, 100배, 1000배 커질 때 로그 값은 1, 2, 3씩만 커지며 리히터 규모 5에서 7로 2 커지면 진폭은 100배가 됨\" viewBox=\"0 0 640 212\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"lc-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- Left panel: Giant numbers -->\n  <rect x=\"16\" y=\"18\" width=\"184\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"108\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">현실의 거대한 수</text>\n  <text x=\"108\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">(곱셈으로 폭증)</text>\n  <text x=\"108\" y=\"92\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#52525b\">10</text>\n  <text x=\"108\" y=\"120\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#52525b\">1,000</text>\n  <text x=\"108\" y=\"148\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">100,000 (규모 5)</text>\n  <text x=\"108\" y=\"176\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">10,000,000 (규모 7)</text>\n\n  <!-- Center LOG compressor box -->\n  <line x1=\"204\" y1=\"106\" x2=\"246\" y2=\"106\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#lc-arr)\"/>\n  <rect x=\"254\" y=\"54\" width=\"132\" height=\"104\" rx=\"18\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <text x=\"320\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">LOG 압축기</text>\n  <text x=\"320\" y=\"114\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#111318\">지수를 꺼내라!</text>\n  <text x=\"320\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">0이 몇 개 붙었지?</text>\n  <line x1=\"390\" y1=\"106\" x2=\"432\" y2=\"106\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#lc-arr)\"/>\n\n  <!-- Right panel: Compact numbers -->\n  <rect x=\"440\" y=\"18\" width=\"184\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"532\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">로그의 아담한 수</text>\n  <text x=\"532\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">(덧셈으로 차분하게)</text>\n  <text x=\"532\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <text x=\"532\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#111318\">3</text>\n  <text x=\"532\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">5</text>\n  <text x=\"532\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\">7  (+2칸 = 100배!)</text>\n</svg>",
+    "figure_caption": "진폭 $x, y$에 대해 $\\log x = 7,\\; \\log y = 5 \\implies \\log\\dfrac{x}{y} = 2 \\implies \\dfrac{x}{y} = 10^2 = 100$배!",
+    "roadmap": [
+      {
+        "step": "01. 지수 (지난 단원)",
+        "desc": "지수를 실수 전체까지 확장하고 밑 조건($a \\gt  0$)을 세움"
+      },
+      {
+        "step": "02. 로그 (지금 여기)",
+        "desc": "$a^x = N$에서 지수 $x$를 꺼내 쓰는 번역법과 계산 규칙"
+      },
+      {
+        "step": "03~04. 지수·로그함수",
+        "desc": "서로 역함수(거울상)인 두 함수를 좌표평면에서 자유자재로 해석"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "로그의 진짜 정체 — $2^x = 3$의 $x$에 이름을 붙여 주자!",
+      "tldr": "로그 $\\log_a N$은 외계 기호가 아니라, “$a$를 몇 제곱하면 $N$이 될까?”라는 질문의 답(지수)이다.",
+      "concept_html": "<p>잠깐, 같이 숫자 놀이부터 해 볼까요? $2^x = 4$면 $x = 2$, $2^x = 8$이면 $x = 3$이죠. 이건 암산으로 바로 됩니다. <b>그럼 $2^x = 3$을 만족하는 $x$는 얼마일까요?</b> $2^1 = 2$와 $2^2 = 4$ 사이에 분명히 어떤 실수 $x \\approx 1.5849\\dots$가 하나 있는데, 분수나 근호로는 예쁘게 쓸 수가 없어요.</p><p>그래서 수학자들이 아주 심플하게 약속했습니다. <b>“$2$를 몇 제곱해서 $3$이 되는 그 수 $x$를 앞으로 $\\log_2 3$이라고 부르자!”</b> 로그의 정의에서 가장 먼저 강조하는 것처럼, 이 약속을 $2^x = 3$에 그대로 다시 집어넣으면 $$2^{\\log_2 3} = 3$$이 당연하게 튀어나옵니다. 이건 외우는 공식이 아니라 <b>이름의 뜻 그 자체</b>예요! 마찬가지로 $2^1 = 2$이니까 $\\log_2 2 = 1$, $2^0 = 1$이니까 $\\log_2 1 = 0$이 자연스럽게 따라옵니다.</p><div class='formula-box'><div class='cond-tag'>로그의 정의 · 밑 조건 $a \\gt 0,\\; a \\neq 1$ · 진수 조건 $N \\gt 0$</div>$$a^x = N \\;\\Longleftrightarrow\\; x = \\log_a N \\qquad (\\text{특히 } \\log_a 1 = 0,\\; \\log_a a = 1,\\; a^{\\log_a N} = N)$$</div><p><b>여기서 잠깐! 왜 밑에는 $a \\gt 0,\\; a \\neq 1$, 진수에는 $N \\gt 0$이라는 까다로운 조건이 붙을까요?</b> 직접 숫자를 넣어 보면 바로 납득됩니다.</p><ul><li><b>왜 $a \\neq 1$일까?</b> 만약 $a = 1$이면 $1^x = 5$를 만족하는 $x$는 <b>하나도 없고</b>, $1^x = 1$을 만족하는 $x$는 <b>무수히 많아서</b> $\\log_1 N$을 딱 하나의 수로 정할 수 없어요!</li><li><b>왜 $a \\gt 0$일까?</b> 01단원에서 배웠듯 실수 지수 $a^x$는 밑이 양수일 때만 정의되기 때문입니다.</li><li><b>왜 $N \\gt 0$일까?</b> 양수 $a$를 아무리 음수 제곱($2^{-100}$)해도 결과 $a^x$는 <b>항상 양수</b>이므로, $N$은 $0$이나 음수가 될 수 없습니다!</li></ul>",
+      "figure_title": "지수식과 로그식의 1:1 번역 — 밑($2$)은 바닥에 고정, 지수($3$)와 진수($8$)만 자리 교대",
+      "svg": "<svg role=\"img\" aria-label=\"지수식과 로그식의 1대1 번역 도식: 밑 a는 그대로 바닥에 고정되고, 지수 x가 등호 왼쪽 주인공으로 나오며 진수 N이 로그 안으로 들어감\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"el-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"el-arr-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#14532d\"/>\n    </marker>\n  </defs>\n\n  <!-- Left box: Exponential -->\n  <rect x=\"24\" y=\"24\" width=\"236\" height=\"148\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"142\" y=\"48\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#71717a\">지수의 세계 (결과 N이 주인공)</text>\n  <!-- Big a^x = N -->\n  <rect x=\"64\" y=\"90\" width=\"42\" height=\"44\" rx=\"10\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"85\" y=\"119\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <text x=\"85\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">밑 (고정!)</text>\n\n  <rect x=\"112\" y=\"64\" width=\"34\" height=\"32\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"129\" y=\"85\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#b45309\">3</text>\n  <text x=\"129\" y=\"58\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">지수</text>\n\n  <text x=\"166\" y=\"118\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#52525b\">=</text>\n\n  <rect x=\"186\" y=\"90\" width=\"44\" height=\"44\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"208\" y=\"119\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#14532d\">8</text>\n  <text x=\"208\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">진수</text>\n\n  <!-- Center double arrow -->\n  <line x1=\"274\" y1=\"98\" x2=\"366\" y2=\"98\" stroke=\"#2563eb\" stroke-width=\"2\" marker-start=\"url(#el-arr)\" marker-end=\"url(#el-arr)\"/>\n  <text x=\"320\" y=\"84\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">같은 말, 다른 번역</text>\n  <text x=\"320\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">밑은 영원한 밑!</text>\n\n  <!-- Right box: Logarithm -->\n  <rect x=\"380\" y=\"24\" width=\"236\" height=\"148\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.5\"/>\n  <text x=\"498\" y=\"48\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">로그의 세계 (지수 3이 주인공)</text>\n\n  <rect x=\"404\" y=\"88\" width=\"40\" height=\"44\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"424\" y=\"117\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"800\" fill=\"#b45309\">3</text>\n  <text x=\"424\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">지수</text>\n\n  <text x=\"462\" y=\"117\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#52525b\">=</text>\n  <text x=\"496\" y=\"117\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#111318\">log</text>\n\n  <rect x=\"518\" y=\"112\" width=\"28\" height=\"28\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"532\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">2</text>\n  <text x=\"532\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">밑</text>\n\n  <rect x=\"552\" y=\"88\" width=\"42\" height=\"44\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"573\" y=\"117\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"800\" fill=\"#14532d\">8</text>\n  <text x=\"573\" y=\"152\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">진수</text>\n</svg>",
+      "figure_caption": "$2^3 = 8 \\iff 3 = \\log_2 8$ : “$2$를 <b>몇 제곱</b>하면 $8$이 되지?” $\\to$ 답은 <b>$3$</b>!",
+      "worked_example": {
+        "title": "로그가 정의되도록 하는 정수 $x$의 합",
+        "problem": "로그 $\\log_{x-2}(7 - x)$가 정의되도록 하는 모든 정수 $x$의 합을 구하시오.",
+        "idea": "로그가 보이자마자 <b>밑 조건(양수 & $1$ 아님)</b>과 <b>진수 조건(양수)</b> 두 가지를 나란히 적어 연립부등식으로 푼다.",
+        "steps": [
+          "밑 조건: $x - 2 \\gt 0$이고 $x - 2 \\neq 1 \\implies x \\gt 2$이고 $x \\neq 3$.",
+          "진수 조건: $7 - x \\gt 0 \\implies x \\lt 7$.",
+          "두 조건을 합치면 $2 \\lt x \\lt 7$이면서 $x \\neq 3$이므로, 가능한 정수 $x$는 $4, 5, 6$뿐이다.",
+          "따라서 합은 $4 + 5 + 6 = 15$."
+        ],
+        "why": "수능·내신에서 가장 많이 빠뜨리는 조건이 바로 ‘밑 $\\neq 1$’($x \\neq 3$)입니다. 밑에 미지수가 있으면 반드시 부등식 2개($\\gt 0$, $\\neq 1$)를 세트로 적으세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 로그 정의의 체화",
+        "title": "로그 값이 안 보이면 바로 지수 방정식 $a^x = N$으로 번역하라",
+        "body": "예를 들어 $\\log_5 \\sqrt{125}$가 한눈에 안 보인다면, 그 값을 $x$라 두고 $5^x = \\sqrt{125} = 5^{\\frac{3}{2}} \\implies x = \\dfrac{3}{2}$로 번역해 보세요(기본 연습). <b>로그는 지수의 또 다른 표기</b>라는 감각이 손에 붙으면 복잡한 식도 지수로 돌아가 검산할 수 있습니다."
+      },
+      "think_break": {
+        "question": "다음 중 값이 정의되지 <b>않는</b> 것을 모두 고르면? ① $\\log_2 1$ · ② $\\log_1 2$ · ③ $\\log_3 0$ · ④ $\\log_{\\frac{1}{2}} 4$",
+        "hint": "밑은 $0$보다 크고 $1$이 아니어야 하며, 진수는 $0$보다 커야 합니다. 밑이 $\\frac{1}{2}$인 것은 괜찮을까요?",
+        "answer": "② $\\log_1 2$와 ③ $\\log_3 0$이 정의되지 않습니다!",
+        "explanation": "① $\\log_2 1 = 0$ (OK), ④ $\\left(\\frac{1}{2}\\right)^{-2} = 4$이므로 $\\log_{\\frac{1}{2}} 4 = -2$ (밑이 $0$과 $1$ 사이여도 양수이고 $1$이 아니므로 OK!). 반면 ②는 밑이 $1$이라 불가, ③은 진수가 $0$이라 불가입니다."
+      },
+      "linked_items": {
+        "range": "#1 ~ #25",
+        "label": "로그의 정의 · 지수↔로그 변환 · 밑과 진수 조건"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "로그의 성질 — 지수법칙을 거꾸로 번역했을 뿐!",
+      "tldr": "로그는 ‘지수’다! 지수에서 곱셈이 지수의 덧셈이었으니, 로그도 진수의 곱셈을 덧셈으로 쪼갠다.",
+      "concept_html": "<p>로그 성질 4개를 생짜로 외우면 며칠 뒤에 $\\log(M+N) = \\log M + \\log N$ 같은 끔찍한 실수를 하게 됩니다. <b>딱 10초만 지수법칙과 나란히 놓고 보세요.</b></p><p>$\\log_a M = p$, $\\log_a N = q$라고 두면, 정의에 따라 $M = a^p,\\; N = a^q$죠. 이제 두 진수를 곱해 볼까요? $MN = a^p \\cdot a^q = a^{p+q}$! 이걸 다시 로그로 번역하면 <b>$\\log_a(MN) = p + q = \\log_a M + \\log_a N$</b>입니다! 같은 방식으로 $M^k = (a^p)^k = a^{kp}$를 로그로 번역하면 <b>$\\log_a(M^k) = k\\log_a M$</b>이 그대로 나옵니다.</p><div class='formula-box'><div class='cond-tag'>로그의 성질 · $a \\gt 0,\\; a \\neq 1,\\; M \\gt 0,\\; N \\gt 0,\\; k \\in \\mathbb{R}$</div>$$\\begin{aligned}\\text{① } &\\log_a(MN) = \\log_a M + \\log_a N &\\qquad \\text{② } &\\log_a\\frac{M}{N} = \\log_a M - \\log_a N \\\\\\text{③ } &\\log_a(M^k) = k\\log_a M &\\qquad \\text{④ } &\\log_{a^m}(b^n) = \\frac{n}{m}\\log_a b \\;\\;(m \\neq 0)\\end{aligned}$$</div><p><b>주의할 점 딱 하나!</b> 로그의 합·차 공식은 <b>밑 $a$가 똑같고, 앞에 붙은 계수가 $1$일 때</b>만 합칠 수 있습니다. 만약 $2\\log_6 3$처럼 앞에 숫자가 붙어 있으면, 먼저 어깨 위로 올려 $\\log_6 3^2 = \\log_6 9$로 만든 뒤 합치세요!</p>",
+      "figure_title": "로그의 연산 번역기 — 한 단계 더 쉬운 연산으로 내려준다",
+      "svg": "<svg role=\"img\" aria-label=\"로그의 연산 번역기: 진수의 곱셈은 로그의 덧셈으로, 진수의 나눗셈은 로그의 뺄셈으로, 진수의 거듭제곱은 로그 앞 곱셈으로 한 단계씩 쉬워짐\" viewBox=\"0 0 640 190\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"ma-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n\n  <!-- 3 columns: Mult->Add, Div->Sub, Pow->Mult -->\n  <!-- Col 1 -->\n  <rect x=\"16\" y=\"16\" width=\"192\" height=\"64\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"112\" y=\"38\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">진수 안의 연산</text>\n  <text x=\"112\" y=\"64\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">곱셈 ( × )</text>\n  <line x1=\"112\" y1=\"84\" x2=\"112\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#ma-arr)\"/>\n  <rect x=\"16\" y=\"114\" width=\"192\" height=\"62\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"112\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">로그 밖의 연산</text>\n  <text x=\"112\" y=\"161\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1d4ed8\">덧셈 ( + )</text>\n\n  <!-- Col 2 -->\n  <rect x=\"224\" y=\"16\" width=\"192\" height=\"64\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"38\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">진수 안의 연산</text>\n  <text x=\"320\" y=\"64\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">나눗셈 ( ÷ )</text>\n  <line x1=\"320\" y1=\"84\" x2=\"320\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#ma-arr)\"/>\n  <rect x=\"224\" y=\"114\" width=\"192\" height=\"62\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"320\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">로그 밖의 연산</text>\n  <text x=\"320\" y=\"161\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1d4ed8\">뺄셈 ( − )</text>\n\n  <!-- Col 3 -->\n  <rect x=\"432\" y=\"16\" width=\"192\" height=\"64\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"528\" y=\"38\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#71717a\">진수의 어깨 위</text>\n  <text x=\"528\" y=\"64\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#111318\">거듭제곱 ( k제곱 )</text>\n  <line x1=\"528\" y1=\"84\" x2=\"528\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#ma-arr)\"/>\n  <rect x=\"432\" y=\"114\" width=\"192\" height=\"62\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"528\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">로그 앞으로 내려옴</text>\n  <text x=\"528\" y=\"161\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1d4ed8\">실수배 ( k × )</text>\n</svg>",
+      "figure_caption": "진수의 곱셈($\\times$) $\\to$ 로그의 덧셈($+$) · 나눗셈($\\div$) $\\to$ 뺄셈($-$) · 거듭제곱($k$제곱) $\\to$ 앞의 실수배($k\\times$)",
+      "worked_example": {
+        "title": "밑이 같은 로그의 합·차 계산",
+        "problem": "$\\log_2 12 + \\dfrac{1}{2}\\log_2 9 - \\log_2 9$의 값을 구하시오.",
+        "idea": "밑이 모두 $2$로 같다! 로그 앞의 계수 $\\frac{1}{2}$을 진수의 지수로 먼저 올린 뒤, 덧셈은 곱셈으로, 뺄셈은 나눗셈으로 한 번에 묶는다.",
+        "steps": [
+          "$\\dfrac{1}{2}\\log_2 9 = \\log_2 9^{\\frac{1}{2}} = \\log_2 3$.",
+          "이제 식은 $\\log_2 12 + \\log_2 3 - \\log_2 9$.",
+          "한 개의 로그로 합치면 $\\log_2\\left(\\dfrac{12 \\times 3}{9}\\right) = \\log_2 4 = \\log_2 2^2 = 2$."
+        ],
+        "why": "각각의 로그 값($\\log_2 12, \\log_2 3$)은 무리수라 따로 계산할 수 없지만, 진수를 곱하고 나누면 $4 = 2^2$처럼 깔끔한 거듭제곱으로 약분됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 역방향 읽기",
+        "title": "공식은 왼쪽→오른쪽보다 ‘오른쪽→왼쪽(합치기)’이 실전에서 더 자주 쓰인다",
+        "body": "문제에서는 $\\log_6 2 + \\log_6 3$처럼 쪼개진 형태로 주고, 학생이 $\\log_6(2\\times 3) = \\log_6 6 = 1$로 <b>합쳐서 약분</b>하기를 요구합니다. 또한 $\\log_{a^m} b^n = \\dfrac{n}{m}\\log_a b$를 기억해 두면, $\\log_4 8 = \\log_{2^2} 2^3 = \\dfrac{3}{2}$처럼 밑과 진수를 같은 소인수로 맞춰 바로 뽑아낼 수 있습니다."
+      },
+      "think_break": {
+        "question": "다음 중 <b>틀린</b> 등식은? ① $\\log_2 6 = \\log_2 2 + \\log_2 3$ · ② $\\log_2(2+6) = \\log_2 2 + \\log_2 6$ · ③ $\\log_2 8 = 3\\log_2 2$",
+        "hint": "로그는 ‘곱셈’을 덧셈으로 바꿉니다. ‘덧셈’을 덧셈으로 바꾸진 않아요!",
+        "answer": "②번이 틀린 등식입니다!",
+        "explanation": "좌변은 $\\log_2 8 = 3$이지만, 우변은 $\\log_2 2 + \\log_2 6 = \\log_2(2\\times 6) = \\log_2 12 \\neq 3$입니다. 진수 안의 덧셈 $\\log_a(M+N) = \\log_a M + \\log_a N$은 항등식으로 성립하지 않습니다!"
+      },
+      "linked_items": {
+        "range": "#26 ~ #65",
+        "label": "로그의 사칙 성질 · 소인수분해 정리 · 거듭제곱 지수 내리기"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "밑의 변환 공식 & 지수·진수 교환 성질",
+      "tldr": "밑이 제각각이면 계산이 막힌다! 밑변환 공식으로 밑을 하나로 통일하고, 역수 관계($\\log_a b \\cdot \\log_b a = 1$)와 밑·진수 교환 성질를 쓰자.",
+      "concept_html": "<p>앞 절에서 로그끼리 더하거나 빼려면 <b>밑이 같아야 한다</b>고 했죠? 그런데 시험에 $\\log_2 3 \\times \\log_3 5$나 $\\log_a c : \\log_b c = 2 : 1$처럼 <b>밑이 제각각인 로그</b>가 나오면 어떻게 할까요? 이때 쓰는 만능 열쇠가 바로 <b>밑의 변환 공식</b>입니다.</p><div class='formula-box'><div class='cond-tag'>밑의 변환 공식 · $a, b, c \\gt 0,\\; a \\neq 1,\\; c \\neq 1$</div>$$\\log_a b = \\frac{\\log_c b}{\\log_c a} \\qquad \\text{(아래 있던 밑 } a\\text{는 분모로, 위에 있던 진수 } b\\text{는 분자로!)}$$</div><p>여기서 파생되는 <b>수능 단골 파생 공식 2가지</b>는 실전에서 꼭 눈에 익혀 두어야 할 핵심 도구입니다.</p><ul><li><b>파생 ① 밑과 진수 자리 바꾸면 역수!</b> ($b \\neq 1$일 때 새 밑으로 $b$를 고르면)<br/>$$\\log_a b = \\frac{\\log_b b}{\\log_b a} = \\frac{1}{\\log_b a} \\quad\\Longleftrightarrow\\quad \\log_a b \\cdot \\log_b a = 1$$</li><li><b>파생 ② 어깨 너머 ‘밑·진수 교환 성질’</b> ($a, b, c \\gt 0,\\; c \\neq 1$): 양변에 밑이 $c$인 로그를 씌우면 둘 다 $\\log_c a \\cdot \\log_c b$로 똑같습니다!<br/>$$a^{\\log_c b} = b^{\\log_c a} \\qquad (\\text{예: } 9^{\\log_3 6} = 6^{\\log_3 9} = 6^2 = 36)$$</li></ul>",
+      "figure_title": "밑변환 공식(분수 분해)과 지수·진수 교환 성질 직관 도식",
+      "svg": "<svg role=\"img\" aria-label=\"밑의 변환 공식 분수 분해 도식과 밑·진수 교환 성질 도식: 밑은 분모로 진수는 분자로 가고, 지수 위 로그에서는 바닥 밑과 진수가 자리를 맞바꿀 수 있음\" viewBox=\"0 0 640 198\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"bc-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"bc-arr-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#14532d\"/>\n    </marker>\n  </defs>\n\n  <!-- Left Card: Base Change -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"170\" rx=\"16\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"163\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 밑변환 공식 (새 밑 c 도입)</text>\n  <rect x=\"34\" y=\"76\" width=\"84\" height=\"52\" rx=\"10\" fill=\"#f8f9fb\" stroke=\"#d4d4d8\"/>\n  <text x=\"76\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">진수 b (위)</text>\n  <text x=\"76\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">밑 a (아래)</text>\n  <line x1=\"124\" y1=\"102\" x2=\"162\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"1.8\" marker-end=\"url(#bc-arr)\"/>\n  <rect x=\"170\" y=\"64\" width=\"124\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"232\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">분자 ← 진수 b</text>\n  <line x1=\"172\" y1=\"104\" x2=\"292\" y2=\"104\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <rect x=\"170\" y=\"112\" width=\"124\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#93c5fd\"/>\n  <text x=\"232\" y=\"133\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">분모 ← 밑 a</text>\n  <text x=\"163\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">아래(밑)는 분모로, 위(진수)는 분자로!</text>\n\n  <!-- Right Card: Hanwansu Swap -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"170\" rx=\"16\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 지수·진수 교환 성질</text>\n  <!-- 9^(log_3 6) -> 6^(log_3 9) -->\n  <rect x=\"356\" y=\"96\" width=\"38\" height=\"40\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"375\" y=\"122\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" fill=\"#1d4ed8\">9</text>\n  <text x=\"412\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#52525b\">log₃</text>\n  <rect x=\"430\" y=\"66\" width=\"32\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"446\" y=\"87\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#14532d\">6</text>\n  <path d=\"M 380 92 Q 408 52 436 64\" fill=\"none\" stroke=\"#14532d\" stroke-width=\"1.5\" stroke-dasharray=\"4 2\" marker-start=\"url(#bc-arr-g)\" marker-end=\"url(#bc-arr-g)\"/>\n\n  <text x=\"482\" y=\"114\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#52525b\">=</text>\n\n  <rect x=\"500\" y=\"96\" width=\"38\" height=\"40\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"519\" y=\"122\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" fill=\"#14532d\">6</text>\n  <text x=\"556\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#52525b\">log₃</text>\n  <rect x=\"574\" y=\"66\" width=\"32\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"590\" y=\"87\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#1d4ed8\">9</text>\n\n  <text x=\"477\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">log₃ 9 = 2 로 떨어져 바로 6² = 36!</text>\n</svg>",
+      "figure_caption": "$\\log_a b = \\dfrac{\\log_c b}{\\log_c a}$ (밑$\\to$분모, 진수$\\to$분자) &nbsp;·&nbsp; $a^{\\log_c b} = b^{\\log_c a}$ (바닥 밑과 지수 진수 자리 교대)",
+      "worked_example": {
+        "title": "실전 핵심 예제 — 밑 통일과 역수 관계",
+        "problem": "$1$보다 큰 세 실수 $a, b, c$에 대하여 $\\log_a c : \\log_b c = 2 : 1$일 때, $2(\\log_a b + \\log_b a)$의 값을 구하시오.",
+        "idea": "비례식에 밑이 $a$인 로그와 밑이 $b$인 로그가 섞여 있다! 밑변환 공식으로 밑이 $10$인 상용로그로 싹 통일하면 $\\log c$가 깔끔하게 약분된다.",
+        "steps": [
+          "비례식을 풀면 $\\log_a c = 2\\log_b c$.",
+          "밑변환 공식으로 상용로그 통일: $\\dfrac{\\log c}{\\log a} = 2\\cdot\\dfrac{\\log c}{\\log b}$. ($c \\gt 1$이므로 $\\log c \\neq 0$, 양변 약분!)",
+          "정리하면 $\\dfrac{\\log b}{\\log a} = 2$, 즉 $\\log_a b = 2$.",
+          "$\\log_b a = \\dfrac{1}{\\log_a b} = \\dfrac{1}{2}$이므로 $2\\left(2 + \\dfrac{1}{2}\\right) = 5$."
+        ],
+        "why": "‘밑이 다르고 진수($c$)가 같을 때’는 밑변환으로 분수를 만들면 공통 진수 $\\log c$가 약분되거나, 곧바로 역수를 취해 밑을 $c$로 통일($\\log_c b = 2\\log_c a$)해도 똑같이 풀립니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 밑 통일 원칙",
+        "title": "로그의 곱셈($\\log_2 3 \\cdot \\log_3 5 \\cdot \\log_5 8$)이 보이면 분수로 쪼개서 약분하라",
+        "body": "로그끼리의 <b>덧셈</b>은 진수를 곱하지만, 로그끼리의 <b>곱셈</b>은 밑변환으로 분수를 만들면 대각선으로 싹싹 약분됩니다! $\\dfrac{\\log 3}{\\log 2}\\cdot\\dfrac{\\log 5}{\\log 3}\\cdot\\dfrac{\\log 8}{\\log 5} = \\dfrac{\\log 8}{\\log 2} = \\log_2 8 = 3$. 그리고 지수 자리에 로그가 올라가 있으면($9^{\\log_3 6}$) 습관적으로 ‘밑·진수 교환 성질’($6^{\\log_3 9} = 6^2$)를 떠올리세요."
+      },
+      "think_break": {
+        "question": "$9^{\\log_3 6} - 2^{\\log_2 3}$의 값을 암산해 볼까요?",
+        "hint": "앞 항 $9^{\\log_3 6}$에서 $9$와 $6$의 자리를 바꿔 보세요!",
+        "answer": "정답은 $33$!",
+        "explanation": "밑·진수 교환 성질를 쓰면 $9^{\\log_3 6} = 6^{\\log_3 9} = 6^2 = 36$. 뒤 항은 정의에 의해 $2^{\\log_2 3} = 3$. 따라서 $36 - 3 = 33$입니다."
+      },
+      "linked_items": {
+        "range": "#66 ~ #100",
+        "label": "밑의 변환 공식 · 로그의 곱셈 약분 · 밑·진수 교환 성질 · 문자로 표현하기"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "상용로그 — 숫자 10진법 세계의 자릿수 판독기",
+      "tldr": "밑이 $10$인 로그($\\log N$)는 $N = a \\times 10^n\\;(1 \\le a \\lt 10)$으로 쪼개면 정수 부분 $n$이 자릿수를, 소수 부분 $\\log a$가 숫자 배열을 알려 준다.",
+      "concept_html": "<p>우리가 일상에서 쓰는 숫자는 $10$진법이죠. 그래서 밑이 $10$인 로그 $\\log_{10} N$을 특별히 <b>상용로그</b>라 부르고, 너무 자주 써서 아예 밑 $10$을 생략해 <b>$\\log N$</b>이라고 적습니다.</p><p>상용로그표에는 $1.00$부터 $9.99$까지의 값만 실려 있습니다. 그런데 어떻게 $\\log 528$이나 $\\log 0.0528$도 구할 수 있을까요? <b>모든 양수는 $10$의 거듭제곱을 떼어 내면 $1$과 $10$ 사이의 수로 바꿀 수 있기 때문</b>입니다! 직접 확인해 보세요.</p><div class='formula-box'><div class='cond-tag'>상용로그 분해 · $N = a \\times 10^n$ ($1 \\le a \\lt 10$, $n \\in \\mathbb{Z}$)</div>$$\\log N = \\log(a \\times 10^n) = n + \\log a \\qquad (0 \\le \\log a \\lt 1)$$</div><p>예를 들어 상용로그표에서 $\\log 5.28 \\approx 0.7226$ 하나만 알면, 숫자 배열이 $5, 2, 8$로 같은 모든 수의 상용로그가 자동으로 따라옵니다!</p><ul><li>$\\log 52.8 = \\log(5.28 \\times 10^1) = 1 + \\log 5.28 \\approx 1.7226$ (두 자리 수 $\\to$ 정수 부분 $1$)</li><li>$\\log 528 = \\log(5.28 \\times 10^2) = 2 + \\log 5.28 \\approx 2.7226$ (세 자리 수 $\\to$ 정수 부분 $2$)</li><li>$\\log 0.528 = \\log(5.28 \\times 10^{-1}) = -1 + \\log 5.28 \\approx -1 + 0.7226 = -0.2774$ (<b>주의!</b> 소수 부분은 $-0.2774$가 아니라 <b>양수 $+0.7226$</b>입니다!)</li></ul>",
+      "figure_title": "상용로그 눈금자 — 정수 부분($0, 1, 2$)은 자릿수, 소수 부분($0.7226$)은 숫자 배열($5, 2, 8$)",
+      "svg": "<svg role=\"img\" aria-label=\"상용로그 눈금자: 1에서 10 사이는 정수부분 0, 10에서 100 사이는 정수부분 1, 100에서 1000 사이는 정수부분 2이며 소수부분은 숫자 배열을 결정함\" viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Top ruler bar -->\n  <line x1=\"48\" y1=\"88\" x2=\"592\" y2=\"88\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <!-- 4 ticks: 1, 10, 100, 1000 -->\n  <line x1=\"68\" y1=\"76\" x2=\"68\" y2=\"100\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <line x1=\"236\" y1=\"76\" x2=\"236\" y2=\"100\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <line x1=\"404\" y1=\"76\" x2=\"404\" y2=\"100\" stroke=\"#111318\" stroke-width=\"2\"/>\n  <line x1=\"572\" y1=\"76\" x2=\"572\" y2=\"100\" stroke=\"#111318\" stroke-width=\"2\"/>\n\n  <!-- Top labels: N values -->\n  <text x=\"68\" y=\"64\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1</text>\n  <text x=\"236\" y=\"64\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">10</text>\n  <text x=\"404\" y=\"64\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">100</text>\n  <text x=\"572\" y=\"64\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">1,000</text>\n\n  <!-- Bottom labels: log10 values -->\n  <text x=\"68\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">0</text>\n  <text x=\"236\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">1</text>\n  <text x=\"404\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">2</text>\n  <text x=\"572\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">3</text>\n\n  <!-- Sample points: 5.28, 52.8, 528 (same fractional offset ~72% of each interval!) -->\n  <circle cx=\"189\" cy=\"88\" r=\"5\" fill=\"#14532d\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"189\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">5.28</text>\n  <line x1=\"189\" y1=\"46\" x2=\"189\" y2=\"82\" stroke=\"#14532d\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/>\n\n  <circle cx=\"357\" cy=\"88\" r=\"5\" fill=\"#14532d\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"357\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">52.8</text>\n  <line x1=\"357\" y1=\"46\" x2=\"357\" y2=\"82\" stroke=\"#14532d\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/>\n\n  <circle cx=\"525\" cy=\"88\" r=\"5\" fill=\"#14532d\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n  <text x=\"525\" y=\"40\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">528</text>\n  <line x1=\"525\" y1=\"46\" x2=\"525\" y2=\"82\" stroke=\"#14532d\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/>\n\n  <!-- Interval badges -->\n  <rect x=\"86\" y=\"138\" width=\"132\" height=\"36\" rx=\"10\" fill=\"#eff4ff\"/>\n  <text x=\"152\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">한 자리 수</text>\n  <text x=\"152\" y=\"169\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">0.7226 (정수 0)</text>\n\n  <rect x=\"254\" y=\"138\" width=\"132\" height=\"36\" rx=\"10\" fill=\"#eff4ff\"/>\n  <text x=\"320\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">두 자리 수</text>\n  <text x=\"320\" y=\"169\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">1.7226 (정수 1)</text>\n\n  <rect x=\"422\" y=\"138\" width=\"132\" height=\"36\" rx=\"10\" fill=\"#eff4ff\"/>\n  <text x=\"488\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">세 자리 수</text>\n  <text x=\"488\" y=\"169\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">2.7226 (정수 2)</text>\n</svg>",
+      "figure_caption": "같은 숫자 배열($5.28,\\; 52.8,\\; 528$)은 각 구간 안의 <b>상대 위치(소수 부분 $0.7226$)가 정확히 같다!</b>",
+      "worked_example": {
+        "title": "음수 상용로그에서 정수 부분과 소수 부분 정확히 분리하기",
+        "problem": "$\\log 5.28 \\approx 0.7226$일 때, $\\log 0.0528$의 근삿값과 정수 부분·소수 부분을 각각 구하시오.",
+        "idea": "$0.0528 = 5.28 \\times 10^{-2}$으로 과학적 표기법($a \\times 10^n$)을 먼저 만들고 로그를 씌운다. 소수 부분은 반드시 $0 \\le \\alpha \\lt 1$인 음이 아닌 수여야 한다!",
+        "steps": [
+          "$\\log 0.0528 = \\log(5.28 \\times 10^{-2}) = -2 + \\log 5.28 \\approx -2 + 0.7226 = -1.2774$.",
+          "이때 $-1.2774 = -1 - 0.2774$이므로 정수 부분을 $-1$, 소수 부분을 $-0.2774$라고 쓰면 틀린다!",
+          "$0 \\le \\alpha \\lt 1$이 되도록 $-1$을 빌려오면 $-1.2774 = (-1 - 1) + (1 - 0.2774) = -2 + 0.7226$.",
+          "따라서 정수 부분은 $-2$, 소수 부분은 $0.7226$이다."
+        ],
+        "why": "소수 부분이 $0$ 이상 $1$ 미만이어야 ‘소수 부분이 같다 $\\iff$ 유효숫자 배열이 같다’라는 규칙이 음수 영역에서도 깨지지 않습니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 실전 팁 · 상용로그 실전 활용",
+        "title": "소수 부분이 같으면 ‘두 로그의 차가 정수’로 식을 세워라",
+        "body": "수능·내신에서 ‘$\\log x$와 $\\log x^3$의 소수 부분이 같다’ 같은 조건이 나오면, 소수 부분을 직접 구하려 하지 말고 <b>두 상용로그를 빼서 소수 부분을 날려 버리세요!</b> $\\log x^3 - \\log x = 2\\log x = (\\text{정수})$로 한 줄 만에 방정식이 완성됩니다."
+      },
+      "think_break": {
+        "question": "$\\log A = -2.35$일 때, $\\log A$의 정수 부분과 소수 부분은 각각 얼마일까요?",
+        "hint": "$-2.35 = -2 - 0.35$입니다. 소수 부분이 음수이므로 $-1$을 더하고 $+1$을 더해 양수로 만들어 보세요!",
+        "answer": "정수 부분은 $-3$, 소수 부분은 $0.65$입니다!",
+        "explanation": "$-2.35 = (-2 - 1) + (1 - 0.35) = -3 + 0.65$. 소수 부분은 항상 $0$ 이상 $1$ 미만이어야 하므로 $-0.35$가 아니라 $+0.65$가 됩니다."
+      },
+      "linked_items": {
+        "range": "#101 ~ #150",
+        "label": "상용로그 값 · 정수/소수 부분 · 자릿수 · 지진/소리 실생활 모델링"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "밑 조건에서 ‘$a \\neq 1$’ 빼먹기",
+      "wrong": "$\\log_{x-2}(7-x)$가 정의될 조건은 $x - 2 \\gt 0$과 $7 - x \\gt 0$뿐이다.",
+      "missing_condition": "밑 $x - 2 \\neq 1$ (즉 $x \\neq 3$) 조건 누락!",
+      "right": "밑이 $1$이면 로그가 정의되지 않으므로 $x \\gt 2,\\; x \\neq 3,\\; x \\lt 7$을 모두 확인해야 한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "진수의 덧셈을 로그의 덧셈으로 쪼개기",
+      "wrong": "$\\log_a(M + N) = \\log_a M + \\log_a N$, 또는 $\\dfrac{\\log_a M}{\\log_a N} = \\log_a M - \\log_a N$",
+      "missing_condition": "로그의 덧셈·뺄셈은 진수의 곱셈·나눗셈에 대응함",
+      "right": "$\\log_a(MN) = \\log_a M + \\log_a N$, 그리고 $\\dfrac{\\log_a M}{\\log_a N} = \\log_N M$ (단, $a \\gt 0, a \\neq 1, M \\gt 0, N \\gt 0, N \\neq 1$)이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "음수 상용로그의 소수 부분을 음수로 읽기",
+      "wrong": "$\\log x = -1.2774$의 정수 부분은 $-1$, 소수 부분은 $-0.2774$이다.",
+      "missing_condition": "소수 부분 $\\alpha$는 반드시 $0 \\le \\alpha \\lt 1$ 범위여야 함",
+      "right": "$-1.2774 = -2 + 0.7226$이므로 정수 부분은 $-2$, 소수 부분은 $+0.7226$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "로그의 정의",
+      "math": "$a^x = N \\iff x = \\log_a N$, $\\; a^{\\log_a N} = N$",
+      "condition": "$a \\gt 0,\\; a \\neq 1,\\; N \\gt 0$",
+      "counterexample": "$\\log_1 2,\\; \\log_2 0,\\; \\log_2(-4)$ 모두 정의 불가"
+    },
+    {
+      "label": "기본값과 합·차 성질",
+      "math": "$\\log_a 1 = 0,\\; \\log_a a = 1$, $\\; \\log_a(MN) = \\log_a M + \\log_a N$",
+      "condition": "$a \\gt 0,\\; a \\neq 1,\\; M, N \\gt 0$",
+      "counterexample": "$\\log_2(2+6) \\neq \\log_2 2 + \\log_2 6$"
+    },
+    {
+      "label": "거듭제곱 내리기",
+      "math": "$\\log_a(M^k) = k\\log_a M$, $\\; \\log_{a^m}(b^n) = \\dfrac{n}{m}\\log_a b$",
+      "condition": "$a, b, M \\gt 0,\\; a \\neq 1,\\; m \\neq 0$",
+      "counterexample": "$\\log_2(-3)^2 = 2\\log_2|-3|$ (절댓값 주의!)"
+    },
+    {
+      "label": "밑의 변환 & 역수",
+      "math": "$\\log_a b = \\dfrac{\\log_c b}{\\log_c a}$, $\\; \\log_a b = \\dfrac{1}{\\log_b a}$",
+      "condition": "$a, b, c \\gt 0,\\; a, c \\neq 1$ (역수는 $b \\neq 1$ 추가)",
+      "counterexample": "$\\log_2 1 = 0$이므로 역수 $\\dfrac{1}{\\log_1 2}$ 불가"
+    },
+    {
+      "label": "밑·진수 교환 성질",
+      "math": "$a^{\\log_c b} = b^{\\log_c a}$",
+      "condition": "$a, b, c \\gt 0,\\; c \\neq 1$",
+      "counterexample": "$9^{\\log_3 6} = 6^{\\log_3 9} = 6^2 = 36$"
+    },
+    {
+      "label": "상용로그 분해",
+      "math": "$\\log(a \\times 10^n) = n + \\log a$",
+      "condition": "$1 \\le a \\lt 10,\\; n \\in \\mathbb{Z},\\; 0 \\le \\log a \\lt 1$",
+      "counterexample": "$-1.2774 = -2 + 0.7226$ (소수 부분 음수 금지)"
+    }
+  ],
+  "linked_basic_set_id": "b356fdf2-a1b7-452c-8d3d-a133e4d7f916",
+  "linked_basic_set_title": "대수 SN기초훈련 02단원 — 로그 (150제)",
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 데이터 수사학",
+    "title": "전 세계 회계 부정을 잡아내는 로그의 법칙: 벤포드의 법칙",
+    "story": "<p>국세청이나 회계 감사관이 수상한 기업의 장부를 검사할 때 가장 먼저 확인하는 것은 의외로 <b>‘숫자의 맨 앞자리’</b>다. 사람들이 숫자를 무작위로 지어내면 $1$부터 $9$까지가 각각 약 $11.1\\%$씩 골고루 나올 것 같지만, 강의 길이·도시 인구·기업 매출처럼 자연스럽게 성장하는 실제 데이터에서는 첫 자리가 $1$인 숫자가 무려 $\\log_{10} 2 \\approx 30.1\\%$나 차지하고, $9$로 시작하는 숫자는 겨우 $\\log_{10}(10/9) \\approx 4.6\\%$밖에 되지 않는다.</p><p>이 놀라운 현상이 바로 <b>벤포드의 법칙(Benford's Law)</b>이다. 어떤 값이 일정 비율로 계속 성장할 때 $100$에서 $200$이 되려면 $2$배($100\\%$ 증가)가 필요하지만, $800$에서 $900$이 되는 데는 $12.5\\%$만 늘어나면 되므로 숫자는 앞자리가 $1$인 구간에 훨씬 오래 머문다. 그 결과 첫 자리가 $d$일 확률이 정확히 로그 구간의 너비 $P(d) = \\log_{10}\\!\\left(1 + \\frac{1}{d}\\right)$로 떨어지며, 이 분포에서의 이탈은 회계 감사나 데이터 검증에서 추가 정밀 점검을 시작하는 유용한 단서로 활용된다.</p>",
+    "takeaway": "로그 $\\log_{10} x$는 ‘비율로 자라는 세상’을 일정한 눈금으로 재는 자이며, 자연 데이터의 지문까지 읽어 낸다."
+  },
+  "math_history": {
+    "era": "1614년 스코틀랜드 · 영국",
+    "mathematician": "존 네이피어 · 헨리 브리그스",
+    "title": "천문학자의 수명을 두 배로 늘린 발명: 곱셈을 덧셈으로 바꾼 로그",
+    "story": "<p>16~17세기 대항해시대와 천문학 혁명기에 학자들을 가장 괴롭힌 적은 망원경 성능이 아니라 <b>끝없는 8자리 곱셈과 나눗셈</b>이었다. 행성의 궤도를 계산하려면 삼각함수 값 여러 개를 소수점 아래 여덟 자리까지 손으로 곱하고 나누어야 했는데, 계산 하나에 며칠이 걸리고 중간에 숫자 하나만 틀려도 처음부터 다시 풀어야 했다. 스코틀랜드의 수학자 <b>존 네이피어(John Napier)</b>는 이 끔찍한 노동에서 인류를 해방하겠다는 일념으로 무려 20년 동안 홀로 계산표를 만든 끝에, 1614년 곱셈을 덧셈으로 바꾸는 마법의 수 <b>로그(Logarithm)</b>를 세상에 발표했다.</p><p>네이피어의 논문을 읽고 감격한 영국의 수학자 <b>헨리 브리그스(Henry Briggs)</b>는 이듬해 직접 에든버러로 달려가 네이피어를 만났고, 오늘날 우리가 쓰는 밑이 $10$인 <b>상용로그</b>($\\log_{10} 1 = 0$, $\\log_{10} 10 = 1$)로 표를 개량하자고 제안했다. 이제 천문학자들은 거대한 두 수 $x, y$를 직접 곱하는 대신 표에서 $\\log x$와 $\\log y$를 찾아 더하기만 하면 $\\log(xy) = \\log x + \\log y$로 답을 얻었다. 훗날 프랑스의 대수학자 라플라스는 로그를 가리켜 “계산 시간을 절반 이하로 줄여 <b>천문학자의 수명을 두 배로 늘린 발명</b>”이라 극찬했다.</p>",
+    "legacy": "거대한 곱셈의 고통을 덧셈으로 압축한 로그는 케플러의 행성 법칙 발견을 앞당겼고, 오늘날 공학과 데이터 스케일의 기본 언어로 남았다."
+  }
+}

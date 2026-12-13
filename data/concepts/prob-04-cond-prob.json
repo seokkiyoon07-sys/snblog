@@ -1,0 +1,260 @@
+{
+  "slug": "prob-04-cond-prob",
+  "subject": "수학",
+  "series": "확통",
+  "unit_no": 4,
+  "unit_name": "조건부확률",
+  "subtitle": "조건부확률은 ‘표본공간 줌인(Zoom-in)’ — 새로운 정보로 세상을 좁혀라!",
+  "tagline": "공식 $P(B|A) = \\dfrac{P(A\\cap B)}{P(A)}$를 외우기 전에 한 가지만 기억하세요: “$A$가 일어났으니 이제 $A$ 밖의 세상은 버린다!”",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3·4점 핵심",
+  "standards": ["[12확통02-04]", "[12확통02-05]", "[12확통02-06]"],
+  "sources": [
+    "22개정 교육과정 확률과 통계 (조건부확률 · 곱셈정리 · 사건의 독립과 종속 · 독립시행)",
+    "SN 1:1 과외 사고력 · 원리 중심 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "‘남학생 중에서’라는 조건 한 마디가 붙으면, 왜 분모가 25명에서 12명으로 확 줄어들까?",
+    "body": "우리 반 $25$명(남학생 $12$명, 여학생 $13$명) 중 한 명을 뽑았는데, 선생님이 힌트를 하나 주셨습니다. <b>“방금 뽑힌 학생은 남학생이야!”</b><br/><br/>이 힌트를 들은 순간, 우리 머릿속에서 여학생 $13$명은 완전히 지워지죠! 전체 표본공간이 $25$명에서 <b>남학생 $12$명으로 줌인(Zoom-in)</b>된 것입니다. <b>조건부확률은 새로운 조건 $A$가 주어졌을 때, $A$를 새로운 전체(분모)로 삼아 그 안에서 $B$가 차지하는 비율을 다시 재는 기술입니다!</b>",
+    "figure_title": "조건부확률의 본질 — 전체 표본공간 $S$에서 조건 사건 $A$로 줌인(Zoom-in)",
+    "svg": "<svg role=\"img\" aria-label=\"전체 표본공간 S에서 조건 사건 A로 표본공간을 축소하여 교집합 비율을 구하는 조건부확률 도표\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p4h-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n    <clipPath id=\"p4h-ca\"><circle cx=\"116\" cy=\"112\" r=\"54\"/></clipPath>\n    <clipPath id=\"p4h-cz\"><circle cx=\"496\" cy=\"100\" r=\"54\"/></clipPath>\n  </defs>\n  <rect x=\"14\" y=\"12\" width=\"256\" height=\"182\" rx=\"12\" fill=\"#fafafa\" stroke=\"#d4d4d8\" stroke-width=\"1.3\"/>\n  <text x=\"30\" y=\"34\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">전체 표본공간 S</text>\n  <text x=\"254\" y=\"34\" text-anchor=\"end\" font-size=\"11\" fill=\"#71717a\">조건 발생 전</text>\n  <circle cx=\"116\" cy=\"112\" r=\"54\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <circle cx=\"174\" cy=\"112\" r=\"54\" fill=\"#f4f4f5\" fill-opacity=\"0.55\" stroke=\"#71717a\" stroke-width=\"1.6\"/>\n  <circle cx=\"174\" cy=\"112\" r=\"54\" fill=\"#2563eb\" fill-opacity=\"0.32\" clip-path=\"url(#p4h-ca)\"/>\n  <text x=\"90\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">A</text>\n  <text x=\"200\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#71717a\">B</text>\n  <text x=\"145\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#111318\">공통</text>\n  <text x=\"142\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">전체 중에서 A와 B를 관찰</text>\n\n  <line x1=\"282\" y1=\"102\" x2=\"354\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"2.4\" marker-end=\"url(#p4h-arr)\"/>\n  <rect x=\"276\" y=\"64\" width=\"88\" height=\"24\" rx=\"7\" fill=\"#eff4ff\"/>\n  <text x=\"320\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">사건 A 발생!</text>\n  <text x=\"320\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">표본공간 축소</text>\n  <text x=\"320\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">(A로 줌인)</text>\n\n  <rect x=\"370\" y=\"12\" width=\"256\" height=\"182\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"386\" y=\"34\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">축소된 전체 = 사건 A</text>\n  <circle cx=\"496\" cy=\"100\" r=\"54\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <circle cx=\"546\" cy=\"100\" r=\"54\" fill=\"#2563eb\" fill-opacity=\"0.32\" clip-path=\"url(#p4h-cz)\"/>\n  <circle cx=\"496\" cy=\"100\" r=\"54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"470\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">A만</text>\n  <text x=\"524\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A·B</text>\n  <text x=\"524\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">공통</text>\n  <rect x=\"394\" y=\"162\" width=\"208\" height=\"24\" rx=\"7\" fill=\"#ffffff\"/>\n  <text x=\"498\" y=\"178\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">A 넓이 대비 공통 부분의 비율</text>\n</svg>",
+    "figure_caption": "사건 $A$가 발생하면 전체가 $S \\to A$로 축소되므로 $P(B|A) = \\dfrac{n(A\\cap B)}{n(A)} = \\dfrac{P(A\\cap B)}{P(A)}$!",
+    "roadmap": [
+      {
+        "step": "03. 확률의 뜻 (지난 단원)",
+        "desc": "전체 표본공간 $S$ 위에서 확률 계산"
+      },
+      {
+        "step": "04. 조건부확률 (지금 여기)",
+        "desc": "표본공간 축소·곱셈정리·베이즈 역산·독립/종속·독립시행"
+      },
+      {
+        "step": "05. 확률분포",
+        "desc": "독립시행의 확률을 이항분포 $B(n, p)$로 발전"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "조건부확률 $P(B|A)$ — 분할표에서 조건 행만 형광펜으로 긋자!",
+      "tldr": "“$A$일 때 $B$일 확률” $P(B|A)$는 조건 $A$가 분모, 둘 다 만족하는 $A\\cap B$가 분자다. 분할표에서는 조건 행(또는 열)만 남기고 나머지를 지운다!",
+      "concept_html": "<p>교과서 상황을 바탕으로 수치를 바꾼 학급 예시 표를 볼까요? 전체 $25$명 중 남학생은 $12$명(연극 $5$, 뮤지컬 $7$), 여학생은 $13$명(연극 $6$, 뮤지컬 $7$)입니다. <b>질문 ① 전체에서 뽑을 때 뮤지컬 선호 확률은?</b> $\\dfrac{14}{25}$죠. <b>질문 ② 뽑힌 학생이 남학생일 때, 뮤지컬 선호 확률은?</b></p><p>여학생 $13$명 줄을 손으로 가려 보세요! 남학생 $12$명 중에 뮤지컬 선호가 $7$명이니 답은 그냥 <b>$\\dfrac{7}{12}$</b>입니다! 이걸 분자·분모를 전체 $25$로 나눠 써 보면 $\\dfrac{7/25}{12/25} = \\dfrac{P(A\\cap B)}{P(A)}$가 되어 교과서 공식이 그대로 탄생합니다.</p><div class='formula-box'><div class='cond-tag'>조건부확률의 정의 · $P(A) \\gt 0$</div>$$P(B|A) = \\dfrac{P(A \\cap B)}{P(A)} = \\dfrac{n(A \\cap B)}{n(A)} \\qquad (\\text{작대기 ‘}|\\text{’ 뒤가 항상 분모!})$$</div><ul><li><b>순서 절대 주의!</b> $P(B|A)$는 ‘$A$가 일어났을 때 $B$’이고, $P(A|B)$는 ‘$B$가 일어났을 때 $A$’입니다. 둘은 분모가 완전히 달라요!</li></ul>",
+      "figure_title": "학급 25명 선호도 분할표(교과서 각색 예시) — ‘남학생 중에서’ 조건이면 남학생 12명 행만 줌인!",
+      "svg": "<svg role=\"img\" aria-label=\"학급 25명 연극 뮤지컬 선호도 분할표에서 남학생 조건이 주어지면 남학생 12명 행만 줌인해 7/12를 구하는 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p4s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left: 2x2 Contingency Table -->\n  <rect x=\"14\" y=\"14\" width=\"346\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"187\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">학급 25명 선호도 분할표 (교과서 각색 예시)</text>\n\n  <!-- Table headers -->\n  <rect x=\"30\" y=\"48\" width=\"314\" height=\"28\" rx=\"6\" fill=\"#f4f4f5\"/>\n  <text x=\"72\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#52525b\">구분</text>\n  <text x=\"150\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#52525b\">연극</text>\n  <text x=\"228\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#52525b\">뮤지컬</text>\n  <text x=\"304\" y=\"66\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#52525b\">합계</text>\n\n  <!-- Row 1: Male (Highlighted!) -->\n  <rect x=\"30\" y=\"80\" width=\"314\" height=\"32\" rx=\"6\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"72\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">남학생</text>\n  <text x=\"150\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#111318\">5</text>\n  <text x=\"228\" y=\"100\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">7</text>\n  <text x=\"304\" y=\"100\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">12</text>\n\n  <!-- Row 2: Female (Dimmed) -->\n  <rect x=\"30\" y=\"116\" width=\"314\" height=\"28\" rx=\"6\" fill=\"#fafafa\"/>\n  <text x=\"72\" y=\"134\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#a1a1aa\">여학생</text>\n  <text x=\"150\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" fill=\"#a1a1aa\">6</text>\n  <text x=\"228\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" fill=\"#a1a1aa\">7</text>\n  <text x=\"304\" y=\"134\" text-anchor=\"middle\" font-size=\"12\" fill=\"#a1a1aa\">13</text>\n\n  <!-- Row 3: Total -->\n  <line x1=\"30\" y1=\"150\" x2=\"344\" y2=\"150\" stroke=\"#e4e4e7\"/>\n  <text x=\"72\" y=\"170\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">전체</text>\n  <text x=\"150\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#52525b\">11</text>\n  <text x=\"228\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#52525b\">14</text>\n  <text x=\"304\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">25</text>\n\n  <line x1=\"366\" y1=\"96\" x2=\"404\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#p4s1-arr)\"/>\n\n  <!-- Right Result -->\n  <rect x=\"412\" y=\"14\" width=\"214\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"519\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">“남학생 중에서” 조건!</text>\n  <text x=\"519\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">여학생 줄(13명)은 과감히 삭제!</text>\n  <rect x=\"434\" y=\"80\" width=\"170\" height=\"54\" rx=\"10\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"519\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">뮤지컬 선호 남학생 = 7명</text>\n  <line x1=\"454\" y1=\"110\" x2=\"584\" y2=\"110\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <text x=\"519\" y=\"126\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">남학생 전체 = 12명</text>\n  <text x=\"519\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">답 = 7 / 12 (분모가 25 아님!)</text>\n</svg>",
+      "figure_caption": "$P(\\text{뮤지컬} | \\text{남학생}) = \\dfrac{7}{12}$ (전체 $25$명이 아니라 남학생 $12$명이 분모!)",
+      "worked_example": {
+        "title": "분할표를 이용한 조건부확률 계산",
+        "problem": "위의 $25$명 학급에서 임의로 뽑은 $1$명이 <b>뮤지컬을 선호하는 학생이었을 때</b>, 그 학생이 남학생일 확률을 구하시오.",
+        "idea": "이번엔 조건이 ‘뮤지컬 선호’다! 뮤지컬 열(합계 $14$명)만 줌인해서 그중 남학생($7$명) 비율을 구한다.",
+        "steps": [
+          "조건 사건(분모): 뮤지컬 선호 전체 $= 7 + 7 = 14$명.",
+          "교집합(분자): 뮤지컬 선호이면서 남학생 $= 7$명.",
+          "따라서 $P(\\text{남} | \\text{뮤지컬}) = \\dfrac{7}{14} = \\dfrac{1}{2}$."
+        ],
+        "why": "앞선 $P(\\text{뮤지컬}|\\text{남}) = \\dfrac{7}{12}$과 분자가 똑같이 $7$이지만, 분모가 $12$에서 $14$로 바뀌어 답이 달라집니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 말장난 1초 해독",
+        "title": "“~이었을 때, ~일 확률”에서 쉼표 앞이 분모($A$), 쉼표 뒤가 분자 조건($B$)!",
+        "body": "문장이 길어지면 슬래시(`/`)를 그어 [조건 $A$]와 [목표 $B$]를 분리하세요. 그리고 $2\\times 2$ 표가 안 주어져 있으면 직접 표를 $10$초 만에 그려 채우는 게 가장 정확합니다."
+      },
+      "think_break": {
+        "question": "주사위 $1$개를 던져 <b>짝수의 눈이 나왔을 때</b>, 그 눈이 소수일 확률은?",
+        "hint": "표본공간을 짝수 $\\{2, 4, 6\\}$으로 좁혀 놓고, 그 안에 소수가 몇 개인지 세어 보세요!",
+        "answer": "정답은 $\\dfrac{1}{3}$입니다!",
+        "explanation": "짝수 $\\{2, 4, 6\\}$ ($3$개) 중 소수는 $2$ 하나뿐이므로 $\\dfrac{1}{3}$입니다."
+      },
+      "linked_items": {
+        "range": "1~35번",
+        "label": "조건부확률 정의·표본공간 축소·분할표"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "확률의 곱셈정리 & 베이즈 역산 — 수형도 두 갈래로 끝내기!",
+      "tldr": "연속으로 뽑을 때는 $P(A\\cap B)=P(A)P(B|A)$로 곱하고, ‘결과가 나왔을 때 원인 찾기(베이즈)’는 수형도의 모든 해당 경로 합을 분모에 올린다.",
+      "concept_html": "<p>조건부확률 정의 $P(B|A) = \\dfrac{P(A\\cap B)}{P(A)}$의 양변에 $P(A)$를 곱하기만 하면 <b>확률의 곱셈정리</b>가 됩니다! 제비뽑기에서 비복원 추출(뽑고 다시 안 넣음)로 $2$연속 당첨될 확률을 구할 때 자연스럽게 쓰던 바로 그 곱셈이죠.</p><p><b>이제 수능 최빈출 ‘베이즈 역산’을 볼까요?</b> 공장 $A$(생산 $60\\%$, 불량률 $2\\%$)와 공장 $B$(생산 $40\\%$, 불량률 $5\\%$)에서 만든 제품 중 $1$개를 뽑았더니 <b>불량품</b>이었습니다. 이 불량품이 공장 $A$에서 만들어졌을 확률은? 수형도로 불량품 경로 $2$가지를 모두 적으면 끝입니다: <b>$A$ 불량($0.012$) vs $B$ 불량($0.020$)</b>! 전체 불량($0.012 + 0.020$) 중 $A$ 불량($0.012$)이 차지하는 비율 $= \\dfrac{12}{32} = \\dfrac{3}{8}$입니다!</p><div class='formula-box'><div class='cond-tag'>확률의 곱셈정리 &amp; 베이즈 역산 (수형도 공식)</div>$$P(A \\cap B) = P(A)\\,P(B|A) = P(B)\\,P(A|B)$$$$P(A|E) = \\dfrac{P(A \\cap E)}{P(A \\cap E) + P(A^c \\cap E)}$$</div>",
+      "figure_title": "수형도 2갈래로 끝내는 전확률 & 베이즈 역산 (공장 A·B 불량품 원인 추론)",
+      "svg": "<svg role=\"img\" aria-label=\"공장 A와 B의 생산 비율과 불량률을 수형도로 펼친 뒤 전체 불량 중 A 출신 비율을 구하는 베이즈 역산 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p4s2-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">수형도 2갈래로 끝내는 전확률 &amp; 베이즈 역산</text>\n\n  <!-- Start Node -->\n  <rect x=\"28\" y=\"88\" width=\"64\" height=\"34\" rx=\"9\" fill=\"#f4f4f5\" stroke=\"#71717a\"/>\n  <text x=\"60\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">전체</text>\n\n  <!-- Branch A & B -->\n  <line x1=\"92\" y1=\"98\" x2=\"154\" y2=\"66\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"116\" y=\"74\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">60%</text>\n  <line x1=\"92\" y1=\"112\" x2=\"154\" y2=\"146\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"116\" y=\"144\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">40%</text>\n\n  <rect x=\"158\" y=\"50\" width=\"84\" height=\"32\" rx=\"8\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">공장 A</text>\n\n  <rect x=\"158\" y=\"130\" width=\"84\" height=\"32\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">공장 B</text>\n\n  <!-- Sub-branches to Defect -->\n  <line x1=\"242\" y1=\"66\" x2=\"314\" y2=\"66\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#p4s2-arr)\"/>\n  <text x=\"278\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">불량 2%</text>\n  <rect x=\"320\" y=\"48\" width=\"122\" height=\"36\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"381\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">A이고 불량</text>\n  <text x=\"381\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">0.6×0.02 = 0.012</text>\n\n  <line x1=\"242\" y1=\"146\" x2=\"314\" y2=\"146\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#p4s2-arr)\"/>\n  <text x=\"278\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">불량 5%</text>\n  <rect x=\"320\" y=\"128\" width=\"122\" height=\"36\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"381\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">B이고 불량</text>\n  <text x=\"381\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">0.4×0.05 = 0.020</text>\n\n  <!-- Right Bayes Summary -->\n  <rect x=\"460\" y=\"48\" width=\"152\" height=\"118\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"536\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">불량일 때 A 출신?</text>\n  <text x=\"536\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">0.012  (A 불량)</text>\n  <line x1=\"478\" y1=\"104\" x2=\"594\" y2=\"104\" stroke=\"#111318\" stroke-width=\"1.4\"/>\n  <text x=\"536\" y=\"121\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">0.012 + 0.020</text>\n  <text x=\"536\" y=\"148\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#14532d\">= 12 / 32 = 3 / 8</text>\n</svg>",
+      "figure_caption": "$P(A|\\text{불량}) = \\dfrac{0.6\\times 0.02}{0.6\\times 0.02 + 0.4\\times 0.05} = \\dfrac{0.012}{0.032} = \\dfrac{3}{8}$!",
+      "worked_example": {
+        "title": "비복원 제비뽑기에서 두 번째 사람이 당첨될 확률",
+        "problem": "당첨 제비 $3$장을 포함한 $10$장의 제비가 있다. 갑, 을 순서대로 $1$장씩 비복원으로 뽑을 때, 을이 당첨 제비를 뽑을 확률을 구하시오.",
+        "idea": "을이 당첨되는 경로는 ① (갑 당첨 $\\to$ 을 당첨)과 ② (갑 꽝 $\\to$ 을 당첨) 두 갈래! 두 경로를 더해 준다.",
+        "steps": [
+          "경로 ① (갑 당첨, 을 당첨): $\\dfrac{3}{10} \\times \\dfrac{2}{9} = \\dfrac{6}{90}$.",
+          "경로 ② (갑 꽝, 을 당첨): $\\dfrac{7}{10} \\times \\dfrac{3}{9} = \\dfrac{21}{90}$.",
+          "전확률 합: $\\dfrac{6}{90} + \\dfrac{21}{90} = \\dfrac{27}{90} = \\dfrac{3}{10}$."
+        ],
+        "why": "놀랍게도 제비뽑기는 먼저 뽑든 나중에 뽑든 당첨 확률이 $\\dfrac{3}{10}$으로 똑같습니다! (대칭성의 아름다운 결과!)"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 베이즈 분모·분자 패턴",
+        "title": "베이즈 정리 분자는 언제나 ‘분모에 더해진 항들 중 하나’를 그대로 복사해 올린 것이다!",
+        "body": "수능 조건부확률 $4$점 문제의 대부분은 $\\dfrac{\\text{①}}{\\text{①} + \\text{②}}$ 구조입니다. 소수나 분모가 복잡할 때는 분자·분모에 똑같이 $1000$을 곱해 정수비($\\frac{12}{12+20}$)로 바꾸면 약분 실수가 사라집니다."
+      },
+      "think_break": {
+        "question": "위의 공장 $A$(생산 $60\\%$, 불량 $2\\%$), $B$(생산 $40\\%$, 불량 $5\\%$)에서 불량품이 나왔을 때, 공장 $B$ 출신일 확률은?",
+        "hint": "공장 $A$ 출신 확률이 $\\dfrac{3}{8}$이었습니다. 전체 $1$에서 빼거나 $\\dfrac{0.020}{0.032}$로 확인해 보세요!",
+        "answer": "정답은 $\\dfrac{5}{8}$입니다!",
+        "explanation": "생산량이 적은 $B$ 공장이 불량률이 더 높아 전체 불량품 중 $B$ 출신 비율이 $\\dfrac{20}{32} = \\dfrac{5}{8}$로 더 큽니다."
+      },
+      "linked_items": {
+        "range": "36~85번",
+        "label": "확률의 곱셈정리·비복원 추출·전확률·베이즈 정리"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "사건의 독립과 종속 — $P(A), P(B) \\gt 0$일 때 배반이면 항상 종속!",
+      "tldr": "독립은 “$A$가 일어나든 말든 $B$의 확률이 그대로($P(B|A)=P(B)$)”라는 뜻! 반드시 곱셈식 $P(A\\cap B)=P(A)P(B)$로 판별하라.",
+      "concept_html": "<p>확통에서 학생들이 가장 크게 착각하는 1위가 바로 <b>“배반사건은 서로 안 겹치니까 독립 아닌가요?”</b>입니다. <b>잠깐! 정반대예요!</b></p><p>$A$와 $B$가 배반($A\\cap B=\\varnothing$, 둘 다 확률 $\\gt  0$)이라면, <b>$A$가 일어나는 순간 $B$의 확률은 원래 값에서 $0$으로 곤두박질칩니다!</b> $A$가 $B$에게 엄청난 영향을 준 것이니 배반은 <b>극단적인 종속</b>이에요! 반면 <b>독립</b>은 $A$가 일어나도 $B$의 확률이 꿈쩍도 않는 상태($P(B|A)=P(B)$), 즉 수식으로 쓰면 <b>$P(A\\cap B) = P(A)P(B)$</b>입니다.</p><div class='formula-box'><div class='cond-tag'>사건의 독립 필요충분조건 · $P(A) \\gt 0,\\; P(B) \\gt 0$</div>$$A,\\; B\\text{가 서로 독립} \\;\\Longleftrightarrow\\; P(A \\cap B) = P(A)\\,P(B)$$$$(\\text{독립이면 } A\\text{와 } B^c,\\; A^c\\text{와 } B,\\; A^c\\text{와 } B^c\\text{도 모두 서로 독립!})$$</div><ul><li><b>느낌으로 찍기 금지!</b> 주사위 한 번 던지기에서도 $A=\\{2,4,6\\}$(짝수)과 $B=\\{1,2\\}$는 $P(A)=\\frac{1}{2},\\; P(B)=\\frac{1}{3},\\; P(A\\cap B)=\\frac{1}{6} = P(A)P(B)$이므로 <b>서로 독립</b>입니다! 반드시 식으로 검산하세요.</li></ul>",
+      "figure_title": "배반사건(안 겹침 = 극단적 종속) vs 독립사건(영역 안팎의 비율 유지 = 곱셈 성립)",
+      "svg": "<svg role=\"img\" aria-label=\"배반사건은 교집합이 0인 극단적 종속이며 독립사건은 A 발생 여부와 무관하게 B의 비율이 유지됨을 비교한 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Mutually Exclusive -->\n  <rect x=\"14\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">배반사건 (겹치지 않음 = 극단적 종속!)</text>\n  <circle cx=\"104\" cy=\"98\" r=\"36\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <text x=\"104\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\">A</text>\n  <circle cx=\"222\" cy=\"98\" r=\"36\" fill=\"#f4f4f5\" stroke=\"#71717a\" stroke-width=\"1.6\"/>\n  <text x=\"222\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#52525b\">B</text>\n  <rect x=\"34\" y=\"144\" width=\"258\" height=\"34\" rx=\"8\" fill=\"#fef2f2\"/>\n  <text x=\"163\" y=\"165\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#991b1b\">A가 일어나면 B는 0%! (영향 최대 = 종속)</text>\n\n  <!-- Right: Independent -->\n  <rect x=\"328\" y=\"14\" width=\"298\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"477\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">독립사건 (A가 일어나도 B 비율 불변!)</text>\n  <!-- Proportionality Grid -->\n  <rect x=\"364\" y=\"54\" width=\"226\" height=\"74\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <rect x=\"364\" y=\"54\" width=\"113\" height=\"37\" fill=\"#eff4ff\"/>\n  <rect x=\"477\" y=\"54\" width=\"113\" height=\"37\" fill=\"#eff4ff\"/>\n  <line x1=\"477\" y1=\"54\" x2=\"477\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <line x1=\"364\" y1=\"91\" x2=\"590\" y2=\"91\" stroke=\"#16a34a\" stroke-width=\"1.6\"/>\n  <text x=\"420\" y=\"77\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">A 안의 B: 50%</text>\n  <text x=\"533\" y=\"77\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#52525b\">A 밖의 B: 50%</text>\n  <text x=\"420\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">A 안의 B 아님</text>\n  <text x=\"533\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">A 밖의 B 아님</text>\n  <rect x=\"348\" y=\"144\" width=\"258\" height=\"34\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"477\" y=\"165\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">겹치는 비율 = P(A) × P(B) 정확히 일치!</text>\n</svg>",
+      "figure_caption": "배반($P(A), P(B) \\gt 0$): $P(A\\cap B)=0 \\neq P(A)P(B)$ (종속!) &nbsp;·&nbsp; 독립: $P(A\\cap B)=P(A)P(B)$ (비율 불변!)",
+      "worked_example": {
+        "title": "주사위 시행에서 두 사건의 독립·종속 판별",
+        "problem": "한 개의 주사위를 던질 때, $A = \\{1, 2, 3\\}$, $B = \\{2, 4, 6\\}$, $C = \\{3, 6\\}$에 대하여 $A$와 $B$, $A$와 $C$의 독립·종속을 각각 판별하시오.",
+        "idea": "느낌으로 추측하지 말고, 항상 $P(X\\cap Y)$와 $P(X)P(Y)$ 두 숫자가 같은지 비교한다!",
+        "steps": [
+          "$P(A) = \\dfrac{1}{2},\\; P(B) = \\dfrac{1}{2},\\; P(C) = \\dfrac{1}{3}$.",
+          "$A\\cap B = \\{2\\} \\implies P(A\\cap B) = \\dfrac{1}{6} \\neq \\dfrac{1}{2}\\cdot\\dfrac{1}{2} = \\dfrac{1}{4}$ $\\implies$ <b>종속!</b>",
+          "$A\\cap C = \\{3\\} \\implies P(A\\cap C) = \\dfrac{1}{6} = \\dfrac{1}{2}\\cdot\\dfrac{1}{3}$ $\\implies$ <b>독립!</b>"
+        ],
+        "why": "같은 주사위 한 번 던지기 안에서 나온 사건이라도 비율이 맞으면 독립이 됩니다. 오직 곱셈 등식만이 기준입니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 독립사건 합사건 공식",
+        "title": "독립 조건이 나오면 $P(A\\cup B) = P(A) + P(B) - P(A)P(B)$로 미지수를 1차방정식으로 풀어라",
+        "body": "독립사건 $A, B$에서 $P(A)$와 $P(A\\cup B)$를 주고 $P(B)$를 물으면, $P(A\\cap B)$ 자리에 $P(A)P(B)$를 대입하는 순간 $P(B)$에 대한 깔끔한 일차방정식이 됩니다."
+      },
+      "think_break": {
+        "question": "$P(A) = 0.4,\\; P(B) = 0.5$인 두 사건 $A, B$가 <b>서로 독립</b>일 때, $P(A \\cup B)$의 값은?",
+        "hint": "독립이므로 $P(A\\cap B) = 0.4 \\times 0.5 = 0.2$입니다. 덧셈정리에 대입해 보세요!",
+        "answer": "정답은 $0.7$입니다!",
+        "explanation": "$P(A\\cup B) = 0.4 + 0.5 - 0.2 = 0.7$입니다."
+      },
+      "linked_items": {
+        "range": "86~120번",
+        "label": "독립·종속 판별·배반 vs 독립 비교·독립사건 합사건"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "독립시행의 확률 — 왜 앞에 조합 ${}_n\\mathrm{C}_r$을 꼭 곱해야 할까?",
+      "tldr": "같은 확률 $p$의 시행을 $n$번 독립 반복해 $r$번 성공할 확률은 ‘성공할 자리 고르기(${}_n\\mathrm{C}_r$)’ $\\times$ ‘한 줄의 확률($p^r q^{n-r}$)’이다.",
+      "concept_html": "<p>자유투 성공률이 $p$인 선수가 공을 $4$번 던져 <b>정확히 $2$번 성공</b>할 확률을 구해 볼까요? 가끔 $p^2 (1-p)^2$만 적고 끝내는 학생이 있는데, <b>잠깐! 그건 ‘앞 $2$번 성공하고 뒤 $2$번 실패($\\bigcirc\\bigcirc\\times\\times$)’ 단 $1$가지 순서의 확률뿐이에요!</b></p><p>실제로 $4$번 중 $2$번 성공하는 순서는 $\\bigcirc\\bigcirc\\times\\times,\\; \\bigcirc\\times\\bigcirc\\times,\\; \\dots,\\; \\times\\times\\bigcirc\\bigcirc$까지 총 <b>${}_4\\mathrm{C}_2 = 6$줄</b>이 있고, 이 $6$줄은 모두 똑같은 확률 $p^2 (1-p)^2$을 가집니다. 아하! 그래서 <b>(성공할 자리 선택 ${}_n\\mathrm{C}_r$) $\\times$ (한 줄의 확률 $p^r(1-p)^{n-r}$)</b>이 되는 거예요!</p><div class='formula-box'><div class='cond-tag'>독립시행의 확률 · 매회 성공 확률 $p$ ($0 \\lt p \\lt 1$), $q = 1-p$, $r = 0, 1, \\dots, n$</div>$$P(r\\text{회 성공}) = {}_n\\mathrm{C}_r\\, p^r (1-p)^{n-r}$$</div><ul><li><b>승부 결정 문제 주의!</b> “$5$판 $3$선승제에서 $4$번째 판에 우승이 결정될 확률”은 <b>마지막 $4$번째 판은 반드시 우승자가 이겨야</b> 하므로, 앞 $3$판 중 $2$승(${}_3\\mathrm{C}_2 p^2 q$) $\\times$ $4$번째 승($p$)으로 끊어 계산합니다!</li></ul>",
+      "figure_title": "4번 중 2번 성공하는 6가지 경로가 모두 같은 확률 $\\implies {}_4\\mathrm{C}_2\\, p^2 q^2$",
+      "svg": "<svg role=\"img\" aria-label=\"4번 시행 중 2번 성공하는 6가지 경로가 모두 같은 확률을 가지므로 조합과 1줄 확률을 곱하는 독립시행 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p4s4-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"12\" width=\"276\" height=\"182\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"152\" y=\"32\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">4번 중 2번 성공하는 6가지 경우</text>\n  <rect x=\"34\" y=\"38\" width=\"112\" height=\"20\" rx=\"5\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/><text x=\"90\" y=\"52\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">○ ○ × ×</text><text x=\"214\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">확률 = p · p · q · q</text><rect x=\"34\" y=\"62\" width=\"112\" height=\"20\" rx=\"5\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/><text x=\"90\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">○ × ○ ×</text><text x=\"214\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">확률 = p · p · q · q</text><rect x=\"34\" y=\"86\" width=\"112\" height=\"20\" rx=\"5\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">○ × × ○</text><text x=\"214\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">확률 = p · p · q · q</text><rect x=\"34\" y=\"110\" width=\"112\" height=\"20\" rx=\"5\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/><text x=\"90\" y=\"124\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">× ○ ○ ×</text><text x=\"214\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">확률 = p · p · q · q</text><rect x=\"34\" y=\"134\" width=\"112\" height=\"20\" rx=\"5\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/><text x=\"90\" y=\"148\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">× ○ × ○</text><text x=\"214\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">확률 = p · p · q · q</text><rect x=\"34\" y=\"158\" width=\"112\" height=\"20\" rx=\"5\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/><text x=\"90\" y=\"172\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">× × ○ ○</text><text x=\"214\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">확률 = p · p · q · q</text>\n\n  <line x1=\"298\" y1=\"103\" x2=\"342\" y2=\"103\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#p4s4-arr)\"/>\n\n  <rect x=\"350\" y=\"12\" width=\"276\" height=\"182\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <text x=\"488\" y=\"38\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">독립시행 확률 = (자리) × (1줄 확률)</text>\n  <rect x=\"372\" y=\"58\" width=\"232\" height=\"44\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"488\" y=\"77\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">① 성공 2번의 위치 고르기</text>\n  <text x=\"488\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">4번 중 2곳 선택 = 6가지 (조합!)</text>\n  <rect x=\"372\" y=\"114\" width=\"232\" height=\"44\" rx=\"10\" fill=\"#ffffff\" stroke=\"#2563eb\"/>\n  <text x=\"488\" y=\"133\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 한 줄의 확률은 모두 동일</text>\n  <text x=\"488\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">성공 2번(p×p) × 실패 2번(q×q)</text>\n  <text x=\"488\" y=\"180\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">6줄을 다 더하면 → 6 × (1줄 확률)!</text>\n</svg>",
+      "figure_caption": "$6$줄 모두 확률이 $p^2 q^2$으로 동일하므로 전부 더하면 ${}_4\\mathrm{C}_2\\, p^2 q^2 = 6 p^2 q^2$!",
+      "worked_example": {
+        "title": "수직선 위 점의 이동과 독립시행",
+        "problem": "주사위 $1$개를 던져 $3$의 배수가 나오면 오른쪽으로 $+2$, 그 외의 눈이 나오면 왼쪽으로 $-1$만큼 이동한다. 원점에서 출발해 주사위를 $4$번 던진 후 점의 좌표가 $2$일 확률을 구하시오.",
+        "idea": "$3$의 배수가 나온 횟수를 $r$번이라 두고, 최종 좌표 방정식을 세워 $r$을 먼저 찾는다!",
+        "steps": [
+          "$3$의 배수 확률 $p = \\dfrac{2}{6} = \\dfrac{1}{3}$, 그 외 확률 $q = \\dfrac{2}{3}$.",
+          "좌표 방정식: $2r - 1(4 - r) = 2 \\implies 3r - 4 = 2 \\implies r = 2$회.",
+          "독립시행 확률: ${}_4\\mathrm{C}_2 \\left(\\dfrac{1}{3}\\right)^2 \\left(\\dfrac{2}{3}\\right)^2 = 6 \\times \\dfrac{4}{81} = \\dfrac{8}{27}$."
+        ],
+        "why": "좌표 이동·점수 획득 문제는 먼저 ‘성공 횟수 $r$’을 일차방정식으로 확정한 뒤 독립시행 공식에 넣으면 깔끔합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · ‘적어도’ 결합",
+        "title": "독립시행에서 “적어도 $1$번 성공”은 항상 $1 - q^n$!",
+        "body": "주사위를 $4$번 던져 $6$의 눈이 적어도 $1$번 나올 확률을 $r=1, 2, 3, 4$로 $4$번 계산하지 마세요! $1 - \\left(\\dfrac{5}{6}\\right)^4$로 한 줄 만에 끝냅니다."
+      },
+      "think_break": {
+        "question": "매 판 승리할 확률이 $\\dfrac{1}{2}$이고 각 판의 결과가 서로 독립인 선수가 $5$판 $3$선승제 경기에서 <b>정확히 $4$번째 판에 우승</b>할 확률은?",
+        "hint": "앞 $3$판에서 $2$승 $1$패를 하고, $4$번째 판을 반드시 이겨야 합니다! ${}_4\\mathrm{C}_3$을 쓰면 안 돼요!",
+        "answer": "정답은 $\\dfrac{3}{16}$입니다!",
+        "explanation": "앞 $3$판 중 $2$승: ${}_3\\mathrm{C}_2\\left(\\frac{1}{2}\\right)^3 = \\frac{3}{8}$, 그리고 $4$번째 판 승리 $\\frac{1}{2}$을 곱하면 $\\frac{3}{8} \\times \\frac{1}{2} = \\frac{3}{16}$입니다."
+      },
+      "linked_items": {
+        "range": "121~150번",
+        "label": "독립시행 확률·적어도·수직선 이동·승부 결정"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "$P(B|A)$와 $P(A|B)$ 분모 뒤바꾸기",
+      "wrong": "남학생 중 뮤지컬 선호 확률과 뮤지컬 선호 중 남학생 확률은 같다.",
+      "missing_condition": "작대기 뒤의 조건 사건이 분모가 되므로 두 분모가 다름",
+      "right": "$P(B|A)=\\dfrac{P(A\\cap B)}{P(A)}$, $P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$로 분모를 정확히 구별한다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "배반사건을 독립사건으로 착각하기",
+      "wrong": "두 사건 $A, B$가 배반이면 서로 독립이다.",
+      "missing_condition": "$P(A)\\gt 0,\\; P(B)\\gt 0$일 때 배반이면 $P(A\\cap B)=0 \\neq P(A)P(B)$",
+      "right": "확률이 양수인 두 배반사건은 항상 <b>종속</b>이다!"
+    },
+    {
+      "num": "TRAP 03",
+      "title": "승부 결정 독립시행에서 마지막 판 고정 누락",
+      "wrong": "$5$판 $3$선승제에서 $4$번째 판 우승 확률은 ${}_4\\mathrm{C}_3 p^3 q$이다.",
+      "missing_condition": "$3$연승 후 $4$번째 패배(이미 $3$판에 우승 종료!)가 섞여 들어감",
+      "right": "앞 $3$판 중 $2$승 + $4$번째 판 승리: ${}_3\\mathrm{C}_2 p^2 q \\cdot p = 3p^3 q$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "조건부확률 정의",
+      "math": "$P(B|A) = \\dfrac{P(A\\cap B)}{P(A)}$",
+      "condition": "$P(A) \\gt 0$",
+      "counterexample": "작대기 뒤($A$)가 분모!"
+    },
+    {
+      "label": "확률의 곱셈정리",
+      "math": "$P(A\\cap B) = P(A)P(B|A)$",
+      "condition": "비복원 추출·연속 사건",
+      "counterexample": "독립일 때만 $P(A)P(B)$"
+    },
+    {
+      "label": "베이즈 역산",
+      "math": "$P(A|E) = \\dfrac{P(A\\cap E)}{P(A\\cap E)+P(A^c\\cap E)}$",
+      "condition": "결과 $E$ 관찰 후 원인 $A$ 추론",
+      "counterexample": "수형도의 모든 $E$ 경로 합이 분모"
+    },
+    {
+      "label": "독립 판별",
+      "math": "$P(A\\cap B) = P(A)P(B)$",
+      "condition": "$P(A), P(B) \\gt 0$",
+      "counterexample": "배반사건($P\\gt 0$)은 항상 종속"
+    },
+    {
+      "label": "여사건 독립 전파",
+      "math": "$A, B$ 독립 $\\implies A^c, B^c$도 독립",
+      "condition": "$A, B$ 서로 독립",
+      "counterexample": "$P(A^c\\cap B^c) = (1-P(A))(1-P(B))$"
+    },
+    {
+      "label": "독립시행 확률",
+      "math": "${}_n\\mathrm{C}_r\\, p^r (1-p)^{n-r}$",
+      "condition": "독립 반복 $n$회, 매회 확률 $p$",
+      "counterexample": "앞의 ${}_n\\mathrm{C}_r$ 누락 주의 · 승부 결정은 마지막 판 고정"
+    }
+  ],
+  "linked_basic_set_id": "3b24e0f2-724c-4afb-99fd-16544864445d",
+  "linked_basic_set_title": "확통 SN기초훈련 04단원 — 조건부확률 (150제)",
+  "creative_spark": {
+    "badge": "BAYES INTUITION · 조건이 표본공간을 뒤집는다",
+    "title": "정확도 $99\\%$ 희귀병 검사에서 양성이 나와도, 진짜 환자일 확률은 왜 $9\\%$뿐일까?",
+    "story": "<p>유병률이 $0.1\\%$($1{,}000$명 중 $1$명)인 희귀병을 진단하는 키트가 있다고 합시다. 이 키트는 환자를 양성으로, 건강한 사람을 음성으로 정확히 판정할 확률이 모두 $99\\%$입니다. 그런데 아무 증상 없이 받은 검사에서 양성이 나왔다면, 내가 진짜 환자일 확률은 $99\\%$일까요? $100{,}000$명을 검사해 보면 실체가 드러납니다. 진짜 환자 $100$명 중에서는 약 $99$명이 양성이 나오지만, 건강한 사람 $99{,}900$명 중에서도 $1\\%$의 오진 때문에 무려 <b>$999$명</b>이 가짜 양성(위양성)으로 판정됩니다.</p><p>결국 양성 판정을 받은 전체 $99 + 999 = 1{,}098$명 가운데 진짜 환자는 $99$명뿐이므로, 조건부확률은 $P(\\text{환자} \\mid \\text{양성}) = \\dfrac{99}{1{,}098} \\approx 9.0\\%$에 지나지 않습니다. 유명한 <b>몬티 홀 딜레마</b>에서 정답을 아는 사회자가 참가자가 고르지 않은 문 중 염소가 있는 문을 매번 열어 주고 선택 변경을 제안할 때, 선택을 바꾸면 우승 확률이 $\\dfrac{1}{3}$에서 $\\dfrac{2}{3}$로 두 배 뛰는 이유도 똑같습니다. 새로운 정보(조건)가 주어지는 순간, 우리가 바라보는 분모(표본공간)와 확률의 무게중심이 완전히 재편되기 때문입니다.</p>",
+    "takeaway": "조건부확률 $P(A \\mid B)$는 단순한 공식이 아니라, 새 증거 $B$가 들어왔을 때 표본공간을 다시 축소해 진실에 다가가는 베이즈적 사고의 핵심이다."
+  },
+  "math_history": {
+    "era": "1763년 · 1812년",
+    "mathematician": "토머스 베이즈 & 피에르 시몽 라플라스",
+    "title": "세상에 내놓지 못했던 목사의 유고, 현대 인공지능의 심장이 되다",
+    "story": "<p>18세기 영국의 장로교 목사이자 아마추어 수학자였던 <b>토머스 베이즈(Thomas Bayes)</b>는 기존 확률론과 정반대 방향의 질문에 매달렸습니다. 원인을 알 때 결과를 예측하는 것이 아니라, 이미 관찰된 결과로부터 숨겨진 원인의 확률을 거꾸로 추적할 수 있을까? 그는 당구대 위에 공을 던져 먼저 놓인 공의 숨겨진 위치를 새 공들의 낙하 위치로 계속 수정해 나가는 사고실험을 통해 해법을 찾았지만, 자신의 논리가 완벽한지 확신하지 못해 생전에 끝내 발표하지 않았습니다.</p><p>1761년 베이즈가 세상을 떠난 뒤, 유품을 정리하던 친구 리처드 프라이스가 이 원고의 진가를 알아보고 1763년 영국 왕립학회에 대신 발표했습니다. 이후 프랑스의 거장 <b>피에르 시몽 라플라스</b>가 이를 독립적으로 재발견해 오늘날의 일반적인 공식 $P(A \\mid B) = \\dfrac{P(B \\mid A)P(A)}{P(B)}$로 정식화하고 천문학과 인구 통계에 적용하면서 <b>베이즈 정리</b>는 강력한 과학적 도구로 자리 잡았습니다. 두 세기 동안 묻힐 뻔했던 목사의 노트는 오늘날 스팸 필터, 의료 진단, 자율주행과 현대 인공지능의 추론 엔진을 움직이는 핵심 원리가 되었습니다.</p>",
+    "legacy": "새로운 증거가 들어올 때마다 기존의 믿음(사전확률)을 합리적으로 갱신하는 베이즈 정리는 불확실한 세상에서 학습하는 모든 지능의 수학적 토대다."
+  }
+}

@@ -6,6 +6,8 @@ on:
     paths:
       - 'src/data/post-records.ts'
       - 'content/startup/snargpt-development-2026.html'
+      - 'content/ai-problem/korean-generation-notes.html'
+      - 'content/ai-problem/math-generation-notes.html'
 
 permissions:
   contents: read

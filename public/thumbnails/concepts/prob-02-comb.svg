@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="확률과 통계 02단원 조합">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">확률과 통계 · 02단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 02</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">조합</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">중복조합은 공과 칸막이 놀이, 이항정리는 괄호 주머니에서 공 꺼내기!</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 206" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="p2h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b4560"/>
+    </marker>
+  </defs>
+  <rect x="24" y="14" width="592" height="52" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="42" y="44" font-size="12" font-weight="800" fill="#1a1917">쿠키 5개 주문 예</text>
+  <rect x="172" y="24" width="132" height="32" rx="2" fill="#f2f5f8" stroke="#c5d3e0"/>
+  <text x="238" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#243b53">녹차 2개</text>
+  <rect x="320" y="24" width="132" height="32" rx="2" fill="#f2f5f8" stroke="#c5d3e0"/>
+  <text x="386" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#243b53">초코 1개</text>
+  <rect x="468" y="24" width="132" height="32" rx="2" fill="#f2f5f8" stroke="#c5d3e0"/>
+  <text x="534" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#243b53">치즈 2개</text>
+
+  <line x1="320" y1="70" x2="320" y2="96" stroke="#2b4560" stroke-width="2" marker-end="url(#p2h-arr)"/>
+  <rect x="336" y="72" width="194" height="22" rx="2" fill="#f2f5f8"/>
+  <text x="433" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">공 5개 + 칸막이 2개로 번역!</text>
+
+  <rect x="24" y="102" width="592" height="90" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.5"/>
+  <circle cx="112" cy="136" r="13" fill="#2b4560"/>
+  <circle cx="152" cy="136" r="13" fill="#2b4560"/>
+  <text x="132" y="174" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">녹차 (2)</text>
+
+  <rect x="206" y="114" width="6" height="44" rx="3" fill="#8c3b32"/>
+  <text x="209" y="174" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">칸막이</text>
+
+  <circle cx="294" cy="136" r="13" fill="#2b4560"/>
+  <text x="294" y="174" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">초코 (1)</text>
+
+  <rect x="378" y="114" width="6" height="44" rx="3" fill="#8c3b32"/>
+  <text x="381" y="174" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">칸막이</text>
+
+  <circle cx="458" cy="136" r="13" fill="#2b4560"/>
+  <circle cx="498" cy="136" r="13" fill="#2b4560"/>
+  <text x="478" y="174" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">치즈 (2)</text>
+
+  <rect x="530" y="116" width="74" height="58" rx="2" fill="#ffffff" stroke="#c5d3e0"/>
+  <text x="567" y="136" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">공 5개</text>
+  <text x="567" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">막대 2개</text>
+  <text x="567" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#4f4c46">총 7자리</text>
+</svg>
+  </g>
+</svg>

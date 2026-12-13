@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학2 01단원 지질 시대와 생물다양성">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학2 · 01단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 01</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">지질 시대와 생물다양성</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">46억 년 지구 환경 변화와 진화가 빚어낸 생명의 모자이크 — 화석 · 자연선택 · 생물다양성</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid meet">
+  <rect x="14" y="14" width="612" height="212" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="320" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1917">지구 46억 년 → 24시간 환산 타임라인 (00:00 탄생 ~ 24:00 현재)</text>
+
+  <!-- Main Timeline Bar -->
+  <rect x="34" y="56" width="504" height="42" rx="2" fill="#e2e8f0" stroke="#8f8b82" stroke-width="1.2"/>
+  <text x="286" y="75" text-anchor="middle" font-size="12" font-weight="800" fill="#334155">선캄브리아 시대 (약 46억~5.4억 년 전 · 00:00~21:11)</text>
+  <text x="286" y="91" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">전체 역사의 약 88.2% · 스트로마톨라이트 · 남세균 광합성</text>
+
+  <rect x="538" y="56" width="36" height="42" fill="#c5d3e0" stroke="#2b4560" stroke-width="1.2"/>
+  <rect x="574" y="56" width="22" height="42" fill="#d2e0d8" stroke="#2f5241" stroke-width="1.2"/>
+  <rect x="596" y="56" width="10" height="42" rx="3" fill="#e4d6b8" stroke="#7c5c2b" stroke-width="1.2"/>
+
+  <!-- Time ticks on main bar -->
+  <text x="34" y="112" font-size="10" font-weight="700" fill="#64748b">00:00</text>
+  <text x="538" y="112" text-anchor="middle" font-size="10" font-weight="800" fill="#243b53">21:11</text>
+  <text x="606" y="112" text-anchor="end" font-size="10" font-weight="800" fill="#6e5024">24:00</text>
+
+  <!-- Zoom lines from 538..606 to enlarged box below -->
+  <line x1="538" y1="98" x2="174" y2="132" stroke="#2b4560" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="606" y1="98" x2="606" y2="132" stroke="#7c5c2b" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Enlarged Phanerozoic Box -->
+  <rect x="34" y="132" width="128" height="78" rx="2" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="98" y="153" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e293b">현생 누대 확대</text>
+  <text x="98" y="170" text-anchor="middle" font-size="10.5" fill="#475569">21:11 ~ 24:00</text>
+  <text x="98" y="186" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2b4560">최근 5.4억 년 (11.8%)</text>
+  <text x="98" y="202" text-anchor="middle" font-size="10" font-weight="800" fill="#8c3b32">현생 인류: 자정 약 6초 전</text>
+
+  <rect x="174" y="132" width="194" height="78" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="271" y="152" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">고생대 (21:11~22:41)</text>
+  <text x="271" y="168" text-anchor="middle" font-size="10.5" fill="#1d3145">5.4억~2.5억 년 전</text>
+  <text x="271" y="184" text-anchor="middle" font-size="10.5" fill="#334155">삼엽충 · 양치식물 · 오존층</text>
+  <text x="271" y="200" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8c3b32">말기: 판게아 · 최대 대멸종</text>
+
+  <rect x="374" y="132" width="134" height="78" rx="2" fill="#f2f6f4" stroke="#2f5241" stroke-width="1.4"/>
+  <text x="441" y="152" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2a4a3a">중생대 (22:41~23:39)</text>
+  <text x="441" y="168" text-anchor="middle" font-size="10.5" fill="#244234">2.5억~0.66억 년 전</text>
+  <text x="441" y="184" text-anchor="middle" font-size="10.5" fill="#334155">비조류 공룡 · 암모나이트</text>
+  <text x="441" y="200" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2a4a3a">겉씨식물 · 빙하기 없음</text>
+
+  <rect x="514" y="132" width="94" height="78" rx="2" fill="#faf7ef" stroke="#7c5c2b" stroke-width="1.4"/>
+  <text x="561" y="152" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6e5024">신생대</text>
+  <text x="561" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6e5024">23:39~24:00</text>
+  <text x="561" y="184" text-anchor="middle" font-size="10.5" fill="#5e441e">포유류 · 속씨</text>
+  <text x="561" y="200" text-anchor="middle" font-size="10" font-weight="800" fill="#8c3b32">인류 약 6초 전</text>
+</svg>
+  </g>
+</svg>

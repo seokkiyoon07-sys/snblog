@@ -1,0 +1,623 @@
+.game {
+  container-type: inline-size;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid #886440;
+  border-radius: 10px;
+  background: #11141c;
+  color: #fff6de;
+  box-shadow: 0 10px 26px #0c0c1729;
+}
+
+.header,
+.panel {
+  background: linear-gradient(110deg, #22232c, #12141c 54%, #20232b);
+  box-shadow:
+    inset 0 0 0 3px #0c0a0aa6,
+    inset 0 0 0 4px #a98b5147;
+}
+
+.header,
+.gameTitle,
+.rule,
+.controls,
+.rotate,
+.reset,
+.current,
+.readoutLabel {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #ae854e;
+}
+
+.gameTitle {
+  gap: 8px;
+  font-family: 'Batang', 'Noto Serif KR', serif;
+  font-weight: 700;
+  font-size: clamp(15px, 2.4cqw, 18px);
+  color: #ffe2a3;
+  text-shadow: 0 2px 3px #000;
+}
+
+.gameTitle svg {
+  fill: #82252a;
+  stroke: #f1c679;
+}
+
+.rule,
+.readoutLabel {
+  color: #d8cbb8;
+  font-size: 12px;
+}
+
+.board {
+  --tilt: 56deg;
+  --distance: 210;
+  --spacing: 13;
+  --unit: calc(var(--spacing) * 1cqw);
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/2;
+  background: url('/images/problems/complex-rotation/citadel.webp') center /
+    cover;
+  perspective: calc(var(--distance) * 1cqw);
+  perspective-origin: 50% 52%;
+}
+
+.board::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background:
+    radial-gradient(circle at 15% 13%, #ff761f59, transparent 11%),
+    radial-gradient(circle at 85% 13%, #ff761f59, transparent 11%),
+    radial-gradient(circle at 6% 74%, #ff761f59, transparent 14%),
+    radial-gradient(circle at 94% 74%, #ff761f59, transparent 14%);
+  mix-blend-mode: screen;
+  animation: torchlight 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes torchlight {
+  0%,
+  55%,
+  78% {
+    opacity: 0.35;
+  }
+  40%,
+  68%,
+  100% {
+    opacity: 0.95;
+  }
+}
+
+.floor {
+  --radius: calc(sqrt(5) * var(--unit));
+  --start: atan2(-1, 2);
+  --motion: 800ms cubic-bezier(0.33, 0.04, 0.15, 1);
+  position: absolute;
+  top: 52%;
+  width: 100%;
+  aspect-ratio: 1;
+  transform: translateY(-50%) rotateX(var(--tilt));
+}
+
+.floor,
+.orbit,
+.rider,
+.upright,
+.origin,
+.realAxis,
+.imaginaryAxis {
+  transform-style: preserve-3d;
+}
+
+.realAxis,
+.imaginaryAxis {
+  position: absolute;
+  background-color: #acdbf39c;
+  box-shadow: 0 0 5px #56bbff99;
+}
+
+.realAxis {
+  top: 50%;
+  left: 7%;
+  width: 86%;
+  height: 1.5px;
+}
+
+.imaginaryAxis {
+  left: 50%;
+  top: 6%;
+  height: 82%;
+  width: 1px;
+}
+
+.realAxis::after,
+.imaginaryAxis::after {
+  content: '';
+  position: absolute;
+  width: 1.2cqw;
+  height: 1.2cqw;
+  border-right: 2px solid #deeffc;
+  border-top: 2px solid #deeffc;
+}
+
+.realAxis::after {
+  right: 0;
+  transform: translateY(-50%) rotate(45deg);
+}
+.imaginaryAxis::after {
+  top: 0;
+  transform: translateX(-50%) rotate(-45deg);
+}
+
+.realAxis span,
+.imaginaryAxis span,
+.label,
+.origin span {
+  position: absolute;
+  white-space: nowrap;
+  font-size: clamp(11px, 2cqw, 16px);
+  font-weight: 600;
+  line-height: 1.3;
+  text-shadow:
+    0 1px 3px #000,
+    0 0 5px #000;
+  transform: rotateX(calc(-1 * var(--tilt)));
+  transform-origin: center top;
+}
+
+.realAxis span,
+.imaginaryAxis span {
+  color: #def1ff;
+  font-size: clamp(10px, 1.8cqw, 14px);
+}
+
+.realAxis span {
+  right: -1%;
+  top: 1.3cqw;
+}
+.imaginaryAxis span {
+  left: 1.4cqw;
+  top: -1%;
+}
+
+.dial,
+.trail {
+  position: absolute;
+  inset: calc(50% - var(--radius));
+  border-radius: 50%;
+}
+
+.dial {
+  border: max(1px, 0.25cqw) solid #8cdbffb0;
+  outline: 1px solid #99d7fb88;
+  outline-offset: 2.4cqw;
+  background: radial-gradient(ellipse, transparent 51%, #319de721 88%);
+  box-shadow:
+    inset 0 0 1.5cqw #3caffa61,
+    0 0 2cqw #1293ee5c;
+}
+
+.dial::before,
+.dial::after {
+  position: absolute;
+  content: '';
+  border-radius: inherit;
+}
+
+.dial::before {
+  inset: -3.8%;
+  background: repeating-conic-gradient(
+    #b3dff5a8 0 0.45deg,
+    transparent 0.45deg 3.75deg
+  );
+  mask-image: radial-gradient(closest-side, transparent 94%, black 94.5%);
+}
+
+.dial::after {
+  inset: 5%;
+  border: 1px solid #92d3fc66;
+}
+
+.waypoint,
+.origin,
+.rider {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.waypoint {
+  width: 5.8%;
+  aspect-ratio: 1;
+  border: 1px solid #c6ebff;
+  outline: 1px solid #7dbdf9;
+  outline-offset: 0.5cqw;
+  background: radial-gradient(
+    circle,
+    white 5%,
+    #61d5ff 12%,
+    #1479ce8c 36%,
+    #0b1b3b 77%
+  );
+  box-shadow: 0 0 2cqw #409fff;
+}
+
+.label {
+  /* Project each location onto the screen so the dial can't overlap the text. */
+  --depth: calc(var(--y) * var(--spacing) * sin(var(--tilt)));
+  --scale: calc(var(--distance) / (var(--distance) + var(--depth)));
+  left: calc(50% + var(--x) * var(--unit) * var(--scale));
+  top: calc(52% - var(--y) * var(--unit) * cos(var(--tilt)) * var(--scale));
+  margin-top: 2.8cqw;
+  transform: translateX(-50%);
+  padding: 0.25em 0.6em;
+  border: 1px solid #7cacc7aa;
+  border-radius: 4px;
+  background: #09111ee6;
+  color: #e0efff;
+  font-family: var(--font-geist-mono), monospace;
+  letter-spacing: -0.055em;
+}
+
+.label[data-active='true'] {
+  color: #ffe6a5;
+  background: linear-gradient(#492e19, #1c120f);
+  border-color: #ffcd70;
+  box-shadow: 0 0 9px #ffa0155c;
+  margin-top: 4.3cqw;
+}
+
+.orbit {
+  position: absolute;
+  inset: 0;
+  transform: rotateZ(calc(-1 * var(--angle)));
+  transition: transform var(--motion);
+}
+
+.radius {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--radius);
+  height: max(2px, 0.5cqw);
+  transform-origin: left center;
+  transform: translateY(-50%) rotate(var(--start));
+  background: #ffeab0;
+  box-shadow:
+    0 0 1cqw #fc9f25,
+    0 0 0.4cqw #ffcd7d;
+}
+
+@property --paladin-arc {
+  syntax: '<angle>';
+  initial-value: 90deg;
+  inherits: false;
+}
+
+@keyframes trace {
+  from {
+    --paladin-arc: 0deg;
+  }
+  to {
+    --paladin-arc: 90deg;
+  }
+}
+
+.trail {
+  animation: trace var(--motion);
+  background: conic-gradient(
+    from calc(90deg + var(--start)),
+    #fff2aa,
+    #ffb63d calc(var(--paladin-arc, 90deg) * 0.6),
+    #fa7829aa var(--paladin-arc, 90deg),
+    transparent var(--paladin-arc, 90deg)
+  );
+  mask-image: radial-gradient(closest-side, transparent 96.5%, black 98%);
+}
+
+.rider {
+  top: calc(50% - var(--unit));
+  left: calc(50% + 2 * var(--unit));
+  width: 19.5%;
+  aspect-ratio: 1;
+}
+
+.rider::before {
+  content: '';
+  position: absolute;
+  inset: 20%;
+  border: 2px solid #ffefae;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    #000e 10%,
+    #1e1305c4 37%,
+    #e8932766 65%,
+    #ffdf8a 78%
+  );
+  box-shadow:
+    0 0 1.5cqw #ffad2f,
+    inset 0 0 0.9cqw #ffab49;
+}
+
+.upright {
+  position: absolute;
+  inset: 0;
+  transform: rotateZ(var(--angle)) rotateX(calc(-1 * var(--tilt)));
+  transition: transform var(--motion);
+}
+
+.orbit[data-reset='true'],
+.orbit[data-reset='true'] .upright {
+  transition: none;
+}
+
+.knight {
+  position: absolute;
+  inset: -50%;
+  transform: translateY(-21%) scale(0.5);
+  background-image: url('/images/problems/complex-rotation/paladin.webp');
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+  clip-path: inset(0 0 1% 0);
+  filter: drop-shadow(0 0.6cqw 0.6cqw #03070e);
+}
+
+.flare {
+  position: absolute;
+  inset: -48% -15% 32%;
+  background: radial-gradient(
+    ellipse at center bottom,
+    #fff9b3,
+    #fac05466 36%,
+    transparent 72%
+  );
+  animation: cast 800ms both;
+}
+
+@keyframes cast {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.85;
+  }
+}
+
+.origin {
+  top: 50%;
+  left: 50%;
+  width: 12%;
+  aspect-ratio: 1;
+  border: 1px solid #edc274;
+  outline: 1px solid #edc274;
+  outline-offset: 0.65cqw;
+  background: radial-gradient(
+    circle,
+    #fff 4%,
+    #ffd573 9%,
+    #422c1b 31%,
+    #101418 65%,
+    #cc994c
+  );
+  box-shadow: 0 0 2cqw #ffd67e66;
+}
+
+.origin::before,
+.origin::after {
+  content: '';
+  position: absolute;
+  inset: 14%;
+  border: 1px solid #ffd791;
+}
+
+.origin::before {
+  transform: rotate(45deg);
+}
+
+.origin span {
+  top: 120%;
+  right: 60%;
+  color: #ffe6af;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 2.5cqw;
+  align-items: center;
+  padding: 20px 3cqw;
+  border-top: 1px solid #b58a53;
+}
+
+.readoutLabel,
+.current {
+  gap: 1rem;
+  justify-content: space-between;
+  white-space: nowrap;
+}
+
+.current {
+  margin-top: 4px;
+  color: #ffdf97;
+  font-family: var(--font-geist-mono), monospace;
+}
+
+.current strong {
+  font-size: clamp(19px, 3.1cqw, 25px);
+  letter-spacing: -0.065em;
+}
+.current span {
+  font-size: 15px;
+  color: #b7e6ff;
+}
+
+.lesson {
+  border-left: 1px solid #88704e87;
+  padding-left: 2.5cqw;
+  font-size: 13px;
+  color: #e1d8c9;
+  word-break: keep-all;
+}
+
+.formula {
+  font:
+    600 16px var(--font-geist-mono),
+    monospace;
+  color: #ffdf97;
+}
+.lesson p {
+  margin: 5px 0 0;
+}
+.controls {
+  gap: 8px;
+}
+
+.rotate,
+.reset {
+  min-height: 48px;
+  justify-content: center;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: filter 160ms;
+}
+
+.rotate {
+  flex: 1;
+  gap: 8px;
+  padding: 0 18px;
+  border: 1px solid #ffde95;
+  background: linear-gradient(#bd5734, #922520 45%, #701416 55%, #962522);
+  box-shadow:
+    inset 0 0 0 2px #561810,
+    inset 0 0 0 3px #db9057,
+    0 2px 6px #05070b;
+  color: #fff2c4;
+  text-shadow: 0 1px 3px #340400;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.power {
+  font:
+    bold italic 24px Georgia,
+    serif;
+}
+.reset {
+  width: 48px;
+  border: 1px solid #9b7d4c;
+  background: linear-gradient(#3c3b40, #23212a);
+  box-shadow: inset 0 0 0 2px #171419;
+  color: #f2d69e;
+}
+
+.controls button:hover {
+  filter: brightness(1.2);
+}
+.controls button:active {
+  filter: brightness(0.86);
+}
+.controls button:focus-visible {
+  outline: 2px solid #ffdf97;
+  outline-offset: 3px;
+}
+
+@container (max-width: 650px) {
+  .panel {
+    grid-template-columns: auto 1fr;
+    gap: 14px;
+    padding: 16px;
+  }
+  .controls {
+    grid-column: 1 / -1;
+  }
+  .header {
+    padding: 12px;
+  }
+  .rule,
+  .readoutLabel {
+    font-size: 11px;
+  }
+  .current,
+  .readoutLabel {
+    gap: 8px;
+  }
+  .lesson {
+    font-size: 12px;
+  }
+  .formula {
+    font-size: 13px;
+  }
+}
+
+@container (max-width: 430px) {
+  .rule {
+    font-size: 10px;
+  }
+  .gameTitle {
+    gap: 4px;
+    font-size: 14px;
+  }
+  .readoutLabel {
+    flex-wrap: wrap;
+    gap: 2px 8px;
+  }
+  .current span {
+    font-size: 12px;
+  }
+  .board {
+    aspect-ratio: 1.38;
+  }
+  .label {
+    padding: 0.16em 0.35em;
+  }
+  .realAxis span {
+    top: 3cqw;
+    right: -3%;
+  }
+}
+
+@container (max-width: 350px) {
+  .panel {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .lesson {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .lesson p {
+    margin-top: 2px;
+  }
+  .current span {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board::before,
+  .trail {
+    animation: none;
+  }
+  .orbit,
+  .upright,
+  .rotate,
+  .reset {
+    transition: none;
+  }
+  .flare {
+    animation: none;
+    display: none;
+  }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="확률과 통계 06단원 정규분포">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">확률과 통계 · 06단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 06</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">정규분포</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">수학 78점이 영어 85점보다 잘 본 이유 — 종형 곡선과 표준화 Z = X-m</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 210" preserveAspectRatio="xMidYMid meet">
+  <rect x="14" y="12" width="296" height="186" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="162" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">수학 78점 (평균 60 · 표준편차 9)</text>
+  <path d="M 234.0 148.0 L 234.0 136.9 L 235.1 137.6 L 236.2 138.2 L 237.2 138.8 L 238.3 139.3 L 239.4 139.9 L 240.5 140.4 L 241.6 140.9 L 242.6 141.3 L 243.7 141.8 L 244.8 142.2 L 245.9 142.6 L 247.0 142.9 L 248.0 143.3 L 249.1 143.6 L 250.2 143.9 L 251.3 144.2 L 252.4 144.5 L 253.4 144.7 L 254.5 145.0 L 255.6 145.2 L 256.7 145.4 L 257.8 145.6 L 258.8 145.8 L 259.9 146.0 L 261.0 146.1 L 262.1 146.3 L 263.2 146.4 L 264.2 146.5 L 265.3 146.7 L 266.4 146.8 L 267.5 146.9 L 268.6 147.0 L 269.6 147.1 L 270.7 147.1 L 271.8 147.2 L 272.9 147.3 L 274.0 147.3 L 275.0 147.4 L 276.1 147.5 L 277.2 147.5 L 277.2 148.0 Z" fill="#2b4560" fill-opacity="0.28"/>
+  <path d="M 46.8 147.5 L 49.7 147.4 L 52.6 147.2 L 55.4 147.0 L 58.3 146.7 L 61.2 146.4 L 64.1 146.0 L 67.0 145.5 L 69.8 144.9 L 72.7 144.2 L 75.6 143.4 L 78.5 142.4 L 81.4 141.3 L 84.2 140.0 L 87.1 138.6 L 90.0 136.9 L 92.9 135.0 L 95.8 132.9 L 98.6 130.6 L 101.5 128.0 L 104.4 125.2 L 107.3 122.2 L 110.2 118.9 L 113.0 115.5 L 115.9 111.9 L 118.8 108.1 L 121.7 104.2 L 124.6 100.3 L 127.4 96.3 L 130.3 92.3 L 133.2 88.5 L 136.1 84.7 L 139.0 81.2 L 141.8 77.9 L 144.7 74.9 L 147.6 72.3 L 150.5 70.1 L 153.4 68.3 L 156.2 67.0 L 159.1 66.3 L 162.0 66.0 L 164.9 66.3 L 167.8 67.0 L 170.6 68.3 L 173.5 70.1 L 176.4 72.3 L 179.3 74.9 L 182.2 77.9 L 185.0 81.2 L 187.9 84.7 L 190.8 88.5 L 193.7 92.3 L 196.6 96.3 L 199.4 100.3 L 202.3 104.2 L 205.2 108.1 L 208.1 111.9 L 211.0 115.5 L 213.8 118.9 L 216.7 122.2 L 219.6 125.2 L 222.5 128.0 L 225.4 130.6 L 228.2 132.9 L 231.1 135.0 L 234.0 136.9 L 236.9 138.6 L 239.8 140.0 L 242.6 141.3 L 245.5 142.4 L 248.4 143.4 L 251.3 144.2 L 254.2 144.9 L 257.0 145.5 L 259.9 146.0 L 262.8 146.4 L 265.7 146.7 L 268.6 147.0 L 271.4 147.2 L 274.3 147.4 L 277.2 147.5" fill="none" stroke="#1a1917" stroke-width="2"/>
+  <line x1="36" y1="148.0" x2="288" y2="148.0" stroke="#1a1917" stroke-width="1.2"/>
+  <line x1="162.0" y1="62" x2="162.0" y2="148.0" stroke="#6e6a62" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="162.0" y="164.0" text-anchor="middle" font-size="11" font-weight="700" fill="#6e6a62">평균 60</text>
+  <line x1="234.0" y1="74" x2="234.0" y2="148.0" stroke="#2b4560" stroke-width="2"/>
+  <circle cx="234.0" cy="136.9" r="4.5" fill="#2b4560"/>
+  <rect x="196" y="48" width="98" height="24" rx="2" fill="#f2f5f8" stroke="#2b4560"/>
+  <text x="245" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">78점 (상위 2.3%)</text>
+  <text x="234.0" y="164.0" text-anchor="middle" font-size="11" font-weight="800" fill="#2b4560">78</text>
+  <text x="162" y="186" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2b4560">평균보다 +2 표준편차 위 (더 우수!)</text>
+
+  <rect x="330" y="12" width="296" height="186" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.2"/>
+  <text x="478" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">영어 85점 (평균 75 · 표준편차 10)</text>
+  <path d="M 514.0 148.0 L 514.0 98.3 L 516.0 101.0 L 518.0 103.7 L 519.9 106.4 L 521.9 109.0 L 523.9 111.6 L 525.9 114.1 L 527.9 116.6 L 529.8 118.9 L 531.8 121.2 L 533.8 123.3 L 535.8 125.4 L 537.8 127.3 L 539.7 129.2 L 541.7 130.9 L 543.7 132.5 L 545.7 134.0 L 547.7 135.4 L 549.6 136.7 L 551.6 137.9 L 553.6 139.0 L 555.6 140.0 L 557.6 140.9 L 559.5 141.7 L 561.5 142.4 L 563.5 143.1 L 565.5 143.7 L 567.5 144.3 L 569.4 144.7 L 571.4 145.2 L 573.4 145.6 L 575.4 145.9 L 577.4 146.2 L 579.3 146.4 L 581.3 146.7 L 583.3 146.9 L 585.3 147.0 L 587.3 147.2 L 589.2 147.3 L 591.2 147.4 L 593.2 147.5 L 593.2 148.0 Z" fill="#8c3b32" fill-opacity="0.22"/>
+  <path d="M 362.8 147.5 L 365.7 147.4 L 368.6 147.2 L 371.4 147.0 L 374.3 146.7 L 377.2 146.4 L 380.1 146.0 L 383.0 145.5 L 385.8 144.9 L 388.7 144.2 L 391.6 143.4 L 394.5 142.4 L 397.4 141.3 L 400.2 140.0 L 403.1 138.6 L 406.0 136.9 L 408.9 135.0 L 411.8 132.9 L 414.6 130.6 L 417.5 128.0 L 420.4 125.2 L 423.3 122.2 L 426.2 118.9 L 429.0 115.5 L 431.9 111.9 L 434.8 108.1 L 437.7 104.2 L 440.6 100.3 L 443.4 96.3 L 446.3 92.3 L 449.2 88.5 L 452.1 84.7 L 455.0 81.2 L 457.8 77.9 L 460.7 74.9 L 463.6 72.3 L 466.5 70.1 L 469.4 68.3 L 472.2 67.0 L 475.1 66.3 L 478.0 66.0 L 480.9 66.3 L 483.8 67.0 L 486.6 68.3 L 489.5 70.1 L 492.4 72.3 L 495.3 74.9 L 498.2 77.9 L 501.0 81.2 L 503.9 84.7 L 506.8 88.5 L 509.7 92.3 L 512.6 96.3 L 515.4 100.3 L 518.3 104.2 L 521.2 108.1 L 524.1 111.9 L 527.0 115.5 L 529.8 118.9 L 532.7 122.2 L 535.6 125.2 L 538.5 128.0 L 541.4 130.6 L 544.2 132.9 L 547.1 135.0 L 550.0 136.9 L 552.9 138.6 L 555.8 140.0 L 558.6 141.3 L 561.5 142.4 L 564.4 143.4 L 567.3 144.2 L 570.2 144.9 L 573.0 145.5 L 575.9 146.0 L 578.8 146.4 L 581.7 146.7 L 584.6 147.0 L 587.4 147.2 L 590.3 147.4 L 593.2 147.5" fill="none" stroke="#1a1917" stroke-width="2"/>
+  <line x1="352" y1="148.0" x2="604" y2="148.0" stroke="#1a1917" stroke-width="1.2"/>
+  <line x1="478.0" y1="62" x2="478.0" y2="148.0" stroke="#6e6a62" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="478.0" y="164.0" text-anchor="middle" font-size="11" font-weight="700" fill="#6e6a62">평균 75</text>
+  <line x1="514.0" y1="74" x2="514.0" y2="148.0" stroke="#8c3b32" stroke-width="2"/>
+  <circle cx="514.0" cy="98.3" r="4.5" fill="#8c3b32"/>
+  <rect x="498" y="48" width="112" height="24" rx="2" fill="#f8f2f1" stroke="#8c3b32"/>
+  <text x="554" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">85점 (상위 15.9%)</text>
+  <text x="514.0" y="164.0" text-anchor="middle" font-size="11" font-weight="800" fill="#8c3b32">85</text>
+  <text x="478" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6e6a62">평균보다 +1 표준편차 위</text>
+</svg>
+  </g>
+</svg>

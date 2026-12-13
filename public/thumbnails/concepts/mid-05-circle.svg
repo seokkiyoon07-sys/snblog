@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="중학수학 05단원 원의 성질·원주각·접선">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">중학수학 · 05단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 05</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">원의 성질·원주각·접선</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">현의 수직이등분선, 원주각=중심각의 반, 내접사각형, 접현각, 방멱 정리까지 수능 기하 핵심</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 202" preserveAspectRatio="xMidYMid meet">
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <circle cx="104" cy="98" r="66" fill="#faf9f5" stroke="#1a1917" stroke-width="1.6"/>
+    <polyline points="57.3,144.7 104,98 150.7,144.7" fill="none" stroke="#8c3b32" stroke-width="1.6"/>
+    <polyline points="57.3,144.7 126.6,36.0 150.7,144.7" fill="none" stroke="#2b4560" stroke-width="1.7"/>
+    <path d="M 91.3 110.7 A 18 18 0 0 0 116.7 110.7" fill="none" stroke="#8c3b32" stroke-width="1.8"/>
+    <path d="M 115.8 52.8 A 20 20 0 0 0 130.9 55.5" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+    <circle cx="104" cy="98" r="2.8" fill="#1a1917"/>
+    <text x="104.0" y="134.0" text-anchor="middle" font-size="11" font-weight="700" fill="#8c3b32">2θ</text>
+    <text x="120.7" y="73.5" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">θ</text>
+    <text x="104" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">원주각 = ½ 중심각</text>
+
+    <circle cx="320" cy="98" r="66" fill="#faf9f5" stroke="#1a1917" stroke-width="1.6"/>
+    <polygon points="282.1,43.9 374.1,60.1 357.9,152.1 265.9,135.9" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.6"/>
+    <path d="M 279.0 61.7 A 18 18 0 0 0 299.9 47.1" fill="none" stroke="#2b4560" stroke-width="1.8"/>
+    <path d="M 361.0 134.3 A 18 18 0 0 0 340.1 148.9" fill="none" stroke="#8c3b32" stroke-width="1.8"/>
+    <text x="300.5" y="74.1" text-anchor="middle" font-size="11" font-weight="700" fill="#2b4560">α</text>
+    <text x="331.5" y="129.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8c3b32">180°-α</text>
+    <text x="320" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">내접사각형 대각 합 180°</text>
+
+    <circle cx="534" cy="92" r="60" fill="#faf9f5" stroke="#1a1917" stroke-width="1.6"/>
+    <line x1="452" y1="152.0" x2="616" y2="152.0" stroke="#1a1917" stroke-width="1.8"/>
+    <polygon points="534.0,152.0 588.4,66.6 495.4,46.0" fill="none" stroke="#2b4560" stroke-width="1.6"/>
+    <path d="M 544.7 135.1 A 20 20 0 0 1 554.0 152.0" fill="none" stroke="#8c3b32" stroke-width="2"/>
+    <path d="M 501.6 63.0 A 18 18 0 0 0 513.0 49.9" fill="none" stroke="#8c3b32" stroke-width="2"/>
+    <text x="569.8" y="139.6" text-anchor="middle" font-size="11" font-weight="700" fill="#8c3b32">θ</text>
+    <text x="519.5" y="71.1" text-anchor="middle" font-size="11" font-weight="700" fill="#8c3b32">θ</text>
+    <text x="534" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1917">접현각 = 내부 원주각</text>
+  </g>
+</svg>
+  </g>
+</svg>

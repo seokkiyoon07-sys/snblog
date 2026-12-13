@@ -1,0 +1,261 @@
+{
+  "slug": "prob-05-prob-dist",
+  "subject": "수학",
+  "series": "확통",
+  "unit_no": 5,
+  "unit_name": "확률분포",
+  "subtitle": "평균만 보고 속지 마라 — 시소의 무게중심 $E(X)$와 흔들림 $V(X)$, 그리고 이항분포 $B(n,p)$",
+  "tagline": "확률분포표는 복잡한 공식 덩어리가 아닙니다. ‘어디가 중심인가($E$)? 얼마나 흔들리는가($V$)?’ 딱 두 숫자로 요약하는 기술입니다.",
+  "reading_minutes": 15,
+  "difficulty_range": "교과서 직관 ~ 수능 3점·사고력 확장",
+  "standards": ["[12확통03-01]", "[12확통03-02]", "[12확통03-03]"],
+  "sources": [
+    "22개정 교육과정 확률과 통계 (확률변수와 확률분포 · 기댓값과 표준편차 · 이항분포)",
+    "SN 1:1 과외 사고력 · 원리 중심 구성"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "둘 다 평균 상금이 1,000원인데, 왜 왼쪽 게임은 안전하고 오른쪽 게임은 아찔할까?",
+    "body": "두 가지 복권 게임을 상상해 보세요. <b>게임 A</b>는 거의 매번 $1{,}000$원 근처를 주고, <b>게임 B</b>는 반반 확률로 $0$원 아니면 $2{,}000$원을 줍니다. 두 게임의 평균(기댓값)은 똑같이 <b>$1{,}000$원</b>이죠!<br/><br/>그런데 체감은 완전히 다르죠? 평균 하나만으로는 분포가 중심에 얌전히 모여 있는지, 양끝으로 널뛰기하는지 알 수 없기 때문입니다! <b>그래서 통계학은 중심을 재는 ‘기댓값 $E(X)$’와 흔들림을 재는 ‘분산 $V(X)$·표준편차 $\\sigma(X)$’를 반드시 세트로 다룹니다!</b>",
+    "figure_title": "평균($1{,}000$원)은 같지만 분산이 전혀 다른 두 확률분포 비교",
+    "svg": "<svg role=\"img\" aria-label=\"평균은 1000원으로 같지만 중심에 모인 게임 A와 양끝으로 퍼진 게임 B의 확률 분포 비교\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"296\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"162\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">게임 A · 낮은 분산 (중심 집중)</text>\n  <line x1=\"36\" y1=\"148\" x2=\"288\" y2=\"148\" stroke=\"#111318\" stroke-width=\"1.2\"/>\n  <line x1=\"161\" y1=\"46\" x2=\"161\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"161\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">평균 1,000원</text>\n  <text x=\"73\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">0</text>\n  <rect x=\"100\" y=\"138\" width=\"34\" height=\"10\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"117\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">0.1</text><text x=\"117\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">500</text>\n  <rect x=\"144\" y=\"68\" width=\"34\" height=\"80\" rx=\"5\" fill=\"#2563eb\"/><text x=\"161\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">1,000</text>\n  <rect x=\"188\" y=\"138\" width=\"34\" height=\"10\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"205\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\">0.1</text><text x=\"205\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">1,500</text>\n  <text x=\"249\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">2,000</text>\n  <text x=\"162\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">확률 (0.1, 0.8, 0.1) · 변동성 작음</text>\n\n  <rect x=\"330\" y=\"12\" width=\"296\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"478\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">게임 B · 높은 분산 (양끝 분산)</text>\n  <line x1=\"352\" y1=\"148\" x2=\"604\" y2=\"148\" stroke=\"#111318\" stroke-width=\"1.2\"/>\n  <line x1=\"477\" y1=\"46\" x2=\"477\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"477\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">평균 1,000원</text>\n  <rect x=\"372\" y=\"98\" width=\"34\" height=\"50\" rx=\"5\" fill=\"#dc2626\"/><text x=\"389\" y=\"92\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">0.5</text><text x=\"389\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">0</text>\n  <text x=\"433\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">500</text>\n  <text x=\"477\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">1,000</text>\n  <text x=\"521\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">1,500</text>\n  <rect x=\"548\" y=\"98\" width=\"34\" height=\"50\" rx=\"5\" fill=\"#dc2626\"/><text x=\"565\" y=\"92\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">0.5</text><text x=\"565\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" fill=\"#71717a\">2,000</text>\n  <text x=\"478\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">확률 (0.5, 0.5) · 변동성 큼</text>\n</svg>",
+    "figure_caption": "분산이 작을수록 평균 주위에 좁게 모이고(안정적), 분산이 클수록 양끝으로 넓게 퍼진다(변동성 큼)!",
+    "roadmap": [
+      {
+        "step": "04. 조건부확률 (지난 단원)",
+        "desc": "독립시행의 확률 ${}_n\\mathrm{C}_r p^r q^{n-r}$ 완성"
+      },
+      {
+        "step": "05. 확률분포 (지금 여기)",
+        "desc": "이산확률변수·기댓값/분산·선형변환 $aX+b$·이항분포 $B(n,p)$"
+      },
+      {
+        "step": "06. 정규분포",
+        "desc": "이산 막대그래프를 연속 종형 곡선으로 확장"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "이산확률변수 & 확률질량함수 — 결과를 숫자로 번역하고 총합은 언제나 $1$!",
+      "tldr": "확률변수 $X$는 표본공간의 결과를 숫자로 바꾸는 번역기다. 확률질량함수는 각 확률이 $0 \\le p_i \\le 1$이고, 전부 더하면 정확히 $1$이다.",
+      "concept_html": "<p>동전 $2$개를 던지면 결과는 $(H,H), (H,T), (T,H), (T,T)$처럼 글자(사건)로 나오죠. 글자끼리는 평균을 낼 수가 없으니, <b>‘앞면이 나온 횟수’를 $X$라 정해 $0, 1, 2$라는 숫자로 번역</b>해 주는 것 — 그게 바로 <b>확률변수</b>입니다!</p><p>$X$가 $0, 1, 2$처럼 뚝뚝 떨어져 셀 수 있는 값을 가지면 <b>이산확률변수</b>라 하고, 각 값 $x_i$에 확률 $p_i$를 짝지어 주는 함수를 <b>확률질량함수</b>라고 합니다. 확률분포표에서 미지수 $k$를 구하는 문제가 나오면? 고민할 것도 없이 <b>확률 총합 $= 1$</b> 방정식부터 세우세요!</p><div class='formula-box'><div class='cond-tag'>확률질량함수 $P(X = x_i) = p_i$의 3가지 기본 성질</div>$$\\text{① } 0 \\le p_i \\le 1 \\qquad \\text{② } \\sum_{i=1}^{n} p_i = 1 \\qquad \\text{③ } P(x_i \\le X \\le x_j) = p_i + \\cdots + p_j$$</div>",
+      "figure_title": "확률변수 $X$(글자 $\\to$ 숫자 번역)와 확률 막대의 총합 $= 1$",
+      "svg": "<svg role=\"img\" aria-label=\"동전 2개 결과를 숫자 0, 1, 2로 대응시키는 확률변수와 확률질량함수 막대의 총합이 1임을 보여주는 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p5s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Left: Sample Space -> Number -->\n  <rect x=\"14\" y=\"14\" width=\"286\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"157\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 확률변수 X = 결과를 숫자로 번역!</text>\n  <rect x=\"32\" y=\"54\" width=\"84\" height=\"28\" rx=\"7\" fill=\"#f4f4f5\"/>\n  <text x=\"74\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">(뒤, 뒤)</text>\n  <rect x=\"32\" y=\"92\" width=\"84\" height=\"40\" rx=\"7\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"74\" y=\"109\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">(앞, 뒤)</text>\n  <text x=\"74\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">(뒤, 앞)</text>\n  <rect x=\"32\" y=\"142\" width=\"84\" height=\"28\" rx=\"7\" fill=\"#f4f4f5\"/>\n  <text x=\"74\" y=\"160\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">(앞, 앞)</text>\n\n  <line x1=\"122\" y1=\"68\" x2=\"184\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p5s1-arr)\"/>\n  <line x1=\"122\" y1=\"112\" x2=\"184\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p5s1-arr)\"/>\n  <line x1=\"122\" y1=\"156\" x2=\"184\" y2=\"156\" stroke=\"#2563eb\" stroke-width=\"1.7\" marker-end=\"url(#p5s1-arr)\"/>\n\n  <rect x=\"192\" y=\"54\" width=\"90\" height=\"28\" rx=\"7\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"237\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">X = 0</text>\n  <rect x=\"192\" y=\"98\" width=\"90\" height=\"28\" rx=\"7\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"237\" y=\"116\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">X = 1</text>\n  <rect x=\"192\" y=\"142\" width=\"90\" height=\"28\" rx=\"7\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"237\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#b45309\">X = 2</text>\n\n  <!-- Right: Probability Bar Chart summing to 1 -->\n  <rect x=\"316\" y=\"14\" width=\"310\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"471\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 확률 막대의 총합은 언제나 1!</text>\n  <line x1=\"350\" y1=\"142\" x2=\"592\" y2=\"142\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <rect x=\"382\" y=\"102\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#93c5fd\"/>\n  <text x=\"404\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1/4</text>\n  <text x=\"404\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">0</text>\n  <rect x=\"450\" y=\"62\" width=\"44\" height=\"80\" rx=\"6\" fill=\"#2563eb\"/>\n  <text x=\"472\" y=\"56\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">2/4</text>\n  <text x=\"472\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">1</text>\n  <rect x=\"518\" y=\"102\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#93c5fd\"/>\n  <text x=\"540\" y=\"96\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">1/4</text>\n  <text x=\"540\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">2</text>\n  <text x=\"471\" y=\"180\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#14532d\">1/4 + 2/4 + 1/4 = 1  (각 확률은 0 이상 1 이하)</text>\n</svg>",
+      "figure_caption": "$P(X=0)+P(X=1)+P(X=2) = \\dfrac{1}{4}+\\dfrac{2}{4}+\\dfrac{1}{4} = 1$ (확률 총합은 항상 $1$!)",
+      "worked_example": {
+        "title": "확률질량함수의 미지수 $k$ 결정과 구간 확률",
+        "problem": "이산확률변수 $X$의 확률질량함수가 $P(X = x) = kx\\; (x = 1, 2, 3, 4)$일 때, 상수 $k$와 $P(X \\ge 3)$을 구하시오.",
+        "idea": "모든 확률을 다 더하면 정확히 $1$이다! $x=1, 2, 3, 4$를 대입해 합 $= 1$로 $k$를 먼저 확정한다.",
+        "steps": [
+          "확률의 총합: $k(1 + 2 + 3 + 4) = 10k = 1 \\implies k = \\dfrac{1}{10}$.",
+          "$P(X \\ge 3) = P(X=3) + P(X=4) = 3k + 4k = 7k = \\dfrac{7}{10}$."
+        ],
+        "why": "각 확률 $\\frac{1}{10}, \\frac{2}{10}, \\frac{3}{10}, \\frac{4}{10}$이 모두 $0$ 이상 $1$ 이하인지 마지막에 눈으로 검산하세요."
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 표로 옮겨 적기",
+        "title": "확률질량함수가 식으로 주어져도 원소가 $5$개 이하이면 $2$줄짜리 표를 그려라",
+        "body": "$x$와 $P(X=x)$를 나란히 표로 적으면 총합 $= 1$ 검산은 물론, 바로 이어지는 기댓값 $E(X)$와 $E(X^2)$ 계산까지 실수 없이 한 번에 이어집니다."
+      },
+      "think_break": {
+        "question": "$X$의 값이 $1, 2, 3$뿐이고 $P(X=x) = \\dfrac{x+1}{a}$일 때, 상수 $a$의 값은?",
+        "hint": "$x=1, 2, 3$일 때 분자 $(x+1)$의 합을 구해 그것이 분모 $a$와 같아지게 해 보세요!",
+        "answer": "정답은 $a = 9$입니다!",
+        "explanation": "$\\dfrac{2}{a} + \\dfrac{3}{a} + \\dfrac{4}{a} = \\dfrac{9}{a} = 1$이므로 $a = 9$입니다."
+      },
+      "linked_items": {
+        "range": "1~30번",
+        "label": "확률의 총합·상수 k 결정·구간 확률"
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "기댓값 $E(X)$와 분산 $V(X)$ — 왜 분산은 ‘제평 $-$ 평제’로 구할까?",
+      "tldr": "기댓값은 시소의 무게중심($\\sum x_i p_i$), 분산은 편차 제곱의 평균이지만 실전에서는 전개된 공식 $V(X) = E(X^2) - \\{E(X)\\}^2$가 압도적으로 빠르다!",
+      "concept_html": "<p>확률변수 $X$의 <b>기댓값(평균) $E(X)$</b>는 각 숫자 $x_i$에 확률 $p_i$(무게)를 곱해 더한 값으로, 시소 위에 무게추를 올려놓았을 때 <b>정확히 균형이 맞는 받침점</b>입니다!</p><p><b>그럼 분산은 왜 편차 $(X - m)$를 그냥 평균 내지 않고 굳이 제곱할까요?</b> 편차는 평균보다 큰 쪽($+$)과 작은 쪽($-$)이 정확히 상쇄되어 <b>그냥 더하면 언제나 $0$</b>이 되어 버리기 때문이에요! 그래서 제곱해서 평균을 낸 것이 분산 $V(X) = E\\big((X-m)^2\\big)$이고, 제곱하느라 커진 단위를 되돌리려 루트를 씌운 것이 <b>표준편차 $\\sigma(X) = \\sqrt{V(X)}$</b>입니다.</p><div class='formula-box'><div class='cond-tag'>기댓값 · 분산(‘제평 − 평제’) · 표준편차</div>$$E(X) = \\sum_{i=1}^{n} x_i p_i, \\qquad V(X) = E\\big((X-m)^2\\big) = E(X^2) - \\{E(X)\\}^2, \\qquad \\sigma(X) = \\sqrt{V(X)}$$</div><p><b>실전 꿀팁!</b> 정의 $E\\big((X-m)^2\\big)$을 전개하면 $E(X^2) - 2mE(X) + m^2 = E(X^2) - m^2$, 즉 <b>‘제곱의 평균 $-$ 평균의 제곱(제평 $-$ 평제)’</b>이 됩니다. 평균이 분수일 때도 분수 뺄셈 없이 깔끔하게 풀려요!</p>",
+      "figure_title": "기댓값(시소의 균형 받침점)과 분산(‘제평 − 평제’ 계산 공식)",
+      "svg": "<svg role=\"img\" aria-label=\"기댓값을 시소의 무게중심으로, 분산을 편차 제곱의 평균 및 제평 마이너스 평제로 정리한 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Seesaw Balance Point = E(X) -->\n  <rect x=\"14\" y=\"14\" width=\"318\" height=\"176\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"173\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">1. 기댓값 E(X) = 시소의 무게중심!</text>\n  <!-- Beam -->\n  <line x1=\"48\" y1=\"112\" x2=\"298\" y2=\"112\" stroke=\"#111318\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <!-- Weights (probability masses) -->\n  <circle cx=\"76\" cy=\"96\" r=\"14\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"76\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">1/4</text>\n  <text x=\"76\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">0</text>\n\n  <circle cx=\"173\" cy=\"90\" r=\"20\" fill=\"#2563eb\"/>\n  <text x=\"173\" y=\"94\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">2/4</text>\n  <text x=\"173\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#2563eb\">1</text>\n\n  <circle cx=\"270\" cy=\"96\" r=\"14\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"270\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">1/4</text>\n  <text x=\"270\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">2</text>\n\n  <!-- Fulcrum triangle -->\n  <polygon points=\"173,114 159,142 187,142\" fill=\"#dc2626\"/>\n  <text x=\"173\" y=\"160\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">균형 받침점 = E(X) = 1</text>\n  <text x=\"173\" y=\"178\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">확률(무게)이 큰 쪽으로 무게중심이 끌린다!</text>\n\n  <!-- Right: Variance = 제평 - 평제 -->\n  <rect x=\"348\" y=\"14\" width=\"278\" height=\"176\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"487\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. 분산 V(X) = 흔들림 크기</text>\n  <rect x=\"368\" y=\"54\" width=\"238\" height=\"46\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"487\" y=\"73\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">정의: 편차 제곱의 평균</text>\n  <text x=\"487\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">편차 그냥 더하면 0 → 제곱해서 평균!</text>\n  <rect x=\"368\" y=\"112\" width=\"238\" height=\"60\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"487\" y=\"133\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#14532d\">실전 계산 공식: 제평 − 평제</text>\n  <text x=\"487\" y=\"152\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">(제곱의 평균) − (평균의 제곱)</text>\n  <text x=\"487\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">항상 0 이상! (음수 나오면 계산 실수!)</text>\n</svg>",
+      "figure_caption": "$E(X) = \\sum x_i p_i$ (무게중심) &nbsp;·&nbsp; $V(X) = E(X^2) - \\{E(X)\\}^2 \\ge 0$ (항상 $0$ 이상!)",
+      "worked_example": {
+        "title": "‘제평 − 평제’로 분산과 표준편차 구하기",
+        "problem": "$P(X=0)=\\dfrac{1}{4},\\; P(X=1)=\\dfrac{1}{2},\\; P(X=2)=\\dfrac{1}{4}$일 때, $E(X),\\; V(X),\\; \\sigma(X)$를 구하시오.",
+        "idea": "$E(X)$와 $E(X^2)$을 나란히 구한 뒤 ‘제평 $-$ 평제’ 공식에 넣는다!",
+        "steps": [
+          "$E(X) = 0\\cdot\\dfrac{1}{4} + 1\\cdot\\dfrac{1}{2} + 2\\cdot\\dfrac{1}{4} = 1$.",
+          "$E(X^2) = 0^2\\cdot\\dfrac{1}{4} + 1^2\\cdot\\dfrac{1}{2} + 2^2\\cdot\\dfrac{1}{4} = 0 + \\dfrac{1}{2} + 1 = \\dfrac{3}{2}$.",
+          "$V(X) = E(X^2) - \\{E(X)\\}^2 = \\dfrac{3}{2} - 1^2 = \\dfrac{1}{2}$, 따라서 $\\sigma(X) = \\sqrt{\\dfrac{1}{2}} = \\dfrac{\\sqrt{2}}{2}$."
+        ],
+        "why": "대칭 분포($0, 1, 2$에 $\\frac{1}{4}, \\frac{1}{2}, \\frac{1}{4}$)는 계산 전부터 평균이 정중앙 $1$임을 바로 눈치챌 수 있습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 역산 공식 $E(X^2) = V(X) + \\{E(X)\\}^2$",
+        "title": "문제에서 $E(X^2)$을 물으면 표를 뒤지지 말고 $V(X) + m^2$을 꺼내라!",
+        "body": "수능에서는 $E(X)$와 $\\sigma(X)$를 먼저 알려 주고 $E(X^2)$을 묻는 역산이 매우 자주 나옵니다. $V(X) = E(X^2) - m^2$을 이항한 <b>$E(X^2) = V(X) + \\{E(X)\\}^2$</b>을 반사적으로 쓰세요."
+      },
+      "think_break": {
+        "question": "확률변수 $X$의 평균이 $3$, 표준편차가 $2$일 때, $E(X^2)$의 값은 얼마일까요?",
+        "hint": "표준편차가 $2$이면 분산 $V(X) = 2^2 = 4$입니다. $E(X^2) = V(X) + \\{E(X)\\}^2$에 넣어 보세요!",
+        "answer": "정답은 $13$입니다!",
+        "explanation": "$V(X) = 4$, $\\{E(X)\\}^2 = 9$이므로 $E(X^2) = 4 + 9 = 13$입니다."
+      },
+      "linked_items": {
+        "range": "31~65번, 101~110번",
+        "label": "기댓값·분산·표준편차·E(X²) 계산"
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "확률변수의 변환 $aX+b$ — 모두 $+10$점 보너스를 주면 분산은 왜 안 변할까?",
+      "tldr": "평행이동($+b$)은 평균만 움직이고 퍼짐(분산·표준편차)은 건드리지 않는다! 확대($a$배)는 표준편차를 $|a|$배, 분산을 $a^2$배로 키운다.",
+      "concept_html": "<p>우리 반 시험 점수가 너무 낮아서 선생님이 <b>전교생에게 일괄 $+10$점씩 보너스($X + 10$)</b>를 주셨다고 해 볼까요? 반 평균은 당연히 $+10$점 올라갑니다. <b>그럼 학생들 사이의 점수 간격(표준편차·분산)도 커질까요?</b> 아니죠! 1등도 $+10$, 꼴등도 $+10$이니까 <b>점수판이 통째로 오른쪽으로 $10$칸 이동했을 뿐, 간격은 털끝만큼도 변하지 않습니다!</b></p><p>반면 점수를 <b>$2$배로 뻥튀기($2X$)</b>하면? $10$점 차이나던 친구가 $20$점 차이가 되니 간격(표준편차)은 정확히 <b>$|a|$배</b>, 제곱 단위인 분산은 <b>$a^2$배</b>가 됩니다! 특히 $a$가 음수(예: $-3X+5$)일 때 표준편차에 절댓값 $|-3| = 3$을 씌우는 걸 절대 잊지 마세요!</p><div class='formula-box'><div class='cond-tag'>선형변환 $Y = aX + b$의 평균·분산·표준편차 · 실수 $a, b$</div>$$E(aX + b) = aE(X) + b, \\qquad V(aX + b) = a^2 V(X), \\qquad \\sigma(aX + b) = |a|\\,\\sigma(X)$$</div><ul><li><b>표준화 변수 $Z = \\dfrac{X - m}{\\sigma}$의 비밀</b>: 위 공식을 그대로 적용하면 $E(Z) = \\dfrac{m - m}{\\sigma} = 0$, $V(Z) = \\dfrac{1}{\\sigma^2}\\cdot\\sigma^2 = 1$! 다음 06단원 정규분포 표준화의 뿌리가 바로 여기입니다!</li></ul>",
+      "figure_title": "수직선 위의 선형변환 — 평행이동($+b$)은 퍼짐 불변, 실수배($aX$)는 간격 $|a|$배 & 분산 $a^2$배",
+      "svg": "<svg role=\"img\" aria-label=\"확률변수의 평행이동 X+b는 퍼짐이 불변이고 실수배 aX는 표준편차가 |a|배 분산이 a제곱배가 되는 수직선 도식\" viewBox=\"0 0 640 204\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"p5s3-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <!-- Top: +b shift -->\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"84\" rx=\"12\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.3\"/>\n  <text x=\"32\" y=\"34\" font-size=\"12\" font-weight=\"800\" fill=\"#111318\">① 모두 +10점 보너스 (X + b): 통째로 평행이동!</text>\n  <line x1=\"40\" y1=\"68\" x2=\"270\" y2=\"68\" stroke=\"#d4d4d8\" stroke-width=\"2\"/>\n  <circle cx=\"90\" cy=\"68\" r=\"5\" fill=\"#71717a\"/><circle cx=\"130\" cy=\"68\" r=\"5\" fill=\"#71717a\"/><circle cx=\"170\" cy=\"68\" r=\"5\" fill=\"#71717a\"/>\n  <line x1=\"286\" y1=\"64\" x2=\"334\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#p5s3-arr)\"/>\n  <text x=\"310\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">+10</text>\n  <line x1=\"350\" y1=\"68\" x2=\"600\" y2=\"68\" stroke=\"#d4d4d8\" stroke-width=\"2\"/>\n  <circle cx=\"430\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"470\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"510\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/>\n  <text x=\"470\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">평균만 +10 이동! 간격(분산·표준편차)은 100% 그대로!</text>\n\n  <!-- Bottom: aX stretch -->\n  <rect x=\"14\" y=\"106\" width=\"612\" height=\"86\" rx=\"12\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"32\" y=\"128\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">② 점수를 2배 확대 (aX): 간격도 정확히 |a|배 늘어남!</text>\n  <line x1=\"40\" y1=\"162\" x2=\"270\" y2=\"162\" stroke=\"#bfdbfe\" stroke-width=\"2\"/>\n  <circle cx=\"100\" cy=\"162\" r=\"5\" fill=\"#71717a\"/><circle cx=\"130\" cy=\"162\" r=\"5\" fill=\"#71717a\"/><circle cx=\"160\" cy=\"162\" r=\"5\" fill=\"#71717a\"/>\n  <line x1=\"286\" y1=\"158\" x2=\"334\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"2\" marker-end=\"url(#p5s3-arr)\"/>\n  <text x=\"310\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">×2</text>\n  <line x1=\"350\" y1=\"162\" x2=\"600\" y2=\"162\" stroke=\"#bfdbfe\" stroke-width=\"2\"/>\n  <circle cx=\"410\" cy=\"162\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"470\" cy=\"162\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"530\" cy=\"162\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"475\" y=\"183\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">표준편차는 |a|배 (2배), 분산은 제곱이므로 a·a배 (4배)!</text>\n</svg>",
+      "figure_caption": "$+b$는 분산·표준편차에서 소멸! $a$가 음수여도 $V(aX+b)=a^2V(X) \\ge 0,\\; \\sigma(aX+b)=|a|\\sigma(X) \\ge 0$!",
+      "worked_example": {
+        "title": "음수 계수 선형변환의 평균·분산·표준편차",
+        "problem": "$E(X) = 5,\\; \\sigma(X) = 2$인 확률변수 $X$에 대하여 $Y = -3X + 4$의 평균, 분산, 표준편차를 구하시오.",
+        "idea": "평균은 $-3$과 $+4$ 모두 반영, 분산은 $(-3)^2 = 9$배, 표준편차는 $|-3| = 3$배(+4는 무시!).",
+        "steps": [
+          "$E(Y) = -3E(X) + 4 = -3(5) + 4 = -11$.",
+          "$V(X) = 2^2 = 4$이므로 $V(Y) = (-3)^2 V(X) = 9 \\times 4 = 36$.",
+          "$\\sigma(Y) = |-3|\\,\\sigma(X) = 3 \\times 2 = 6$ (절대 $-6$이 아니다!)."
+        ],
+        "why": "표준편차와 분산은 ‘퍼진 정도(거리의 크기)’이므로 어떤 변환을 해도 절대 음수가 될 수 없습니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 역으로 $a, b$ 찾기",
+        "title": "변환 후 평균·표준편차가 주어지면 $\\sigma(aX+b)=|a|\\sigma(X)$에서 $|a|$부터 구하라",
+        "body": "식 $E(aX+b)=aE(X)+b$에는 미지수가 $2$개($a, b$)이지만, $\\sigma(aX+b)=|a|\\sigma(X)$에는 $b$가 사라지고 $a$만 남습니다! $a$의 부호 조건($a \\gt 0$ 등)을 확인해 $a$를 먼저 확정하고 $b$를 구하세요."
+      },
+      "think_break": {
+        "question": "$V(X) = 4$일 때, $V(-2X + 100)$의 값은 얼마일까요?",
+        "hint": "$+100$은 분산에 영향을 주지 않고, 앞의 계수 $-2$는 제곱되어 나옵니다!",
+        "answer": "정답은 $16$입니다!",
+        "explanation": "$V(-2X + 100) = (-2)^2 V(X) = 4 \\times 4 = 16$입니다."
+      },
+      "linked_items": {
+        "range": "66~100번",
+        "label": "선형변환 E(aX+b)·V(aX+b)·표준화 변수 Z"
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "이항분포 $B(n, p)$ — $n$번 독립시행의 횟수는 평균 $np$, 분산 $npq$!",
+      "tldr": "성공 확률 $p$인 독립시행을 $n$번 반복해 성공한 횟수 $X$는 이항분포 $B(n, p)$를 따르며, 표를 안 그려도 $E(X)=np,\\; V(X)=npq$로 즉시 끝난다!",
+      "concept_html": "<p>대표 예제를 볼까요? 당첨 제비가 $2$장 들어 있는 $10$장 상자에서 <b>뽑고 확인 후 다시 넣는(복원추출)</b> 시행을 $3$회 반복할 때, 당첨 횟수 $X$의 확률질량함수는 바로 04단원에서 배운 독립시행 공식 $P(X=r) = {}_3\\mathrm{C}_r \\left(\\frac{1}{5}\\right)^r \\left(\\frac{4}{5}\\right)^{3-r}$이죠!</p><p>만약 이걸 $100$번 반복한다면 표를 $101$칸이나 그릴 수 있을까요? 불가능하죠! 그런데 놀랍게도 독립시행 횟수 $X \\sim B(n, p)$는 <b>평균이 그냥 $np$, 분산이 $npq\\;(q=1-p)$</b>로 기적처럼 단순해집니다! 동전을 $10$번 던지면 앞면이 평균 $10 \\times 0.5 = 5$번 나올 거라는 우리 직관과 100% 일치하죠!</p><div class='formula-box'><div class='cond-tag'>이항분포 $X \\sim B(n, p)$ · $q = 1-p$, $P(X=r) = {}_n\\mathrm{C}_r p^r q^{n-r}$</div>$$E(X) = np, \\qquad V(X) = npq, \\qquad \\sigma(X) = \\sqrt{npq}$$</div><ul><li><b>시그마 안에서 이항분포 알아보기!</b> $\\sum_{r=0}^{n} r\\,{}_n\\mathrm{C}_r p^r q^{n-r}$가 보이면? 바로 $B(n,p)$의 평균 $E(X) = np$! $\\sum r^2\\,{}_n\\mathrm{C}_r p^r q^{n-r}$는 $E(X^2) = V(X)+\\{E(X)\\}^2 = npq + (np)^2$!</li></ul>",
+      "figure_title": "동전 10번 던지기 이항분포 $B(10, 0.5)$ 확률 막대그래프 (중심 $np = 5$)",
+      "svg": "<svg role=\"img\" aria-label=\"동전 10번 던지기 이항분포 B(10, 0.5)의 확률 막대그래프와 평균 np=5 표시\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <rect x=\"14\" y=\"12\" width=\"612\" height=\"184\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e4e4e7\" stroke-width=\"1.2\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">동전 10번 던지기 이항분포 B(10, 0.5) 확률 막대</text>\n  <line x1=\"48\" y1=\"152\" x2=\"598\" y2=\"152\" stroke=\"#111318\" stroke-width=\"1.3\"/>\n  <line x1=\"324\" y1=\"46\" x2=\"324\" y2=\"152\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <rect x=\"334\" y=\"46\" width=\"142\" height=\"24\" rx=\"7\" fill=\"#fef2f2\"/>\n  <text x=\"405\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">평균 np = 10×0.5 = 5</text>\n  <rect x=\"68\" y=\"151.6\" width=\"32\" height=\"0.4\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"84\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">0</text><rect x=\"116\" y=\"148.3\" width=\"32\" height=\"3.7\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"132\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">1</text><rect x=\"164\" y=\"135.6\" width=\"32\" height=\"16.4\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"180\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">2</text><rect x=\"212\" y=\"108.2\" width=\"32\" height=\"43.8\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"228\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">3</text><rect x=\"260\" y=\"75.3\" width=\"32\" height=\"76.7\" rx=\"4\" fill=\"#60a5fa\"/><text x=\"276\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">4</text><rect x=\"308\" y=\"60.0\" width=\"32\" height=\"92.0\" rx=\"4\" fill=\"#2563eb\"/><text x=\"324\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">5</text><rect x=\"356\" y=\"75.3\" width=\"32\" height=\"76.7\" rx=\"4\" fill=\"#60a5fa\"/><text x=\"372\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">6</text><rect x=\"404\" y=\"108.2\" width=\"32\" height=\"43.8\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"420\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">7</text><rect x=\"452\" y=\"135.6\" width=\"32\" height=\"16.4\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"468\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">8</text><rect x=\"500\" y=\"148.3\" width=\"32\" height=\"3.7\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"516\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">9</text><rect x=\"548\" y=\"151.6\" width=\"32\" height=\"0.4\" rx=\"4\" fill=\"#bfdbfe\"/><text x=\"564\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">10</text>\n  <text x=\"320\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">분산 npq = 2.5 · 시행 횟수 n이 커질수록 부드러운 종 모양(정규분포)으로 진화!</text>\n</svg>",
+      "figure_caption": "$X \\sim B(10, 0.5) \\implies E(X) = 5,\\; V(X) = 2.5$. 시행 횟수 $n$이 커지면 06단원의 종형 곡선(정규분포)으로 진화!",
+      "worked_example": {
+        "title": "이항분포의 평균·분산과 $E(X^2)$ 계산",
+        "problem": "한 개의 주사위를 $180$번 던질 때 $1$의 눈이 나오는 횟수를 $X$라 하자. $E(X),\\; V(X),\\; \\sigma(X)$와 $E(X^2)$을 구하시오.",
+        "idea": "매회 $1$의 눈이 나올 확률 $p = \\dfrac{1}{6}$인 독립시행을 $180$번 반복하므로 $X \\sim B\\left(180, \\dfrac{1}{6}\\right)$이다!",
+        "steps": [
+          "$n = 180,\\; p = \\dfrac{1}{6},\\; q = \\dfrac{5}{6}$.",
+          "$E(X) = np = 180 \\times \\dfrac{1}{6} = 30$.",
+          "$V(X) = npq = 30 \\times \\dfrac{5}{6} = 25$, 따라서 $\\sigma(X) = \\sqrt{25} = 5$.",
+          "$E(X^2) = V(X) + \\{E(X)\\}^2 = 25 + 30^2 = 925$.",
+          "$E(X^2) = V(X) + \\{E(X)\\}^2 = 25 + 30^2 = 925$."
+        ],
+        "why": "이항분포는 $p$와 $q=1-p$가 약분되도록 $n$이 깔끔한 숫자로 주어지는 경우가 많습니다. $np$를 먼저 구한 뒤 $q$만 곱하면 분산이 바로 나옵니다!"
+      },
+      "hanwansu_tip": {
+        "badge": "SN 시선 · 복원 vs 비복원 구별",
+        "title": "‘다시 넣는다(복원)’면 이항분포 $B(n, p)$, ‘다시 안 넣는다(비복원)’면 이항분포가 아니다!",
+        "body": "비복원 추출은 매번 확률 $p$가 바뀌므로 독립시행이 아닙니다. 문제에서 ‘복원추출’, ‘매회 독립’, ‘주사위·동전 반복’ 키워드를 확인한 뒤 $B(n, p)$를 선언하세요."
+      },
+      "think_break": {
+        "question": "$X \\sim B(n, p)$에서 $E(X) = 20,\\; V(X) = 16$일 때, $n$과 $p$의 값은?",
+        "hint": "$\\dfrac{V(X)}{E(X)} = \\dfrac{npq}{np} = q$를 이용하면 $q$와 $p$가 바로 튀어나옵니다!",
+        "answer": "정답은 $p = \\dfrac{1}{5},\\; n = 100$입니다!",
+        "explanation": "$q = \\dfrac{16}{20} = \\dfrac{4}{5} \\implies p = \\dfrac{1}{5}$. $np = 20$이므로 $n = 100$입니다."
+      },
+      "linked_items": {
+        "range": "111~150번",
+        "label": "이항분포 확률·평균·분산·선형변환·시그마 판별"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "선형변환 표준편차에 음수 계수 그대로 꺼내기",
+      "wrong": "$\\sigma(X) = 3$일 때 $\\sigma(-2X + 5) = -2 \\times 3 = -6$이다.",
+      "missing_condition": "표준편차는 항상 $0$ 이상이므로 절댓값 $|a|$를 씌워야 함!",
+      "right": "$\\sigma(-2X + 5) = |-2|\\,\\sigma(X) = 6$이다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "분산 $V(aX+b)$에 상수항 $+b$ 더하기",
+      "wrong": "$V(X) = 4$일 때 $V(3X + 5) = 9 \\times 4 + 5 = 41$이다.",
+      "missing_condition": "평행이동 $+b$는 분포의 퍼짐 정도(분산)를 바꾸지 않음",
+      "right": "$V(3X + 5) = 3^2 V(X) = 36$이다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "이항분포 분산을 $np^2$으로 착각하기",
+      "wrong": "$X \\sim B(100, 0.2)$의 분산은 $100 \\times 0.2^2 = 4$이다.",
+      "missing_condition": "이항분포 분산은 $np^2$이 아니라 $np(1-p) = npq$",
+      "right": "$V(X) = 100 \\times 0.2 \\times 0.8 = 16$이다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "확률질량함수",
+      "math": "$0 \\le p_i \\le 1,\\quad \\sum p_i = 1$",
+      "condition": "이산확률변수 $X$",
+      "counterexample": "미지수 $k$는 항상 총합 $= 1$로 먼저 결정"
+    },
+    {
+      "label": "기댓값·분산",
+      "math": "$E(X)=\\sum x_i p_i$, $\\; V(X)=E(X^2)-\\{E(X)\\}^2$",
+      "condition": "제평 $-$ 평제",
+      "counterexample": "분산이 음수면 계산 오류!"
+    },
+    {
+      "label": "역산 $E(X^2)$",
+      "math": "$E(X^2) = V(X) + \\{E(X)\\}^2$",
+      "condition": "평균·분산이 주어졌을 때",
+      "counterexample": "$\\sigma(X)$를 제곱해 $V(X)$로 바꾼 뒤 합산"
+    },
+    {
+      "label": "선형변환",
+      "math": "$E(aX+b)=aE+b$, $V=a^2 V$, $\\sigma=|a|\\sigma$",
+      "condition": "임의의 실수 $a, b$",
+      "counterexample": "$a \\lt 0$일 때 $\\sigma$에 절댓값 필수"
+    },
+    {
+      "label": "이항분포 $B(n,p)$",
+      "math": "$E(X)=np,\\; V(X)=npq,\\; \\sigma(X)=\\sqrt{npq}$",
+      "condition": "독립시행 $n$회 반복, $q=1-p$",
+      "counterexample": "비복원 추출에는 적용 불가"
+    },
+    {
+      "label": "비율 역산",
+      "math": "$q = \\dfrac{V(X)}{E(X)}$",
+      "condition": "$X \\sim B(n, p)$, $np \\gt 0$",
+      "counterexample": "$E$와 $V$를 알면 $q \\to p \\to n$ 순으로 즉시 해결"
+    }
+  ],
+  "linked_basic_set_id": "471e2a94-4e2d-46f4-bfa5-e6bccf58840b",
+  "linked_basic_set_title": "확통 SN기초훈련 05단원 — 확률분포 (150제)",
+  "creative_spark": {
+    "badge": "HOUSE EDGE · 카지노가 절대 망하지 않는 수학적 이유",
+    "title": "룰렛에서 몇 번은 이길 수 있어도, 오래 앉아 있을수록 카지노가 이기는 이유",
+    "story": "<p>유럽식 카지노 룰렛판에는 빨간색 $18$칸, 검은색 $18$칸, 그리고 초록색 숫자 $0$이 적힌 $1$칸까지 총 $37$개의 칸이 있습니다. 빨간색에 $1$만 원을 걸어 맞히면 $1$만 원을 따고 틀리면 $1$만 원을 잃는 게임은 얼핏 반반 승부처럼 보이지만, 바로 그 <b>초록색 $0$ 한 칸</b>이 모든 것을 바꿉니다. 한 판당 기대 수익을 계산하면 $E(X) = 1 \\times \\dfrac{18}{37} + (-1) \\times \\dfrac{19}{37} = -\\dfrac{1}{37} \\approx -0.027$만 원, 즉 판당 평균 약 $2.7\\%$씩 손해 보는 구조(하우스 엣지)입니다.</p><p>물론 $5$판이나 $10$판처럼 짧은 승부에서는 분산(운의 변동성) 덕분에 손님이 큰돈을 딸 수도 있습니다. 하지만 시행 횟수 $n$이 수천, 수만 번으로 늘어나면 <b>큰 수의 법칙</b>이 작동하여 표본평균이 기댓값 $E(X) = -\\dfrac{1}{37}$ 쪽으로 자석처럼 끌려갑니다. 카지노는 개별 손님과 도박을 하는 것이 아니라, 수많은 시행을 모아 기댓값이라는 수학 법칙을 판매하고 있는 셈입니다.</p>",
+    "takeaway": "단기 승부는 분산이 흔들지만, 시행 횟수 $n$이 커질수록 결과의 평균은 결국 기댓값 $E(X)$로 수렴한다."
+  },
+  "math_history": {
+    "era": "1657년 · 1713년",
+    "mathematician": "크리스티안 하위헌스 & 야코프 베르누이",
+    "title": "공정한 도박 판돈에서 기댓값 $E(X)$과 ‘베르누이의 큰 수의 법칙’을 세우기까지",
+    "story": "<p>파스칼과 페르마의 편지 소식을 전해 들은 네덜란드의 과학자 <b>크리스티안 하위헌스</b>는 1657년 최초의 인쇄된 확률 교과서 《주사위 놀이의 계산에 대하여》를 펴냈습니다. 그는 “불확실한 보상이 걸린 게임에 참가할 때 얼마를 내고 참가권을 사야 공정한가?”라는 실질적 물음에 답하기 위해, 각 결과의 값에 확률을 곱해 더하는 <b>기댓값($E(X)$)</b>의 개념을 수학적으로 정립했습니다.</p><p>반세기 뒤 스위스의 <b>야코프 베르누이</b>는 더 근본적인 벽에 부딪혔습니다. 주사위처럼 대칭적인 도구가 아니라 질병의 치사율이나 날씨처럼 진짜 확률 $p$를 미리 알 수 없는 현실 세계에서는, 여러 번 관찰한 상대도수 $\\dfrac{X}{n}$를 과연 믿어도 될까? 베르누이는 무려 $20$년간의 집요한 연구 끝에 시행 횟수 $n$이 충분히 커지면 상대도수가 진짜 확률 $p$에 한없이 가까워진다는 <b>베르누이의 큰 수의 법칙</b>을 증명해 《추측술》(1713년)에 남겼습니다.</p>",
+    "legacy": "하위헌스의 기댓값과 베르누이의 큰 수의 법칙이 결합하면서, 확률은 도박 테이블을 넘어 보험·경제·자연과학을 예측하는 도구가 되었다."
+  }
+}

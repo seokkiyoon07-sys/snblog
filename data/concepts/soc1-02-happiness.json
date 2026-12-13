@@ -1,0 +1,244 @@
+{
+  "slug": "soc1-02-happiness",
+  "subject": "통합사회",
+  "series": "통합사회1",
+  "unit_no": 2,
+  "unit_name": "인간, 사회, 환경과 행복",
+  "subtitle": "돈이 많으면 계속 더 행복할까? — 시대·지역별 행복 기준, 동서양 행복관, 행복의 4대 조건",
+  "tagline": "행복은 우연히 찾아오는 행운이 아닙니다. 올바른 가치관(내면)과 정주 환경·경제·민주주의·도덕(사회 조건)이 함께 받쳐 줄 때 완성됩니다!",
+  "reading_minutes": 16,
+  "difficulty_range": "22개정 교과서 핵심 ~ 수능 사상가 비교 · 행복 지표 해석",
+  "standards": [
+    "[10통사1-02-01] 시대와 지역에 따라 다르게 나타나는 행복의 기준을 비교하여 평가하고, 삶의 목적으로서 행복의 의미를 성찰한다.",
+    "[10통사1-02-02] 행복한 삶을 실현하기 위한 조건으로 질 높은 정주 환경의 조성, 경제적 안정, 민주주의의 발전 및 도덕적 실천이 필요함을 설명한다."
+  ],
+  "sources": [
+    "2022 개정 교육과정 통합사회1 교과서 (02. 인간, 사회, 환경과 행복)",
+    "SN 통합사회 개념서 · 동서양 사상가 비교 & 이스털린의 역설 분석"
+  ],
+  "hook": {
+    "badge": "WHY THIS MATTERS",
+    "title": "장기적으로 소득이 크게 늘었는데, 왜 한 나라의 평균 행복도는 비례해 오르지 않을까요?",
+    "body": "경제학자 리처드 이스털린(R. Easterlin)은 소득과 행복의 관계에서 흥미로운 대비를 발견했습니다. <b>같은 시점</b>에 한 나라 안의 집단을 비교하면 소득이 높은 집단이 대체로 더 높은 삶의 만족도를 보입니다. 반면 <b>한 나라의 장기 추이(시계열)</b>를 살펴보면, 1인당 실질소득이 크게 증가해도 평균 행복지수가 그에 비례해 계속 오르지 않는 현상이 나타납니다. 이를 <b>‘이스털린의 역설’</b>이라고 합니다.<br/><br/>왜 그럴까요? 행복은 소득이라는 물질적 조건 하나로만 결정되지 않기 때문입니다. 시대와 지역에 따라 사람들이 중시하는 행복의 기준이 다르고, 동서양의 사상가들도 각기 다른 내면의 길을 제시해 왔습니다.<br/><br/>이번 단원에서는 ① 시대·지역별 행복의 기준, ② 동서양 대표 사상가들의 행복관, ③ 우리가 함께 만들어야 할 <b>행복의 4대 조건</b>까지 한 번에 정리해 봅시다!",
+    "figure_title": "이스털린의 역설 — 동일 시점 단면 비교 vs 한 나라의 장기 시계열 추이",
+    "svg": "<svg role=\"img\" aria-label=\"동일 시점 소득 분위별 삶의 만족도는 우상향하지만, 한 나라의 장기 시계열에서는 실질 1인당 소득이 올라가도 평균 삶의 만족도가 비례해 오르지 않는 이스털린의 역설 2패널 그래프\" viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left Panel: Cross-section -->\n  <rect x=\"14\" y=\"12\" width=\"298\" height=\"212\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n  <text x=\"163\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">① 동일 시점 집단 비교 (단면)</text>\n  <line x1=\"54\" y1=\"176\" x2=\"292\" y2=\"176\" stroke=\"#52525b\" stroke-width=\"1.3\"/>\n  <line x1=\"54\" y1=\"176\" x2=\"54\" y2=\"52\" stroke=\"#52525b\" stroke-width=\"1.3\"/>\n  <line x1=\"54\" y1=\"142\" x2=\"288\" y2=\"142\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"54\" y1=\"108\" x2=\"288\" y2=\"108\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"54\" y1=\"74\" x2=\"288\" y2=\"74\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <text x=\"24\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" fill=\"#52525b\" transform=\"rotate(-90 24 116)\">삶의 만족도(10점)</text>\n  <text x=\"48\" y=\"179\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">0</text>\n  <text x=\"48\" y=\"145\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">4</text>\n  <text x=\"48\" y=\"111\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">6</text>\n  <text x=\"48\" y=\"77\" text-anchor=\"end\" font-size=\"9.5\" fill=\"#52525b\">8</text>\n  <!-- Bars: 1분위~5분위 -->\n  <rect x=\"70\" y=\"132\" width=\"32\" height=\"44\" fill=\"#dbeafe\" stroke=\"#2563eb\"/>\n  <rect x=\"114\" y=\"118\" width=\"32\" height=\"58\" fill=\"#bfdbfe\" stroke=\"#2563eb\"/>\n  <rect x=\"158\" y=\"106\" width=\"32\" height=\"70\" fill=\"#93c5fd\" stroke=\"#2563eb\"/>\n  <rect x=\"202\" y=\"92\" width=\"32\" height=\"84\" fill=\"#60a5fa\" stroke=\"#2563eb\"/>\n  <rect x=\"246\" y=\"78\" width=\"32\" height=\"98\" fill=\"#2563eb\" stroke=\"#1d4ed8\"/>\n  <text x=\"86\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">1분위</text>\n  <text x=\"130\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">2분위</text>\n  <text x=\"174\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">3분위</text>\n  <text x=\"218\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">4분위</text>\n  <text x=\"262\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">5분위</text>\n  <text x=\"163\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">고소득 집단일수록 평균 만족도 높음</text>\n\n  <!-- Right Panel: Time-series -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"212\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">② 한 나라의 장기 추이 (시계열)</text>\n  <line x1=\"364\" y1=\"176\" x2=\"606\" y2=\"176\" stroke=\"#52525b\" stroke-width=\"1.3\"/>\n  <line x1=\"364\" y1=\"176\" x2=\"364\" y2=\"52\" stroke=\"#52525b\" stroke-width=\"1.3\"/>\n  <line x1=\"364\" y1=\"138\" x2=\"602\" y2=\"138\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"364\" y1=\"100\" x2=\"602\" y2=\"100\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"364\" y1=\"62\" x2=\"602\" y2=\"62\" stroke=\"#e4e4e7\" stroke-dasharray=\"3 3\"/>\n  <!-- Income curve rising steadily -->\n  <polyline points=\"376,158 432,134 488,108 544,82 596,62\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  <circle cx=\"376\" cy=\"158\" r=\"3\" fill=\"#2563eb\"/>\n  <circle cx=\"488\" cy=\"108\" r=\"3\" fill=\"#2563eb\"/>\n  <circle cx=\"596\" cy=\"62\" r=\"3.5\" fill=\"#2563eb\"/>\n  <text x=\"594\" y=\"54\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#1d4ed8\">실질 1인당 소득 (실선)</text>\n  <!-- Happiness curve flat/gentle -->\n  <polyline points=\"376,112 432,108 488,113 544,107 596,110\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"376\" cy=\"112\" r=\"3\" fill=\"#d97706\"/>\n  <circle cx=\"488\" cy=\"113\" r=\"3\" fill=\"#d97706\"/>\n  <circle cx=\"596\" cy=\"110\" r=\"3.5\" fill=\"#d97706\"/>\n  <text x=\"594\" y=\"128\" text-anchor=\"end\" font-size=\"9.5\" font-weight=\"800\" fill=\"#b45309\">평균 삶의 만족도 (점선)</text>\n  <text x=\"380\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">1980</text>\n  <text x=\"488\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">2000</text>\n  <text x=\"592\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#52525b\">2020</text>\n  <text x=\"477\" y=\"212\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">장기 소득 증가에도 평균 만족도는 정체</text>\n</svg>",
+    "figure_caption": "동일 시점의 집단 비교(①)와 한 나라의 장기 추이(②)를 구분해 읽어야 이스털린의 역설을 정확히 이해할 수 있다.",
+    "roadmap": [
+      {
+        "step": "01. 시대·지역별 행복 기준",
+        "desc": "역사적 시대와 자연·인문환경에 따라 달라지는 행복의 모습 비교"
+      },
+      {
+        "step": "02. 동양의 행복관",
+        "desc": "유교(인·수기치인) · 불교(자비·해탈) · 도가(무위자연) 핵심 정리"
+      },
+      {
+        "step": "03. 서양의 행복관",
+        "desc": "아리스토텔레스(이성·덕) · 에피쿠로스(쾌락) · 스토아(금욕) 구분"
+      },
+      {
+        "step": "04. 행복 실현의 4대 조건",
+        "desc": "정주 환경 · 경제적 안정 · 민주주의 · 도덕적 실천의 상호 연결"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "시대와 지역에 따라 달라지는 행복의 기준",
+      "tldr": "행복은 시대(생존→이성→신앙→자유·인권→주관적 만족)와 지역(자연·인문환경)에 따라 달라지지만, 오늘날엔 객관적 기준과 주관적 만족이 함께 중요하다!",
+      "concept_html": "<p>선사 시대 사람에게 최고의 행복은 무엇이었을까요? 아마 맹수를 피해 배불리 먹고 살아남는 것(생존)이었겠죠. 이처럼 행복의 기준은 절대 고정되어 있지 않고 <b>시대적 상황</b>과 <b>지역의 자연·인문환경</b>에 따라 크게 달라집니다.</p><div class='formula-box'><div class='cond-tag'>시대별 행복 기준의 변화 (서양사 중심 핵심 흐름)</div><ul><li><b>선사 시대</b>: 자연재해와 맹수로부터의 안전, 의식주 확보(<b>생존</b>)</li><li><b>고대 그리스</b>: 철학·학문을 통한 <b>이성과 덕(탁월성)</b>의 발휘</li><li><b>중세 유럽</b>: 신의 뜻에 따르는 <b>신앙과 구원</b></li><li><b>근대 이후</b>: 산업화·시민혁명 → <b>개인의 자유·평등·인권</b>과 물질적 풍요</li><li><b>현대 사회</b>: 객관적 조건(소득·주거·복지) $+$ <b>주관적 만족감</b>(여가·자아실현·관계)</li></ul></div><p><b>지역별 차이</b>도 뚜렷합니다. 비가 거의 오지 않는 건조 기후 지역에서는 깨끗한 물과 초지 확보가, 내전·분쟁 지역에서는 정치적 안정과 평화가, 복지 선진국에서는 일과 삶의 균형(워라밸)과 공동체 신뢰가 핵심 행복 기준이 됩니다.</p>",
+      "figure_title": "시대별 행복 기준의 변천 타임라인 & 객관적·주관적 기준의 조화",
+      "svg": "<svg role=\"img\" aria-label=\"선사, 고대 그리스, 중세, 근대, 현대 순으로 변화해 온 행복의 기준 타임라인 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <defs>\n    <marker id=\"s2s1-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/>\n    </marker>\n  </defs>\n  <line x1=\"36\" y1=\"68\" x2=\"604\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#s2s1-arr)\"/>\n  <!-- 5 nodes -->\n  <circle cx=\"72\" cy=\"68\" r=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"72\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">선사 시대</text>\n  <rect x=\"22\" y=\"88\" width=\"100\" height=\"54\" rx=\"9\" fill=\"#f4f4f5\" stroke=\"#d4d4d8\"/>\n  <text x=\"72\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">생존 · 안전</text>\n  <text x=\"72\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">의식주 확보</text>\n\n  <circle cx=\"192\" cy=\"68\" r=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"192\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">고대 그리스</text>\n  <rect x=\"140\" y=\"88\" width=\"104\" height=\"54\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#bfdbfe\"/>\n  <text x=\"192\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">이성 · 덕</text>\n  <text x=\"192\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">지혜와 탁월성</text>\n\n  <circle cx=\"316\" cy=\"68\" r=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"316\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">중세 유럽</text>\n  <rect x=\"264\" y=\"88\" width=\"104\" height=\"54\" rx=\"9\" fill=\"#fef3c7\" stroke=\"#fcd34d\"/>\n  <text x=\"316\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#b45309\">신앙 · 구원</text>\n  <text x=\"316\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350f\">신 중심 세계관</text>\n\n  <circle cx=\"440\" cy=\"68\" r=\"9\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <text x=\"440\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#111318\">근대 이후</text>\n  <rect x=\"388\" y=\"88\" width=\"104\" height=\"54\" rx=\"9\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"440\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">자유 · 인권</text>\n  <text x=\"440\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">물질적 풍요</text>\n\n  <circle cx=\"564\" cy=\"68\" r=\"11\" fill=\"#2563eb\"/>\n  <text x=\"564\" y=\"44\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">현대 사회</text>\n  <rect x=\"510\" y=\"88\" width=\"108\" height=\"54\" rx=\"9\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"564\" y=\"110\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">객관 + 주관</text>\n  <text x=\"564\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e3a8a\">복지·자아실현</text>\n\n  <rect x=\"22\" y=\"156\" width=\"596\" height=\"36\" rx=\"9\" fill=\"#111318\"/>\n  <text x=\"320\" y=\"178\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#ffffff\">객관적 기준(소득 · 주거 · 건강 · 안전) + 주관적 기준(만족감 · 성취감 · 자아실현) = 진정한 행복</text>\n</svg>",
+      "figure_caption": "행복의 기준은 시대와 지역에 따라 상대적으로 변하지만, 현대에는 객관적 조건과 주관적 만족의 조화를 중시한다.",
+      "worked_example": {
+        "title": "지역별 행복 기준 자료 해석하기",
+        "problem": "설문 조사에서 1인당 GDP가 높은 A국 시민들은 행복한 삶을 위해 가장 보완해야 할 요소로 ‘여가 시간 확보와 경쟁 완화’를 가장 많이 꼽았다. 반면 내전을 겪고 있는 B국 시민들은 ‘생명의 안전과 식수 확보’를 가장 절실한 행복 조건으로 꼽았다. 이 자료에서 타당하게 도출할 수 있는 결론과, 도출할 수 없는 오답 추론을 구분하시오.",
+        "idea": "두 나라의 응답 항목 차이는 ‘지역 여건에 따른 행복 기준의 차이’를 보여 주지만, 불행 요인 응답만으로는 A국의 평균 행복도가 B국보다 낮다고 단정할 수 없다!",
+        "steps": [
+          "<b>타당한 결론</b>: B국은 정치적 불안정 때문에 기본적 생존과 안전이 최우선 기준이 되고, A국은 물질적 풍요 외에 여가·심리적 안정 같은 주관적 삶의 질이 중요한 기준으로 부각된다. 즉 행복의 기준은 지역 여건에 따라 다르다.",
+          "<b>오답 추론 주의</b>: “A국 시민이 경쟁 스트레스를 불행 요인으로 꼽았으므로 A국의 평균 행복도는 낮다”는 추론은 자료에 평균 행복도 수치가 없으므로 타당하지 않다.",
+          "<b>핵심 정리</b>: 진정한 행복을 위해서는 객관적 물질·안전 조건과 주관적 만족감이 함께 고려되어야 한다."
+        ],
+        "why": "자료 해석 문항에서는 주어진 응답 항목이 보여 주는 ‘기준의 차이’와, 자료에 없는 ‘평균 행복도 순위’를 혼동하지 않도록 주의해야 합니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · OECD 더 나은 삶 지수(BLI)",
+        "title": "1인당 GDP 순위 ≠ 행복지수 순위!",
+        "body": "OECD 더 나은 삶 지수(BLI)는 소득·주거·고용 같은 <b>객관적 지표</b>와 공동체·삶의 만족도·일과 삶의 균형 같은 <b>주관적·관계적 지표</b>를 함께 평가합니다. 한 나라의 장기 추이에서 소득 증가가 곧바로 행복지수의 비례 상승을 보장하지 않는다는 점을 꼭 기억하세요!"
+      },
+      "think_break": {
+        "question": "선사 시대(생존)·고대 그리스(이성과 덕)·중세 유럽(신앙)·현대 사회(객관적 조건과 주관적 만족)의 행복 기준을 비교해 볼 때, 오늘날 나에게 가장 중요한 행복의 기준은 무엇이며 행복은 삶의 ‘수단’일까요, ‘궁극적 목적’일까요?",
+        "hint": "아리스토텔레스가 “돈이나 명예는 행복을 위한 수단이지만, 행복은 그 자체로 목적이다”라고 말한 점과, 자신이 소중히 여기는 객관적·주관적 기준을 함께 떠올려 보세요!",
+        "answer": "행복은 삶의 <b>궁극적 목적</b>이며, 시대와 지역을 성찰해 자신만의 객관적·주관적 행복 기준을 균형 있게 세워야 합니다!",
+        "explanation": "부·명예·건강은 행복한 삶을 돕는 수단(외적 조건)이지만, 행복은 그 자체로 추구하는 최종 목적입니다. 시대·지역별 기준의 다양성을 이해하면 물질적 조건에 치우치지 않고 자기 삶의 행복 기준을 주체적으로 성찰할 수 있습니다."
+      }
+    },
+    {
+      "id": "sec-2",
+      "num": "02",
+      "title": "동양의 행복관 — 유교 · 불교 · 도가의 세 가지 길",
+      "tldr": "유교는 인(仁)의 실천과 수기치인, 불교는 연기 깨달음과 자비·해탈, 도가는 인위적 욕망을 버린 무위자연(無爲自然)에서 행복을 찾는다!",
+      "concept_html": "<p>동양의 세 대표 사상은 모두 <b>“지나친 물질적 욕심에서 벗어나 내면을 수양하고 조화를 이룰 때 행복하다”</b>는 공통점을 가집니다. 하지만 구체적인 실천 방법은 확실히 다릅니다!</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font-size:13px;'><thead><tr style='background:#eff4ff;color:#1e3a8a;'><th style='padding:8px;border:1px solid #dbeafe;'>사상</th><th style='padding:8px;border:1px solid #dbeafe;'>핵심 키워드</th><th style='padding:8px;border:1px solid #dbeafe;'>행복에 이르는 길</th></tr></thead><tbody><tr><td style='padding:8px;border:1px solid #e4e4e7;font-weight:700;color:#1d4ed8;'>유교</td><td style='padding:8px;border:1px solid #e4e4e7;'>인(仁), 예(禮), 수기치인(修己治人)</td><td style='padding:8px;border:1px solid #e4e4e7;'>하늘이 부여한 도덕적 본성을 함양하고, 타인을 사랑하며 도덕적 공동체 실현</td></tr><tr><td style='padding:8px;border:1px solid #e4e4e7;font-weight:700;color:#b45309;'>불교</td><td style='padding:8px;border:1px solid #e4e4e7;'>연기(緣起), 자비, 해탈(열반)</td><td style='padding:8px;border:1px solid #e4e4e7;'>만물이 서로 연결되어 있음을 깨닫고, 집착·탐욕을 버려 고통에서 벗어남(해탈)</td></tr><tr><td style='padding:8px;border:1px solid #e4e4e7;font-weight:700;color:#15803d;'>도가</td><td style='padding:8px;border:1px solid #e4e4e7;'>도(道), 무위자연(無爲自然)</td><td style='padding:8px;border:1px solid #e4e4e7;'>인위적 규범과 욕망을 내려놓고, 자연의 순리에 따라 소박하게 살아감</td></tr></tbody></table><p><b>꿀팁!</b> 유교와 도가는 딱 대비됩니다. 유교가 <b>“도덕 규범(예)과 사회적 실천(치인)”</b>을 강조한다면, 도가는 오히려 <b>“인위적인 예절·제도마저 내려놓고 자연 그대로(무위자연)”</b>를 강조합니다!</p>",
+      "figure_title": "동양 3대 행복관 (유교 · 불교 · 도가) 핵심 키워드 비교",
+      "svg": "<svg role=\"img\" aria-label=\"유교의 인과 수기치인, 불교의 연기와 자비 및 해탈, 도가의 무위자연과 소박함을 비교한 3열 카드 도식\" viewBox=\"0 0 640 202\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Confucianism -->\n  <rect x=\"16\" y=\"16\" width=\"192\" height=\"170\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"34\" y=\"30\" width=\"68\" height=\"24\" rx=\"7\" fill=\"#2563eb\"/>\n  <text x=\"68\" y=\"46\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">유교</text>\n  <text x=\"190\" y=\"46\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">공자 · 맹자</text>\n  <text x=\"34\" y=\"78\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">도덕적 본성 함양</text>\n  <text x=\"34\" y=\"100\" font-size=\"11.5\" fill=\"#1e3a8a\">• 인(仁)의 실천과 배려</text>\n  <text x=\"34\" y=\"120\" font-size=\"11.5\" fill=\"#1e3a8a\">• 수기치인 (자기 수양 →</text>\n  <text x=\"44\" y=\"136\" font-size=\"11.5\" fill=\"#1e3a8a\">세상을 다스림)</text>\n  <rect x=\"30\" y=\"148\" width=\"164\" height=\"26\" rx=\"7\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"112\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">핵심: 도덕 공동체 실현</text>\n\n  <!-- Buddhism -->\n  <rect x=\"224\" y=\"16\" width=\"192\" height=\"170\" rx=\"14\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <rect x=\"242\" y=\"30\" width=\"68\" height=\"24\" rx=\"7\" fill=\"#d97706\"/>\n  <text x=\"276\" y=\"46\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">불교</text>\n  <text x=\"398\" y=\"46\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">석가모니</text>\n  <text x=\"242\" y=\"78\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">집착 제거와 해탈</text>\n  <text x=\"242\" y=\"100\" font-size=\"11.5\" fill=\"#78350f\">• 연기(緣起)의 이치 깨달음</text>\n  <text x=\"242\" y=\"120\" font-size=\"11.5\" fill=\"#78350f\">• 탐욕과 집착 내려놓기</text>\n  <text x=\"242\" y=\"136\" font-size=\"11.5\" fill=\"#78350f\">• 모든 생명 향한 자비</text>\n  <rect x=\"238\" y=\"148\" width=\"164\" height=\"26\" rx=\"7\" fill=\"#ffffff\" stroke=\"#fcd34d\"/>\n  <text x=\"320\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">핵심: 고통 소멸(열반)</text>\n\n  <!-- Daoism -->\n  <rect x=\"432\" y=\"16\" width=\"192\" height=\"170\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <rect x=\"450\" y=\"30\" width=\"68\" height=\"24\" rx=\"7\" fill=\"#16a34a\"/>\n  <text x=\"484\" y=\"46\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#ffffff\">도가</text>\n  <text x=\"606\" y=\"46\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">노자 · 장자</text>\n  <text x=\"450\" y=\"78\" font-size=\"12.5\" font-weight=\"800\" fill=\"#111318\">무위자연의 삶</text>\n  <text x=\"450\" y=\"100\" font-size=\"11.5\" fill=\"#166534\">• 인위적 욕망·규범 거부</text>\n  <text x=\"450\" y=\"120\" font-size=\"11.5\" fill=\"#166534\">• 자연의 순리(도)에 따름</text>\n  <text x=\"450\" y=\"136\" font-size=\"11.5\" fill=\"#166534\">• 소박하고 분수에 맞는 삶</text>\n  <rect x=\"446\" y=\"148\" width=\"164\" height=\"26\" rx=\"7\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"528\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">핵심: 자연과의 조화</text>\n</svg>",
+      "figure_caption": "유교는 도덕적 실천(인·예), 불교는 연기·자비와 해탈, 도가는 인위성을 벗어난 무위자연에서 행복을 찾는다.",
+      "worked_example": {
+        "title": "동양 사상가 원문 제시문 판별하기",
+        "problem": "(가) “인위적인 예의와 제도가 생겨나면서 오히려 다툼이 커졌다. 물처럼 낮고 자연스럽게 살아야 한다.” (나) “자기를 수양해 덕을 쌓은 뒤, 다른 사람과 백성을 편안하게 해 주어야 한다.” (가), (나)에 해당하는 사상은?",
+        "idea": "‘인위적 예의 비판·물처럼 자연스럽게’ vs ‘자기 수양 후 백성을 편안하게(수기치인)’를 대응시킨다.",
+        "steps": [
+          "(가)는 인위적 규범을 경계하고 자연의 순리(상선약수)를 따르므로 <b>도가</b> 사상이다.",
+          "(나)는 ‘수기(자기 수양) → 치인(백성을 편안하게)’의 구조이므로 <b>유교</b> 사상이다.",
+          "공통점: 둘 다 물질적 탐욕이나 사사로운 이기심을 경계하고 내면의 수양을 중시한다."
+        ],
+        "why": "동양 사상 비교 문제에서는 ‘인위적 규범을 강조하느냐(유교), 내려놓으라고 하느냐(도가)’가 가장 깔끔한 갈림길입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 핵심 구분 · 유교·불교·도가 공통점",
+        "title": "“세 사상 모두 물질적 욕망의 무한 추구를 경계한다!”",
+        "body": "차이점만 외우다 보면 공통점 선지에서 흔들립니다. 유교·불교·도가 모두 <b>‘지나친 물욕·이기심을 절제하고 내면의 수양과 조화를 추구한다’</b>는 점은 공통입니다!"
+      },
+      "think_break": {
+        "question": "“세상의 모든 존재는 독립된 것이 아니라 서로 원인과 조건이 되어 연결되어 있다”는 불교의 핵심 개념은 무엇일까요?",
+        "hint": "인연이 모여 일어난다는 뜻의 두 글자 한자어입니다!",
+        "answer": "<b>연기(緣起)</b>입니다!",
+        "explanation": "연기의 이치를 깨달으면 나와 남이 둘이 아니므로 자연스럽게 자비(慈悲)를 실천하고 집착에서 벗어나 해탈에 이르게 됩니다."
+      }
+    },
+    {
+      "id": "sec-3",
+      "num": "03",
+      "title": "서양의 행복관 — 아리스토텔레스 · 에피쿠로스 · 스토아학파",
+      "tldr": "아리스토텔레스는 이성과 덕의 탁월한 발휘, 에피쿠로스는 몸의 고통 부재(아포니아)와 마음의 불안 부재(아타락시아), 스토아학파는 정념에 흔들리지 않는 부동심(아파테이아)을 행복이라 보았다!",
+      "concept_html": "<p>서양 고대·헬레니즘 시대의 세 사상가는 수능에 정말 단골로 나옵니다. 특히 <b>에피쿠로스학파</b>를 ‘방탕한 쾌락주의’로 오해하게 만드는 함정이 매번 등장하니 정확히 잡아 두세요!</p><div class='formula-box'><div class='cond-tag'>서양 3대 행복관 핵심 비교</div><ul><li><b>아리스토텔레스</b>: 행복(에우다이모니아)은 삶의 궁극적 목적! 인간 고유 기능인 <b>이성</b>을 잘 발휘해 <b>덕(탁월성 · 중용)</b>을 습관화할 때 도달한다.</li><li><b>에피쿠로스학파 (쾌락주의)</b>: 쾌락 = <b>몸의 고통이 없는 상태(아포니아)</b>와 <b>마음의 불안이 없는 상태(아타락시아)</b>! 감각적·순간적 쾌락이 아니라 <b>소박한 삶 · 절제 · 우정 · 철학</b>을 통한 <b>정신적·소극적 쾌락</b>을 추구한다.</li><li><b>스토아학파 (금욕주의)</b>: 자연의 법칙(이성·로고스)에 따라 운명을 수용하고, 이성에 따라 판단해 그릇된 판단에서 생기는 <b>정념</b>에 휘둘리지 않는 <b>부동심(아파테이아)</b>에 도달한다!</li></ul></div><p><b>주의할 공통점!</b> ① <b>아리스토텔레스와 에피쿠로스</b>는 모두 <b>무절제한 향락을 경계</b>합니다. 아리스토텔레스는 이성에 따른 중용과 덕을 해치기 때문에, 에피쿠로스는 과도한 욕망이 더 큰 몸의 고통과 마음의 불안을 부르기 때문에 절제를 강조하죠. ② <b>에피쿠로스와 스토아</b> 역시 지나친 욕망을 절제해 마음의 평온을 추구한다는 점은 통하지만, 에피쿠로스가 <b>공적 정치 참여를 피하고 은둔·우정</b>을 권했다면 스토아는 <b>세계 시민으로서의 사회적 의무</b>를 강조했습니다.</p>",
+      "figure_title": "서양 3대 행복관 (아리스토텔레스 · 에피쿠로스 · 스토아) 3각 비교",
+      "svg": "<svg role=\"img\" aria-label=\"아리스토텔레스의 이성과 덕, 에피쿠로스의 아포니아와 아타락시아, 스토아학파의 금욕과 아파테이아를 비교한 도식\" viewBox=\"0 0 640 206\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Aristotle -->\n  <rect x=\"16\" y=\"16\" width=\"192\" height=\"174\" rx=\"14\" fill=\"#eff4ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"112\" y=\"42\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">아리스토텔레스</text>\n  <text x=\"112\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">고대 그리스 · 목적론</text>\n  <rect x=\"30\" y=\"74\" width=\"164\" height=\"68\" rx=\"9\" fill=\"#ffffff\" stroke=\"#bfdbfe\"/>\n  <text x=\"112\" y=\"95\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">이성 발휘 + 덕의 실천</text>\n  <text x=\"112\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">지나침과 모자람이 없는</text>\n  <text x=\"112\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">‘중용’의 습관화</text>\n  <text x=\"112\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">행복 = 삶의 궁극적 목적</text>\n\n  <!-- Epicurus -->\n  <rect x=\"224\" y=\"16\" width=\"192\" height=\"174\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"42\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#15803d\">에피쿠로스학파</text>\n  <text x=\"320\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">헬레니즘 · 소극적 쾌락주의</text>\n  <rect x=\"238\" y=\"74\" width=\"164\" height=\"68\" rx=\"9\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"320\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">아포니아(몸 고통 X)</text>\n  <text x=\"320\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111318\">아타락시아(마음 불안 X)</text>\n  <text x=\"320\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">소박함 · 절제 · 우정</text>\n  <text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#14532d\">정신적 · 지속적 쾌락 추구</text>\n\n  <!-- Stoa -->\n  <rect x=\"432\" y=\"16\" width=\"192\" height=\"174\" rx=\"14\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n  <text x=\"528\" y=\"42\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#b45309\">스토아학파</text>\n  <text x=\"528\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#52525b\">헬레니즘 · 금욕주의</text>\n  <rect x=\"446\" y=\"74\" width=\"164\" height=\"68\" rx=\"9\" fill=\"#ffffff\" stroke=\"#fcd34d\"/>\n  <text x=\"528\" y=\"95\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#111318\">정념 극복 (아파테이아)</text>\n  <text x=\"528\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"#52525b\">자연 법칙(이성)에 순응</text>\n  <text x=\"528\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">세계 시민적 의무 실천</text>\n  <text x=\"528\" y=\"166\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">이성으로 그릇된 정념 절제</text>\n</svg>",
+      "figure_caption": "에피쿠로스는 몸의 고통 부재(아포니아)와 마음의 불안 부재(아타락시아)를, 스토아는 이성에 따른 부동심(아파테이아)을 추구했다.",
+      "worked_example": {
+        "title": "에피쿠로스학파 vs 스토아학파 OX 판별하기",
+        "problem": "다음 중 에피쿠로스학파의 입장으로 옳은 것은? ① 육체적·감각적 쾌락을 극대화할수록 행복하다. ② 공적 영역에 적극 참여해 세계 시민의 의무를 다해야 한다. ③ 육체의 고통과 마음의 불안이 없는 평온한 상태가 진정한 쾌락이다. ④ 이성에 따라 판단하고 그릇된 판단에서 생기는 정념에 휘둘리지 않아야 한다.",
+        "idea": "에피쿠로스의 ‘소극적·정신적 쾌락(아포니아·아타락시아)’ 정의와 스토아학파(②, ④)의 주장을 정확히 구별한다.",
+        "steps": [
+          "① 감각적 쾌락의 극대화는 에피쿠로스가 비판한 ‘무절제한 향락’이므로 오답.",
+          "② 세계 시민의 공적 의무 강조는 스토아학파의 입장이므로 오답 (에피쿠로스는 공적 정치 참여를 피하고 은둔과 우정을 권함).",
+          "③ 몸의 고통(아포니아)과 마음의 불안(아타락시아)이 없는 평온이 바로 에피쿠로스가 말한 진정한 쾌락이므로 정답!",
+          "④ 이성에 따라 판단하고 그릇된 판단에서 생기는 정념에 휘둘리지 않는 부동심(아파테이아)을 강조하는 것은 스토아학파의 입장이다."
+        ],
+        "why": "에피쿠로스 문항의 정답 선지는 ‘몸의 고통·마음의 불안 부재’, ‘소박한 삶·절제’, ‘우정과 철학’ 키워드를 포함하며, 스토아 선지는 ‘자연 법칙(이성)’, ‘정념 극복’, ‘세계 시민 의무’가 단서입니다."
+      },
+      "hanwansu_tip": {
+        "badge": "22개정 핵심 구분 · 아포니아·아타락시아 vs 아파테이아",
+        "title": "에피쿠로스 = 아포니아(몸 고통 X)·아타락시아(마음 불안 X), 스토아 = 아파테이아(정념 X)!",
+        "body": "그리스어 용어를 정확히 짝지어 두세요! <b>에피쿠로스</b>는 <b>아포니아</b>(몸의 고통 부재)와 <b>아타락시아</b>(마음의 불안 부재)가 결합된 평온을, <b>스토아</b>는 이성으로 그릇된 판단에서 생기는 <b>정념</b>을 극복한 부동심(<b>아파테이아</b>)을 강조했습니다."
+      },
+      "think_break": {
+        "question": "에피쿠로스는 “빵과 물만 있어도 신과 행복을 겨룰 수 있다”고 말했습니다. 이 말이 뜻하는 바는 무엇일까요?",
+        "hint": "자연적이고 필수적인 최소한의 욕구만 채워도 충분하다는 뜻입니다!",
+        "answer": "소박하고 절제된 삶 속에서 고통과 불안이 없을 때 진정한 쾌락(행복)에 이른다는 뜻입니다!",
+        "explanation": "호화로운 음식이나 명예는 오히려 더 큰 욕망과 불안을 낳으므로, 기본적 욕구만 소박하게 채우고 우정과 철학을 나누는 것이 최고의 행복입니다."
+      }
+    },
+    {
+      "id": "sec-4",
+      "num": "04",
+      "title": "행복한 삶을 실현하기 위한 4가지 조건",
+      "tldr": "개인의 노력만으로는 부족하다! ① 질 높은 정주 환경, ② 경제적 안정, ③ 민주주의의 발전, ④ 도덕적 실천의 4대 기둥이 함께 서야 행복이 실현된다!",
+      "concept_html": "<p>아무리 내 마음을 잘 다스려도, 집 근처 공기가 미세먼지로 가득하고, 생계가 불안정하며, 시민의 목소리가 억압받는 사회라면 행복하기 어렵겠죠? 그래서 22개정 통합사회에서는 행복한 삶을 위한 <b>4가지 핵심 조건</b>을 제시합니다.</p><div class='formula-box'><div class='cond-tag'>행복 실현을 위한 4가지 필수 조건</div><ol><li><b>질 높은 정주 환경의 조성</b>: 인간이 머물러 사는 자연환경(깨끗한 공기·물·녹지)과 인문환경(안전한 주거·치안·의료·문화·교통 시설)이 쾌적하게 갖추어져야 한다.</li><li><b>경제적 안정</b>: 최소한의 인간다운 삶을 유지할 수 있는 소득과 고용 안정, 그리고 실업·질병 등에 대비한 <b>사회 복지 제도</b>가 마련되어야 한다.</li><li><b>민주주의의 발전</b>: 시민이 정치 과정에 자유롭게 참여하고, 권력 남용을 견제하며, 인권과 자유가 제도적으로 보장되어야 한다.</li><li><b>도덕적 실천</b>: 타인을 배려하고 역지사지하며, 정직·책임·나눔을 실천할 때 개인의 자존감과 공동체의 신뢰가 높아진다.</li></ol></div><p>이 4가지는 따로 노는 조건이 아니라 <b>서로 영향을 주고받습니다</b>. 민주주의가 발전해야 시민이 원하는 쾌적한 정주 환경과 복지 정책(경제적 안정)을 요구할 수 있고, 구성원의 도덕적 실천이 뒷받침되어야 제도가 올바르게 작동하니까요!</p>",
+      "figure_title": "C시 주민 참여 예산 추진 자료 — 제안 · 예산 배정 · 생태 공원 조성 성과",
+      "svg": "<svg role=\"img\" aria-label=\"C시 주민 참여 예산제의 분야별 주민 제안 건수 및 예산 배정 비율과 생태 공원 조성 전후 1인당 공원 면적 및 악취 민원 변화 자료\" viewBox=\"0 0 640 222\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\">\n  <!-- Left: Participatory Budget Allocation -->\n  <rect x=\"14\" y=\"12\" width=\"302\" height=\"198\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.4\"/>\n  <text x=\"165\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">① C시 주민 참여 예산 제안·배정 현황</text>\n  <!-- Horizontal bars -->\n  <text x=\"30\" y=\"64\" font-size=\"10.5\" font-weight=\"700\" fill=\"#111318\">생태 공원·악취 저감</text>\n  <rect x=\"148\" y=\"52\" width=\"122\" height=\"18\" rx=\"4\" fill=\"#16a34a\"/>\n  <text x=\"276\" y=\"65\" font-size=\"10\" font-weight=\"800\" fill=\"#15803d\">48%</text>\n\n  <text x=\"30\" y=\"98\" font-size=\"10.5\" font-weight=\"700\" fill=\"#111318\">보행로·안전 가로등</text>\n  <rect x=\"148\" y=\"86\" width=\"72\" height=\"18\" rx=\"4\" fill=\"#2563eb\"/>\n  <text x=\"226\" y=\"99\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">28%</text>\n\n  <text x=\"30\" y=\"132\" font-size=\"10.5\" font-weight=\"700\" fill=\"#111318\">마을 도서관·돌봄</text>\n  <rect x=\"148\" y=\"120\" width=\"60\" height=\"18\" rx=\"4\" fill=\"#d97706\"/>\n  <text x=\"214\" y=\"133\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\">24%</text>\n\n  <rect x=\"28\" y=\"152\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#fffbeb\" stroke=\"#fcd34d\"/>\n  <text x=\"40\" y=\"170\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">• 공청회·주민 투표 참여: 4,200명 (전년 대비 ↑)</text>\n  <text x=\"40\" y=\"187\" font-size=\"10.5\" fill=\"#78350f\">• 주민 제안 62건 중 18건 시 예산 공식 반영</text>\n\n  <!-- Right: Park & Environment Outcome -->\n  <rect x=\"328\" y=\"12\" width=\"298\" height=\"198\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.4\"/>\n  <text x=\"477\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#15803d\">② 생태 공원 조성 전후 정주 환경 변화</text>\n  <!-- Table-like comparison boxes -->\n  <rect x=\"344\" y=\"48\" width=\"266\" height=\"46\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"358\" y=\"67\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">1인당 생활권 공원 면적</text>\n  <text x=\"358\" y=\"85\" font-size=\"11\" fill=\"#166534\">조성 전 5.2 m² → <tspan font-weight=\"800\" fill=\"#15803d\">조성 후 9.8 m² (+88%)</tspan></text>\n\n  <rect x=\"344\" y=\"102\" width=\"266\" height=\"46\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"358\" y=\"121\" font-size=\"11\" font-weight=\"800\" fill=\"#14532d\">공장 악취 관련 연간 민원 건수</text>\n  <text x=\"358\" y=\"139\" font-size=\"11\" fill=\"#166534\">조성 전 142건 → <tspan font-weight=\"800\" fill=\"#1d4ed8\">조성 후 34건 (−76%)</tspan></text>\n\n  <rect x=\"344\" y=\"156\" width=\"266\" height=\"40\" rx=\"8\" fill=\"#111318\"/>\n  <text x=\"477\" y=\"174\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">민주적 참여(①) → 질 높은 정주 환경 조성(②)</text>\n  <text x=\"477\" y=\"189\" text-anchor=\"middle\" font-size=\"10\" fill=\"#d4d4d8\">행복의 4대 조건은 서로 선순환하며 작동한다</text>\n</svg>",
+      "figure_caption": "주민 참여 예산의 제안·배정(①)이 공원 면적 확대와 악취 민원 감소(②)로 이어진 사례는 민주주의와 정주 환경의 선순환을 보여 준다.",
+      "worked_example": {
+        "title": "주민 참여 예산 자료에서 행복의 조건 연결하기",
+        "problem": "위 도판 ①·②는 C시 주민들이 공장 악취와 공원 부족 문제를 해결하기 위해 주민 참여 예산제와 공청회에 참여해 생태 공원 조성을 이끌어 낸 결과이다. 자료에서 직접 확인할 수 있는 행복의 조건 두 가지와 그 근거를 서술하시오.",
+        "idea": "도판 ①의 ‘공청회·주민 투표 4,200명 참여·예산 반영’과 도판 ②의 ‘공원 면적 5.2→9.8 m² 확대·악취 민원 76% 감소’를 각각 행복의 조건에 연결한다.",
+        "steps": [
+          "<b>민주주의의 발전</b>: 도판 ①에서 주민 4,200명이 공청회·투표에 참여해 제안 18건을 시 예산에 공식 반영(생태 공원·악취 저감 48% 배정)한 것은 시민의 정치 참여와 의사 반영을 보여 준다.",
+          "<b>질 높은 정주 환경의 조성</b>: 도판 ②에서 1인당 생활권 공원 면적이 $5.2\\text{m}^2$에서 $9.8\\text{m}^2$로 늘고 악취 민원이 $142$건에서 $34$건으로 줄어든 것은 쾌적하고 안전한 삶터 개선을 보여 준다.",
+          "이 자료는 민주주의의 발전이 질 높은 정주 환경 조성으로 이어지는 선순환을 실증적으로 드러낸다."
+        ],
+        "why": "22개정 통합사회에서는 4가지 조건을 단순히 암기하는 게 아니라, 구체적 통계·예산 자료에서 어떤 조건들이 맞물려 작동하는지 근거를 들어 설명하는 문항이 출제됩니다."
+      },
+      "hanwansu_tip": {
+        "badge": "수능 자료해석 팁 · 정주 환경의 두 축",
+        "title": "정주 환경 = 자연환경(공원·공기) + 인문환경(교통·병원·치안·문화)!",
+        "body": "‘정주 환경’을 자연환경으로만 생각하면 오답에 걸립니다. 도로·대중교통·병원·학교·도서관·범죄 예방(치안) 같은 <b>인문환경</b>도 모두 질 높은 정주 환경의 핵심 요소입니다!"
+      },
+      "think_break": {
+        "question": "‘사회적 신뢰(이웃과 제도를 믿는 정도)’가 높은 나라일수록 행복지수가 높게 나타나는 이유는 4가지 조건 중 주로 무엇과 관련이 깊을까요?",
+        "hint": "서로 속이지 않고 배려하며 정직하게 행동하는 공동체 문화를 떠올려 보세요!",
+        "answer": "<b>도덕적 실천</b> (및 투명한 <b>민주주의의 발전</b>)과 깊은 관련이 있습니다!",
+        "explanation": "구성원들이 도덕적 실천(정직·배려·나눔)을 일상화하고 민주적 제도가 공정하게 작동할 때 사회적 신뢰가 쌓여 모두가 행복한 공동체가 됩니다."
+      }
+    }
+  ],
+  "creative_spark": {
+    "badge": "CREATIVE SPARK · 장기 추적 연구가 보여 준 관계의 힘",
+    "title": "하버드대 장기 성인 발달 연구 — 관계 만족도와 건강한 노년의 연관성",
+    "story": "<p>1938년, 미국 하버드 대학교 연구팀은 하버드 대학생과 보스턴 지역 청년 724명을 대상으로 수십 년에 걸친 장기 추적 연구를 시작했습니다. 연구진은 참가자들의 건강, 직업, 소득, 가족·친구 관계를 꾸준히 기록하며 건강한 노년과 삶의 만족도에 영향을 미치는 요인을 살폈죠.</p><p>그 결과 중년기(50세 무렵)의 <b>인간관계 만족도</b>가 80세 시점의 신체적·정신적 건강과 뚜렷한 연관성을 보였습니다. 가족·친구·공동체와 따뜻하고 신뢰할 수 있는 관계를 유지한 사람들이 스트레스를 더 잘 이겨 내고 노년기에도 건강과 만족도를 높게 유지하는 경향이 나타난 것입니다. 동양의 ‘인(仁)·자비’, 에피쿠로스의 ‘우정’, 교과서의 ‘도덕적 실천’이 강조하는 관계의 가치를 현대 장기 연구에서도 확인할 수 있습니다.</p>",
+    "takeaway": "경제적 조건뿐 아니라 서로 믿고 지지하는 따뜻한 인간관계가 건강하고 행복한 삶의 든든한 버팀목이 된다!"
+  },
+  "math_history": {
+    "era": "1970년대 부탄 · 21세기 국제사회",
+    "mathematician": "리처드 이스털린(R. Easterlin) · 유엔(UN) · OECD",
+    "title": "GDP를 넘어 ‘국민총행복(GNH)’과 다차원적 삶의 질 지표로",
+    "story": "<p>1970년대, 히말라야의 작은 나라 부탄은 국내총생산(GDP) 중심의 성장관을 넘어 <strong>국민총행복(GNH, Gross National Happiness)</strong>을 국가 발전의 방향으로 제시했습니다. 경제적 성장만이 아니라 환경 보전, 문화 존중, 공정한 거버넌스, 공동체의 안녕을 함께 살피겠다는 구상이었습니다.</p><p>같은 시기 미국의 경제학자 <strong>리처드 이스털린</strong>은 1974년 연구에서 한 나라의 장기적 소득 증가가 평균 행복 수준의 지속적 상승으로 이어지지 않는 ‘이스털린의 역설’을 보고했습니다. 이후 2011년 <strong>유엔(UN) 총회</strong>는 행복과 안녕을 반영할 추가 지표 개발을 회원국에 권고하는 결의를 채택했고, 같은 해 <strong>OECD</strong>는 소득·주거·건강·교육·공동체·삶의 만족도 등을 함께 측정하는 <strong>‘더 나은 삶 지수(BLI)’</strong>를 출범시켰습니다.</p>",
+    "legacy": "GDP 중심의 양적 성장에서 벗어나 삶의 질·환경·공동체·행복을 다차원적으로 측정하는 국제 기준의 전환점이 되었다."
+  },
+  "traps": [
+    {
+      "num": "TRAP 01",
+      "title": "에피쿠로스학파를 ‘감각적·방탕한 쾌락주의’로 오해하기",
+      "wrong": "“에피쿠로스는 맛있는 음식과 사치를 통해 감각적 쾌락을 최대한 늘려야 한다고 보았다.”",
+      "missing_condition": "에피쿠로스의 쾌락 = 몸의 고통 부재(아포니아)와 마음의 불안 부재(아타락시아)!",
+      "right": "에피쿠로스는 무절제한 향락이 더 큰 고통을 부르므로 소박함·절제·우정을 통한 평온을 추구했다."
+    },
+    {
+      "num": "TRAP 02",
+      "title": "유교와 도가의 ‘규범·제도’ 태도를 뒤바꾸기",
+      "wrong": "“도가는 인위적인 도덕 규범과 예절을 적극 실천해 사회 질서를 세워야 한다고 보았다.”",
+      "missing_condition": "도덕 규범(인·예)과 사회적 실천(수기치인)은 유교, 인위성 거부는 도가!",
+      "right": "도가는 인위적 규범과 욕망을 내려놓고 자연의 순리(무위자연)를 따를 때 행복하다고 보았다."
+    },
+    {
+      "num": "TRAP 03",
+      "title": "경제적 안정이 행복에 전혀 필요 없다고 극단화하기",
+      "wrong": "“이스털린의 역설에 따르면 소득은 행복과 아무런 관련이 없다.”",
+      "missing_condition": "동일 시점의 집단 비교에서는 소득이 높을수록 평균 만족도가 높게 나타나며, 경제적 안정은 행복의 기본 토대다!",
+      "right": "이스털린의 역설은 한 나라의 장기 추이에서 소득 증가만으로 평균 행복이 비례해 오르지 않음을 뜻하며, 물질적 안정과 비물질적 조건이 함께 필요하다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "이스털린의 역설",
+      "math": "단면(소득 $\\uparrow \\Rightarrow$ 만족 $\\uparrow$) vs 장기 추이(정체)",
+      "condition": "동일 시점 집단 비교와 장기 시계열 구분",
+      "counterexample": "경제적 안정은 기본 토대이나 비물질적 조건도 필수"
+    },
+    {
+      "label": "동양 행복관",
+      "math": "유교(인·예) / 불교(연기·해탈) / 도가(무위자연)",
+      "condition": "공통점: 지나친 물욕 절제·내면 수양",
+      "counterexample": "도가는 인위적 예절·제도를 거부함"
+    },
+    {
+      "label": "아리스토텔레스",
+      "math": "이성 발휘 $+$ 덕(중용)의 습관화 $=$ 행복",
+      "condition": "행복 = 삶의 궁극적 목적 · 무절제 경계",
+      "counterexample": "부와 명예는 행복을 위한 ‘수단’일 뿐"
+    },
+    {
+      "label": "에피쿠로스 vs 스토아",
+      "math": "아포니아·아타락시아 vs 아파테이아",
+      "condition": "아포니아(몸 고통 X), 아타락시아(마음 불안 X)",
+      "counterexample": "스토아는 이성 판단으로 그릇된 정념 극복"
+    },
+    {
+      "label": "행복의 4대 조건",
+      "math": "정주 환경 $+$ 경제 안정 $+$ 민주주의 $+$ 도덕 실천",
+      "condition": "4가지 조건의 상호 보완적 조화",
+      "counterexample": "정주 환경에는 자연환경뿐 아니라 인문환경도 포함"
+    }
+  ]
+}

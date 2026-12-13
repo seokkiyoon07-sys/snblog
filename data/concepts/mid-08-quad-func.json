@@ -1,0 +1,128 @@
+{
+  "slug": "mid-08-quad-func",
+  "subject": "수학",
+  "series": "중학수학",
+  "unit_no": 8,
+  "unit_name": "이차함수 그래프와 꼭짓점·대칭축",
+  "subtitle": "표준형 $y=a(x-p)^2+q$ 변환, 대칭축 $x=-\\frac{b}{2a}$, 계수 $a, b, c$의 부호 판별",
+  "tagline": "이차함수의 생명은 ‘대칭성’입니다. 꼭짓점 $(p, q)$와 대칭축 $x = -\\dfrac{b}{2a}$만 잡으면 최대·최소와 그래프 개형이 한 번에 보입니다.",
+  "reading_minutes": 11,
+  "difficulty_range": "중학 함수 최핵심 · 고등 방정식·미적분 직결",
+  "standards": ["[9수03-14]", "[9수03-15]"],
+  "sources": ["중학수학 함수 핵심", "수능 함수 기초 연결"],
+  "hook": {
+    "badge": "들어가며",
+    "title": "고등 수학에서 가장 자주 그리는 그래프 1위 = 포물선(이차함수)",
+    "body": "공통수학1의 이차방정식·이차부등식, 미적분의 삼차함수 도함수($f'(x)$가 이차함수!), 정적분의 넓이 공식까지 고등 수학 전반에서 이차함수 포물선이 끊임없이 등장합니다.<br/><br/>이차함수 $y = ax^2 + bx + c$는 <b>대칭축을 기준으로 좌우가 완벽히 대칭</b>이라는 성질 하나만 제대로 몸에 배어 있어도 수많은 문제를 계산 없이 그림으로 해결할 수 있습니다.",
+    "figure_title": "이차함수 표준형 y = a(x − p)² + q의 꼭짓점·대칭축·볼록성",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 202\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"이차함수 포물선의 아래로 볼록, 위로 볼록, 꼭짓점과 대칭축 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <!-- Left: a > 0 -->\n    <line x1=\"34\" y1=\"154\" x2=\"282\" y2=\"154\" stroke=\"#57534e\" stroke-width=\"1.2\"/>\n    <line x1=\"84\" y1=\"24\" x2=\"84\" y2=\"174\" stroke=\"#57534e\" stroke-width=\"1.2\"/>\n    <line x1=\"172\" y1=\"28\" x2=\"172\" y2=\"164\" stroke=\"#8c3b32\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M102 36 Q172 222 242 36\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"2.2\"/>\n    <circle cx=\"172\" cy=\"129\" r=\"4\" fill=\"#8c3b32\" stroke=\"#fff\" stroke-width=\"1.3\"/>\n    <text x=\"180\" y=\"142\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">꼭짓점 (p, q)</text>\n    <text x=\"172\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">대칭축 x = p</text>\n    <text x=\"158\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">a &gt; 0 : 아래로 볼록 (최솟값 q)</text>\n\n    <line x1=\"316\" y1=\"24\" x2=\"316\" y2=\"188\" stroke=\"#d6d2c9\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n\n    <!-- Right: a < 0 -->\n    <line x1=\"350\" y1=\"154\" x2=\"604\" y2=\"154\" stroke=\"#57534e\" stroke-width=\"1.2\"/>\n    <line x1=\"402\" y1=\"24\" x2=\"402\" y2=\"174\" stroke=\"#57534e\" stroke-width=\"1.2\"/>\n    <line x1=\"492\" y1=\"28\" x2=\"492\" y2=\"164\" stroke=\"#8c3b32\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M422 152 Q492 -28 562 152\" fill=\"none\" stroke=\"#1a1917\" stroke-width=\"2.2\"/>\n    <circle cx=\"492\" cy=\"62\" r=\"4\" fill=\"#8c3b32\" stroke=\"#fff\" stroke-width=\"1.3\"/>\n    <text x=\"502\" y=\"58\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">꼭짓점 (p, q)</text>\n    <text x=\"492\" y=\"22\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3b32\">대칭축 x = −b/(2a)</text>\n    <text x=\"478\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1a1917\">a &lt; 0 : 위로 볼록 (최댓값 q)</text>\n  </g>\n</svg>",
+    "figure_caption": "이차함수는 대칭축 x = p = −b/(2a)를 기준으로 좌우 대칭이며, a의 부호가 볼록 방향을, |a|의 크기가 폭(클수록 좁음)을 결정한다.",
+    "roadmap": [
+      {
+        "step": "07. 일차함수와 직선",
+        "desc": "기울기·절편과 교점"
+      },
+      {
+        "step": "08. 이차함수 그래프 (지금 여기)",
+        "desc": "표준형 변환, 대칭축, 계수 부호 판별"
+      },
+      {
+        "step": "고등 공통수학1 연결",
+        "desc": "이차방정식·이차함수·이차부등식의 통합 해석"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-1",
+      "num": "01",
+      "title": "표준형 변환과 대칭축 $x = -\\dfrac{b}{2a}$, 계수 부호 판별",
+      "tldr": "일반형 $y=ax^2+bx+c$의 대칭축은 $x = -\\dfrac{b}{2a}$이며, 축이 $y$축 왼쪽이면 $a, b$ 부호 같고 오른쪽이면 다르다(좌동우이).",
+      "concept_html": "<p>일반형 $y = ax^2 + bx + c$에서 $a$로 $x^2, x$ 항을 묶어 완전제곱식으로 고치면 표준형 $y = a(x - p)^2 + q$가 됩니다. 매번 완전제곱식을 만들지 않아도 <b>대칭축 공식 $x = -\\dfrac{b}{2a}$</b>을 쓰면 꼭짓점의 $x$좌표가 1초 만에 나옵니다.</p><div class='formula-box'><div class='cond-tag'>계수 $a, b, c$의 그래프상 의미</div><ul><li><b>$a$의 부호</b>: 아래로 볼록($a>0$), 위로 볼록($a<0$) / $|a|$가 클수록 폭이 좁아짐</li><li><b>$b$의 부호 (축의 위치)</b>: 축 $x = -\\dfrac{b}{2a}$가 $y$축 왼쪽이면 $ab > 0$, 오른쪽이면 $ab < 0$</li><li><b>$c$의 부호</b>: $y$절편 ($x=0$일 때의 높이)</li></ul></div>",
+      "figure_title": "대칭축과 두 실근(x절편)의 중점 관계",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 176\" class=\"w-full h-auto\" style=\"max-width:640px;display:block;margin:0 auto;\" role=\"img\" aria-label=\"이차함수의 두 x절편 알파, 베타의 중점이 대칭축임을 보여주는 도식\">\n  <g font-family=\"'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif\">\n    <line x1=\"48\" y1=\"106\" x2=\"328\" y2=\"106\" stroke=\"#57534e\" stroke-width=\"1.3\"/>\n    <line x1=\"188\" y1=\"22\" x2=\"188\" y2=\"156\" stroke=\"#8c3b32\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n    <path d=\"M86 30 Q188 228 290 30\" fill=\"none\" stroke=\"#2b4560\" stroke-width=\"2.2\"/>\n    <circle cx=\"124\" cy=\"106\" r=\"4\" fill=\"#2b4560\"/>\n    <circle cx=\"252\" cy=\"106\" r=\"4\" fill=\"#2b4560\"/>\n    <circle cx=\"188\" cy=\"129\" r=\"4\" fill=\"#8c3b32\"/>\n    <text x=\"116\" y=\"124\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">α</text>\n    <text x=\"256\" y=\"124\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">β</text>\n    <text x=\"188\" y=\"168\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#8c3b32\">x = (α + β) / 2</text>\n\n    <rect x=\"362\" y=\"30\" width=\"250\" height=\"118\" rx=\"2\" fill=\"#faf9f5\" stroke=\"#d6d2c9\"/>\n    <text x=\"380\" y=\"58\" font-size=\"13\" font-weight=\"700\" fill=\"#1a1917\">대칭성 활용 공식</text>\n    <text x=\"380\" y=\"86\" font-size=\"12\" fill=\"#4f4c46\">f(p − t) = f(p + t)</text>\n    <text x=\"380\" y=\"110\" font-size=\"12\" font-weight=\"700\" fill=\"#2b4560\">두 점의 함숫값이 같으면</text>\n    <text x=\"380\" y=\"132\" font-size=\"12\" font-weight=\"700\" fill=\"#8c3b32\">그 중점이 곧 대칭축 x = p!</text>\n  </g>\n</svg>",
+      "figure_caption": "이차함수에서 f(1) = f(5)가 주어지면 계산할 필요 없이 대칭축이 곧바로 x = (1+5)/2 = 3임을 알 수 있다.",
+      "worked_example": {
+        "title": "대칭축 공식으로 꼭짓점 빠르게 구하기",
+        "problem": "이차함수 $y = 2x^2 - 12x + 15$의 꼭짓점 좌표와 대칭축을 구하시오.",
+        "idea": "대칭축 $x = -\\dfrac{b}{2a}$를 먼저 구한 뒤 그 값을 함수에 대입하면 꼭짓점의 $y$좌표가 바로 나온다.",
+        "steps": [
+          "대칭축: $x = -\\dfrac{-12}{2 \\times 2} = 3$.",
+          "$x = 3$ 대입: $y = 2(9) - 12(3) + 15 = 18 - 36 + 15 = -3$.",
+          "따라서 대칭축은 $x = 3$, 꼭짓점은 $(3, -3)$이며 표준형은 $y = 2(x - 3)^2 - 3$."
+        ],
+        "why": "표준형으로 고칠 때 $a$로 묶고 상수항을 빼는 과정에서 부호 실수가 잦은데, 대칭축 공식을 쓰면 훨씬 정확하고 빠릅니다."
+      },
+      "hanwansu_tip": {
+        "badge": "실전 정리",
+        "title": "이차함수 조건 ‘f(a) = f(b)’를 보면 즉시 대칭축부터 적어라",
+        "body": "수능에서 이차함수 $f(x)$가 $f(2) = f(6)$을 만족한다고 나오면, 곧바로 ‘대칭축 $x = 4$’로 번역해 $f(x) = a(x-4)^2 + q$로 식을 세우는 것이 정석입니다."
+      },
+      "think_break": {
+        "question": "이차함수 $y = a(x - 2)^2 + 5$의 그래프를 $x$축 방향으로 $+3$, $y$축 방향으로 $-4$만큼 평행이동한 식은?",
+        "hint": "꼭짓점 $(2, 5)$가 어디로 이동하는지만 보면 됩니다!",
+        "answer": "$y = a(x - 5)^2 + 1$입니다.",
+        "explanation": "꼭짓점이 $(2+3, 5-4) = (5, 1)$로 이동하므로 식은 $y = a(x - 5)^2 + 1$입니다."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "num": "01",
+      "title": "표준형 $y = a(x - p)^2 + q$에서 꼭짓점 $x$좌표 부호 반대로 읽기",
+      "wrong": "$y = (x + 3)^2 - 2$의 꼭짓점은 $(3, -2)$이다.",
+      "right": "괄호 안을 $0$으로 만드는 $x$값이므로 꼭짓점은 $(-3, -2)$이다."
+    },
+    {
+      "num": "02",
+      "title": "$|a|$가 클수록 그래프 폭이 넓어진다고 착각하기",
+      "wrong": "$y = 3x^2$이 $y = x^2$보다 더 넓게 퍼진다.",
+      "right": "같은 $x$에서 $y$값이 더 빠르게 커지므로 $|a|$가 클수록 폭이 ‘좁아진다’."
+    },
+    {
+      "num": "03",
+      "title": "완전제곱식 변환 시 괄호 밖으로 꺼낼 때 최고차 계수 $a$를 안 곱하기",
+      "wrong": "$2(x^2 - 4x + 4 - 4) = 2(x-2)^2 - 4$.",
+      "right": "$-4$가 괄호 밖으로 나갈 때 앞의 $2$를 곱해 $2(x-2)^2 - 8$이 되어야 한다."
+    }
+  ],
+  "cheatsheet": [
+    {
+      "label": "표준형과 꼭짓점",
+      "math": "$y = a(x - p)^2 + q \\implies$ 꼭짓점 $(p, q)$",
+      "condition": "$a \\neq 0$",
+      "counterexample": "$a=0$이면 이차함수가 아닌 상수함수"
+    },
+    {
+      "label": "대칭축 공식",
+      "math": "$x = -\\frac{b}{2a} = \\frac{\\alpha + \\beta}{2}$",
+      "condition": "$y = ax^2 + bx + c$",
+      "counterexample": "마이너스 부호 누락 주의"
+    },
+    {
+      "label": "계수 부호 판별",
+      "math": "$a$: 볼록 / $b$: 좌동우이 / $c$: $y$절편",
+      "condition": "그래프 개형 기준",
+      "counterexample": "축이 $y$축 위면 $b = 0$"
+    },
+    {
+      "label": "대칭성",
+      "math": "$f(p - t) = f(p + t)$",
+      "condition": "대칭축 $x = p$",
+      "counterexample": "축에서 멀어질수록 $y$값 변화가 커짐"
+    }
+  ],
+  "creative_spark": {
+    "badge": "더 알아보기",
+    "title": "광안대교·금문교의 주 케이블이 포물선 모양으로 늘어지는 이유",
+    "story": "거대한 현수교의 두 주탑 사이에 걸린 주 케이블을 멀리서 보면 우아한 <b>이차함수 포물선</b> 모양을 그립니다. 아무것도 매달지 않은 줄에 자체 무게만 작용하면 현수선(쌍곡코사인)이지만, <b>수평거리 \\\\,\\\\mathrm{m} 전달되는 상판 하중이 일정하고 케이블 자체 무게를 무시하는 연속하중 모형</b>에서는 주 케이블의 기울기가 가로 거리  비례(' = kx$)하게 되어 정확히 <b>이차함수  = ax^2$</b> 모양이 됩니다.",
+    "takeaway": "균일한 다리 상판의 무게를 버티는 현수교 케이블의 최적 곡선이 바로 이차함수 포물선이다."
+  },
+  "math_history": {
+    "era": "BC 200년경",
+    "mathematician": "아폴로니오스 (Apollonius)",
+    "title": "‘포물선(Parabola)’이라는 이름은 원뿔을 자르다 태어났다",
+    "story": "이차함수의 그래프를 부르는 <b>포물선(Parabola)</b>은 그리스어 ‘파라볼레(나란히 놓다, 일치하다)’에서 유래했습니다. 기원전 200년경 아폴로니오스가 원뿔의 옆면(모선)과 <b>정확히 나란한 각도</b>로 평면을 잘랐을 때 생기는 단면에 이 이름을 붙였고, 약 1,800년 뒤 갈릴레이가 던진 물체의 궤적이 정확히 이 곡선임을 실험으로 밝혀냈습니다.",
+    "legacy": "원뿔의 단면에서 출발한 포물선은 좌표기하를 만나 오늘날 이차함수 $y = ax^2 + bx + c$로 통합되었습니다."
+  }
+}

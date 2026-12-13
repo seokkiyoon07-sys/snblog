@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="통합과학1 07단원 생명 시스템">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">통합과학1 · 07단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 07</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">생명 시스템</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">세포라는 초정밀 화학 공장의 비밀 — 세포 소기관과 세포막(확산·삼투) · 생체 촉매 효소 · …</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 236" preserveAspectRatio="xMidYMid meet">
+  <rect x="12" y="12" width="616" height="212" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"></rect>
+  <text x="320" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1a1917">생명 시스템의 기본 단위: 세포(Cell) 내부 공장 지도</text>
+
+  <!-- Cell boundary (Membrane) -->
+  <ellipse cx="220" cy="130" rx="184" ry="82" fill="#f2f6f4" stroke="#2f5241" stroke-width="3"></ellipse>
+  <text x="220" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#1f3b2e">세포막 (출입 통제 · 선택적 투과성)</text>
+
+  <!-- Nucleus -->
+  <circle cx="148" cy="132" r="42" fill="#f2f5f8" stroke="#2b4560" stroke-width="2.2"></circle>
+  <text x="148" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">핵 (DNA)</text>
+  <text x="148" y="144" text-anchor="middle" font-size="10" fill="#1d3145">생명 활동 조절</text>
+
+  <!-- Ribosomes -->
+  <circle cx="224" cy="96" r="6" fill="#8c3b32"></circle>
+  <circle cx="240" cy="106" r="6" fill="#8c3b32"></circle>
+  <circle cx="226" cy="116" r="6" fill="#8c3b32"></circle>
+  <text x="242" y="88" font-size="10.5" font-weight="800" fill="#8c3b32">리보솜 (단백질 합성)</text>
+
+  <!-- Mitochondria -->
+  <ellipse cx="308" cy="148" rx="44" ry="22" fill="#f5f0e3" stroke="#7c5c2b" stroke-width="2"></ellipse>
+  <path d="M 276 148 Q 288 136 298 148 T 320 148 T 340 148" fill="none" stroke="#6e5024" stroke-width="1.6"></path>
+  <text x="308" y="184" text-anchor="middle" font-size="10.5" font-weight="800" fill="#6e5024">미토콘드리아 (세포 호흡·ATP)</text>
+
+  <!-- Right: Plant cell unique features -->
+  <rect x="424" y="48" width="190" height="162" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"></rect>
+  <text x="519" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">식물 세포에만 있는 것!</text>
+  <rect x="440" y="84" width="158" height="44" rx="2" fill="#ffffff" stroke="#b2c7bc"></rect>
+  <text x="519" y="102" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1f3b2e">① 엽록체</text>
+  <text x="519" y="119" text-anchor="middle" font-size="10.5" fill="#244234">빛에너지 → 포도당 (광합성)</text>
+
+  <rect x="440" y="138" width="158" height="58" rx="2" fill="#ffffff" stroke="#c5d3e0"></rect>
+  <text x="519" y="157" text-anchor="middle" font-size="11.5" font-weight="800" fill="#243b53">② 세포벽 (+ 큰 액포)</text>
+  <text x="519" y="174" text-anchor="middle" font-size="9.1" fill="#1d3145">셀룰로스 성분, 세포 보호·형태 유지</text>
+  <text x="519" y="190" text-anchor="middle" font-size="10" fill="#4f4c46">※ 미토콘드리아는 동·식물 모두 O!</text>
+</svg>
+  </g>
+</svg>

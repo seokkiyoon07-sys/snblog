@@ -1,0 +1,247 @@
+.lab {
+  --accent: #95e5ff;
+  --line: #33485c;
+  --panel: #0f1b2a;
+  --muted: #b4c8db;
+  container-type: inline-size;
+  margin: 1.25rem 0;
+  background: var(--panel);
+  color: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px #0010271a;
+  font-size: 14px;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+.lab[data-experiment='fall'] {
+  --accent: #ffda91;
+  --line: #584236;
+  --panel: #211b1a;
+  --muted: #dacbc1;
+}
+.toolbar,
+.row,
+.choices,
+.views,
+.legend,
+.legend span,
+.drag,
+.lab button {
+  display: flex;
+  align-items: center;
+}
+.toolbar,
+.row {
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.toolbar {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.toolbar strong {
+  font-size: 16px;
+  color: var(--accent);
+}
+.choices,
+.views {
+  gap: 4px;
+}
+.lab button {
+  gap: 6px;
+  justify-content: center;
+  padding: 8px 12px;
+  min-height: 38px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-weight: 650;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--muted);
+}
+.lab button:hover {
+  background: #ffffff16;
+}
+.lab button:focus-visible,
+.lab input:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.choices {
+  padding: 3px;
+  border-radius: 9px;
+  background: #050c16;
+}
+.choices button {
+  min-height: 32px;
+  padding: 4px 16px;
+}
+.choices button[aria-pressed='true'] {
+  background: #23415a;
+  color: var(--accent);
+  border-color: #487795;
+}
+.views button {
+  border-color: var(--line);
+  padding-inline: 10px;
+}
+.stage {
+  position: relative;
+  aspect-ratio: 1.8;
+  background-image: url('/images/problems/parabola/scenes.webp');
+  background-size: 100% 201%;
+  background-position: center top;
+}
+.lab[data-experiment='fall'] .stage {
+  background-position: center bottom;
+}
+.stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.stage canvas:active {
+  cursor: grabbing;
+}
+.stage canvas[data-side='true'] {
+  cursor: default;
+}
+.focus {
+  position: absolute;
+  top: 37%;
+  left: 50%;
+  transform: translate(-50%, -100%);
+  background: #271a0b;
+  color: #ffe197;
+  border: 1px solid #ecb75a;
+  padding: 2px 7px;
+  font-size: clamp(11px, 1.8cqw, 14px);
+  border-radius: 5px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.drag {
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+  font-size: 11px;
+  gap: 5px;
+  color: #eef6ff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #050812a8;
+  pointer-events: none;
+}
+.panel {
+  border-top: 1px solid var(--line);
+  padding: 16px 20px 18px;
+}
+.lab .play {
+  background: var(--accent);
+  color: #111827;
+  padding-inline: 16px;
+}
+.lab .play:hover {
+  background: var(--accent);
+  filter: brightness(1.12);
+}
+.lab .play:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.legend {
+  gap: 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.legend span {
+  gap: 6px;
+}
+.legend span::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  background: #58dfff;
+  border-radius: 50%;
+}
+.legend span + span::before {
+  background: #ffc456;
+}
+.panel input {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+  display: block;
+  margin: 15px 0 10px;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.steps button {
+  flex-direction: column;
+  gap: 1px;
+  border-color: var(--line);
+  padding: 6px 0;
+  font-weight: 400;
+}
+.steps button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: #ffca6520;
+  color: var(--accent);
+}
+.panel figcaption {
+  margin-top: 14px;
+  font-weight: 600;
+}
+.panel p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+@container (max-width:540px) {
+  .stage {
+    aspect-ratio: 1.32;
+    background-size: auto 201%;
+  }
+  .toolbar,
+  .panel {
+    padding: 12px;
+  }
+  .toolbar,
+  .row {
+    gap: 6px;
+  }
+  .lab button {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+  .toolbar strong {
+    font-size: 14px;
+  }
+  .legend {
+    gap: 8px;
+    font-size: 11px;
+  }
+  .legend span {
+    gap: 4px;
+  }
+  .steps {
+    gap: 3px;
+  }
+  .steps button {
+    padding: 7px 1px;
+    font-size: 11px;
+  }
+  .drag {
+    bottom: 4px;
+    right: 6px;
+    font-size: 10px;
+  }
+}

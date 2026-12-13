@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="대수 08단원 등차수열과 등비수열">
+  <defs>
+    <clipPath id="thumb-stage-clip">
+      <rect x="52" y="180" width="1096" height="402"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+
+  <!-- Top & Bottom Booktabs Hairline Rules -->
+  <line x1="52" y1="36" x2="1148" y2="36" stroke="#1c1b18" stroke-width="2"/>
+  <line x1="52" y1="162" x2="1148" y2="162" stroke="#d6d3cb" stroke-width="1"/>
+  <line x1="52" y1="598" x2="1148" y2="598" stroke="#1c1b18" stroke-width="1.5"/>
+
+  <!-- Editorial Typography -->
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="52" y="66" font-size="16" font-weight="600" fill="#57534e">대수 · 08단원</text>
+    <text x="1148" y="66" text-anchor="end" font-family="'Geist Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#78716c">§ 08</text>
+
+    <text x="52" y="118" font-family="Georgia,'Batang','Malgun Gothic',serif" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#141413">등차수열과 등비수열</text>
+    <text x="52" y="148" font-size="17" font-weight="400" fill="#57534e">규칙의 두 기둥 — 일정하게 더하는 ‘직선 계단’과 일정하게 곱하는 ‘지수 폭발’</text>
+  </g>
+
+  <!-- Clean Paper Figure Frame -->
+  <rect x="52" y="180" width="1096" height="402" fill="#ffffff" stroke="#e5e2db" stroke-width="1"/>
+
+  <!-- Embedded Unit Figure SVG -->
+  <g clip-path="url(#thumb-stage-clip)">
+    <svg x="76" y="196" width="1048" height="370" viewBox="0 0 640 212" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="u08h-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e6a62"/>
+    </marker>
+  </defs>
+
+  <!-- Left graph panel -->
+  <rect x="14" y="12" width="380" height="188" rx="2" fill="#ffffff" stroke="#dedad2" stroke-width="1.3"/>
+  <text x="204" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#1a1917">직선 계단(등차) vs 지수 폭발(등비)</text>
+
+  <!-- Axes -->
+  <line x1="52" y1="168" x2="368" y2="168" stroke="#6e6a62" stroke-width="1.4" marker-end="url(#u08h-arr)"/>
+  <line x1="52" y1="168" x2="52" y2="46" stroke="#6e6a62" stroke-width="1.4" marker-end="url(#u08h-arr)"/>
+  <text x="374" y="172" font-size="11" font-weight="700" fill="#4f4c46">n</text>
+  <text x="44" y="54" text-anchor="end" font-size="11" font-weight="700" fill="#4f4c46">항</text>
+
+  <!-- X ticks n=1..6 -->
+  <text x="90" y="184" text-anchor="middle" font-size="11" fill="#6e6a62">1</text>
+  <text x="142" y="184" text-anchor="middle" font-size="11" fill="#6e6a62">2</text>
+  <text x="194" y="184" text-anchor="middle" font-size="11" fill="#6e6a62">3</text>
+  <text x="246" y="184" text-anchor="middle" font-size="11" fill="#6e6a62">4</text>
+  <text x="298" y="184" text-anchor="middle" font-size="11" fill="#6e6a62">5</text>
+  <text x="350" y="184" text-anchor="middle" font-size="11" fill="#6e6a62">6</text>
+
+  <!-- Arithmetic steps: +10 each (y=152, 138, 124, 110, 96, 82) -->
+  <polyline points="90,152 142,152 142,138 194,138 194,124 246,124 246,110 298,110 298,96 350,96 350,82" fill="none" stroke="#a8bccf" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <line x1="90" y1="152" x2="350" y2="82" stroke="#2b4560" stroke-width="2"/>
+  <circle cx="90" cy="152" r="4" fill="#2b4560"/>
+  <circle cx="142" cy="138" r="4" fill="#2b4560"/>
+  <circle cx="194" cy="124" r="4" fill="#2b4560"/>
+  <circle cx="246" cy="110" r="4" fill="#2b4560"/>
+  <circle cx="298" cy="96" r="4" fill="#2b4560"/>
+  <circle cx="350" cy="82" r="4" fill="#2b4560"/>
+  <text x="290" y="114" font-size="11" font-weight="800" fill="#243b53">등차 (+d씩 일정)</text>
+
+  <!-- Geometric curve: 1, 2, 4, 8, 16, 32 -> y = 165, 162, 156, 144, 118, 56 -->
+  <polyline points="90,165 142,162 194,156 246,144 298,118 350,56" fill="none" stroke="#8c3b32" stroke-width="2.2"/>
+  <circle cx="90" cy="165" r="4" fill="#8c3b32"/>
+  <circle cx="142" cy="162" r="4" fill="#8c3b32"/>
+  <circle cx="194" cy="156" r="4" fill="#8c3b32"/>
+  <circle cx="246" cy="144" r="4" fill="#8c3b32"/>
+  <circle cx="298" cy="118" r="4" fill="#8c3b32"/>
+  <circle cx="350" cy="56" r="4.5" fill="#8c3b32"/>
+  <text x="314" y="58" text-anchor="end" font-size="11" font-weight="800" fill="#8c3b32">등비 (×2배 폭발!)</text>
+
+  <!-- Right summary cards -->
+  <rect x="408" y="12" width="218" height="88" rx="2" fill="#f2f5f8" stroke="#2b4560" stroke-width="1.4"/>
+  <text x="517" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#243b53">등차수열 (덧셈 계단)</text>
+  <text x="517" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">매일 +10만 원씩 추가</text>
+  <text x="517" y="78" text-anchor="middle" font-size="11" fill="#4f4c46">30일째: 300만 원 (차분한 직선)</text>
+
+  <rect x="408" y="112" width="218" height="88" rx="2" fill="#f8f2f1" stroke="#8c3b32" stroke-width="1.4"/>
+  <text x="517" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#8c3b32">등비수열 (곱셈 폭발)</text>
+  <text x="517" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1a1917">1원부터 매일 ×2배씩 증가</text>
+  <text x="517" y="178" text-anchor="middle" font-size="11" fill="#4f4c46">30일째: 약 5억 3천만 원!</text>
+</svg>
+  </g>
+</svg>
