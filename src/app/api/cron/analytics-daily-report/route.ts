@@ -27,11 +27,16 @@ function isAuthorized(request: Request): boolean {
 }
 
 async function sendJandiWebhook(payload: Record<string, unknown>) {
+  const matchedEntry = Object.entries(process.env).find(
+    ([key, val]) => key.toLowerCase() === 'jandi_webhook_sk' && val?.trim()
+  );
   const webhookUrl =
+    process.env.jandi_webhook_SK?.trim() ||
     process.env.Jandi_webhook_sk?.trim() ||
-    process.env.JANDI_WEBHOOK_SK?.trim();
+    process.env.JANDI_WEBHOOK_SK?.trim() ||
+    matchedEntry?.[1]?.trim();
   if (!webhookUrl) {
-    throw new Error('Jandi_webhook_sk 환경변수가 설정되지 않았습니다.');
+    throw new Error('jandi_webhook_SK 환경변수가 설정되지 않았습니다.');
   }
 
   const res = await fetch(webhookUrl, {
