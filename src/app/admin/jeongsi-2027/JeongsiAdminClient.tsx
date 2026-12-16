@@ -132,6 +132,16 @@ export default function JeongsiAdminClient({
     return `/api/admin/jeongsi-2027?${params.toString()}`;
   }, [campusFilter, teacherFilter, statusFilter, searchQuery]);
 
+  const zipUrl = useMemo(() => {
+    const params = new URLSearchParams();
+    if (campusFilter !== 'all') params.set('campus', campusFilter);
+    if (teacherFilter !== 'all') params.set('teacher', teacherFilter);
+    if (statusFilter !== 'all') params.set('status', statusFilter);
+    if (searchQuery.trim()) params.set('q', searchQuery.trim());
+    const qs = params.toString();
+    return `/api/admin/jeongsi-2027/export-zip${qs ? `?${qs}` : ''}`;
+  }, [campusFilter, teacherFilter, statusFilter, searchQuery]);
+
   const updateRow = async (
     id: string,
     body: {
@@ -303,7 +313,7 @@ export default function JeongsiAdminClient({
             />
           </div>
 
-          <div className="flex items-center gap-2 text-xs">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
             <button
               type="button"
               onClick={fetchRows}
@@ -313,9 +323,17 @@ export default function JeongsiAdminClient({
             </button>
             <a
               href={csvUrl}
-              className="rounded-md bg-[#122918] px-3.5 py-2 font-semibold text-white hover:bg-[#1a3d2a]"
+              className="rounded-md border border-[#122918] bg-white px-3.5 py-2 font-semibold text-[#122918] hover:bg-[#f2f7f4]"
             >
               엑셀(CSV) 다운로드
+            </a>
+            <a
+              href={zipUrl}
+              className="rounded-md bg-[#122918] px-3.5 py-2 font-semibold text-white hover:bg-[#1a3d2a]"
+            >
+              {teacherFilter !== 'all'
+                ? `${teacherFilter} ZIP 다운로드 (CSV+성적표+신청내역)`
+                : '선생님별 ZIP 다운로드 (CSV+성적표+신청내역)'}
             </a>
           </div>
         </div>
