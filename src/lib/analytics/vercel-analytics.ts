@@ -206,7 +206,33 @@ async function queryAggregate<T>({
     if (response.status === 429) {
       throw new Error('ANALYTICS_RATE_LIMITED');
     }
-    throw new Error(`ANALYTICS_API_${response.status}`);
+    let detail = '';
+    try {
+      const raw = await response.text();
+      if (raw) {
+        try {
+          const parsed = JSON.parse(raw) as {
+            error?: { message?: string; code?: string };
+            message?: string;
+          };
+          detail =
+            parsed?.error?.message ||
+            parsed?.message ||
+            parsed?.error?.code ||
+            raw;
+        } catch {
+          detail = raw;
+        }
+      }
+    } catch {
+      // ignore body read error
+    }
+    const cleanDetail = detail.replace(/\s+/g, ' ').trim().slice(0, 180);
+    throw new Error(
+      cleanDetail
+        ? `ANALYTICS_API_${response.status} [${dataset}/by=${by}]: ${cleanDetail}`
+        : `ANALYTICS_API_${response.status}`
+    );
   }
 
   const payload = (await response.json()) as AggregateResponse<T>;
@@ -267,53 +293,63 @@ async function loadDays(dates: string[], today: string) {
   return rows;
 }
 
-// For ranges longer than 7 days, use two `by=day` aggregate calls instead of
-// 2 * N per-day calls to avoid Vercel REST API rate limits and timeouts.
+// For ranges longer than 7 days, use `by=day` aggregate calls in <=30-day chunks
+// so we avoid both 2*N per-day rate limits and Vercel's 62-day `by=day` cap.
 async function loadBulkTrend(
   period: AnalyticsPeriod
 ): Promise<AnalyticsDashboardData['trend']> {
-  const [visitRows, clickRows] = await Promise.all([
-    queryAggregate<VisitRow>({
-      dataset: 'visits',
-      since: period.since,
-      until: period.until,
-      by: 'day',
-      filter: "environment eq 'production'",
-      limit: 100,
-      useUtcDayBounds: true,
-    }),
-    queryAggregate<EventRow>({
-      dataset: 'events',
-      since: period.since,
-      until: period.until,
-      by: 'day',
-      filter: "eventName eq 'Post Click' and environment eq 'production'",
-      limit: 100,
-      useUtcDayBounds: true,
-    }).catch(error => {
-      const code = error instanceof Error ? error.message : '';
-      if (code === 'ANALYTICS_UNAUTHORIZED' || code === 'ANALYTICS_NOT_ENABLED')
-        throw error;
-      console.warn('Vercel Analytics daily click trend query failed:', code);
-      return [] as EventRow[];
-    }),
-  ]);
+  const CHUNK_DAYS = 30;
+  const chunks: Array<{ since: string; until: string }> = [];
+  for (let i = 0; i < period.dates.length; i += CHUNK_DAYS) {
+    const slice = period.dates.slice(i, i + CHUNK_DAYS);
+    chunks.push({ since: slice[0], until: slice[slice.length - 1] });
+  }
 
-  const visitsByDate = new Map(
-    visitRows.map(row => [
-      row.timestamp?.slice(0, 10) ?? '',
-      {
+  const visitsByDate = new Map<string, { pageviews: number; visitors: number }>();
+  const clicksByDate = new Map<string, number>();
+
+  for (const chunk of chunks) {
+    const [visitRows, clickRows] = await Promise.all([
+      queryAggregate<VisitRow>({
+        dataset: 'visits',
+        since: chunk.since,
+        until: chunk.until,
+        by: 'day',
+        filter: "environment eq 'production'",
+        limit: 100,
+        useUtcDayBounds: true,
+      }),
+      queryAggregate<EventRow>({
+        dataset: 'events',
+        since: chunk.since,
+        until: chunk.until,
+        by: 'day',
+        filter: "eventName eq 'Post Click' and environment eq 'production'",
+        limit: 100,
+        useUtcDayBounds: true,
+      }).catch(error => {
+        const code = error instanceof Error ? error.message : '';
+        if (code === 'ANALYTICS_UNAUTHORIZED' || code === 'ANALYTICS_NOT_ENABLED')
+          throw error;
+        console.warn('Vercel Analytics daily click trend query failed:', code);
+        return [] as EventRow[];
+      }),
+    ]);
+
+    for (const row of visitRows) {
+      const key = row.timestamp?.slice(0, 10) ?? '';
+      if (!key) continue;
+      visitsByDate.set(key, {
         pageviews: toNumber(row.pageviews),
         visitors: toNumber(row.visitors),
-      },
-    ])
-  );
-  const clicksByDate = new Map(
-    clickRows.map(row => [
-      row.timestamp?.slice(0, 10) ?? '',
-      toNumber(row.count),
-    ])
-  );
+      });
+    }
+    for (const row of clickRows) {
+      const key = row.timestamp?.slice(0, 10) ?? '';
+      if (!key) continue;
+      clicksByDate.set(key, toNumber(row.count));
+    }
+  }
 
   return period.dates.map(date => {
     const visits = visitsByDate.get(date);
