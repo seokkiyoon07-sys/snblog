@@ -239,6 +239,15 @@ const SCIENCE_TAMGU_SUBJECTS = [
   '지구과학Ⅱ',
 ];
 
+const VOCATIONAL_TAMGU_SUBJECTS = [
+  '성공적인 직업생활',
+  '농업 기초 기술',
+  '공업 일반',
+  '상업 경제',
+  '수산·해운 산업 기초',
+  '인간 발달',
+];
+
 const TEACHERS_BY_CAMPUS: Record<CampusKey, string[]> = {
   gisuk: [
     '이상환t',
@@ -1466,6 +1475,13 @@ export default function JeongsiNotice2027({ campus }: { campus: CampusKey }) {
                               </option>
                             ))}
                           </optgroup>
+                          <optgroup label="직업탐구">
+                            {VOCATIONAL_TAMGU_SUBJECTS.map(s => (
+                              <option key={s} value={s}>
+                                {s}
+                              </option>
+                            ))}
+                          </optgroup>
                         </select>
                       </td>
                       {/* 탐구 2 선택과목 */}
@@ -1485,6 +1501,13 @@ export default function JeongsiNotice2027({ campus }: { campus: CampusKey }) {
                           </optgroup>
                           <optgroup label="사회탐구">
                             {SOCIAL_TAMGU_SUBJECTS.map(s => (
+                              <option key={s} value={s}>
+                                {s}
+                              </option>
+                            ))}
+                          </optgroup>
+                          <optgroup label="직업탐구">
+                            {VOCATIONAL_TAMGU_SUBJECTS.map(s => (
                               <option key={s} value={s}>
                                 {s}
                               </option>
