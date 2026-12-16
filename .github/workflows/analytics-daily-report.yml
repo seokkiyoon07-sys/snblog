@@ -1,4 +1,4 @@
-name: Daily Analytics Jandi Report
+name: Daily Analytics Slack Report
 
 on:
   schedule:
