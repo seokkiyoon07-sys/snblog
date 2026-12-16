@@ -1,0 +1,180 @@
+import { NextResponse } from 'next/server';
+import {
+  getAnalyticsDashboard,
+  type AnalyticsDashboardData,
+} from '@/lib/analytics/vercel-analytics';
+import { resolvePeriod } from '@/lib/analytics/date-range';
+
+export const runtime = 'nodejs';
+export const dynamic = 'force-dynamic';
+export const maxDuration = 60;
+
+function formatNum(n: number): string {
+  return new Intl.NumberFormat('ko-KR').format(Math.round(n));
+}
+
+function isAuthorized(request: Request): boolean {
+  const secret = process.env.CRON_SECRET?.trim();
+  if (!secret) return true;
+
+  const authHeader = request.headers.get('authorization')?.trim();
+  if (authHeader === `Bearer ${secret}`) return true;
+
+  const { searchParams } = new URL(request.url);
+  if (searchParams.get('secret') === secret) return true;
+
+  return false;
+}
+
+async function sendJandiWebhook(payload: Record<string, unknown>) {
+  const webhookUrl = process.env.JANDI_WEBHOOK_URL?.trim();
+  if (!webhookUrl) {
+    throw new Error('JANDI_WEBHOOK_URL 환경변수가 설정되지 않았습니다.');
+  }
+
+  const res = await fetch(webhookUrl, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/vnd.tosslab.jandi-v2+json',
+    },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(10000),
+  });
+
+  if (!res.ok) {
+    const body = await res.text().catch(() => '');
+    throw new Error(`Jandi 전송 실패 (${res.status}): ${body.slice(0, 150)}`);
+  }
+}
+
+function formatTopPosts(
+  posts: AnalyticsDashboardData['topPosts'],
+  limit: number
+): string {
+  if (!posts || posts.length === 0) return '데이터 없음';
+  return posts
+    .slice(0, limit)
+    .map(
+      (p, i) =>
+        `${i + 1}. ${p.title} (${formatNum(p.pageviews)}회 / 방문자 ${formatNum(p.visitors)}명)`
+    )
+    .join('\n');
+}
+
+export async function GET(request: Request) {
+  if (!isAuthorized(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
+  try {
+    const [yesterdayData, weekData, monthData] = await Promise.all([
+      getAnalyticsDashboard(resolvePeriod({ range: 'yesterday' })),
+      getAnalyticsDashboard(resolvePeriod({ range: '7d' })),
+      getAnalyticsDashboard(resolvePeriod({ range: '30d' })),
+    ]);
+
+    const errors: string[] = [];
+    if (yesterdayData.status !== 'ready') {
+      errors.push(`어제 조회 실패: ${yesterdayData.message ?? yesterdayData.status}`);
+    }
+    if (weekData.status !== 'ready') {
+      errors.push(`7일 조회 실패: ${weekData.message ?? weekData.status}`);
+    }
+    if (monthData.status !== 'ready') {
+      errors.push(`30일 조회 실패: ${monthData.message ?? monthData.status}`);
+    }
+
+    // 1) 장애 발생 시 -> 잔디 긴급 경고 발송
+    if (errors.length > 0) {
+      await sendJandiWebhook({
+        body: '🚨 [SN블로그] Vercel Analytics 수집/조회 이상 감지!',
+        connectColor: '#DC2626',
+        connectInfo: [
+          {
+            title: '⚠️ 오류 상세 내역',
+            description: errors.join('\n'),
+          },
+          {
+            title: '조치 방법',
+            description:
+              'Vercel Dashboard → Analytics 활성화 상태 및 VERCEL_ANALYTICS_TOKEN 권한을 확인해 주세요.',
+          },
+        ],
+        connectButtons: [
+          {
+            name: '방문 통계 대시보드 확인',
+            type: 'link',
+            url: 'https://blog.snacademy.co.kr/admin/analytics',
+          },
+        ],
+      });
+
+      return NextResponse.json({
+        ok: false,
+        alertSent: true,
+        errors,
+      });
+    }
+
+    // 2) 정상 조회되었으나 어제 방문자가 0명인 경우 -> 경고 배지 포함
+    const zeroWarning = yesterdayData.summary.pageviews === 0;
+
+    const connectInfo: Array<{ title: string; description: string }> = [
+      {
+        title: `📈 방문자 요약 (${yesterdayData.since} 기준)`,
+        description: [
+          `• 어제 (${yesterdayData.since}): 방문자 ${formatNum(yesterdayData.summary.visitors)}명 · 페이지뷰 ${formatNum(yesterdayData.summary.pageviews)}회`,
+          `• 최근 7일: 방문자 ${formatNum(weekData.summary.visitors)}명 · 페이지뷰 ${formatNum(weekData.summary.pageviews)}회`,
+          `• 최근 30일: 방문자 ${formatNum(monthData.summary.visitors)}명 · 페이지뷰 ${formatNum(monthData.summary.pageviews)}회`,
+        ].join('\n'),
+      },
+      {
+        title: '🔥 어제 가장 많이 본 게시물 TOP 3',
+        description: formatTopPosts(yesterdayData.topPosts, 3),
+      },
+      {
+        title: '🏆 최근 30일 인기 게시물 TOP 5',
+        description: formatTopPosts(monthData.topPosts, 5),
+      },
+    ];
+
+    if (zeroWarning) {
+      connectInfo.unshift({
+        title: '⚠️ 어제 방문자 0명 감지',
+        description:
+          '어제 기록된 페이지뷰가 0건입니다. Vercel Web Analytics 수집이 중단되었는지 확인해 주세요.',
+      });
+    }
+
+    await sendJandiWebhook({
+      body: zeroWarning
+        ? `⚠️ [SN블로그] 일일 방문자 리포트 (${yesterdayData.since} · 수집 0건 확인 필요)`
+        : `📊 [SN블로그] 일일 방문자 리포트 (${yesterdayData.since})`,
+      connectColor: zeroWarning ? '#D97706' : '#122918',
+      connectInfo,
+      connectButtons: [
+        {
+          name: '방문 통계 대시보드 열기',
+          type: 'link',
+          url: 'https://blog.snacademy.co.kr/admin/analytics',
+        },
+      ],
+    });
+
+    return NextResponse.json({
+      ok: true,
+      reportDate: yesterdayData.since,
+      zeroWarning,
+      summary: {
+        yesterday: yesterdayData.summary,
+        week: weekData.summary,
+        month: monthData.summary,
+      },
+    });
+  } catch (err) {
+    const message =
+      err instanceof Error ? err.message : '알 수 없는 오류가 발생했습니다.';
+    return NextResponse.json({ error: message }, { status: 500 });
+  }
+}
