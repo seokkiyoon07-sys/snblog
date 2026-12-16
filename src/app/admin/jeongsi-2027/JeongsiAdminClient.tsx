@@ -60,6 +60,7 @@ export default function JeongsiAdminClient({
 
   const [selected, setSelected] = useState<JeongsiSubmissionRow | null>(null);
   const [scoreLightboxOpen, setScoreLightboxOpen] = useState(false);
+  const [imgLoadError, setImgLoadError] = useState(false);
   const [noteDraft, setNoteDraft] = useState('');
   const [saving, setSaving] = useState(false);
 
@@ -370,6 +371,7 @@ export default function JeongsiAdminClient({
                       key={row.id}
                       onClick={() => {
                         setSelected(row);
+                        setImgLoadError(false);
                         setNoteDraft(row.admin_note ?? '');
                       }}
                       className="cursor-pointer transition hover:bg-[#f7faf8]"
@@ -411,6 +413,7 @@ export default function JeongsiAdminClient({
                           onClick={e => {
                             e.stopPropagation();
                             setSelected(row);
+                            setImgLoadError(false);
                             setNoteDraft(row.admin_note ?? '');
                           }}
                           className="rounded border border-[#c8d9ce] px-2.5 py-1 text-xs font-semibold text-[#122918] hover:border-[#122918]"
@@ -769,6 +772,14 @@ export default function JeongsiAdminClient({
                       크게 보기
                     </button>
                     <a
+                      href={`/api/admin/jeongsi-2027/${selected.id}/file`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded border border-[#c8d9ce] bg-white px-2.5 py-1.5 font-semibold text-[#122918] hover:border-[#122918]"
+                    >
+                      새 탭
+                    </a>
+                    <a
                       href={`/api/admin/jeongsi-2027/${selected.id}/file?download=1`}
                       className="rounded border border-[#c8d9ce] bg-white px-2.5 py-1.5 font-semibold text-[#122918] hover:border-[#122918]"
                     >
@@ -785,6 +796,32 @@ export default function JeongsiAdminClient({
                       src={`/api/admin/jeongsi-2027/${selected.id}/file`}
                       className="h-[520px] w-full"
                     />
+                  ) : imgLoadError ? (
+                    <div className="p-6 text-center text-xs text-gray-600">
+                      <p className="font-semibold text-gray-800">
+                        브라우저에서 바로 미리보기할 수 없는 파일 형식입니다.
+                      </p>
+                      <p className="mt-1 text-gray-500">
+                        (예: 아이폰 HEIC 이미지 등) 아래 버튼으로 열어보거나
+                        다운로드해 주세요.
+                      </p>
+                      <div className="mt-3 flex justify-center gap-2">
+                        <a
+                          href={`/api/admin/jeongsi-2027/${selected.id}/file`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="rounded border border-[#122918] px-3 py-1.5 font-semibold text-[#122918]"
+                        >
+                          새 탭에서 열기
+                        </a>
+                        <a
+                          href={`/api/admin/jeongsi-2027/${selected.id}/file?download=1`}
+                          className="rounded bg-[#122918] px-3 py-1.5 font-semibold text-white"
+                        >
+                          다운로드
+                        </a>
+                      </div>
+                    </div>
                   ) : (
                     <button
                       type="button"
@@ -796,6 +833,7 @@ export default function JeongsiAdminClient({
                       <img
                         src={`/api/admin/jeongsi-2027/${selected.id}/file`}
                         alt={`${selected.student_name} 수능 성적표 원본`}
+                        onError={() => setImgLoadError(true)}
                         className="max-h-[540px] w-full object-contain"
                       />
                     </button>

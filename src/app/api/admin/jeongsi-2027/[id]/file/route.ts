@@ -73,6 +73,7 @@ export async function GET(
       'Content-Type': contentType,
       'Content-Disposition': `${forceDownload ? 'attachment' : 'inline'}; filename*=UTF-8''${encodedFilename}`,
       'Cache-Control': 'private, no-store',
+      'X-Frame-Options': 'SAMEORIGIN',
     },
   });
 }

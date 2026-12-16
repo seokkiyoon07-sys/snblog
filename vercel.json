@@ -37,6 +37,15 @@
       ]
     },
     {
+      "source": "/api/admin/jeongsi-2027/:id/file",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
       "source": "/columns/:path*",
       "headers": [
         {
