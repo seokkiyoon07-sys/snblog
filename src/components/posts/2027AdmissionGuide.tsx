@@ -35,7 +35,7 @@ const COMMON_FAQ: FaqEntry[] = [
   {
     question: '입소 당일 학부모는 어디까지 출입할 수 있나요?',
     answer:
-      '입소 당일에는 접수 안내 데스크와 짐 운반을 위한 지정 동선(기숙사 짐 정리 구역)까지 출입하실 수 있습니다. 재원생의 안전과 면학 분위기 유지를 위해 학습동(독서실) 내부 출입은 제한되는 점 양해 부탁드립니다.',
+      '입소 당일에는 접수 안내 데스크와 짐을 내려두는 지정된 강의실까지만 출입하실 수 있습니다. 재원생의 안전과 면학 분위기 유지를 위해 기숙사와 학습동(독서실) 내부 출입은 제한되며, 지정된 강의실에 둔 짐은 OT가 끝난 뒤 밤 시간에 학생들이 배정된 기숙사 호실로 직접 옮겨 정리합니다.',
   },
   {
     question: '독서실 좌석과 기숙사 배정은 어떻게 이루어지나요?',
@@ -392,7 +392,7 @@ export default function AdmissionGuide2027() {
         <section id="procedure" className="scroll-mt-28 md:scroll-mt-24">
           <SectionTitle
             title="입소 당일 진행 절차"
-            subtitle="본원 도착 후 접수부터 기숙사 짐 정리, 좌석 배정까지의 순서입니다."
+            subtitle="본원 도착 후 접수부터 지정 강의실 짐 보관, 좌석 배정, OT 후 기숙사 정리까지의 순서입니다."
           />
           <div className="grid gap-4 md:grid-cols-4">
             {[
@@ -403,8 +403,8 @@ export default function AdmissionGuide2027() {
               },
               {
                 step: 'STEP 02',
-                title: '기숙사 배정 및 짐 정리',
-                desc: '배정된 호실로 이동해 침구류와 개인 물품을 정리합니다. 학부모님은 지정된 짐 운반 동선까지 함께 이동하실 수 있습니다.',
+                title: '지정 강의실 짐 보관',
+                desc: '가져오신 침구류와 개인 짐은 지정된 강의실에 내려둡니다. 학부모님은 지정된 강의실까지만 함께 이동하실 수 있으며, 기숙사 내부 출입은 제한됩니다.',
               },
               {
                 step: 'STEP 03',
@@ -413,8 +413,8 @@ export default function AdmissionGuide2027() {
               },
               {
                 step: 'STEP 04',
-                title: 'OT 및 학습 시작',
-                desc: 'SNarLink 네트워크 연결, SNarGPT 이용 안내, 생활 규정 및 일과표 오리엔테이션 후 본격적인 학습을 시작합니다.',
+                title: 'OT 및 기숙사 짐 정리',
+                desc: 'SNarLink 연결, SNarGPT 이용 안내, 생활 규정 및 일과표 오리엔테이션을 진행합니다. OT가 끝난 뒤 밤 시간에 지정 강의실에 둔 짐을 배정된 기숙사 호실로 옮겨 정리합니다.',
               },
             ].map(item => (
               <div
