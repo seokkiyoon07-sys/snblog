@@ -36,7 +36,9 @@ async function sendJandiWebhook(payload: Record<string, unknown>) {
     process.env.JANDI_WEBHOOK_SK?.trim() ||
     matchedEntry?.[1]?.trim();
   if (!webhookUrl) {
-    throw new Error('jandi_webhook_SK 환경변수가 설정되지 않았습니다.');
+    throw new Error(
+      'jandi_webhook_SK 환경변수가 설정되지 않았습니다. (Vercel Production 환경변수 확인 필요)'
+    );
   }
 
   const res = await fetch(webhookUrl, {
