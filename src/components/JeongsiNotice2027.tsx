@@ -503,6 +503,70 @@ function Modal({
 
 // ── 메인 컴포넌트 ─────────────────────────────────────────
 
+async function safeReadJson<T>(res: Response): Promise<T | null> {
+  const text = await res.text().catch(() => '');
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as T;
+  } catch {
+    return null;
+  }
+}
+
+async function compressImageIfNeeded(file: File): Promise<File> {
+  const isPdf =
+    file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+  const isHeic =
+    file.type === 'image/heic' ||
+    file.type === 'image/heif' ||
+    /\.(heic|heif)$/i.test(file.name);
+  if (isPdf || isHeic || file.size <= 1.5 * 1024 * 1024) {
+    return file;
+  }
+
+  try {
+    const objectUrl = URL.createObjectURL(file);
+    try {
+      const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+        const el = new Image();
+        el.onload = () => resolve(el);
+        el.onerror = () => reject(new Error('image_decode_failed'));
+        el.src = objectUrl;
+      });
+
+      const maxDim = 2000;
+      const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+      const width = Math.max(1, Math.round(img.width * scale));
+      const height = Math.max(1, Math.round(img.height * scale));
+
+      const canvas = document.createElement('canvas');
+      canvas.width = width;
+      canvas.height = height;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return file;
+
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, width, height);
+      ctx.drawImage(img, 0, 0, width, height);
+
+      const blob = await new Promise<Blob | null>(resolve =>
+        canvas.toBlob(resolve, 'image/jpeg', 0.85)
+      );
+      if (!blob || blob.size >= file.size) return file;
+
+      const baseName = file.name.replace(/\.[^.]+$/, '') || 'score';
+      return new File([blob], `${baseName}.jpg`, {
+        type: 'image/jpeg',
+        lastModified: Date.now(),
+      });
+    } finally {
+      URL.revokeObjectURL(objectUrl);
+    }
+  } catch {
+    return file;
+  }
+}
+
 export default function JeongsiNotice2027({ campus }: { campus: CampusKey }) {
   const cfg = CAMPUS_CONFIG[campus];
 
@@ -747,25 +811,109 @@ export default function JeongsiNotice2027({ campus }: { campus: CampusKey }) {
     };
 
     try {
-      const fd = new FormData();
-      fd.append('payload', JSON.stringify(payload));
-      fd.append('scoreFile', formScoreFile);
+      // 1) 고화질 스마트폰 사진은 2000px 이하 JPEG로 자동 압축 (PDF/HEIC는 원본 유지)
+      const fileToUpload = await compressImageIfNeeded(formScoreFile);
+      const effectiveMime =
+        fileToUpload.type ||
+        (fileToUpload.name.toLowerCase().endsWith('.pdf')
+          ? 'application/pdf'
+          : 'image/jpeg');
 
-      const res = await fetch('/api/jeongsi-2027/submit', {
+      let submitRes: Response;
+      let directUploaded = false;
+
+      // 2) Vercel 4.5MB 요청 제한 우회: Supabase Signed Upload URL로 직통 업로드 시도
+      const signRes = await fetch('/api/jeongsi-2027/upload-url', {
         method: 'POST',
-        body: fd,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          campus,
+          fileName: fileToUpload.name,
+          contentType: effectiveMime,
+          fileSize: fileToUpload.size,
+        }),
       });
-      const data = (await res.json()) as {
+      const signData = await safeReadJson<{
+        signedUrl?: string;
+        path?: string;
+        contentType?: string;
+        error?: string;
+      }>(signRes);
+
+      if (signRes.ok && signData?.signedUrl && signData?.path) {
+        const putRes = await fetch(signData.signedUrl, {
+          method: 'PUT',
+          headers: {
+            'Content-Type': signData.contentType || effectiveMime,
+            'x-upsert': 'false',
+          },
+          body: fileToUpload,
+        });
+
+        if (putRes.ok) {
+          directUploaded = true;
+          submitRes = await fetch('/api/jeongsi-2027/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              ...payload,
+              scoreFilePath: signData.path,
+              scoreFileName: fileToUpload.name,
+              scoreFileMime: signData.contentType || effectiveMime,
+            }),
+          });
+        } else if (fileToUpload.size > 4 * 1024 * 1024) {
+          setFormSubmitError(
+            `성적표 파일 업로드에 실패했습니다 (HTTP ${putRes.status}). 파일 크기를 줄이거나 잠시 후 다시 시도해 주세요.`
+          );
+          return;
+        } else {
+          // 4MB 이하라면 서버 경유 업로드로 자동 폴백
+          const fd = new FormData();
+          fd.append('payload', JSON.stringify(payload));
+          fd.append('scoreFile', fileToUpload);
+          submitRes = await fetch('/api/jeongsi-2027/submit', {
+            method: 'POST',
+            body: fd,
+          });
+        }
+      } else if (!signRes.ok && signData?.error) {
+        setFormSubmitError(signData.error);
+        return;
+      } else {
+        if (fileToUpload.size > 4 * 1024 * 1024) {
+          setFormSubmitError(
+            '파일 크기가 4MB를 초과하여 업로드에 실패했습니다. 성적표 화면 캡처(스크린샷) 등 작은 파일로 첨부해 주세요.'
+          );
+          return;
+        }
+        const fd = new FormData();
+        fd.append('payload', JSON.stringify(payload));
+        fd.append('scoreFile', fileToUpload);
+        submitRes = await fetch('/api/jeongsi-2027/submit', {
+          method: 'POST',
+          body: fd,
+        });
+      }
+
+      const data = await safeReadJson<{
         ok?: boolean;
         createdAt?: string;
         status?: string;
         phoneLast4?: string;
         error?: string;
-      };
+      }>(submitRes);
 
-      if (!res.ok || !data.ok) {
+      if (!submitRes.ok || !data?.ok) {
+        if (submitRes.status === 413) {
+          setFormSubmitError(
+            '첨부 파일 용량이 너무 큽니다. 성적표 화면 캡처(스크린샷) 등 4MB 이하 파일로 다시 첨부해 주세요.'
+          );
+          return;
+        }
         setFormSubmitError(
-          data.error || '제출에 실패했습니다. 다시 시도해 주세요.'
+          data?.error ||
+            `제출에 실패했습니다 (HTTP ${submitRes.status}${directUploaded ? '' : ' · 업로드'}). 잠시 후 다시 시도해 주세요.`
         );
         return;
       }
@@ -797,9 +945,12 @@ export default function JeongsiNotice2027({ campus }: { campus: CampusKey }) {
         privacyAgreed: true,
       });
       setFormSubmitted(true);
-    } catch {
+    } catch (err) {
+      const detail = err instanceof Error ? err.message : '';
       setFormSubmitError(
-        '서버와 통신하지 못했습니다. 잠시 후 다시 시도해 주세요.'
+        detail
+          ? `네트워크 연결이 불안정합니다 (${detail.slice(0, 60)}). Wi-Fi/LTE 상태를 확인 후 다시 시도해 주세요.`
+          : '서버와 통신하지 못했습니다. 잠시 후 다시 시도해 주세요.'
       );
     } finally {
       setFormSubmitting(false);

@@ -40,6 +40,10 @@ interface SubmitPayload {
   programAccount?: string;
   memo?: string;
   privacyAgreed: boolean;
+  // 직통 업로드(Signed Upload URL) 사용 시 전달되는 메타데이터
+  scoreFilePath?: string;
+  scoreFileName?: string;
+  scoreFileMime?: string;
 }
 
 function getSafeExtension(fileName: string, mimeType: string): string {
@@ -50,7 +54,7 @@ function getSafeExtension(fileName: string, mimeType: string): string {
     .replace(/[^a-z0-9]/g, '');
   if (
     fromName &&
-    ['jpg', 'jpeg', 'png', 'webp', 'heic', 'pdf'].includes(fromName)
+    ['jpg', 'jpeg', 'png', 'webp', 'heic', 'heif', 'pdf'].includes(fromName)
   ) {
     return fromName;
   }
@@ -72,25 +76,43 @@ export async function POST(request: Request) {
       );
     }
 
-    const formData = await request.formData();
-    const rawPayload = formData.get('payload');
-    const scoreFile = formData.get('scoreFile');
-
-    if (typeof rawPayload !== 'string') {
-      return NextResponse.json(
-        { error: '제출 데이터가 올바르지 않습니다.' },
-        { status: 400 }
-      );
-    }
-
+    const reqContentType = request.headers.get('content-type') || '';
     let payload: SubmitPayload;
-    try {
-      payload = JSON.parse(rawPayload) as SubmitPayload;
-    } catch {
-      return NextResponse.json(
-        { error: '제출 JSON 형식이 올바르지 않습니다.' },
-        { status: 400 }
-      );
+    let scoreFile: File | null = null;
+
+    if (reqContentType.includes('application/json')) {
+      try {
+        payload = (await request.json()) as SubmitPayload;
+      } catch {
+        return NextResponse.json(
+          { error: '제출 JSON 형식이 올바르지 않습니다.' },
+          { status: 400 }
+        );
+      }
+    } else {
+      const formData = await request.formData();
+      const rawPayload = formData.get('payload');
+      const fileField = formData.get('scoreFile');
+
+      if (typeof rawPayload !== 'string') {
+        return NextResponse.json(
+          { error: '제출 데이터가 올바르지 않습니다.' },
+          { status: 400 }
+        );
+      }
+
+      try {
+        payload = JSON.parse(rawPayload) as SubmitPayload;
+      } catch {
+        return NextResponse.json(
+          { error: '제출 JSON 형식이 올바르지 않습니다.' },
+          { status: 400 }
+        );
+      }
+
+      if (fileField instanceof File && fileField.size > 0) {
+        scoreFile = fileField;
+      }
     }
 
     if (payload.campus !== 'gisuk' && payload.campus !== 'daechi') {
@@ -119,49 +141,72 @@ export async function POST(request: Request) {
       );
     }
 
-    if (!(scoreFile instanceof File) || scoreFile.size === 0) {
+    const supabase = getSupabaseAdminClient();
+    const bucket = getJeongsiBucket();
+
+    let filePath = '';
+    let fileName = '';
+    let fileMime = 'application/octet-stream';
+    let uploadedByThisRequest = false;
+
+    if (payload.scoreFilePath && payload.scoreFileName) {
+      const candidatePath = payload.scoreFilePath.trim();
+      if (
+        !candidatePath.startsWith(`${payload.campus}/`) ||
+        candidatePath.includes('..')
+      ) {
+        return NextResponse.json(
+          { error: '유효하지 않은 파일 경로입니다.' },
+          { status: 400 }
+        );
+      }
+      filePath = candidatePath;
+      fileName = payload.scoreFileName.trim();
+      fileMime = payload.scoreFileMime?.trim() || 'application/octet-stream';
+    } else if (scoreFile) {
+      if (scoreFile.size > MAX_FILE_BYTES) {
+        return NextResponse.json(
+          { error: '성적표 파일은 10MB 이하만 업로드할 수 있습니다.' },
+          { status: 400 }
+        );
+      }
+
+      const mime = scoreFile.type || 'application/octet-stream';
+      const ext = getSafeExtension(scoreFile.name, mime);
+      if (
+        !ALLOWED_MIME.has(mime) &&
+        !['jpg', 'jpeg', 'png', 'webp', 'heic', 'heif', 'pdf'].includes(ext)
+      ) {
+        return NextResponse.json(
+          { error: 'JPG, PNG, WEBP, HEIC 또는 PDF 파일만 업로드 가능합니다.' },
+          { status: 400 }
+        );
+      }
+
+      const dateFolder = new Date().toISOString().slice(0, 10);
+      filePath = `${payload.campus}/${dateFolder}/${crypto.randomUUID()}.${ext}`;
+      fileName = scoreFile.name;
+      fileMime = mime;
+
+      const fileBuffer = Buffer.from(await scoreFile.arrayBuffer());
+      const { error: uploadError } = await supabase.storage
+        .from(bucket)
+        .upload(filePath, fileBuffer, {
+          contentType: mime,
+          upsert: false,
+        });
+
+      if (uploadError) {
+        return NextResponse.json(
+          { error: `성적표 파일 업로드 실패: ${uploadError.message}` },
+          { status: 500 }
+        );
+      }
+      uploadedByThisRequest = true;
+    } else {
       return NextResponse.json(
         { error: '수능 성적표 파일을 첨부해 주세요.' },
         { status: 400 }
-      );
-    }
-
-    if (scoreFile.size > MAX_FILE_BYTES) {
-      return NextResponse.json(
-        { error: '성적표 파일은 10MB 이하만 업로드할 수 있습니다.' },
-        { status: 400 }
-      );
-    }
-
-    const mime = scoreFile.type || 'application/octet-stream';
-    const ext = getSafeExtension(scoreFile.name, mime);
-    if (
-      !ALLOWED_MIME.has(mime) &&
-      !['jpg', 'jpeg', 'png', 'webp', 'heic', 'pdf'].includes(ext)
-    ) {
-      return NextResponse.json(
-        { error: 'JPG, PNG, WEBP, HEIC 또는 PDF 파일만 업로드 가능합니다.' },
-        { status: 400 }
-      );
-    }
-
-    const supabase = getSupabaseAdminClient();
-    const bucket = getJeongsiBucket();
-    const dateFolder = new Date().toISOString().slice(0, 10);
-    const filePath = `${payload.campus}/${dateFolder}/${crypto.randomUUID()}.${ext}`;
-    const fileBuffer = Buffer.from(await scoreFile.arrayBuffer());
-
-    const { error: uploadError } = await supabase.storage
-      .from(bucket)
-      .upload(filePath, fileBuffer, {
-        contentType: mime,
-        upsert: false,
-      });
-
-    if (uploadError) {
-      return NextResponse.json(
-        { error: `성적표 파일 업로드 실패: ${uploadError.message}` },
-        { status: 500 }
       );
     }
 
@@ -179,15 +224,9 @@ export async function POST(request: Request) {
         consult_date: payload.consultDate?.trim() || '',
         consult_method: payload.consultMethod === '비대면' ? '비대면' : '대면',
         consult_time: payload.consultTime?.trim() || '',
-        ga_choices: (payload.gaChoices ?? [])
-          .map(v => v.trim())
-          .filter(Boolean),
-        na_choices: (payload.naChoices ?? [])
-          .map(v => v.trim())
-          .filter(Boolean),
-        da_choices: (payload.daChoices ?? [])
-          .map(v => v.trim())
-          .filter(Boolean),
+        ga_choices: (payload.gaChoices ?? []).map(v => v.trim()).filter(Boolean),
+        na_choices: (payload.naChoices ?? []).map(v => v.trim()).filter(Boolean),
+        da_choices: (payload.daChoices ?? []).map(v => v.trim()).filter(Boolean),
         tendency1: payload.tendency1?.trim() || '',
         tendency2: payload.tendency2?.trim() || '',
         cross_apply: payload.crossApply?.trim() || '',
@@ -195,8 +234,8 @@ export async function POST(request: Request) {
         program_account: payload.programAccount?.trim() || null,
         memo: payload.memo?.trim() || null,
         score_file_path: filePath,
-        score_file_name: scoreFile.name,
-        score_file_mime: mime,
+        score_file_name: fileName,
+        score_file_mime: fileMime,
         privacy_agreed: true,
         privacy_agreed_at: nowIso,
       })
@@ -204,7 +243,9 @@ export async function POST(request: Request) {
       .single();
 
     if (insertError) {
-      await supabase.storage.from(bucket).remove([filePath]);
+      if (uploadedByThisRequest || payload.scoreFilePath) {
+        await supabase.storage.from(bucket).remove([filePath]);
+      }
       return NextResponse.json(
         { error: `신청 내역 저장 실패: ${insertError.message}` },
         { status: 500 }
@@ -221,9 +262,7 @@ export async function POST(request: Request) {
     });
   } catch (err) {
     const message =
-      err instanceof Error
-        ? err.message
-        : '알 수 없는 서버 오류가 발생했습니다.';
+      err instanceof Error ? err.message : '알 수 없는 서버 오류가 발생했습니다.';
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }
