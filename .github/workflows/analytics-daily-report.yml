@@ -1,9 +1,9 @@
-name: Daily Analytics Jandi Report
+name: Daily Analytics Slack Report
 
 on:
   schedule:
-    # 매일 오전 09:00 KST (UTC 00:00)
-    - cron: '0 0 * * *'
+    # 매일 오전 08:00 KST (UTC 23:00)
+    - cron: '0 23 * * *'
   workflow_dispatch:
 
 jobs:
