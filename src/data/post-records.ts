@@ -1372,7 +1372,7 @@ export const allPosts: Post[] = [
     featured: true,
     featuredOrder: 2,
     published: true,
-    thumbnail: '/images/thumbnail/startup/260910_SNargpt_update_note.png',
+    thumbnail: '/thumbnails/snargpt-update-note.svg',
     url: '/startup/snargpt-development-2026',
     related: [
       'snargpt-update-260114',
@@ -1615,7 +1615,7 @@ export const allPosts: Post[] = [
     thumbnail: '/images/Data_LAB/price_map.png',
     url: '/datalab/winter-school-price-map-2027',
     type: 'special',
-    badge: '26.09.10 추가 조사 반영',
+    badge: '26.12.22 업데이트',
     related: [
       'boarding-school-price-map-2026',
       '2027-winter-school',

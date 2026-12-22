@@ -538,7 +538,7 @@ export default function WinterSchoolMap() {
 
       <section className="order-1 space-y-3 text-center">
         <span className="inline-flex rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300">
-          2026.10.18 가격 업데이트 반영
+          2026.12.22 가격 업데이트 반영
         </span>
         <div>
           <h2 className="text-2xl font-bold text-slate-950 dark:text-white sm:text-3xl">
@@ -995,7 +995,7 @@ export default function WinterSchoolMap() {
             </p>
           </div>
           <span className="text-sm text-slate-500 dark:text-slate-400">
-            최근 업데이트 2026.10.18
+            최근 업데이트 2026.12.22
           </span>
         </div>
 
