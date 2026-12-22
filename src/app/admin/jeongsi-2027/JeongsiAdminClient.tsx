@@ -4,9 +4,102 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import SignOutButton from '@/app/admin/analytics/SignOutButton';
 import type {
+  JeongsiScores,
   JeongsiStatus,
   JeongsiSubmissionRow,
 } from '@/lib/jeongsi-2027/supabase';
+
+const DEFAULT_TEACHERS = [
+  '이상환t',
+  '윤영탁t',
+  '김기환t',
+  '채종길t',
+  '허태훈t',
+  '강아름t',
+  '이동현t',
+  '대치점 담당 원장 / 입시 컨설턴트 (배정)',
+];
+
+const GRADE_NUMS = ['1', '2', '3', '4', '5', '6', '7', '8', '9'];
+
+const KOREAN_SUBJECTS = ['언어와 매체', '화법과 작문'];
+const MATH_SUBJECTS = ['미적분', '기하', '확률과 통계'];
+const SCIENCE_TAMGU = [
+  '물리학Ⅰ',
+  '화학Ⅰ',
+  '생명과학Ⅰ',
+  '지구과학Ⅰ',
+  '물리학Ⅱ',
+  '화학Ⅱ',
+  '생명과학Ⅱ',
+  '지구과학Ⅱ',
+];
+const SOCIAL_TAMGU = [
+  '생활과 윤리',
+  '윤리와 사상',
+  '한국지리',
+  '세계지리',
+  '동아시아사',
+  '세계사',
+  '경제',
+  '정치와 법',
+  '사회·문화',
+];
+const VOCATIONAL_TAMGU = [
+  '성공적인 직업생활',
+  '농업 기초 기술',
+  '공업 일반',
+  '상업 경제',
+  '수산·해운 산업 기초',
+  '인간 발달',
+];
+const SECOND_LANG_SUBJECTS = [
+  '미응시',
+  '독일어Ⅰ',
+  '프랑스어Ⅰ',
+  '스페인어Ⅰ',
+  '중국어Ⅰ',
+  '일본어Ⅰ',
+  '러시아어Ⅰ',
+  '아랍어Ⅰ',
+  '베트남어Ⅰ',
+  '한문Ⅰ',
+];
+
+function cloneScores(raw?: JeongsiScores | null): JeongsiScores {
+  return {
+    historyGrade: raw?.historyGrade ?? '1',
+    korean: {
+      subject: raw?.korean?.subject ?? '언어와 매체',
+      std: raw?.korean?.std ?? '',
+      pct: raw?.korean?.pct ?? '',
+      grade: raw?.korean?.grade ?? '1',
+    },
+    math: {
+      subject: raw?.math?.subject ?? '미적분',
+      std: raw?.math?.std ?? '',
+      pct: raw?.math?.pct ?? '',
+      grade: raw?.math?.grade ?? '1',
+    },
+    englishGrade: raw?.englishGrade ?? '1',
+    tamgu1: {
+      subject: raw?.tamgu1?.subject ?? '생명과학Ⅰ',
+      std: raw?.tamgu1?.std ?? '',
+      pct: raw?.tamgu1?.pct ?? '',
+      grade: raw?.tamgu1?.grade ?? '1',
+    },
+    tamgu2: {
+      subject: raw?.tamgu2?.subject ?? '지구과학Ⅰ',
+      std: raw?.tamgu2?.std ?? '',
+      pct: raw?.tamgu2?.pct ?? '',
+      grade: raw?.tamgu2?.grade ?? '1',
+    },
+    secondLang: {
+      subject: raw?.secondLang?.subject ?? '미응시',
+      grade: raw?.secondLang?.grade ?? '-',
+    },
+  };
+}
 
 const STATUS_LABELS: Record<JeongsiStatus, string> = {
   submitted: '접수 완료',
@@ -61,6 +154,8 @@ export default function JeongsiAdminClient({
   const [selected, setSelected] = useState<JeongsiSubmissionRow | null>(null);
   const [scoreLightboxOpen, setScoreLightboxOpen] = useState(false);
   const [imgLoadError, setImgLoadError] = useState(false);
+  const [editingScores, setEditingScores] = useState(false);
+  const [scoresDraft, setScoresDraft] = useState<JeongsiScores | null>(null);
   const [noteDraft, setNoteDraft] = useState('');
   const [saving, setSaving] = useState(false);
 
@@ -105,11 +200,11 @@ export default function JeongsiAdminClient({
   }, [fetchRows]);
 
   const teacherOptions = useMemo(() => {
-    const set = new Set<string>();
+    const set = new Set<string>(DEFAULT_TEACHERS);
     rows.forEach(r => {
       if (r.teacher) set.add(r.teacher);
     });
-    return Array.from(set).sort();
+    return Array.from(set);
   }, [rows]);
 
   const stats = useMemo(() => {
@@ -142,14 +237,24 @@ export default function JeongsiAdminClient({
     return `/api/admin/jeongsi-2027/export-zip${qs ? `?${qs}` : ''}`;
   }, [campusFilter, teacherFilter, statusFilter, searchQuery]);
 
+  const openStudentModal = (row: JeongsiSubmissionRow) => {
+    setSelected(row);
+    setImgLoadError(false);
+    setEditingScores(false);
+    setScoresDraft(cloneScores(row.scores));
+    setNoteDraft(row.admin_note ?? '');
+  };
+
   const updateRow = async (
     id: string,
     body: {
       status?: JeongsiStatus;
+      teacher?: string;
+      scores?: JeongsiScores;
       adminNote?: string;
       purgeProgramAccount?: boolean;
     }
-  ) => {
+  ): Promise<boolean> => {
     setSaving(true);
     try {
       const res = await fetch(`/api/admin/jeongsi-2027/${id}`, {
@@ -163,13 +268,15 @@ export default function JeongsiAdminClient({
       };
       if (!res.ok || !data.row) {
         alert(data.error || '저장에 실패했습니다.');
-        return;
+        return false;
       }
       setRows(prev => prev.map(r => (r.id === id ? data.row! : r)));
       if (selected?.id === id) {
         setSelected(data.row);
         setNoteDraft(data.row.admin_note ?? '');
+        setScoresDraft(cloneScores(data.row.scores));
       }
+      return true;
     } finally {
       setSaving(false);
     }
@@ -387,11 +494,7 @@ export default function JeongsiAdminClient({
                   return (
                     <tr
                       key={row.id}
-                      onClick={() => {
-                        setSelected(row);
-                        setImgLoadError(false);
-                        setNoteDraft(row.admin_note ?? '');
-                      }}
+                      onClick={() => openStudentModal(row)}
                       className="cursor-pointer transition hover:bg-[#f7faf8]"
                     >
                       <td className="px-3.5 py-3 text-xs tabular-nums text-gray-600">
@@ -430,9 +533,7 @@ export default function JeongsiAdminClient({
                           type="button"
                           onClick={e => {
                             e.stopPropagation();
-                            setSelected(row);
-                            setImgLoadError(false);
-                            setNoteDraft(row.admin_note ?? '');
+                            openStudentModal(row);
                           }}
                           className="rounded border border-[#c8d9ce] px-2.5 py-1 text-xs font-semibold text-[#122918] hover:border-[#122918]"
                         >
@@ -494,30 +595,56 @@ export default function JeongsiAdminClient({
             <div className="grid flex-1 gap-5 overflow-y-auto p-5 text-sm lg:grid-cols-[1.2fr_1fr]">
               {/* 왼쪽: 접수 내역 전체 */}
               <div className="space-y-5">
-                {/* 상태 관리 */}
+                {/* 상태 · 담당 선생님 관리 */}
                 <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[#cfe0d5] bg-[#f4f8f5] p-3.5">
-                  <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold text-[#122918]">
-                      진행 상태:
-                    </span>
-                    <select
-                      value={selected.status}
-                      disabled={saving}
-                      onChange={e =>
-                        updateRow(selected.id, {
-                          status: e.target.value as JeongsiStatus,
-                        })
-                      }
-                      className="rounded border border-[#122918] bg-white px-2.5 py-1.5 text-xs font-semibold"
-                    >
-                      {(Object.keys(STATUS_LABELS) as JeongsiStatus[]).map(
-                        s => (
-                          <option key={s} value={s}>
-                            {STATUS_LABELS[s]}
+                  <div className="flex flex-wrap items-center gap-3">
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-xs font-bold text-[#122918]">
+                        진행 상태:
+                      </span>
+                      <select
+                        aria-label="진행 상태 변경"
+                        value={selected.status}
+                        disabled={saving}
+                        onChange={e =>
+                          updateRow(selected.id, {
+                            status: e.target.value as JeongsiStatus,
+                          })
+                        }
+                        className="rounded border border-[#122918] bg-white px-2 py-1.5 text-xs font-semibold"
+                      >
+                        {(Object.keys(STATUS_LABELS) as JeongsiStatus[]).map(
+                          s => (
+                            <option key={s} value={s}>
+                              {STATUS_LABELS[s]}
+                            </option>
+                          )
+                        )}
+                      </select>
+                    </div>
+
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-xs font-bold text-[#122918]">
+                        담당 선생님:
+                      </span>
+                      <select
+                        aria-label="담당 선생님 변경"
+                        value={selected.teacher}
+                        disabled={saving}
+                        onChange={e =>
+                          updateRow(selected.id, {
+                            teacher: e.target.value,
+                          })
+                        }
+                        className="rounded border border-[#122918] bg-white px-2 py-1.5 text-xs font-semibold"
+                      >
+                        {teacherOptions.map(t => (
+                          <option key={t} value={t}>
+                            {t}
                           </option>
-                        )
-                      )}
-                    </select>
+                        ))}
+                      </select>
+                    </div>
                   </div>
                   <span className="text-xs text-gray-600">
                     개인정보 동의:{' '}
@@ -525,11 +652,52 @@ export default function JeongsiAdminClient({
                   </span>
                 </div>
 
-                {/* 수능 성적표 요약 */}
+                {/* 수능 성적표 요약 · 인라인 수정 */}
                 <div>
-                  <h3 className="mb-2 text-sm font-bold text-[#122918]">
-                    수능 성적통지표 입력 내역
-                  </h3>
+                  <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="text-sm font-bold text-[#122918]">
+                      수능 성적통지표 입력 내역
+                    </h3>
+                    {editingScores && scoresDraft ? (
+                      <div className="flex items-center gap-1.5 text-xs">
+                        <button
+                          type="button"
+                          disabled={saving}
+                          onClick={() => {
+                            setEditingScores(false);
+                            setScoresDraft(cloneScores(selected.scores));
+                          }}
+                          className="rounded border border-gray-300 bg-white px-2.5 py-1 font-semibold text-gray-700 hover:border-gray-500"
+                        >
+                          취소
+                        </button>
+                        <button
+                          type="button"
+                          disabled={saving}
+                          onClick={async () => {
+                            const ok = await updateRow(selected.id, {
+                              scores: scoresDraft,
+                            });
+                            if (ok) setEditingScores(false);
+                          }}
+                          className="rounded bg-[#122918] px-3 py-1 font-semibold text-white hover:bg-[#1a3d2a] disabled:opacity-50"
+                        >
+                          {saving ? '저장 중...' : '성적 저장'}
+                        </button>
+                      </div>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setScoresDraft(cloneScores(selected.scores));
+                          setEditingScores(true);
+                        }}
+                        className="rounded border border-[#122918] bg-white px-2.5 py-1 text-xs font-semibold text-[#122918] hover:bg-[#f2f7f4]"
+                      >
+                        성적 수정
+                      </button>
+                    )}
+                  </div>
                   <div className="overflow-x-auto">
                     <table className="w-full border-collapse border border-[#9ab3a3] text-center text-xs">
                       <thead>
@@ -561,94 +729,567 @@ export default function JeongsiAdminClient({
                         </tr>
                       </thead>
                       <tbody>
-                        <tr>
-                          <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
-                            선택과목
-                          </th>
-                          <td className="border border-[#9ab3a3]">-</td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.korean?.subject}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.math?.subject}
-                          </td>
-                          <td className="border border-[#9ab3a3]">-</td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.tamgu1?.subject}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.tamgu2?.subject}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.secondLang?.subject ?? '미응시'}
-                          </td>
-                        </tr>
-                        <tr>
-                          <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
-                            표준점수
-                          </th>
-                          <td className="border border-[#9ab3a3]">-</td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.korean?.std}
-                          </td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.math?.std}
-                          </td>
-                          <td className="border border-[#9ab3a3]">-</td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.tamgu1?.std}
-                          </td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.tamgu2?.std}
-                          </td>
-                          <td className="border border-[#9ab3a3]">-</td>
-                        </tr>
-                        <tr>
-                          <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
-                            백분위
-                          </th>
-                          <td className="border border-[#9ab3a3]">-</td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.korean?.pct}
-                          </td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.math?.pct}
-                          </td>
-                          <td className="border border-[#9ab3a3]">-</td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.tamgu1?.pct}
-                          </td>
-                          <td className="border border-[#9ab3a3] tabular-nums">
-                            {selected.scores?.tamgu2?.pct}
-                          </td>
-                          <td className="border border-[#9ab3a3]">-</td>
-                        </tr>
-                        <tr className="font-bold">
-                          <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
-                            등급
-                          </th>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.historyGrade}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.korean?.grade}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.math?.grade}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.englishGrade}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.tamgu1?.grade}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.tamgu2?.grade}
-                          </td>
-                          <td className="border border-[#9ab3a3]">
-                            {selected.scores?.secondLang?.grade ?? '-'}
-                          </td>
-                        </tr>
+                        {editingScores && scoresDraft ? (
+                          <>
+                            <tr>
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                선택과목
+                              </th>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="국어 선택과목"
+                                  value={scoresDraft.korean.subject}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      korean: {
+                                        ...scoresDraft.korean,
+                                        subject: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-full rounded border border-[#c8d9ce] bg-white px-1 py-1 text-[11px]"
+                                >
+                                  {KOREAN_SUBJECTS.map(s => (
+                                    <option key={s} value={s}>
+                                      {s}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="수학 선택과목"
+                                  value={scoresDraft.math.subject}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      math: {
+                                        ...scoresDraft.math,
+                                        subject: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-full rounded border border-[#c8d9ce] bg-white px-1 py-1 text-[11px]"
+                                >
+                                  {MATH_SUBJECTS.map(s => (
+                                    <option key={s} value={s}>
+                                      {s}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="탐구1 선택과목"
+                                  value={scoresDraft.tamgu1.subject}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu1: {
+                                        ...scoresDraft.tamgu1,
+                                        subject: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-full rounded border border-[#c8d9ce] bg-white px-1 py-1 text-[11px]"
+                                >
+                                  <optgroup label="과학탐구">
+                                    {SCIENCE_TAMGU.map(s => (
+                                      <option key={s} value={s}>
+                                        {s}
+                                      </option>
+                                    ))}
+                                  </optgroup>
+                                  <optgroup label="사회탐구">
+                                    {SOCIAL_TAMGU.map(s => (
+                                      <option key={s} value={s}>
+                                        {s}
+                                      </option>
+                                    ))}
+                                  </optgroup>
+                                  <optgroup label="직업탐구">
+                                    {VOCATIONAL_TAMGU.map(s => (
+                                      <option key={s} value={s}>
+                                        {s}
+                                      </option>
+                                    ))}
+                                  </optgroup>
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="탐구2 선택과목"
+                                  value={scoresDraft.tamgu2.subject}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu2: {
+                                        ...scoresDraft.tamgu2,
+                                        subject: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-full rounded border border-[#c8d9ce] bg-white px-1 py-1 text-[11px]"
+                                >
+                                  <optgroup label="과학탐구">
+                                    {SCIENCE_TAMGU.map(s => (
+                                      <option key={s} value={s}>
+                                        {s}
+                                      </option>
+                                    ))}
+                                  </optgroup>
+                                  <optgroup label="사회탐구">
+                                    {SOCIAL_TAMGU.map(s => (
+                                      <option key={s} value={s}>
+                                        {s}
+                                      </option>
+                                    ))}
+                                  </optgroup>
+                                  <optgroup label="직업탐구">
+                                    {VOCATIONAL_TAMGU.map(s => (
+                                      <option key={s} value={s}>
+                                        {s}
+                                      </option>
+                                    ))}
+                                  </optgroup>
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="제2외국어 선택과목"
+                                  value={scoresDraft.secondLang.subject}
+                                  onChange={e => {
+                                    const nextSubj = e.target.value;
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      secondLang: {
+                                        subject: nextSubj,
+                                        grade:
+                                          nextSubj === '미응시'
+                                            ? '-'
+                                            : scoresDraft.secondLang.grade ===
+                                                '-'
+                                              ? '1'
+                                              : scoresDraft.secondLang.grade,
+                                      },
+                                    });
+                                  }}
+                                  className="w-full rounded border border-[#c8d9ce] bg-white px-1 py-1 text-[11px]"
+                                >
+                                  {SECOND_LANG_SUBJECTS.map(s => (
+                                    <option key={s} value={s}>
+                                      {s}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                            </tr>
+                            <tr>
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                표준점수
+                              </th>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="국어 표준점수"
+                                  value={scoresDraft.korean.std}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      korean: {
+                                        ...scoresDraft.korean,
+                                        std: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="수학 표준점수"
+                                  value={scoresDraft.math.std}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      math: {
+                                        ...scoresDraft.math,
+                                        std: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="탐구1 표준점수"
+                                  value={scoresDraft.tamgu1.std}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu1: {
+                                        ...scoresDraft.tamgu1,
+                                        std: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="탐구2 표준점수"
+                                  value={scoresDraft.tamgu2.std}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu2: {
+                                        ...scoresDraft.tamgu2,
+                                        std: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                            </tr>
+                            <tr>
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                백분위
+                              </th>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="국어 백분위"
+                                  value={scoresDraft.korean.pct}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      korean: {
+                                        ...scoresDraft.korean,
+                                        pct: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="수학 백분위"
+                                  value={scoresDraft.math.pct}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      math: {
+                                        ...scoresDraft.math,
+                                        pct: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="탐구1 백분위"
+                                  value={scoresDraft.tamgu1.pct}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu1: {
+                                        ...scoresDraft.tamgu1,
+                                        pct: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <input
+                                  type="number"
+                                  aria-label="탐구2 백분위"
+                                  value={scoresDraft.tamgu2.pct}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu2: {
+                                        ...scoresDraft.tamgu2,
+                                        pct: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-14 rounded border border-[#c8d9ce] px-1 py-1 text-center tabular-nums text-xs"
+                                />
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                            </tr>
+                            <tr className="font-bold">
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                등급
+                              </th>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="한국사 등급"
+                                  value={scoresDraft.historyGrade}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      historyGrade: e.target.value,
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs"
+                                >
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="국어 등급"
+                                  value={scoresDraft.korean.grade}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      korean: {
+                                        ...scoresDraft.korean,
+                                        grade: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs"
+                                >
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="수학 등급"
+                                  value={scoresDraft.math.grade}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      math: {
+                                        ...scoresDraft.math,
+                                        grade: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs"
+                                >
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="영어 등급"
+                                  value={scoresDraft.englishGrade}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      englishGrade: e.target.value,
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs"
+                                >
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="탐구1 등급"
+                                  value={scoresDraft.tamgu1.grade}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu1: {
+                                        ...scoresDraft.tamgu1,
+                                        grade: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs"
+                                >
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="탐구2 등급"
+                                  value={scoresDraft.tamgu2.grade}
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      tamgu2: {
+                                        ...scoresDraft.tamgu2,
+                                        grade: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs"
+                                >
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                              <td className="border border-[#9ab3a3] p-1">
+                                <select
+                                  aria-label="제2외국어 등급"
+                                  value={scoresDraft.secondLang.grade}
+                                  disabled={
+                                    scoresDraft.secondLang.subject === '미응시'
+                                  }
+                                  onChange={e =>
+                                    setScoresDraft({
+                                      ...scoresDraft,
+                                      secondLang: {
+                                        ...scoresDraft.secondLang,
+                                        grade: e.target.value,
+                                      },
+                                    })
+                                  }
+                                  className="w-12 rounded border border-[#c8d9ce] bg-white px-1 py-1 text-center text-xs disabled:bg-gray-100"
+                                >
+                                  <option value="-">-</option>
+                                  {GRADE_NUMS.map(g => (
+                                    <option key={g} value={g}>
+                                      {g}
+                                    </option>
+                                  ))}
+                                </select>
+                              </td>
+                            </tr>
+                          </>
+                        ) : (
+                          <>
+                            <tr>
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                선택과목
+                              </th>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.korean?.subject}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.math?.subject}
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.tamgu1?.subject}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.tamgu2?.subject}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.secondLang?.subject ??
+                                  '미응시'}
+                              </td>
+                            </tr>
+                            <tr>
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                표준점수
+                              </th>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.korean?.std}
+                              </td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.math?.std}
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.tamgu1?.std}
+                              </td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.tamgu2?.std}
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                            </tr>
+                            <tr>
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                백분위
+                              </th>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.korean?.pct}
+                              </td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.math?.pct}
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.tamgu1?.pct}
+                              </td>
+                              <td className="border border-[#9ab3a3] tabular-nums">
+                                {selected.scores?.tamgu2?.pct}
+                              </td>
+                              <td className="border border-[#9ab3a3]">-</td>
+                            </tr>
+                            <tr className="font-bold">
+                              <th className="border border-[#9ab3a3] bg-[#f7faf8] py-1.5">
+                                등급
+                              </th>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.historyGrade}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.korean?.grade}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.math?.grade}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.englishGrade}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.tamgu1?.grade}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.tamgu2?.grade}
+                              </td>
+                              <td className="border border-[#9ab3a3]">
+                                {selected.scores?.secondLang?.grade ?? '-'}
+                              </td>
+                            </tr>
+                          </>
+                        )}
                       </tbody>
                     </table>
                   </div>

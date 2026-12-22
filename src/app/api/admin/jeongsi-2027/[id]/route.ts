@@ -4,6 +4,7 @@ import {
   getSupabaseAdminClient,
   isSupabaseConfigured,
   JEONGSI_TABLE,
+  type JeongsiScores,
   type JeongsiStatus,
 } from '@/lib/jeongsi-2027/supabase';
 
@@ -39,6 +40,11 @@ export async function PATCH(
   const { id } = await context.params;
   const body = (await request.json()) as {
     status?: JeongsiStatus;
+    teacher?: string;
+    consultDate?: string;
+    consultMethod?: '대면' | '비대면';
+    consultTime?: string;
+    scores?: JeongsiScores;
     adminNote?: string;
     purgeProgramAccount?: boolean;
   };
@@ -53,6 +59,26 @@ export async function PATCH(
       );
     }
     patch.status = body.status;
+  }
+
+  if (typeof body.teacher === 'string' && body.teacher.trim()) {
+    patch.teacher = body.teacher.trim();
+  }
+
+  if (typeof body.consultDate === 'string' && body.consultDate.trim()) {
+    patch.consult_date = body.consultDate.trim();
+  }
+
+  if (body.consultMethod === '대면' || body.consultMethod === '비대면') {
+    patch.consult_method = body.consultMethod;
+  }
+
+  if (typeof body.consultTime === 'string' && body.consultTime.trim()) {
+    patch.consult_time = body.consultTime.trim();
+  }
+
+  if (body.scores && typeof body.scores === 'object') {
+    patch.scores = body.scores;
   }
 
   if (typeof body.adminNote === 'string') {
