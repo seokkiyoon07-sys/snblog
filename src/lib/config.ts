@@ -73,7 +73,7 @@ export const NAVIGATION_MENU: readonly NavigationItem[] = [
       },
     ],
   },
-  { name: 'SN History', href: '/history' },
+  { name: 'SN History Lab', href: '/history' },
   { name: '공지사항', href: '/notice' },
 ];
 
@@ -119,7 +119,7 @@ export const CATEGORY_CONFIG = {
   'SN History': {
     route: '/history',
     emoji: '🏛️',
-    label: 'SN History',
+    label: 'SN History Lab',
   },
   startup: {
     route: '/startup',

@@ -12,7 +12,7 @@ export function koreanHistoryBreadcrumbs(episode?: KoreanHistoryEpisode) {
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'SN History',
+        name: 'SN History Lab',
         item: `${BASE_URL}/history`,
       },
       {
@@ -49,7 +49,7 @@ export function koreanHistoryVideoSchema(episode: KoreanHistoryEpisode) {
     inLanguage: 'ko',
     creator: {
       '@type': 'Organization',
-      name: 'SN History',
+      name: 'SN History Lab',
       url: EXTERNAL_URLS.HISTORY_YOUTUBE,
     },
     isPartOf: {

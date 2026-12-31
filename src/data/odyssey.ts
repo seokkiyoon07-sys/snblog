@@ -7,7 +7,7 @@ import episodeRecords from './odyssey-episodes.json';
 export const ODYSSEY_PATH = '/history/odyssey';
 export const ODYSSEY_UPDATED = '2026-09-21';
 export const ODYSSEY_DESCRIPTION =
-  '호메로스의 오디세이아 줄거리와 등장인물, 귀향의 의미를 SN History 쇼츠 24편으로 읽습니다. 트로이아에서 이타카까지, 편별 영상·해설·원전 참고 권을 순서대로 만나보세요.';
+  '호메로스의 오디세이아 줄거리와 등장인물, 귀향의 의미를 SN History Lab 쇼츠 24편으로 읽습니다. 트로이아에서 이타카까지, 편별 영상·해설·원전 참고 권을 순서대로 만나보세요.';
 export const ODYSSEY_TEXT_URL =
   'https://www.gutenberg.org/cache/epub/1727/pg1727-images.html';
 export const ODYSSEY_TRANSMISSION_URL =
@@ -40,7 +40,7 @@ export const odysseyPosts: Post[] = odysseyEpisodes.map(episode => ({
   tags: [
     ...new Set(['오디세이아', '호메로스', '그리스 신화', ...episode.people]),
   ],
-  author: 'SN History',
+  author: 'SN History Lab',
   // These are blog publication dates; the original video upload dates are
   // recorded separately above and used exclusively for VideoObject.
   date: ODYSSEY_UPDATED,
@@ -90,7 +90,7 @@ export const odysseyQuestions = [
   {
     question: '오디세이아 24부는 원작 24권과 같은 순서인가요?',
     answer:
-      '아닙니다. 원작은 24권으로 나뉘지만, SN History의 24부는 사건의 시간 흐름에 맞춰 다시 구성한 영상 시리즈입니다. 원작 제9~12권에 회상으로 등장하는 모험을 앞쪽에 배치하고, 마지막 편에서는 작품의 전승을 다룹니다. 각 편에 관련 원전의 권을 따로 안내합니다.',
+      '아닙니다. 원작은 24권으로 나뉘지만, SN History Lab의 24부는 사건의 시간 흐름에 맞춰 다시 구성한 영상 시리즈입니다. 원작 제9~12권에 회상으로 등장하는 모험을 앞쪽에 배치하고, 마지막 편에서는 작품의 전승을 다룹니다. 각 편에 관련 원전의 권을 따로 안내합니다.',
   },
   {
     question: '오디세우스는 왜 20년 만에 돌아왔나요?',

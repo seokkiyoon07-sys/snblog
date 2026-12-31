@@ -15,13 +15,13 @@ export function odysseyVideoSchema(episode: OdysseyEpisode) {
     inLanguage: 'ko',
     creator: {
       '@type': 'Organization',
-      name: 'SN History',
+      name: 'SN History Lab',
       url: EXTERNAL_URLS.HISTORY_YOUTUBE,
     },
     isPartOf: {
       '@type': 'CreativeWorkSeries',
       '@id': `${BASE_URL}${ODYSSEY_PATH}#series`,
-      name: 'SN History 오디세이아 24부작',
+      name: 'SN History Lab 오디세이아 24부작',
       url: `${BASE_URL}${ODYSSEY_PATH}`,
     },
   };
@@ -34,7 +34,7 @@ export function odysseyBreadcrumbs(episode?: OdysseyEpisode) {
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'SN History',
+        name: 'SN History Lab',
         item: `${BASE_URL}/history`,
       },
       {

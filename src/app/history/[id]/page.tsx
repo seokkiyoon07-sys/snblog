@@ -54,8 +54,8 @@ export async function generateMetadata({
   return {
     title:
       episode || koreanEpisode
-        ? { absolute: `${post.title} | SN History` }
-        : `${post.title} | SN History`,
+        ? { absolute: `${post.title} | SN History Lab` }
+        : `${post.title} | SN History Lab`,
     description: post.excerpt,
     alternates: { canonical: `/history/${post.id}` },
     openGraph: {
@@ -67,7 +67,7 @@ export async function generateMetadata({
       ...(episode || koreanEpisode
         ? {
             publishedTime: post.date,
-            authors: ['SN History'],
+            authors: ['SN History Lab'],
             tags: post.tags,
             locale: 'ko_KR',
           }
@@ -95,6 +95,7 @@ export default async function HistoryPostPage({ params }: HistoryPostProps) {
   if (koreanEpisode)
     return <KoreanHistoryEpisodePage episode={koreanEpisode} />;
   const videoId = getVideoId(post.youtubeUrl);
+  const isShorts = Boolean(post.youtubeUrl?.includes('/shorts/'));
   const episode = getOdysseyEpisode(id);
   const content = loadPostContent(post.id, post.category);
   return (
@@ -132,7 +133,7 @@ export default async function HistoryPostPage({ params }: HistoryPostProps) {
           href="/history"
           className="inline-flex min-h-11 items-center text-sm font-semibold text-amber-700 dark:text-amber-300"
         >
-          ← SN History로 돌아가기
+          ← SN History Lab로 돌아가기
         </Link>
         {episode && (
           <>
@@ -150,7 +151,7 @@ export default async function HistoryPostPage({ params }: HistoryPostProps) {
       </nav>
       <header>
         <p className="mb-3 text-sm font-semibold tracking-widest text-amber-700 dark:text-amber-300">
-          SN HISTORY
+          SN HISTORY LAB
         </p>
         <h1 className="text-3xl font-bold leading-tight text-slate-950 sm:text-4xl dark:text-white">
           {post.title}
@@ -171,7 +172,11 @@ export default async function HistoryPostPage({ params }: HistoryPostProps) {
           }
           className="space-y-3"
         >
-          <div className="mx-auto aspect-[9/16] w-full max-w-sm overflow-hidden rounded-2xl bg-black">
+          <div
+            className={`mx-auto w-full overflow-hidden rounded-2xl bg-black ${
+              isShorts ? 'aspect-[9/16] max-w-sm' : 'aspect-video max-w-3xl'
+            }`}
+          >
             <iframe
               src={`https://www.youtube-nocookie.com/embed/${videoId}`}
               title={episode?.videoTitle ?? post.title}
@@ -217,7 +222,11 @@ export default async function HistoryPostPage({ params }: HistoryPostProps) {
       )}
       {videoId && (
         <a
-          href={`https://www.youtube.com/shorts/${videoId}`}
+          href={
+            isShorts
+              ? `https://www.youtube.com/shorts/${videoId}`
+              : `https://www.youtube.com/watch?v=${videoId}`
+          }
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex min-h-11 items-center rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold text-slate-700 hover:border-amber-600 dark:border-slate-600 dark:text-slate-200"

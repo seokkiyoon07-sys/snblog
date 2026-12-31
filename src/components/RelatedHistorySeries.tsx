@@ -27,7 +27,7 @@ export default function RelatedHistorySeries() {
       <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="mb-2 text-xs font-bold tracking-widest text-amber-800 dark:text-amber-300">
-            SN HISTORY · 함께 보는 역사
+            SN HISTORY LAB · 함께 보는 역사
           </p>
           <h2
             id="related-history-heading"
@@ -36,14 +36,14 @@ export default function RelatedHistorySeries() {
             만분가의 배경, 무오사화
           </h2>
           <p className="mt-3 text-sm leading-6 text-slate-600 dark:text-slate-300">
-            조위와 무오사화에 얽힌 이야기를 SN History 4부작으로 만나보세요.
+            조위와 무오사화에 얽힌 이야기를 SN History Lab 4부작으로 만나보세요.
           </p>
         </div>
         <Link
           href="/history"
           className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-amber-800 hover:underline dark:text-amber-300"
         >
-          SN History 전체 보기{' '}
+          SN History Lab 전체 보기{' '}
           <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>

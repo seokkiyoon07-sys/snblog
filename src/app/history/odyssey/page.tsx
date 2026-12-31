@@ -15,7 +15,8 @@ import {
 } from '@/data/odyssey';
 import { odysseyBreadcrumbs } from '@/lib/odyssey-schema';
 
-const title = '오디세이아 줄거리·등장인물 | 쇼츠 24부작 전체 보기 — SN History';
+const title =
+  '오디세이아 줄거리·등장인물 | 쇼츠 24부작 전체 보기 — SN History Lab';
 export const metadata: Metadata = {
   title: { absolute: title },
   description: ODYSSEY_DESCRIPTION,
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     '호메로스',
     '오디세우스',
     '오디세이아 등장인물',
-    'SN History',
+    'SN History Lab',
   ],
   openGraph: {
     title,
@@ -37,7 +38,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: odysseyEpisodes[0].thumbnail,
-        alt: 'SN History 오디세이아 24부작',
+        alt: 'SN History Lab 오디세이아 24부작',
       },
     ],
   },
@@ -122,19 +123,19 @@ export default function OdysseyPage() {
         mainEntity: { '@id': `${BASE_URL}${ODYSSEY_PATH}#episodes` },
         publisher: {
           '@type': 'Organization',
-          name: 'SN History',
+          name: 'SN History Lab',
           url: EXTERNAL_URLS.HISTORY_YOUTUBE,
         },
       },
       {
         '@type': 'CreativeWorkSeries',
         '@id': `${BASE_URL}${ODYSSEY_PATH}#series`,
-        name: 'SN History 오디세이아 24부작',
+        name: 'SN History Lab 오디세이아 24부작',
         url: `${BASE_URL}${ODYSSEY_PATH}`,
         inLanguage: 'ko',
         creator: {
           '@type': 'Organization',
-          name: 'SN History',
+          name: 'SN History Lab',
           url: EXTERNAL_URLS.HISTORY_YOUTUBE,
         },
       },
@@ -167,7 +168,7 @@ export default function OdysseyPage() {
           href="/history"
           className="inline-flex min-h-11 items-center text-amber-800 hover:underline dark:text-amber-300"
         >
-          ← SN History
+          ← SN History Lab
         </Link>
         <span className="mx-3" aria-hidden="true">
           /
@@ -178,7 +179,7 @@ export default function OdysseyPage() {
         <div className="grid sm:grid-cols-[1fr_190px] lg:grid-cols-[1fr_220px]">
           <div className="space-y-5 p-6 sm:p-8">
             <p className="text-xs font-bold tracking-[0.18em] text-amber-200">
-              HOMER’S ODYSSEY · SN HISTORY
+              HOMER’S ODYSSEY · SN HISTORY LAB
             </p>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
               오디세이아
@@ -230,7 +231,7 @@ export default function OdysseyPage() {
         </div>
       </header>
       <p className="text-xs text-slate-500 dark:text-slate-400">
-        SN History · 정리{' '}
+        SN History Lab · 정리{' '}
         <time dateTime={ODYSSEY_UPDATED}>{ODYSSEY_UPDATED}</time> · 아래
         줄거리에는 결말이 포함됩니다.
       </p>
@@ -277,8 +278,8 @@ export default function OdysseyPage() {
         </p>
         <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-5 text-sm leading-7 dark:border-amber-900 dark:bg-slate-900">
           <strong>원작 24권과 영상 24부는 다릅니다.</strong> 원작은 이미 진행
-          중인 사건에서 시작해 과거의 항해를 회상으로 보여줍니다. SN History는
-          귀향의 흐름을 따라가기 쉽도록 사건의 시간 순서로 재구성했습니다.
+          중인 사건에서 시작해 과거의 항해를 회상으로 보여줍니다. SN History
+          Lab은 귀향의 흐름을 따라가기 쉽도록 사건의 시간 순서로 재구성했습니다.
           영상마다 관련 원전의 권을 따로 안내합니다.
         </div>
         <h3 className="pt-2 text-xl font-bold">
@@ -511,9 +512,10 @@ export default function OdysseyPage() {
           제작과 참고 자료
         </h2>
         <p>
-          영상 제작은 SN History입니다. 이 페이지는 원본 영상의 제목·설명과 아래
-          자료를 바탕으로 줄거리와 읽기 관점을 정리했습니다. 원전의 권 번호는
-          함께 읽을 대목을 안내하며, 영상과 한 권씩 대응한다는 뜻은 아닙니다.
+          영상 제작은 SN History Lab입니다. 이 페이지는 원본 영상의 제목·설명과
+          아래 자료를 바탕으로 줄거리와 읽기 관점을 정리했습니다. 원전의 권
+          번호는 함께 읽을 대목을 안내하며, 영상과 한 권씩 대응한다는 뜻은
+          아닙니다.
         </p>
         <ul className="list-disc space-y-2 pl-5">
           <li>
@@ -523,7 +525,7 @@ export default function OdysseyPage() {
               rel="noopener noreferrer"
               className="underline underline-offset-4"
             >
-              SN History 유튜브 채널
+              SN History Lab 유튜브 채널
             </a>{' '}
             — 오디세이아 1~24부, 영상 정보 확인: 2026년 9월 21일
           </li>

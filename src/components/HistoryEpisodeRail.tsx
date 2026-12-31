@@ -20,12 +20,15 @@ export default function HistoryEpisodeRail({
   title,
   episodes,
   ongoing = false,
+  aspect = '9/16',
 }: {
   id: string;
   title: string;
   episodes: HistoryEpisode[];
   ongoing?: boolean;
+  aspect?: '9/16' | '16/9';
 }) {
+  const isLandscape = aspect === '16/9';
   const rail = useRef<HTMLOListElement>(null);
   const [edges, setEdges] = useState({ previous: false, next: false });
 
@@ -108,7 +111,11 @@ export default function HistoryEpisodeRail({
         {episodes.map(episode => (
           <li
             key={episode.id}
-            className="w-[144px] flex-none snap-start sm:w-[168px]"
+            className={
+              isLandscape
+                ? 'w-[260px] flex-none snap-start sm:w-[300px]'
+                : 'w-[144px] flex-none snap-start sm:w-[168px]'
+            }
           >
             <TrackedPostLink
               href={episode.url}
@@ -116,13 +123,21 @@ export default function HistoryEpisodeRail({
               placement="history_series_episode"
               className="group relative block rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200"
             >
-              <div className="relative aspect-[9/16] overflow-hidden rounded-lg bg-black">
+              <div
+                className={`relative overflow-hidden rounded-lg bg-black ${
+                  isLandscape ? 'aspect-video' : 'aspect-[9/16]'
+                }`}
+              >
                 {episode.thumbnail && (
                   <Image
                     src={episode.thumbnail}
                     alt=""
                     fill
-                    sizes="(max-width: 640px) 144px, 168px"
+                    sizes={
+                      isLandscape
+                        ? '(max-width: 640px) 260px, 300px'
+                        : '(max-width: 640px) 144px, 168px'
+                    }
                     className="object-cover transition-transform duration-300 motion-safe:group-hover:scale-105"
                   />
                 )}
@@ -132,7 +147,7 @@ export default function HistoryEpisodeRail({
                   </span>
                   <span className="flex items-center gap-1 text-xs font-medium text-white">
                     <Play className="h-3 w-3 fill-current" aria-hidden="true" />
-                    {episode.duration ?? '쇼츠'}
+                    {episode.duration ?? (isLandscape ? '다큐' : '쇼츠')}
                   </span>
                 </div>
               </div>

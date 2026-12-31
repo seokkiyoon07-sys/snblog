@@ -51,7 +51,7 @@ export default function KoreanHistoryEpisodePage({
         className="flex flex-wrap items-center gap-x-3 text-sm text-amber-800 dark:text-amber-300"
       >
         <Link href="/history" className="py-3 hover:underline">
-          SN History
+          SN History Lab
         </Link>
         <span aria-hidden="true">/</span>
         <Link href={KOREAN_HISTORY_PATH} className="py-3 hover:underline">
@@ -68,7 +68,7 @@ export default function KoreanHistoryEpisodePage({
           {episode.topic}
         </h1>
         <p className="text-sm text-slate-500">
-          SN History · 글 게시{' '}
+          SN History Lab · 글 게시{' '}
           <time dateTime={episode.publishedDate}>{episode.publishedDate}</time>
         </p>
       </header>
@@ -204,7 +204,7 @@ export default function KoreanHistoryEpisodePage({
           rel="noopener noreferrer"
           className="underline underline-offset-4"
         >
-          SN History 한국사 {episode.episode}부와 공개 설명
+          SN History Lab 한국사 {episode.episode}부와 공개 설명
         </a>
         . 위 글은 영상의 주제를 바탕으로 작성한 학습용 요약입니다.
       </p>
@@ -242,21 +242,20 @@ export default function KoreanHistoryEpisodePage({
             <p className="mt-2 font-semibold leading-7">{next.topic}</p>
           </Link>
         ) : (
-          <div className="rounded-xl bg-slate-100 p-5 dark:bg-slate-800">
-            <span className="text-xs text-slate-500">
-              여기까지 공개되었어요 · 연재 중
+          <Link
+            href={KOREAN_HISTORY_PATH}
+            className="rounded-xl bg-slate-100 p-5 hover:bg-slate-200/70 dark:bg-slate-800 dark:hover:bg-slate-700/70"
+          >
+            <span className="text-xs font-semibold text-amber-700 dark:text-amber-300">
+              한국사 100부작 완결
             </span>
             <p className="mt-2 font-semibold">
-              {episode.episode === 63
-                ? '다음 이야기: 물산장려운동과 민립대학설립운동'
-                : episode.episode === 8
-                  ? '다음 이야기: 삼국의 통일'
-                  : '다음 이야기를 준비하고 있습니다.'}
+              구석기부터 현대사까지 100편의 여정을 모두 마쳤습니다.
             </p>
-            <p className="mt-2 text-sm text-slate-500">
-              새 회차가 등록되면 이어서 볼 수 있습니다.
+            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">
+              한국사 전체 목차로 돌아가 다시 복습해 보세요 →
             </p>
-          </div>
+          </Link>
         )}
       </nav>
       {episode.episode === 25 && (

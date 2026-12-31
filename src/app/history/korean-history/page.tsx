@@ -16,7 +16,7 @@ import { koreanHistoryBreadcrumbs } from '@/lib/korean-history-schema';
 
 export const metadata: Metadata = {
   title: {
-    absolute: `${KOREAN_HISTORY_TITLE} | 한국사 숏츠 전체 보기 — SN History`,
+    absolute: `${KOREAN_HISTORY_TITLE} | 한국사 숏츠 전체 보기 — SN History Lab`,
   },
   description: KOREAN_HISTORY_DESCRIPTION,
   alternates: { canonical: KOREAN_HISTORY_PATH },
@@ -85,13 +85,13 @@ export default function KoreanHistoryPage() {
         href="/history"
         className="inline-flex min-h-11 items-center text-sm font-semibold text-amber-800 dark:text-amber-300"
       >
-        ← SN History
+        ← SN History Lab
       </Link>
       <header className="overflow-hidden rounded-2xl bg-gradient-to-br from-[#4b3a24] via-[#302b24] to-[#141e24] text-white">
         <div className="grid gap-7 p-6 sm:grid-cols-[1fr_150px] sm:p-9">
           <div className="space-y-5">
             <p className="text-xs font-bold tracking-[0.2em] text-amber-200">
-              SN HISTORY · KOREAN HISTORY
+              SN HISTORY LAB · KOREAN HISTORY
             </p>
             <h1 className="text-3xl font-bold leading-tight sm:text-4xl">
               숏츠로 준비하는
@@ -106,7 +106,7 @@ export default function KoreanHistoryPage() {
             </p>
             <p className="flex flex-wrap gap-3 text-xs">
               <span className="font-bold text-emerald-300">
-                연재 중 · {koreanHistoryEpisodes.length}화 공개
+                완결 · 전 {koreanHistoryEpisodes.length}화 공개
               </span>
               <span className="text-slate-300">
                 공개 영상 총 {Math.floor(total / 60)}분 {total % 60}초
@@ -124,7 +124,7 @@ export default function KoreanHistoryPage() {
                 href={latest.url}
                 className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-white/10 px-4 py-3 text-sm font-semibold hover:bg-white/20"
               >
-                최신 {latest.episode}화 보기
+                마지막 {latest.episode}화 보기
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
@@ -224,7 +224,7 @@ export default function KoreanHistoryPage() {
           rel="noopener noreferrer"
           className="mt-3 inline-flex min-h-11 items-center font-semibold text-amber-800 dark:text-amber-300"
         >
-          SN History 유튜브 채널 ↗
+          SN History Lab 유튜브 채널 ↗
         </a>
       </footer>
     </div>

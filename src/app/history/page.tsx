@@ -15,14 +15,16 @@ import { BASE_URL, EXTERNAL_URLS } from '@/lib/config';
 import HistoryEpisodeRail from '@/components/HistoryEpisodeRail';
 
 const description =
-  '연재 중인 숏츠로 준비하는 수능 한국사와 한국사 외전, 운영전 2부작, 오디세이아 24부작, 무오사화 4부작. SN History의 역사 시리즈를 소개와 에피소드 목록으로 만나고, 1화부터 순서대로 감상하세요.';
+  '100부작으로 완결된 숏츠로 준비하는 수능 한국사와 한국사 외전, 연재 중인 임진왜란과 전쟁사 다큐, 운영전 2부작, 오디세이아 24부작, 무오사화 4부작. SN History Lab의 역사 시리즈를 소개와 에피소드 목록으로 만나고, 1화부터 순서대로 감상하세요.';
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: 'SN History | 한국사·운영전·오디세이아·무오사화 시리즈',
+  title:
+    'SN History Lab | 한국사·임진왜란·전쟁사 다큐·운영전·오디세이아·무오사화 시리즈',
   description,
   alternates: { canonical: '/history' },
   openGraph: {
-    title: 'SN History | 한국사·운영전·오디세이아·무오사화 시리즈',
+    title:
+      'SN History Lab | 한국사·임진왜란·전쟁사 다큐·운영전·오디세이아·무오사화 시리즈',
     description,
     url: `${BASE_URL}/history`,
     type: 'website',
@@ -30,7 +32,21 @@ export const metadata: Metadata = {
   },
 };
 
-const seriesDefinitions = [
+interface HistorySeriesDefinition {
+  id: string;
+  tag: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  genre: string;
+  background: string;
+  guideUrl?: string;
+  guideLabel?: string;
+  ongoing: boolean;
+  aspect?: '9/16' | '16/9';
+}
+
+const seriesDefinitions: HistorySeriesDefinition[] = [
   {
     id: 'korean-history',
     tag: '한국사',
@@ -41,7 +57,7 @@ const seriesDefinitions = [
     background: 'from-[#4b3a24] via-[#302b24] to-[#141e24]',
     guideUrl: KOREAN_HISTORY_PATH,
     guideLabel: '전체 목차',
-    ongoing: true,
+    ongoing: false,
   },
   {
     id: 'korean-history-extra',
@@ -49,12 +65,40 @@ const seriesDefinitions = [
     title: '한국사 외전',
     subtitle: '본편 사이, 조금 더 깊이 들여다보는 이야기.',
     description:
-      '왕자의 난과 태종의 왕권 강화, 세종의 통치 기반을 한국사 본편과 연결해 살펴봅니다.',
-    genre: '조선 · 인물과 권력',
+      '왕자의 난과 태종의 왕권 강화, 조선의 대표 갑옷 두정갑까지. 한국사 본편 사이, 조금 더 깊이 들여다보는 이야기를 담았습니다.',
+    genre: '조선 · 인물과 생활사',
     background: 'from-[#42352b] via-[#2b2928] to-[#141e24]',
     guideUrl: '/history/korean-history',
     guideLabel: '한국사 본편 목차',
     ongoing: true,
+  },
+  {
+    id: 'imjin-war',
+    tag: '임진왜란 다큐',
+    title: '임진왜란',
+    subtitle: '부산 앞바다에서 시작된 7년 전쟁의 기록.',
+    description:
+      '1592년 4월 13일 부산진·동래성 전투부터 작원관 전투와 밀양 함락까지. 조선과 일본의 1차 사료를 대조해 임진왜란의 전선과 인물들을 깊이 있게 따라가는 연재 다큐멘터리입니다.',
+    genre: '조선 · 임진왜란 연재 다큐',
+    background: 'from-[#4a261f] via-[#2e1e21] to-[#111b23]',
+    guideUrl: undefined,
+    guideLabel: undefined,
+    ongoing: true,
+    aspect: '16/9',
+  },
+  {
+    id: 'war-documentary',
+    tag: '전쟁사 다큐',
+    title: '전쟁사 다큐',
+    subtitle: '사료와 지형, 전선의 흐름으로 다시 읽는 결정적 전쟁.',
+    description:
+      '제1차 고구려-당 전쟁의 안시성 항전부터 6·25전쟁 옹진반도 전투까지. 주요 전쟁의 배경과 작전, 전황의 분기점을 깊이 있는 다큐멘터리로 재구성합니다.',
+    genre: '전쟁사 · 롱폼 다큐멘터리',
+    background: 'from-[#35283d] via-[#241f2d] to-[#111b23]',
+    guideUrl: undefined,
+    guideLabel: undefined,
+    ongoing: true,
+    aspect: '16/9',
   },
   {
     id: 'unyeongjeon',
@@ -113,7 +157,7 @@ export default function HistoryPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
-            name: 'SN History',
+            name: 'SN History Lab',
             description,
             url: `${BASE_URL}/history`,
             mainEntity: {
@@ -136,7 +180,7 @@ export default function HistoryPage() {
             이야기로 만나는 역사
           </p>
           <h1 className="text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
-            SN History
+            SN History Lab
           </h1>
           <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">
             한 편에서 시작해, 하나의 이야기 끝까지.
@@ -184,6 +228,7 @@ export default function HistoryPage() {
               0
             )
           : undefined;
+        const isLandscape = item.aspect === '16/9';
         return (
           <section
             key={item.id}
@@ -195,10 +240,16 @@ export default function HistoryPage() {
             <div
               className={`relative overflow-hidden bg-gradient-to-br ${item.background}`}
             >
-              <div className="relative grid gap-5 p-5 sm:grid-cols-[1fr_140px] sm:gap-7 sm:p-7 lg:p-8">
+              <div
+                className={`relative grid gap-5 p-5 sm:gap-7 sm:p-7 lg:p-8 ${
+                  isLandscape
+                    ? 'sm:grid-cols-[1fr_240px] lg:grid-cols-[1fr_280px]'
+                    : 'sm:grid-cols-[1fr_140px]'
+                }`}
+              >
                 <div className="min-w-0 space-y-4">
                   <p className="text-[10px] font-bold tracking-[0.22em] text-amber-200">
-                    SN HISTORY SERIES · {String(index + 1).padStart(2, '0')}
+                    SN HISTORY LAB SERIES · {String(index + 1).padStart(2, '0')}
                   </p>
                   <h2
                     id={`${item.id}-heading`}
@@ -252,7 +303,9 @@ export default function HistoryPage() {
                       >
                         {item.id === 'korean-history-extra'
                           ? '최신 외전 보기'
-                          : `최신 ${item.episodes[item.episodes.length - 1].seriesOrder}화 보기`}
+                          : item.id === 'war-documentary'
+                            ? '최신 다큐 보기'
+                            : `최신 ${item.episodes[item.episodes.length - 1].seriesOrder}화 보기`}
                       </Link>
                     )}
                     {item.guideUrl && (
@@ -267,13 +320,17 @@ export default function HistoryPage() {
                   </div>
                 </div>
                 {first.thumbnail && (
-                  <div className="relative hidden aspect-[9/16] w-full self-center overflow-hidden rounded-lg shadow-2xl ring-1 ring-white/10 sm:block">
+                  <div
+                    className={`relative hidden w-full self-center overflow-hidden rounded-lg shadow-2xl ring-1 ring-white/10 sm:block ${
+                      isLandscape ? 'aspect-video' : 'aspect-[9/16]'
+                    }`}
+                  >
                     <Image
                       src={first.thumbnail}
                       alt={`${item.title} 표지`}
                       fill
                       priority={index === 0}
-                      sizes="140px"
+                      sizes={isLandscape ? '280px' : '140px'}
                       className="object-cover"
                     />
                   </div>
@@ -285,6 +342,7 @@ export default function HistoryPage() {
                 id={item.id}
                 title={item.title}
                 ongoing={item.ongoing}
+                aspect={item.aspect ?? '9/16'}
                 episodes={item.episodes.map((post, episodeIndex) => ({
                   id: post.id,
                   url: post.url,
@@ -301,7 +359,9 @@ export default function HistoryPage() {
                         videoEpisodes.find(episode => episode.id === post.id)!
                           .durationSeconds
                       )
-                    : undefined,
+                    : isLandscape && post.readTime
+                      ? post.readTime
+                      : undefined,
                 }))}
               />
             </div>

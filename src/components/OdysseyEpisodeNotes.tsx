@@ -61,9 +61,9 @@ export default function OdysseyEpisodeNotes({
           출처와 더 읽기
         </h2>
         <p>
-          영상 제작: SN History. 이 페이지의 줄거리와 읽기 관점은 영상 설명과
-          아래 참고 자료를 바탕으로 정리한 해설이며, 영상 자막 전문이나 원전의
-          직역이 아닙니다.
+          영상 제작: SN History Lab. 이 페이지의 줄거리와 읽기 관점은 영상
+          설명과 아래 참고 자료를 바탕으로 정리한 해설이며, 영상 자막 전문이나
+          원전의 직역이 아닙니다.
         </p>
         <ul className="list-disc space-y-2 pl-5">
           <li>
@@ -73,7 +73,7 @@ export default function OdysseyEpisodeNotes({
               target="_blank"
               rel="noopener noreferrer"
             >
-              SN History 원본 영상 · {episode.videoTitle}
+              SN History Lab 원본 영상 · {episode.videoTitle}
             </a>
           </li>
           <li>

@@ -23,6 +23,54 @@ interface SeriesMeta {
 
 const SERIES_META: SeriesMeta[] = [
   {
+    id: 'speciesism',
+    title: '종 차별주의',
+    examLabel: '2027 9월 모평 · 인문',
+    domain: '인문·철학',
+    summary:
+      '사람이 특별한 까닭이 능력이라면, 능력을 잃은 사람과 인공지능의 도덕적 지위는 어떻게 볼까? 종 차별주의 논쟁과 절반이 틀린 선지의 함정을 1편으로 짚습니다.',
+  },
+  {
+    id: 'van-der-waals',
+    title: '반데르발스 상태 방정식',
+    examLabel: '2013 수능 · 과학',
+    domain: '과학·기술',
+    summary:
+      '기체를 계속 누르면 부피가 0이 될까? 이상 기체 상태 방정식의 두 가정부터 분자 자체의 부피와 인력을 보정한 반데르발스 식까지 4편으로 풀어 봅니다.',
+  },
+  {
+    id: 'kleibers-law',
+    title: '클라이버의 법칙',
+    examLabel: '2023 수능 · 과학',
+    domain: '과학·기술',
+    summary:
+      '몸무게가 10배면 밥도 10배 먹을까? 기초 대사량 측정법부터 로그 눈금 L-그래프, 최소 제곱법과 0.75의 의미까지 3편으로 정리합니다.',
+  },
+  {
+    id: 'possession-ownership',
+    title: '점유와 소유',
+    examLabel: '2020 9월 모평 · 법',
+    domain: '사회·경제',
+    summary:
+      '친구가 빌려 간 내 자전거를 남에게 팔아 버렸다면? 직접·간접점유와 소유권 양도 방식, 선의취득의 네 조건까지 3편으로 살펴봅니다.',
+  },
+  {
+    id: 'bayesianism',
+    title: '베이즈주의',
+    examLabel: '2020 수능 · 인문',
+    domain: '인문·철학',
+    summary:
+      '잃어버린 이어폰이 어디 있을지 믿음에도 눈금이 있다면? 베이즈주의의 믿음의 정도와 조건화 원리, 정보 순서의 영향을 3편으로 풀어 봅니다.',
+  },
+  {
+    id: 'exchange-rate-overshooting',
+    title: '환율의 오버슈팅',
+    examLabel: '2018 수능 · 경제',
+    domain: '사회·경제',
+    summary:
+      '확 뛴 환율, 기다리면 돌아올까? 물가 경직성으로 환율이 균형보다 더 뛰는 오버슈팅의 원리와 정부의 미세 조정 정책을 3편으로 정리합니다.',
+  },
+  {
     id: 'symbiogenesis',
     title: '개체성과 공생발생설',
     examLabel: '2020 6월 모평 · 과학',

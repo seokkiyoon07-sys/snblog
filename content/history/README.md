@@ -46,3 +46,10 @@
 
 - 공개 채널의 최신순 Shorts 목록과 영상별 공개 설명·공개일·재생시간을 확인했습니다.
 - 한국사 본편 47~63화의 학습 정리와 세로 썸네일을 추가했습니다. 갑오개혁과 대한제국(47~52화), 국권 피탈과 항일 구국 운동(53~56화), 1910년대 무단 통치와 저항(57~59화), 3·1운동과 1920년대 항일 투쟁(60~63화) 목차를 신설했습니다.
+
+## 2026-12-31 업데이트
+
+- 한국사 본편 64~100화를 추가해 총 100부작 시리즈를 완결 처리(`ongoing: false`)했습니다.
+- 한국사 외전 2편으로 두정갑(`dujeonggap`, `H33-4srk2XA`)을 `history-supplement-videos.json`, `history-supplements.ts`, `content/history/dujeonggap.html`에 등록했습니다.
+- 16:9 롱폼 다큐멘터리 시리즈 **전쟁사 다큐**(`war-documentary`)를 신설해 제1차 고구려-당 전쟁(`first-goguryeo-tang-war`, `WfEXQ72pZlc`), 임진왜란 1부(`imjin-war-1`, `lYrbEnDWo5E`), 임진왜란 2부(`imjin-war-2`, `NjvzVPPlnsw`), 6·25전쟁 제1부(`korean-war-1`, `9A19iriqZZ0`) 4편을 일반 포스트 형식으로 등록했습니다.
+- `/history` 목록 페이지, `HistoryEpisodeRail`, `/history/[id]` 상세 페이지에 16:9 롱폼 썸네일·플레이어·외부 유튜브 링크 분기(`watch?v=` vs `shorts/`) 지원을 추가했습니다.
