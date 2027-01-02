@@ -371,7 +371,8 @@ export default function AdmissionGuide2027() {
                     className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${accentBg}`}
                   />
                   <span>
-                    입소 당일, 교습비 입금 완료 여부를 꼭 확인해 주세요.
+                    입소 당일, 교습비 입금 완료 여부(또는 현장 카드결제 준비)를
+                    확인해 주세요.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -499,7 +500,13 @@ export default function AdmissionGuide2027() {
                 />
                 <span>
                   <strong>결핵검사증명서</strong> (일반 X-Ray 검사,
-                  보건소/내과에서 가능, 최근 6개월 이내 발급분)
+                  보건소·내과에서 가능, 최근 6개월 이내 발급분)
+                  <span className="mt-1 block text-xs text-slate-500">
+                    내과에서 일반 X-Ray 검사를 입소 전에만 받으시면 되며,
+                    결과서는 입소 후 카카오톡 채널(SN독학기숙학원)로 보내주셔도
+                    됩니다. 입소 전 검사를 받지 못한 학생은 입소 후 내과로
+                    외진을 나가 검사를 진행합니다.
+                  </span>
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -809,8 +816,8 @@ export default function AdmissionGuide2027() {
                   입소일 3일 전까지
                   <br />
                   <span className="text-xs text-slate-500">
-                    입소 당일 카드결제는 카카오톡 채널(SN독학기숙학원)로 사전
-                    문의
+                    입소 당일 카드결제를 원하시는 학부모님은 별도 연락 없이 입소
+                    시 현장에서 결제하시면 됩니다.
                   </span>
                 </InfoRow>
                 <InfoRow label="입금자명">
